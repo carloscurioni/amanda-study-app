@@ -5008,5 +5008,908 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_lit",
+   "level": "",
+   "read_level": "at",
+   "title": "A Semente e o Microfone",
+   "premise": "Lia, de dezesseis anos, faz no clube de oratória um discurso cheio de enfeites que ninguém entende. Estudando com a turma um sermão barroco sobre a arte de pregar, ela aprende a investigar por que as palavras não dão fruto, abandona o estilo rebuscado e descobre para que, afinal, se fala em público.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Aplausos que não ficam",
+     "synopsis": "Lia faz um discurso cheio de palavras difíceis no clube de oratória, recebe aplausos educados e descobre que ninguém lembra do que ela disse. A professora Celina propõe estudar um sermão barroco sobre a arte de pregar.",
+     "text": "Lia tinha dezesseis anos e uma certeza: quem fala bonito convence. Por isso, na primeira sessão do clube de oratória, subiu no tablado do auditório com um discurso que tinha levado uma semana inteira para polir.\nO tema era a preservação do córrego que atravessava o bairro. Mas Lia quase não falou do córrego. Falou de “águas que choram cristais”, de “margens que margeiam a margem do esquecimento”, de “luz que se apaga acesa”. Cada frase tinha uma inversão, um jogo de sons, uma antítese brilhante. Ela terminou com os braços abertos, como tinha visto num vídeo.\nA plateia aplaudiu. Foi um aplauso educado, daqueles que começam juntos e acabam rápido.\nDepois, a professora Celina fez um teste simples. Pediu que três colegas dissessem, em uma frase, o que Lia tinha defendido.\n— Que a água é bonita? — arriscou Davi.\n— Alguma coisa sobre luz — disse Marta, meio sem graça.\n— Eu gostei do som das palavras — admitiu Rafael. — Mas não sei o que ela quer que a gente faça.\nLia sentiu o rosto esquentar. Uma semana de trabalho, e ninguém tinha entendido o principal: que o córrego precisava de um mutirão de limpeza e de uma placa pedindo que não jogassem lixo.\nNo fim da aula, a professora a chamou até a mesa.\n— Seu texto tem talento, Lia. Mas ele está apaixonado por si mesmo.\n— Como assim?\n— As palavras estão tão ocupadas em brilhar que esqueceram de levar a ideia até quem escuta.\nCelina abriu a bolsa e tirou um livro de capa gasta, cheio de marcadores coloridos.\n— Na próxima semana vamos estudar um sermão do século XVII. Foi pregado em Lisboa por um padre jesuíta que viveu muitos anos no Brasil. É um sermão sobre como se deve pregar. Um discurso que discute os próprios discursos.\n— Um sermão? — Lia torceu o nariz. — Isso não é coisa de igreja?\n— É, e também é uma das aulas de retórica mais afiadas da nossa língua. O autor reclamava justamente de oradores que enchiam o púlpito de enfeites e deixavam o público sem nada nas mãos.\nLia pegou o livro com desconfiança. Na página marcada, leu a explicação da professora escrita a lápis na margem: “Metalinguagem: o sermão fala sobre a arte de fazer sermões”.\nÀ noite, sentada na cama, ela releu o próprio discurso. Pela primeira vez, contou quantas vezes tinha escrito a palavra “córrego”. Uma. Só uma, perdida no meio de vinte imagens douradas.\nLia pegou uma caneta e escreveu no alto da folha: “Para quem eu estava falando?”. Não sabia responder. Mas desconfiou que a resposta estava naquele livro velho, cheio de marcadores coloridos.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual era o tema do discurso de Lia?",
+       "options": [
+        "A preservação do córrego do bairro",
+        "A reforma do auditório",
+        "A história do clube de oratória",
+        "A poluição do ar na cidade"
+       ],
+       "answer": "A preservação do córrego do bairro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como foi o aplauso da plateia?",
+       "options": [
+        "Educado e rápido",
+        "Longo e entusiasmado",
+        "Não houve aplauso",
+        "Acompanhado de vaias"
+       ],
+       "answer": "Educado e rápido",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que teste a professora Celina fez depois do discurso?",
+       "options": [
+        "Pediu que colegas dissessem em uma frase o que Lia defendeu",
+        "Pediu que Lia repetisse o discurso de memória",
+        "Deu uma nota de zero a dez",
+        "Pediu que a turma votasse no melhor discurso"
+       ],
+       "answer": "Pediu que colegas dissessem em uma frase o que Lia defendeu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, quantas vezes a palavra “córrego” aparecia no discurso de Lia? Responda com uma palavra.",
+       "options": [],
+       "answer": "uma",
+       "accept": [
+        "1",
+        "uma vez",
+        "só uma"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia realmente queria que o público fizesse?",
+       "options": [
+        "Participasse de um mutirão de limpeza e apoiasse uma placa contra o lixo",
+        "Escrevesse poemas sobre a água",
+        "Visitasse uma igreja em Lisboa",
+        "Entrasse para o clube de oratória"
+       ],
+       "answer": "Participasse de um mutirão de limpeza e apoiasse uma placa contra o lixo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que significa a anotação “metalinguagem” na margem do livro?",
+       "options": [
+        "O sermão fala sobre a própria arte de fazer sermões",
+        "O sermão foi escrito em várias línguas",
+        "O sermão é uma tradução do latim",
+        "O sermão foi escrito em versos"
+       ],
+       "answer": "O sermão fala sobre a própria arte de fazer sermões",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora quer dizer com “ele está apaixonado por si mesmo”?",
+       "options": [
+        "O texto se preocupa mais em brilhar do que em comunicar a ideia",
+        "Lia fala demais sobre a própria vida",
+        "O discurso é uma declaração de amor",
+        "O texto copia outro orador famoso"
+       ],
+       "answer": "O texto se preocupa mais em brilhar do que em comunicar a ideia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Lia escreveu “Para quem eu estava falando?” no alto da folha?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O semeador e os quatro terrenos",
+     "synopsis": "Na aula, a turma descobre que o sermão parte da parábola do semeador e a usa como metáfora central. Lia percebe que um discurso depende tanto do orador quanto do ouvinte.",
+     "text": "Na semana seguinte, a professora Celina escreveu na lousa uma frase em latim e a traduziu logo embaixo: “A semente é a palavra de Deus”.\n— O sermão começa com um trecho do Evangelho — explicou ela. — A parábola do semeador. Alguém conhece?\nMarta levantou a mão.\n— Um homem sai para semear. Parte das sementes cai no caminho, e os pássaros comem. Parte cai nas pedras e seca. Parte cai entre espinhos e é sufocada. E parte cai em terra boa e dá fruto.\n— Perfeito. Agora prestem atenção no que o pregador faz com essa história. Ele não a conta apenas uma vez. Ele a transforma na espinha dorsal do sermão inteiro. O semeador é o pregador. A semente é a palavra. Os terrenos são os ouvintes.\nDavi franziu a testa.\n— Então a culpa de a semente não nascer é do terreno? Do público?\n— Essa é a pergunta que o próprio sermão faz — disse Celina, sorrindo. — Por que a palavra, que tem tanta força, dá tão pouco fruto? E o orador vai examinar as possibilidades uma a uma, como um investigador.\nLia anotava tudo. Nunca tinha pensado que uma metáfora pudesse sustentar um texto longo, como uma viga sustenta uma casa. No discurso dela, cada imagem durava uma frase e desaparecia. Aqui, uma única imagem atravessava páginas e voltava sempre, ganhando novos sentidos.\n— Isso tem nome? — perguntou ela.\n— Podemos chamar de alegoria, uma metáfora desenvolvida ao longo do texto. E reparem: o sermão é do Barroco, um período que adorava contrastes e engenho. Mas esse autor usa o engenho para encadear ideias, não para enfeitar palavras. Os críticos chamam essa tendência de conceptismo.\nNa saída, Lia e Rafael foram até o córrego. A água estava escura, e havia garrafas presas nas pedras.\n— Se eu fosse semear aqui — disse Rafael, apontando o chão duro da margem —, não nascia nada.\n— Talvez o problema não seja só a semente — respondeu Lia, devagar. — No auditório, eu joguei semente em todo mundo do mesmo jeito. Nem pensei que as pessoas eram terrenos diferentes. O Davi queria fatos. A Marta queria saber o que fazer. O Rafael só ouviu o som.\n— E eu gostei do som — riu ele.\n— Mas o som não dá fruto.\nEla tirou o caderno da mochila e desenhou quatro quadrados: caminho, pedras, espinhos, terra boa. Embaixo de cada um, escreveu um tipo de ouvinte que conhecia. O distraído. O que se empolga e esquece. O que tem preocupações demais. O que está pronto para agir.\nDepois, ficou olhando o desenho por um bom tempo. Se a culpa fosse sempre do público, nenhum orador precisaria melhorar. E aquilo lhe pareceu cômodo demais para ser verdade.\n— Amanhã eu pergunto — disse ela. — Quero saber se o pregador acha que a culpa é do terreno.\nRafael jogou uma pedrinha na água.\n— Aposto que não é.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, de que parábola o sermão parte?",
+       "options": [
+        "Da parábola do semeador",
+        "Da parábola do filho pródigo",
+        "Da parábola do bom samaritano",
+        "Da parábola dos talentos"
+       ],
+       "answer": "Da parábola do semeador",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, o que representa a semente?",
+       "options": [
+        "A palavra",
+        "O pregador",
+        "O público",
+        "O fruto"
+       ],
+       "answer": "A palavra",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, em que terreno a semente finalmente dá fruto? Responda em até três palavras.",
+       "options": [],
+       "answer": "terra boa",
+       "accept": [
+        "na terra boa",
+        "a terra boa"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como se chama a metáfora desenvolvida ao longo de todo um texto, segundo a professora?",
+       "options": [
+        "Alegoria",
+        "Hipérbole",
+        "Onomatopeia",
+        "Eufemismo"
+       ],
+       "answer": "Alegoria",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é a diferença entre o uso de imagens no discurso de Lia e no sermão?",
+       "options": [
+        "No sermão uma única imagem atravessa o texto e ganha novos sentidos",
+        "No sermão não há nenhuma imagem",
+        "No discurso de Lia havia uma única imagem longa",
+        "Os dois usam as imagens do mesmo jeito"
+       ],
+       "answer": "No sermão uma única imagem atravessa o texto e ganha novos sentidos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, a que tendência barroca a professora associa o autor do sermão?",
+       "options": [
+        "Conceptismo, o engenho no encadeamento das ideias",
+        "Cultismo, o enfeite das palavras",
+        "Romantismo, a expressão dos sentimentos",
+        "Naturalismo, a descrição científica"
+       ],
+       "answer": "Conceptismo, o engenho no encadeamento das ideias",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia acha “cômodo demais” culpar sempre o público?",
+       "options": [
+        "Porque assim nenhum orador precisaria melhorar",
+        "Porque o público sempre tem razão",
+        "Porque ela não gosta de seus colegas",
+        "Porque o sermão diz que o público é perfeito"
+       ],
+       "answer": "Porque assim nenhum orador precisaria melhorar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Lia desenhou os quatro terrenos e escreveu embaixo tipos de ouvintes que conhecia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O investigador do púlpito",
+     "synopsis": "A turma acompanha o método do sermão, que examina as possíveis causas do fracasso da pregação e as descarta uma a uma. Lia usa o mesmo método para analisar o próprio discurso.",
+     "text": "— O sermão funciona como um julgamento — disse a professora Celina, desenhando uma tabela na lousa. — O orador pergunta: por que a palavra não frutifica? E levanta suspeitos.\nNa primeira coluna, ela escreveu: o pregador, a ciência, a matéria, o estilo, a voz.\n— A ciência aqui é o conhecimento, o saber do pregador. A matéria é o assunto. Para cada suspeito, o autor faz perguntas, apresenta exemplos, imagina objeções e responde a elas. É uma argumentação por exclusão: ele vai eliminando hipóteses até chegar à causa verdadeira.\n— Parece aula de matemática — comentou Davi.\n— Ou um romance policial — disse Marta.\n— As duas coisas — respondeu a professora. — Percebam também as perguntas retóricas. O orador pergunta algo que não espera que o público responda em voz alta. A pergunta serve para fazer o ouvinte pensar junto. É uma forma de puxar a plateia para dentro do raciocínio.\nLia gostou da ideia. No discurso dela, não havia uma única pergunta. Ela falava, e o público só podia assistir. Era como uma vitrine: dava para olhar, mas não para entrar.\n— Exercício para casa — anunciou Celina. — Escolham um discurso que não funcionou. Pode ser seu. Façam uma tabela de suspeitos e investiguem como o pregador investigaria.\nÀ noite, Lia abriu o caderno e copiou a tabela.\nPrimeiro suspeito: a oradora. Ela se perguntou se o problema era ser jovem demais, ou ter pouca experiência. Mas lembrou que Rafael, que tinha a mesma idade, fizera um discurso simples sobre a cantina e todo mundo saiu falando do assunto. Descartado.\nSegundo suspeito: o conhecimento. Lia tinha pesquisado bastante. Sabia de onde vinha a água do córrego, quais bichos viviam ali, quanto lixo a prefeitura recolhia por mês. O problema não era falta de saber. O saber estava todo na cabeça dela e quase nada no discurso. Descartado, mas com uma anotação: “guardei os fatos e mostrei os enfeites”.\nTerceiro suspeito: o assunto. Será que o córrego era um tema chato? Ela pensou nos vizinhos reclamando do cheiro, nas crianças que já tinham brincado ali. Não, o tema importava. Descartado.\nQuando chegou ao quarto suspeito, o estilo, Lia parou. Sabia que estava quente, como nos jogos de esconder objeto da infância. Mas a professora tinha dito que o sermão guardava uma surpresa para o fim, e ela não queria tirar conclusões apressadas.\nEscreveu só uma pergunta na quarta linha: “Meu estilo ajudou a semente a chegar ao chão, ou a segurou no ar?”.\nLeu a tabela inteira de novo. Pela primeira vez, o fracasso do discurso não parecia uma vergonha. Parecia um mistério com pistas. E mistérios, ela sabia, têm solução.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, com o que a professora compara a estrutura do sermão?",
+       "options": [
+        "Com um julgamento",
+        "Com uma receita de bolo",
+        "Com uma partida de futebol",
+        "Com uma carta de amor"
+       ],
+       "answer": "Com um julgamento",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, quais são os “suspeitos” escritos na lousa?",
+       "options": [
+        "O pregador, a ciência, a matéria, o estilo e a voz",
+        "O público, o templo, o rei, o tempo e o lugar",
+        "A semente, os pássaros, as pedras, os espinhos e a terra",
+        "O latim, o português, o espanhol, o francês e o italiano"
+       ],
+       "answer": "O pregador, a ciência, a matéria, o estilo e a voz",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que significa “ciência” no contexto do sermão?",
+       "options": [
+        "O conhecimento, o saber do pregador",
+        "As experiências de laboratório",
+        "A matéria de biologia",
+        "A fé do público"
+       ],
+       "answer": "O conhecimento, o saber do pregador",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, como se chama o tipo de argumentação que elimina hipóteses até chegar à causa verdadeira? Complete: argumentação por ___.",
+       "options": [],
+       "answer": "exclusão",
+       "accept": [
+        "exclusao"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, para que servem as perguntas retóricas, segundo a professora?",
+       "options": [
+        "Para fazer o ouvinte pensar junto com o orador",
+        "Para pedir que o público responda em voz alta",
+        "Para encher o tempo do discurso",
+        "Para mostrar que o orador não sabe a resposta"
+       ],
+       "answer": "Para fazer o ouvinte pensar junto com o orador",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia descarta o conhecimento como causa do fracasso?",
+       "options": [
+        "Porque ela tinha pesquisado bastante, mas não colocou os fatos no discurso",
+        "Porque ela não sabia nada sobre o córrego",
+        "Porque a professora disse que o saber não importa",
+        "Porque Rafael também não tinha pesquisado"
+       ],
+       "answer": "Porque ela tinha pesquisado bastante, mas não colocou os fatos no discurso",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia quer dizer ao comparar seu discurso a uma vitrine?",
+       "options": [
+        "O público só podia olhar, sem participar do raciocínio",
+        "O discurso estava cheio de produtos à venda",
+        "O discurso era transparente e claro",
+        "O público podia escolher o que levar"
+       ],
+       "answer": "O público só podia olhar, sem participar do raciocínio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que, no fim do capítulo, o fracasso deixou de parecer uma vergonha para Lia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O xadrez das palavras",
+     "synopsis": "A turma estuda a crítica do sermão ao estilo cultista, enfeitado e difícil. Lia reconhece o próprio discurso na crítica e enfrenta uma conversa difícil com Breno, o orador mais vaidoso do clube.",
+     "text": "— Chegamos ao estilo — disse a professora Celina, e Lia endireitou o corpo na cadeira.\n— Na época do sermão, muitos pregadores seguiam a moda do cultismo. Era um estilo cheio de palavras raras, frases invertidas, trocadilhos e antíteses colocadas só pelo efeito. O autor critica isso com ironia. Ele compara esses sermões a um tabuleiro de xadrez: se de um lado está o branco, do outro tem que estar o preto; se aqui se diz “luz”, ali se diz “sombra”. As palavras ficam presas num jogo de simetria, e o sentido se perde.\nLia ouviu a frase como quem ouve o próprio nome. “Luz que se apaga acesa.” “Margens que margeiam a margem.” Era exatamente o tabuleiro.\n— E qual seria o bom estilo? — perguntou Marta.\n— O autor defende um estilo claro e natural, que qualquer ouvinte consiga acompanhar, mas que nem por isso seja pobre. Ele usa outra imagem: a das estrelas no céu. Elas estão espalhadas com ordem e arte, e mesmo assim qualquer pessoa as vê. Clareza não é falta de beleza. É beleza que não atrapalha o caminho da ideia.\n— Mas o próprio sermão não é cheio de imagens? — questionou Davi. — O semeador, o xadrez, as estrelas…\n— Excelente observação. Aí está a ironia: ele critica o excesso de enfeite usando imagens muito bem construídas. A diferença é que cada imagem dele trabalha para o argumento. Nenhuma está ali só para brilhar.\nNo intervalo, Breno se aproximou da mesa de Lia. Era o orador mais aplaudido do clube e fazia questão de lembrar todo mundo disso.\n— Não liga para essa aula — disse ele. — Discurso simples é para quem não tem vocabulário. Aquele seu, das águas que choram cristais, foi o melhor da sessão.\nLia sentiu um calor bom no peito, o mesmo do aplauso. E desconfiou dele.\n— Então me diz, Breno: o que eu pedi no discurso?\nEle abriu a boca, fechou, abriu de novo.\n— Pediu… atenção para a natureza?\n— Eu pedi um mutirão no sábado e uma placa na margem do córrego. Ninguém entendeu. Nem você.\nBreno deu de ombros, mas ficou um pouco vermelho.\n— Talvez o público é que não estivesse preparado.\nLia quase riu. Era a mesma desculpa do terreno ruim, a que o sermão se recusava a aceitar.\nNaquela tarde, ela pegou o discurso antigo e começou a riscar. Riscou a luz acesa que se apagava. Riscou as margens repetidas. Riscou os cristais. Quando terminou, sobrou pouco texto na folha, e esse pouco era bem mais forte que todo o resto.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como a professora descreve o estilo cultista?",
+       "options": [
+        "Cheio de palavras raras, inversões, trocadilhos e antíteses pelo efeito",
+        "Simples, direto e sem nenhuma imagem",
+        "Baseado só em dados e números",
+        "Escrito apenas em latim"
+       ],
+       "answer": "Cheio de palavras raras, inversões, trocadilhos e antíteses pelo efeito",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, a que jogo de tabuleiro o sermão compara os discursos cultistas? Responda com uma palavra.",
+       "options": [],
+       "answer": "xadrez",
+       "accept": [
+        "o xadrez"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que imagem o autor usa para defender um estilo claro e belo ao mesmo tempo?",
+       "options": [
+        "As estrelas no céu",
+        "Um rio que transborda",
+        "Um navio no mar",
+        "Uma árvore sem frutos"
+       ],
+       "answer": "As estrelas no céu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual ironia Davi aponta no sermão?",
+       "options": [
+        "Ele critica o excesso de enfeite usando muitas imagens",
+        "Ele defende o cultismo que diz criticar",
+        "Ele foi escrito por alguém que não sabia pregar",
+        "Ele não tem nenhuma imagem"
+       ],
+       "answer": "Ele critica o excesso de enfeite usando muitas imagens",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, o que diferencia as imagens do sermão das imagens cultistas?",
+       "options": [
+        "Cada imagem trabalha para o argumento",
+        "Elas são mais numerosas",
+        "Elas usam palavras mais raras",
+        "Elas aparecem só no final"
+       ],
+       "answer": "Cada imagem trabalha para o argumento",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia quase ri da resposta final de Breno?",
+       "options": [
+        "Porque ele repete a desculpa do terreno ruim, culpando o público",
+        "Porque ele errou o nome do córrego",
+        "Porque ele elogiou o discurso de Rafael",
+        "Porque ele admitiu que estava errado"
+       ],
+       "answer": "Porque ele repete a desculpa do terreno ruim, culpando o público",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que o fato de sobrar “pouco texto” mais forte sugere?",
+       "options": [
+        "Que os enfeites escondiam o que o discurso tinha de essencial",
+        "Que Lia desistiu do discurso",
+        "Que o discurso ficou curto demais para a competição",
+        "Que Breno tinha razão"
+       ],
+       "answer": "Que os enfeites escondiam o que o discurso tinha de essencial",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Lia desconfiou do “calor bom no peito” que sentiu com o elogio de Breno?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Gritar não é semear",
+     "synopsis": "A turma chega ao último suspeito, a voz, e à causa verdadeira apontada pelo sermão: pregar para agradar, e não para transformar. Lia encara a própria vontade de ser aplaudida.",
+     "text": "O último suspeito da tabela era a voz.\n— Muitos pregadores achavam que pregar bem era gritar — contou a professora Celina. — Batiam no púlpito, faziam a voz tremer, arrancavam lágrimas. O autor admite que a voz importa, mas mostra que barulho, sozinho, não converte ninguém. Um trovão assusta, mas não ensina.\nRafael, que tinha a voz mais alta da turma, se encolheu na cadeira, e todo mundo riu.\n— Então, se não é o pregador, nem o saber, nem o assunto, nem só o estilo, nem a voz… — Marta deixou a frase no ar.\n— Aqui está a surpresa — disse a professora. — Depois de examinar tudo, o sermão aponta uma causa mais funda. Os pregadores falham porque pregam para agradar. Querem ser admirados, elogiados, aplaudidos. Usam a palavra para mostrar a si mesmos, e não para transformar quem escuta. A semente é boa, mas é lançada para o alto, para que todos vejam o gesto bonito do semeador, e não na direção da terra.\nA sala ficou em silêncio. Lia olhou para a própria tabela no caderno. Todas as linhas estavam riscadas, menos uma, que ela não tinha escrito.\n— E qual é o final do sermão? — perguntou Davi.\n— Um apelo. O orador se inclui na crítica e chama os pregadores a mudar. A última parte de um sermão, a que tenta mover o público à ação, chama-se peroração. Reparem: ele não termina com um enfeite. Termina pedindo uma mudança.\nNa volta para casa, Lia caminhou sozinha. Passou pela margem do córrego e parou na ponte de madeira.\nLembrou-se do vídeo que tinha imitado, dos braços abertos no final, do aplauso que ela esperava ouvir antes mesmo de começar a falar. Lembrou-se de que tinha ensaiado mais a pose do que o pedido. E entendeu, com um desconforto que parecia uma pedra no sapato, que o sermão não falava só de padres de quatrocentos anos atrás.\nEla queria salvar o córrego, isso era verdade. Mas também queria que todos achassem que ela falava bonito. E, sem perceber, tinha deixado a segunda vontade engolir a primeira.\nEm casa, abriu o caderno na tabela de suspeitos e escreveu a linha que faltava: “Sexto suspeito: para que eu falo”.\nAo lado, sem riscar, escreveu a resposta honesta: “Para ser aplaudida”.\nFicou olhando aquilo por muito tempo. Doía um pouco. Depois, embaixo, escreveu outra frase, com letra mais firme: “Daqui em diante, para que o córrego fique limpo”.\nFechou o caderno. Do lado de fora, alguém tinha deixado uma garrafa na beira da água. Lia desceu, pegou a garrafa e a jogou no lixo da esquina. Não tinha ninguém olhando. Pela primeira vez, isso não fez a menor diferença.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o último suspeito da tabela?",
+       "options": [
+        "A voz",
+        "O estilo",
+        "A matéria",
+        "O pregador"
+       ],
+       "answer": "A voz",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que o sermão diz sobre gritar no púlpito?",
+       "options": [
+        "A voz importa, mas barulho sozinho não converte ninguém",
+        "Gritar é a melhor forma de pregar",
+        "O pregador nunca deve usar a voz",
+        "Só quem grita é ouvido pelo público"
+       ],
+       "answer": "A voz importa, mas barulho sozinho não converte ninguém",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é a causa mais funda do fracasso da pregação, segundo o sermão?",
+       "options": [
+        "Os pregadores pregam para agradar e ser admirados",
+        "O público não sabe latim",
+        "As igrejas são grandes demais",
+        "Os pregadores estudam demais"
+       ],
+       "answer": "Os pregadores pregam para agradar e ser admirados",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, como se chama a parte final de um sermão, que tenta mover o público à ação? Responda com uma palavra.",
+       "options": [],
+       "answer": "peroração",
+       "accept": [
+        "peroracao",
+        "a peroração"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como o sermão termina, segundo a professora?",
+       "options": [
+        "Com um apelo em que o orador se inclui na crítica",
+        "Com uma piada sobre o público",
+        "Com uma lista de palavras difíceis",
+        "Com uma oração em silêncio"
+       ],
+       "answer": "Com um apelo em que o orador se inclui na crítica",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que significa a imagem da semente “lançada para o alto”?",
+       "options": [
+        "A palavra usada para exibir o orador, e não para alcançar o ouvinte",
+        "Uma técnica agrícola mais eficiente",
+        "Um discurso feito ao ar livre",
+        "Um orador que fala olhando para o teto"
+       ],
+       "answer": "A palavra usada para exibir o orador, e não para alcançar o ouvinte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra a cena final, em que Lia recolhe a garrafa sem ninguém olhando?",
+       "options": [
+        "Que ela passou a agir pelo córrego, e não pela plateia",
+        "Que ela queria ser filmada",
+        "Que ela desistiu de discursar",
+        "Que o córrego já estava limpo"
+       ],
+       "answer": "Que ela passou a agir pelo córrego, e não pela plateia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que escrever “Para ser aplaudida” doeu em Lia, mas ainda assim foi importante?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A planta do discurso",
+     "synopsis": "Lia reescreve seu discurso usando a estrutura e os recursos do sermão: exórdio, argumentação com perguntas retóricas e peroração. Breno, curioso, pede para ler o rascunho.",
+     "text": "Faltavam dez dias para a competição de oratória entre escolas, e Lia decidiu começar do zero.\nPegou uma folha em branco e, em vez de escrever frases, desenhou uma planta de casa, como a professora Celina tinha ensinado. Na entrada, escreveu: exórdio. No corredor comprido: argumentação. Na porta dos fundos, que dava para o quintal: peroração.\n— O exórdio é a porta da frente — tinha dito Celina. — É onde você apresenta o tema e conquista a atenção. O sermão abre com uma frase curta do Evangelho e já anuncia a pergunta que vai guiar tudo.\nLia decidiu abrir com uma pergunta também. Escreveu: “Quantos de vocês já atravessaram a ponte do córrego e prenderam a respiração por causa do cheiro?”. Leu em voz alta. Era simples. Era quase sem graça. Mas fazia cada ouvinte lembrar de uma coisa que já tinha vivido.\nPara a argumentação, ela usou a tabela de suspeitos ao contrário. Em vez de perguntar por que o discurso falhava, perguntou por que o córrego estava sujo. Seria culpa da chuva? Não, a chuva só trazia o que já estava nas ruas. Seria culpa da prefeitura? Em parte, mas a coleta passava três vezes por semana. Seria culpa de alguém de fora? Ela colocou ali os números que tinha pesquisado, as garrafas que contara numa só tarde, o nome de um peixinho que ainda resistia na parte limpa. E chegou à causa que doía: o lixo vinha das mãos de quem morava ali, inclusive das dela, que um dia tinha deixado uma lata na margem.\nLeu de novo e percebeu que tinha imitado o sermão de outro jeito também. Ela se incluía na crítica. Não apontava o dedo para os outros sem apontar para si.\nTambém experimentou uma repetição no começo das frases, como nos poemas de slam que vira na internet: “Não é a chuva. Não é a prefeitura. Não é o vizinho de outro bairro. Somos nós.” A anáfora dava ritmo, e o ritmo ajudava a memória.\nNa peroração, escreveu o pedido com todas as letras: “Sábado, às oito da manhã, na ponte. Tragam luvas. Eu levo os sacos.”\nQuando terminou, contou as palavras difíceis. Quase nenhuma. Contou as imagens. Havia uma só, que voltava no começo e no fim: a ponte, onde todos prendiam a respiração e onde, no sábado, poderiam respirar de novo.\n— Posso ler? — Breno estava parado na porta da biblioteca, com as mãos nos bolsos.\nLia hesitou e entregou a folha. Ele leu em silêncio, com a testa franzida.\n— É… direto demais — disse por fim. Depois de uma pausa, acrescentou, mais baixo: — Mas eu sei exatamente o que você quer. E acho que eu iria no sábado.\nEra o melhor elogio que ela já tinha recebido, e ele nem tinha percebido que era um elogio.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, quanto tempo faltava para a competição de oratória?",
+       "options": [
+        "Dez dias",
+        "Dois dias",
+        "Um mês",
+        "Uma semana"
+       ],
+       "answer": "Dez dias",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que parte do discurso Lia associa à porta da frente da casa?",
+       "options": [
+        "O exórdio",
+        "A peroração",
+        "A argumentação",
+        "O título"
+       ],
+       "answer": "O exórdio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como Lia decide começar o novo discurso?",
+       "options": [
+        "Com uma pergunta sobre o cheiro do córrego",
+        "Com uma citação em latim",
+        "Com uma antítese sobre luz e sombra",
+        "Com uma piada sobre a escola"
+       ],
+       "answer": "Com uma pergunta sobre o cheiro do córrego",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como Lia usa a tabela de suspeitos no novo discurso?",
+       "options": [
+        "Para investigar por que o córrego está sujo",
+        "Para criticar os outros oradores",
+        "Para listar os jurados da competição",
+        "Para escolher as palavras mais raras"
+       ],
+       "answer": "Para investigar por que o córrego está sujo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, como se chama a repetição de palavras no começo de frases seguidas, como “Não é…, não é…”? Responda com uma palavra.",
+       "options": [],
+       "answer": "anáfora",
+       "accept": [
+        "anafora",
+        "a anáfora"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, em que outro aspecto Lia percebe que imitou o sermão?",
+       "options": [
+        "Ela se inclui na crítica, sem apontar só para os outros",
+        "Ela escreve o discurso em latim",
+        "Ela usa muitas palavras raras",
+        "Ela fala da parábola do semeador"
+       ],
+       "answer": "Ela se inclui na crítica, sem apontar só para os outros",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que o comentário de Breno é “o melhor elogio” para Lia?",
+       "options": [
+        "Porque mostra que ele entendeu o pedido e pensou em agir",
+        "Porque ele disse que o texto era bonito",
+        "Porque ele pediu para copiar o discurso",
+        "Porque ele prometeu votar nela"
+       ],
+       "answer": "Porque mostra que ele entendeu o pedido e pensou em agir",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Lia escolheu usar uma única imagem, a ponte, no começo e no fim do discurso?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O que nasce depois",
+     "synopsis": "Na competição, Lia faz o discurso simples e não vence, mas no sábado descobre que suas palavras deram fruto. Ela entende o que o sermão chamava de semear.",
+     "text": "O auditório da competição era maior que o da escola, com cadeiras vermelhas e um microfone de pé que parecia alto demais. Lia foi a sexta a falar.\nAntes dela, Breno fez um discurso sobre o tempo. Usou metáforas de relógios, areias e eternidades, e recebeu o aplauso mais longo da manhã. Lia aplaudiu também. Era bonito, de verdade. Mas, quando ele terminou, ela não sabia dizer o que ele pedia.\nQuando chegou sua vez, ela não abriu os braços. Ficou parada, olhou para a plateia e fez a pergunta do cheiro na ponte. Algumas pessoas riram baixinho, outras fizeram que sim com a cabeça. Ela sentiu que tinha entrado na casa pela porta da frente.\nFalou dos números, das garrafas, do peixinho teimoso. Fez as perguntas uma a uma, como um investigador. Quando disse “Somos nós”, a voz não subiu. Ficou firme, quase baixa, e a sala inteira ficou quieta para ouvir. No final, deu o dia, a hora e o lugar. Agradeceu e desceu.\nO aplauso foi menor que o de Breno. Lia percebeu e, para sua surpresa, não se importou tanto.\nEla ficou em terceiro lugar. Breno, em primeiro. A professora Celina a encontrou no corredor e apertou seu ombro.\n— Os jurados avaliaram a técnica. Daqui a uma semana, você vai saber se avaliaram a coisa certa.\nNo sábado, às oito da manhã, Lia chegou à ponte com dois pacotes de sacos de lixo e o coração apertado. Pensou que talvez estivesse sozinha. Mas Rafael já estava lá, de luvas amarelas. Depois chegaram Marta e Davi. Depois a vizinha do número doze, com o filho pequeno. Depois um senhor que ela não conhecia, que tinha ouvido falar do mutirão por um sobrinho que estava na plateia da competição.\nÀs nove, eram vinte e três pessoas. Às nove e meia, chegou Breno, sem graça, com um rastelo emprestado.\n— Eu disse que viria — resmungou ele.\nPassaram a manhã tirando garrafas, sacolas, um pneu inteiro e até uma cadeira de plástico do meio das pedras. Um menino de uns oito anos achou o peixinho na parte mais limpa e gritou como se tivesse achado um tesouro.\nNo fim, o senhor desconhecido prendeu na margem uma placa de madeira que ele mesmo tinha pintado em casa: “Aqui a gente respira”.\nLia sentou na ponte, cansada, com as mãos cheirando a barro. Lembrou-se da professora explicando que, no sermão, o fruto não aparece no dia em que se lança a semente. Ele vem depois, longe dos olhos do semeador, na terra de quem escutou.\nEla não tinha ganhado a competição. Mas ninguém, naquela manhã, se lembrava de quem tinha ficado em primeiro lugar. Todos se lembravam do sábado, das oito horas e da ponte.\nÀ noite, abriu o caderno pela última vez naquela história e escreveu embaixo da tabela de suspeitos: “Caso encerrado. A semente era boa. Faltava jogá-la na direção da terra”.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que foi o discurso de Breno na competição?",
+       "options": [
+        "Sobre o tempo",
+        "Sobre o córrego",
+        "Sobre a escola",
+        "Sobre o futebol"
+       ],
+       "answer": "Sobre o tempo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, em que lugar Lia ficou na competição? Responda com uma palavra.",
+       "options": [],
+       "answer": "terceiro",
+       "accept": [
+        "3º",
+        "terceiro lugar",
+        "3"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como Lia fala a frase “Somos nós”?",
+       "options": [
+        "Com a voz firme, quase baixa",
+        "Gritando o mais alto possível",
+        "Chorando",
+        "Cantando"
+       ],
+       "answer": "Com a voz firme, quase baixa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, quantas pessoas estavam no mutirão às nove horas? Responda com um número.",
+       "options": [],
+       "answer": "23",
+       "accept": [
+        "vinte e três"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que estava escrito na placa pintada pelo senhor desconhecido?",
+       "options": [
+        "“Aqui a gente respira”",
+        "“Proibido jogar lixo”",
+        "“Córrego limpo, bairro feliz”",
+        "“Somos nós”"
+       ],
+       "answer": "“Aqui a gente respira”",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora quis dizer com “daqui a uma semana, você vai saber se avaliaram a coisa certa”?",
+       "options": [
+        "Que o verdadeiro resultado do discurso seria o mutirão",
+        "Que os jurados iriam mudar as notas",
+        "Que haveria outra competição",
+        "Que Breno seria desclassificado"
+       ],
+       "answer": "Que o verdadeiro resultado do discurso seria o mutirão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o sentido da frase final de Lia sobre jogar a semente “na direção da terra”?",
+       "options": [
+        "Falar para alcançar e transformar quem escuta, não para se exibir",
+        "Plantar árvores na margem do córrego",
+        "Desistir de falar em público",
+        "Usar palavras mais difíceis"
+       ],
+       "answer": "Falar para alcançar e transformar quem escuta, não para se exibir",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Você acha que Lia saiu vencedora ou derrotada dessa história? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

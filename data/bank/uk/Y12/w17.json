@@ -1,0 +1,1021 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y12",
+ "academic_week": 17,
+ "subjects": {
+  "bio-hl": {
+   "topic": "D1.2 Protein synthesis",
+   "questions": [
+    {
+     "id": "rapsdu94r0qw",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where in a eukaryotic cell does transcription take place?",
+     "options": [
+      "nucleus",
+      "ribosome",
+      "cytoplasm",
+      "cell membrane"
+     ],
+     "answer": "nucleus",
+     "accept": [],
+     "hint": "Think about where the DNA is stored.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs653osoed2t9",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which enzyme synthesises mRNA during transcription?",
+     "options": [
+      "RNA polymerase",
+      "DNA polymerase",
+      "helicase",
+      "ligase"
+     ],
+     "answer": "RNA polymerase",
+     "accept": [],
+     "hint": "The product is RNA, and the enzyme is named after what it builds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dzd1h318udj4",
+     "subject": "bio",
+     "type": "short",
+     "q": "In RNA, which base replaces thymine?",
+     "options": [],
+     "answer": "uracil",
+     "accept": [
+      "U"
+     ],
+     "hint": "It is one of the four RNA bases but is not found in DNA.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riwf4io1le4j7v",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A DNA template strand reads TAC. What is the complementary mRNA codon?",
+     "options": [
+      "AUG",
+      "ATG",
+      "UAC",
+      "TUG"
+     ],
+     "answer": "AUG",
+     "accept": [],
+     "hint": "Pair each DNA base with its RNA partner, remembering RNA has no T.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uu8ijo1kv0udp",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is a codon?",
+     "options": [
+      "a sequence of three mRNA bases that codes for one amino acid",
+      "a single nucleotide in DNA",
+      "a protein that carries amino acids",
+      "a section of a ribosome"
+     ],
+     "answer": "a sequence of three mRNA bases that codes for one amino acid",
+     "accept": [],
+     "hint": "Think of the genetic code as being read in groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ew1mk912d0ihc",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which molecule carries a specific amino acid to the ribosome?",
+     "options": [
+      "tRNA",
+      "mRNA",
+      "rRNA",
+      "DNA"
+     ],
+     "answer": "tRNA",
+     "accept": [],
+     "hint": "The letter at the start hints at 'transfer'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1geg2065rksuh",
+     "subject": "bio",
+     "type": "short",
+     "q": "Which mRNA codon acts as the start codon and codes for methionine?",
+     "options": [],
+     "answer": "AUG",
+     "accept": [
+      "aug"
+     ],
+     "hint": "It is complementary to the DNA triplet TAC.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jidfzoe37wzo",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which of these mRNA codons is a stop codon?",
+     "options": [
+      "UAA",
+      "AUG",
+      "UUU",
+      "GGC"
+     ],
+     "answer": "UAA",
+     "accept": [],
+     "hint": "Stop codons do not code for any amino acid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r183fcwz17x4u8p",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to the three bases on a tRNA molecule that pair with an mRNA codon?",
+     "options": [],
+     "answer": "anticodon",
+     "accept": [
+      "an anticodon"
+     ],
+     "hint": "The name suggests the opposite of the codon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6jdpmi18ukhts",
+     "subject": "bio",
+     "type": "mc",
+     "q": "An mRNA codon is GCU. What is the anticodon on the tRNA that pairs with it?",
+     "options": [
+      "CGA",
+      "GCU",
+      "CGT",
+      "UCG"
+     ],
+     "answer": "CGA",
+     "accept": [],
+     "hint": "Use complementary base pairing: G with C, A with U.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r76pjex1low5y5",
+     "subject": "bio",
+     "type": "num",
+     "q": "A section of mRNA (from the start codon up to, but not including, the stop codon) has 312 bases. How many amino acids does it code for?",
+     "options": [],
+     "answer": "104",
+     "accept": [],
+     "hint": "Each amino acid needs one codon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmhcm33hsgy2p",
+     "subject": "bio",
+     "type": "mc",
+     "q": "The genetic code is described as 'degenerate'. What does this mean?",
+     "options": [
+      "more than one codon can code for the same amino acid",
+      "one codon codes for several amino acids",
+      "the code changes between species",
+      "codons overlap with each other"
+     ],
+     "answer": "more than one codon can code for the same amino acid",
+     "accept": [],
+     "hint": "There are 64 codons but only 20 amino acids.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rtb0spsdfse9",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which bond forms between adjacent amino acids on the ribosome?",
+     "options": [
+      "peptide bond",
+      "hydrogen bond",
+      "phosphodiester bond",
+      "glycosidic bond"
+     ],
+     "answer": "peptide bond",
+     "accept": [],
+     "hint": "The chain of amino acids is called a polypeptide.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9aijrz14sk7q1",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In eukaryotes, which non-coding sequences are removed from pre-mRNA during splicing?",
+     "options": [
+      "introns",
+      "exons",
+      "codons",
+      "promoters"
+     ],
+     "answer": "introns",
+     "accept": [],
+     "hint": "The coding sequences that stay are the 'expressed' ones.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fptonftjt4fu",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain how alternative splicing allows one gene to code for more than one polypeptide.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about which exons are kept in the mature mRNA.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpp4kph1m6ed8f",
+     "subject": "bio",
+     "type": "open",
+     "q": "Outline two modifications, other than splicing, made to eukaryotic pre-mRNA before it leaves the nucleus, and state the function of each.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what is added to each end of the molecule.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bio-sl": {
+   "topic": "D1.2 Protein synthesis",
+   "questions": [
+    {
+     "id": "r9dc2d08rjpt7",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where in a eukaryotic cell does transcription take place?",
+     "options": [
+      "nucleus",
+      "ribosome",
+      "cytoplasm",
+      "cell membrane"
+     ],
+     "answer": "nucleus",
+     "accept": [],
+     "hint": "Think about where the DNA is stored.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19qa4pb1vrtil0",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which enzyme synthesises mRNA during transcription?",
+     "options": [
+      "RNA polymerase",
+      "DNA polymerase",
+      "helicase",
+      "ligase"
+     ],
+     "answer": "RNA polymerase",
+     "accept": [],
+     "hint": "The product is RNA, and the enzyme is named after what it builds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry56zks1p9w2dh",
+     "subject": "bio",
+     "type": "short",
+     "q": "In RNA, which base replaces thymine?",
+     "options": [],
+     "answer": "uracil",
+     "accept": [
+      "U"
+     ],
+     "hint": "It is one of the four RNA bases but is not found in DNA.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7gfg6j1epvnyu",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A DNA template strand reads TAC. What is the complementary mRNA codon?",
+     "options": [
+      "AUG",
+      "ATG",
+      "UAC",
+      "TUG"
+     ],
+     "answer": "AUG",
+     "accept": [],
+     "hint": "Pair each DNA base with its RNA partner, remembering RNA has no T.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra3m7qt1wtfv8e",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is a codon?",
+     "options": [
+      "a sequence of three mRNA bases that codes for one amino acid",
+      "a single nucleotide in DNA",
+      "a protein that carries amino acids",
+      "a section of a ribosome"
+     ],
+     "answer": "a sequence of three mRNA bases that codes for one amino acid",
+     "accept": [],
+     "hint": "Think of the genetic code as being read in groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1baf1oe1gehj15",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which molecule carries a specific amino acid to the ribosome?",
+     "options": [
+      "tRNA",
+      "mRNA",
+      "rRNA",
+      "DNA"
+     ],
+     "answer": "tRNA",
+     "accept": [],
+     "hint": "The letter at the start hints at 'transfer'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rurwtvj1augh9q",
+     "subject": "bio",
+     "type": "short",
+     "q": "Which mRNA codon acts as the start codon and codes for methionine?",
+     "options": [],
+     "answer": "AUG",
+     "accept": [
+      "aug"
+     ],
+     "hint": "It is complementary to the DNA triplet TAC.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vz490tnvzrob",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which of these mRNA codons is a stop codon?",
+     "options": [
+      "UAA",
+      "AUG",
+      "UUU",
+      "GGC"
+     ],
+     "answer": "UAA",
+     "accept": [],
+     "hint": "Stop codons do not code for any amino acid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10o8pp61wlw6e2",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to the three bases on a tRNA molecule that pair with an mRNA codon?",
+     "options": [],
+     "answer": "anticodon",
+     "accept": [
+      "an anticodon"
+     ],
+     "hint": "The name suggests the opposite of the codon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6qgj2v3eumbv",
+     "subject": "bio",
+     "type": "mc",
+     "q": "An mRNA codon is GCU. What is the anticodon on the tRNA that pairs with it?",
+     "options": [
+      "CGA",
+      "GCU",
+      "CGT",
+      "UCG"
+     ],
+     "answer": "CGA",
+     "accept": [],
+     "hint": "Use complementary base pairing: G with C, A with U.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cuo8m21v431kc",
+     "subject": "bio",
+     "type": "num",
+     "q": "A section of mRNA (from the start codon up to, but not including, the stop codon) has 312 bases. How many amino acids does it code for?",
+     "options": [],
+     "answer": "104",
+     "accept": [],
+     "hint": "Each amino acid needs one codon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u2bytc1t1w1zo",
+     "subject": "bio",
+     "type": "mc",
+     "q": "The genetic code is described as 'degenerate'. What does this mean?",
+     "options": [
+      "more than one codon can code for the same amino acid",
+      "one codon codes for several amino acids",
+      "the code changes between species",
+      "codons overlap with each other"
+     ],
+     "answer": "more than one codon can code for the same amino acid",
+     "accept": [],
+     "hint": "There are 64 codons but only 20 amino acids.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bkirocoibs2e",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which bond forms between adjacent amino acids on the ribosome?",
+     "options": [
+      "peptide bond",
+      "hydrogen bond",
+      "phosphodiester bond",
+      "glycosidic bond"
+     ],
+     "answer": "peptide bond",
+     "accept": [],
+     "hint": "The chain of amino acids is called a polypeptide.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r681arc1muxwvg",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which statement about the universality of the genetic code is correct?",
+     "options": [
+      "almost all organisms use the same codons for the same amino acids",
+      "each species has its own genetic code",
+      "only animals share the same code",
+      "the code is different in every cell"
+     ],
+     "answer": "almost all organisms use the same codons for the same amino acids",
+     "accept": [],
+     "hint": "This is why a human gene can be expressed in bacteria.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15juaqd1arqnlz",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain the roles of mRNA, tRNA and ribosomes during translation.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Describe what each one carries, holds or provides.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsrvqxx135ochk",
+     "subject": "bio",
+     "type": "open",
+     "q": "Distinguish between transcription and translation.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare where each happens, what is used as a template and what is made.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus-hl": {
+   "topic": "Financial and non-financial rewards — HL: equity and expectancy theories",
+   "questions": [
+    {
+     "id": "rcyvkbv1podto",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which financial reward is a fixed annual amount, usually paid monthly, regardless of hours worked?",
+     "options": [
+      "salary",
+      "wages",
+      "commission",
+      "piece rate"
+     ],
+     "answer": "salary",
+     "accept": [],
+     "hint": "It does not change with the number of hours.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lqsedg19mr71v",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which financial reward is usually paid per hour worked?",
+     "options": [
+      "wages",
+      "salary",
+      "share ownership",
+      "profit-related pay"
+     ],
+     "answer": "wages",
+     "accept": [],
+     "hint": "Overtime is common with this method.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11afc1u154nrou",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes a payment based on a percentage of the value of sales made by an employee?",
+     "options": [],
+     "answer": "commission",
+     "accept": [
+      "sales commission"
+     ],
+     "hint": "Common for estate agents and car sellers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt37jehee2vk1",
+     "subject": "bus",
+     "type": "num",
+     "q": "A sales assistant earns a commission of 5% on sales. How much commission (in $) does she earn on sales of $40,000?",
+     "options": [],
+     "answer": "2000",
+     "accept": [],
+     "hint": "Find 5 per hundred of the total.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdblhp61l4ko",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which financial reward links part of an employee's pay to the overall profits of the business?",
+     "options": [
+      "profit-related pay",
+      "piece rate",
+      "salary",
+      "time rate"
+     ],
+     "answer": "profit-related pay",
+     "accept": [],
+     "hint": "The name describes what the pay depends on.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1doy3ey1n060cv",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is the main motivational aim of employee share ownership schemes?",
+     "options": [
+      "to give staff a stake in the long-term success of the business",
+      "to reduce the number of shareholders",
+      "to replace salaries completely",
+      "to cut the cost of training"
+     ],
+     "answer": "to give staff a stake in the long-term success of the business",
+     "accept": [],
+     "hint": "Employees become part-owners.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn9tcmm9j92v1",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which term describes non-cash benefits such as a company car, health insurance or gym membership?",
+     "options": [
+      "fringe benefits",
+      "commission",
+      "piece rates",
+      "wages"
+     ],
+     "answer": "fringe benefits",
+     "accept": [],
+     "hint": "They are extras on top of basic pay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqad6g51prqt53",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which non-financial method involves giving workers a wider range of tasks with more responsibility and challenge?",
+     "options": [
+      "job enrichment",
+      "job rotation",
+      "delegation of discipline",
+      "piece rate"
+     ],
+     "answer": "job enrichment",
+     "accept": [],
+     "hint": "It is linked to Herzberg's motivators.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tq74q41ujzoif",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Moving employees between different tasks of a similar level is known as:",
+     "options": [
+      "job rotation",
+      "job enrichment",
+      "empowerment",
+      "teamworking"
+     ],
+     "answer": "job rotation",
+     "accept": [],
+     "hint": "Think of rotating around workstations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryignx9n94zhs",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes giving employees the authority and freedom to make decisions about their own work?",
+     "options": [],
+     "answer": "empowerment",
+     "accept": [
+      "employee empowerment"
+     ],
+     "hint": "It means giving power to the workforce.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qjkrnr6moe4r",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is a likely disadvantage of commission-based pay for a business?",
+     "options": [
+      "staff may use pressure selling that harms customer relationships",
+      "staff have no incentive to sell",
+      "it raises fixed costs when sales fall",
+      "it removes all competition between staff"
+     ],
+     "answer": "staff may use pressure selling that harms customer relationships",
+     "accept": [],
+     "hint": "Think about what an employee may do to boost their own pay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eonlkv186l5qm",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one advantage and one disadvantage of performance-related pay (PRP) for a business.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider motivation, fairness and how performance is measured.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcnx8e81ypqfdx",
+     "subject": "bus",
+     "type": "mc",
+     "q": "According to Adams' equity theory, what do employees compare to judge fairness?",
+     "options": [
+      "their inputs and outputs with those of referent others",
+      "their salary with the national average only",
+      "their job title with their manager's",
+      "their hours with the opening hours"
+     ],
+     "answer": "their inputs and outputs with those of referent others",
+     "accept": [],
+     "hint": "The theory is about perceived fairness relative to colleagues.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxm3d9j1xisczh",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In Vroom's expectancy theory, 'valence' refers to:",
+     "options": [
+      "the value an individual places on the reward",
+      "the belief that effort leads to performance",
+      "the belief that performance leads to a reward",
+      "the size of the bonus"
+     ],
+     "answer": "the value an individual places on the reward",
+     "accept": [],
+     "hint": "It asks how much the person wants the outcome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gypb0z1i3vk4q",
+     "subject": "bus",
+     "type": "num",
+     "q": "Using Vroom's model, motivational force = expectancy × instrumentality × valence. Calculate the motivational force when E = 0.8, I = 0.5 and V = 0.5.",
+     "options": [],
+     "answer": "0.2",
+     "accept": [],
+     "hint": "Multiply the three values.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pkkplvc2ok7",
+     "subject": "bus",
+     "type": "open",
+     "q": "A retailer plans to pay its sales staff entirely by commission. Using Adams' equity theory, discuss how this might affect the motivation of staff who work in quieter stores.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about inputs, outputs and who staff compare themselves with.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus-sl": {
+   "topic": "Financial and non-financial rewards",
+   "questions": [
+    {
+     "id": "rn810z6ja133n",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which financial reward is a fixed annual amount, usually paid monthly, regardless of hours worked?",
+     "options": [
+      "salary",
+      "wages",
+      "commission",
+      "piece rate"
+     ],
+     "answer": "salary",
+     "accept": [],
+     "hint": "It does not change with the number of hours.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv6ylxpr3blnc",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which financial reward is usually paid per hour worked?",
+     "options": [
+      "wages",
+      "salary",
+      "share ownership",
+      "profit-related pay"
+     ],
+     "answer": "wages",
+     "accept": [],
+     "hint": "Overtime is common with this method.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rll514l1sf5f3j",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes a payment based on a percentage of the value of sales made by an employee?",
+     "options": [],
+     "answer": "commission",
+     "accept": [
+      "sales commission"
+     ],
+     "hint": "Common for estate agents and car sellers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10k3hom1d1ljwg",
+     "subject": "bus",
+     "type": "num",
+     "q": "A sales assistant earns a commission of 5% on sales. How much commission (in $) does she earn on sales of $40,000?",
+     "options": [],
+     "answer": "2000",
+     "accept": [],
+     "hint": "Find 5 per hundred of the total.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x0yflwmkkqf",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which financial reward links part of an employee's pay to the overall profits of the business?",
+     "options": [
+      "profit-related pay",
+      "piece rate",
+      "salary",
+      "time rate"
+     ],
+     "answer": "profit-related pay",
+     "accept": [],
+     "hint": "The name describes what the pay depends on.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk09c1f1jiysno",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is the main motivational aim of employee share ownership schemes?",
+     "options": [
+      "to give staff a stake in the long-term success of the business",
+      "to reduce the number of shareholders",
+      "to replace salaries completely",
+      "to cut the cost of training"
+     ],
+     "answer": "to give staff a stake in the long-term success of the business",
+     "accept": [],
+     "hint": "Employees become part-owners.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp8lyrr4uhize",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which term describes non-cash benefits such as a company car, health insurance or gym membership?",
+     "options": [
+      "fringe benefits",
+      "commission",
+      "piece rates",
+      "wages"
+     ],
+     "answer": "fringe benefits",
+     "accept": [],
+     "hint": "They are extras on top of basic pay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj2pcg619ad6ji",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which non-financial method involves giving workers a wider range of tasks with more responsibility and challenge?",
+     "options": [
+      "job enrichment",
+      "job rotation",
+      "delegation of discipline",
+      "piece rate"
+     ],
+     "answer": "job enrichment",
+     "accept": [],
+     "hint": "It is linked to Herzberg's motivators.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10swvzl1xt09ew",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Moving employees between different tasks of a similar level is known as:",
+     "options": [
+      "job rotation",
+      "job enrichment",
+      "empowerment",
+      "teamworking"
+     ],
+     "answer": "job rotation",
+     "accept": [],
+     "hint": "Think of rotating around workstations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rya8r7k4i85on",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes giving employees the authority and freedom to make decisions about their own work?",
+     "options": [],
+     "answer": "empowerment",
+     "accept": [
+      "employee empowerment"
+     ],
+     "hint": "It means giving power to the workforce.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1si6mvy1hewncs",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is a likely disadvantage of commission-based pay for a business?",
+     "options": [
+      "staff may use pressure selling that harms customer relationships",
+      "staff have no incentive to sell",
+      "it raises fixed costs when sales fall",
+      "it removes all competition between staff"
+     ],
+     "answer": "staff may use pressure selling that harms customer relationships",
+     "accept": [],
+     "hint": "Think about what an employee may do to boost their own pay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eluh54r174l7",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one advantage and one disadvantage of performance-related pay (PRP) for a business.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider motivation, fairness and how performance is measured.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fmtkui1qh9mun",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which method involves grouping employees so they share responsibility for completing a whole task?",
+     "options": [
+      "teamworking",
+      "job rotation",
+      "piece rate",
+      "commission"
+     ],
+     "answer": "teamworking",
+     "accept": [],
+     "hint": "Members work together towards a shared target.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ref3qj9oupyqo",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might a business prefer job enrichment to job rotation?",
+     "options": [
+      "it adds responsibility and challenge, not just variety",
+      "it is always cheaper to introduce",
+      "it requires no training",
+      "it reduces the need for managers to communicate"
+     ],
+     "answer": "it adds responsibility and challenge, not just variety",
+     "accept": [],
+     "hint": "Compare 'more of the same level' with 'more depth'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1913bg57i6td",
+     "subject": "bus",
+     "type": "open",
+     "q": "Recommend a reward package for nurses in a private hospital. Justify your choice with both financial and non-financial rewards.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider what motivates staff in a caring profession.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rsio36rxueq",
+     "subject": "bus",
+     "type": "short",
+     "q": "Which financial reward pays a worker a fixed amount for each unit produced?",
+     "options": [],
+     "answer": "piece rate",
+     "accept": [
+      "piece rates",
+      "piecework",
+      "piece-rate"
+     ],
+     "hint": "Pay depends on the number of items made.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
