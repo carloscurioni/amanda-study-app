@@ -1,0 +1,2547 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y11",
+ "academic_week": 17,
+ "subjects": {
+  "bio": {
+   "topic": "Monohybrid inheritance and genetic diagrams",
+   "questions": [
+    {
+     "id": "r1ni1gbca66sn3",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which term describes the alleles an organism has for a characteristic?",
+     "options": [
+      "Genotype",
+      "Phenotype",
+      "Gene pool",
+      "Mutation"
+     ],
+     "answer": "Genotype",
+     "accept": [],
+     "hint": "Think letters such as Tt.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pwl9ns8s3koe",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which term describes the observable characteristic produced by the genotype?",
+     "options": [
+      "Phenotype",
+      "Genotype",
+      "Allele",
+      "Chromosome"
+     ],
+     "answer": "Phenotype",
+     "accept": [],
+     "hint": "It is what you can see or measure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6s3xzi1pnauj",
+     "subject": "bio",
+     "type": "short",
+     "q": "State the term for an organism with two identical alleles for a gene.",
+     "options": [],
+     "answer": "homozygous",
+     "accept": [
+      "homozygote"
+     ],
+     "hint": "Homo- means 'same'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xxfx0idbf27s",
+     "subject": "bio",
+     "type": "short",
+     "q": "State the term for an organism with two different alleles for a gene.",
+     "options": [],
+     "answer": "heterozygous",
+     "accept": [
+      "heterozygote"
+     ],
+     "hint": "Hetero- means 'different'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tunjyi18d8nhp",
+     "subject": "bio",
+     "type": "mc",
+     "q": "An allele that is expressed only when two copies are present is described as:",
+     "options": [
+      "recessive",
+      "dominant",
+      "codominant",
+      "heterozygous"
+     ],
+     "answer": "recessive",
+     "accept": [],
+     "hint": "It is masked by the other allele.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcizwdduhbt0w",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In pea plants, tall (T) is dominant to short (t). What is the phenotype of a Tt plant?",
+     "options": [
+      "Tall",
+      "Short",
+      "Medium height",
+      "Half tall, half short"
+     ],
+     "answer": "Tall",
+     "accept": [],
+     "hint": "One dominant allele is enough.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd0szbh11a20es",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Two heterozygous tall pea plants (Tt × Tt) are crossed. What is the expected phenotypic ratio of the offspring?",
+     "options": [
+      "3 tall : 1 short",
+      "1 tall : 1 short",
+      "All tall",
+      "1 tall : 2 short"
+     ],
+     "answer": "3 tall : 1 short",
+     "accept": [],
+     "hint": "Draw a 2 × 2 Punnett square.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r42oj0u1gle9dt",
+     "subject": "bio",
+     "type": "num",
+     "q": "In the cross Tt × Tt, what percentage of the offspring are expected to be homozygous recessive?",
+     "options": [],
+     "answer": "25",
+     "accept": [],
+     "hint": "Count the tt boxes out of four.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgbpuu14axu1v",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A cross Tt × tt is carried out. What is the expected ratio of genotypes?",
+     "options": [
+      "1 Tt : 1 tt",
+      "3 Tt : 1 tt",
+      "1 TT : 2 Tt : 1 tt",
+      "All Tt"
+     ],
+     "answer": "1 Tt : 1 tt",
+     "accept": [],
+     "hint": "One parent can only give t.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15ztkwd133mb2q",
+     "subject": "bio",
+     "type": "num",
+     "q": "A cross between Bb and Bb produces 240 offspring. How many are expected to show the recessive phenotype?",
+     "options": [],
+     "answer": "60",
+     "accept": [],
+     "hint": "The recessive phenotype appears in one quarter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkt5hh51pyu4tj",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why is a test cross carried out with a homozygous recessive individual?",
+     "options": [
+      "Its gametes carry only recessive alleles, so offspring phenotypes reveal the unknown genotype",
+      "It always produces dominant offspring",
+      "It prevents mutations",
+      "It doubles the number of offspring"
+     ],
+     "answer": "Its gametes carry only recessive alleles, so offspring phenotypes reveal the unknown genotype",
+     "accept": [],
+     "hint": "Think about what the recessive parent can contribute.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5yf7jm1jf9si5",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In a pedigree diagram, two unaffected parents have an affected child. What does this suggest about the condition?",
+     "options": [
+      "It is caused by a recessive allele",
+      "It is caused by a dominant allele",
+      "It is not inherited",
+      "Both parents are homozygous dominant"
+     ],
+     "answer": "It is caused by a recessive allele",
+     "accept": [],
+     "hint": "The parents must carry an allele they do not show.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bdrkif1vpvw3m",
+     "subject": "bio",
+     "type": "short",
+     "q": "In a pedigree, two unaffected parents have an affected child with a recessive condition. State the genotype of each parent, using A and a.",
+     "options": [],
+     "answer": "Aa",
+     "accept": [
+      "Aa and Aa",
+      "both Aa"
+     ],
+     "hint": "Each parent must pass on one recessive allele.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uwx71816pmtya",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain why the observed ratio of offspring in a real genetic cross is often different from the expected ratio.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about chance and the number of offspring.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13qb80z1acdo0h",
+     "subject": "bio",
+     "type": "open",
+     "q": "A plant with purple flowers may be PP or Pp. Describe how a test cross could be used to find its genotype, including the expected results.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Cross with pp and compare the two possible outcomes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqao10i1vo7hjg",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In a test cross, a black mouse (dominant phenotype) is crossed with a white mouse (homozygous recessive). Half of the offspring are white. What is the genotype of the black parent?",
+     "options": [
+      "Heterozygous",
+      "Homozygous dominant",
+      "Homozygous recessive",
+      "Cannot be determined"
+     ],
+     "answer": "Heterozygous",
+     "accept": [],
+     "hint": "A white pup needs a recessive allele from each parent.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bss": {
+   "topic": "Fenômenos climáticos: El Niño, La Niña e eventos extremos",
+   "questions": [
+    {
+     "id": "rfhw6le190olmh",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O El Niño é caracterizado pelo:",
+     "options": [
+      "aquecimento anormal das águas do Pacífico Equatorial",
+      "resfriamento anormal das águas do Atlântico Sul",
+      "derretimento das geleiras andinas",
+      "aumento das chuvas na Antártida"
+     ],
+     "answer": "aquecimento anormal das águas do Pacífico Equatorial",
+     "accept": [],
+     "hint": "Pense na temperatura da superfície do oceano.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jllg7y13b41u",
+     "subject": "bss",
+     "type": "mc",
+     "q": "A La Niña é caracterizada pelo:",
+     "options": [
+      "resfriamento anormal das águas do Pacífico Equatorial",
+      "aquecimento anormal das águas do Pacífico Equatorial",
+      "aumento do nível do mar no Atlântico",
+      "fim dos ventos alísios"
+     ],
+     "answer": "resfriamento anormal das águas do Pacífico Equatorial",
+     "accept": [],
+     "hint": "É o fenômeno oposto ao El Niño.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raj9jqh1yszn1h",
+     "subject": "bss",
+     "type": "short",
+     "q": "Em qual oceano ocorrem o El Niño e a La Niña?",
+     "options": [],
+     "answer": "Pacífico",
+     "accept": [
+      "oceano Pacífico",
+      "Oceano Pacífico"
+     ],
+     "hint": "É o maior oceano do planeta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs0frx59cbmr2",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual efeito do El Niño é típico na Região Sul do Brasil?",
+     "options": [
+      "Aumento das chuvas",
+      "Seca intensa",
+      "Neve frequente",
+      "Fim do inverno"
+     ],
+     "answer": "Aumento das chuvas",
+     "accept": [],
+     "hint": "No Sul, o efeito é o contrário do Nordeste.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nh08n41ldzzsr",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual efeito do El Niño é típico no norte da Região Nordeste e no leste da Amazônia?",
+     "options": [
+      "Seca",
+      "Enchentes",
+      "Geadas",
+      "Tornados"
+     ],
+     "answer": "Seca",
+     "accept": [],
+     "hint": "Menos chuva nessas áreas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cjplmwivljvy",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Durante a La Niña, é comum no Sul do Brasil:",
+     "options": [
+      "redução das chuvas e estiagem",
+      "aumento das enchentes",
+      "temperaturas acima de 45 °C",
+      "nevascas"
+     ],
+     "answer": "redução das chuvas e estiagem",
+     "accept": [],
+     "hint": "Pense no efeito oposto ao do El Niño.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhj6b051744vb0",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Os ventos que normalmente sopram de leste para oeste no Pacífico Equatorial e que enfraquecem durante o El Niño são os:",
+     "options": [
+      "alísios",
+      "contra-alísios",
+      "minuano",
+      "monções"
+     ],
+     "answer": "alísios",
+     "accept": [],
+     "hint": "São ventos constantes da zona tropical.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcn218n160rap0",
+     "subject": "bss",
+     "type": "short",
+     "q": "Qual é o nome do conjunto de fenômenos que inclui El Niño e La Niña, usado pelos cientistas (sigla de três letras)?",
+     "options": [],
+     "answer": "ENOS",
+     "accept": [
+      "ENSO"
+     ],
+     "hint": "El Niño-Oscilação Sul.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l0kr3jx8icnr",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual destes é um exemplo de evento climático extremo?",
+     "options": [
+      "Onda de calor prolongada",
+      "Uma tarde nublada",
+      "Brisa marítima",
+      "Orvalho pela manhã"
+     ],
+     "answer": "Onda de calor prolongada",
+     "accept": [],
+     "hint": "Extremo foge muito do padrão normal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb5xsh31dkmqje",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual gás é o principal responsável pela intensificação do efeito estufa causada pelas atividades humanas?",
+     "options": [
+      "Dióxido de carbono",
+      "Oxigênio",
+      "Nitrogênio",
+      "Argônio"
+     ],
+     "answer": "Dióxido de carbono",
+     "accept": [],
+     "hint": "É liberado na queima de combustíveis fósseis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6sdnbd3pna5k",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Por que o aquecimento global tende a tornar chuvas intensas mais frequentes?",
+     "options": [
+      "Uma atmosfera mais quente retém mais vapor de água",
+      "O ar frio sobe mais rápido",
+      "Os oceanos ficam mais salgados",
+      "Os ventos param de soprar"
+     ],
+     "answer": "Uma atmosfera mais quente retém mais vapor de água",
+     "accept": [],
+     "hint": "Pense na evaporação e na umidade do ar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o8dvqb15f1w9s",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual diferença existe entre El Niño e mudanças climáticas?",
+     "options": [
+      "O El Niño é um fenômeno natural e periódico; as mudanças climáticas são uma tendência de longo prazo",
+      "Os dois são a mesma coisa",
+      "O El Niño é causado só pela poluição",
+      "As mudanças climáticas duram apenas alguns meses"
+     ],
+     "answer": "O El Niño é um fenômeno natural e periódico; as mudanças climáticas são uma tendência de longo prazo",
+     "accept": [],
+     "hint": "Compare a escala de tempo dos dois.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kiqum6gd2lw2",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual setor da economia brasileira costuma ser muito afetado por El Niño e La Niña?",
+     "options": [
+      "Agricultura",
+      "Mineração subterrânea",
+      "Software",
+      "Turismo espacial"
+     ],
+     "answer": "Agricultura",
+     "accept": [],
+     "hint": "Depende diretamente de chuva e temperatura.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbfhe6mo9t1iz",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Uma consequência da seca no Nordeste agravada pelo El Niño é:",
+     "options": [
+      "queda na produção agrícola e falta de água",
+      "aumento das geadas",
+      "inundação dos rios",
+      "aumento da neve no sertão"
+     ],
+     "answer": "queda na produção agrícola e falta de água",
+     "accept": [],
+     "hint": "Pense no que falta numa seca.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r167bapf1gbd3iv",
+     "subject": "bss",
+     "type": "open",
+     "q": "Explique por que o mesmo fenômeno, o El Niño, pode causar seca em uma região do Brasil e excesso de chuva em outra.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como a circulação da atmosfera muda e desloca as áreas de chuva.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iaxa71n7axhq",
+     "subject": "bss",
+     "type": "open",
+     "q": "Cite duas medidas que uma cidade pode adotar para reduzir os danos de eventos extremos, como enchentes, e explique uma delas.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em planejamento urbano e sistemas de alerta.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus": {
+   "topic": "Liquidity ratios and users of accounts",
+   "questions": [
+    {
+     "id": "rdc48jv2bfra",
+     "subject": "bus",
+     "type": "short",
+     "q": "State the formula for the current ratio.",
+     "options": [],
+     "answer": "current assets ÷ current liabilities",
+     "accept": [
+      "current assets / current liabilities",
+      "current assets divided by current liabilities"
+     ],
+     "hint": "Compare what the business owns short term with what it owes short term.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re49gw0si29dj",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is the formula for the acid test ratio?",
+     "options": [
+      "(current assets − inventory) ÷ current liabilities",
+      "current liabilities ÷ current assets",
+      "profit ÷ revenue",
+      "(current assets + inventory) ÷ current liabilities"
+     ],
+     "answer": "(current assets − inventory) ÷ current liabilities",
+     "accept": [],
+     "hint": "One current asset is removed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qe5i501szoutl",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Liquidity measures a business's ability to:",
+     "options": [
+      "pay its short-term debts",
+      "make a profit in the long term",
+      "increase its market share",
+      "pay dividends every year"
+     ],
+     "answer": "pay its short-term debts",
+     "accept": [],
+     "hint": "Think about cash and bills due soon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16ghy42o52tjn",
+     "subject": "bus",
+     "type": "num",
+     "q": "A business has current assets of $60,000 and current liabilities of $30,000. Calculate the current ratio.",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Divide current assets by current liabilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwdexnv1wsgscf",
+     "subject": "bus",
+     "type": "num",
+     "q": "A business has current assets of $45,000, inventory of $15,000 and current liabilities of $20,000. Calculate the acid test ratio.",
+     "options": [],
+     "answer": "1.5",
+     "accept": [],
+     "hint": "Subtract inventory before dividing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lvsm2b3btnhz",
+     "subject": "bus",
+     "type": "num",
+     "q": "Current assets are $80,000 and current liabilities are $50,000. Calculate the current ratio to one decimal place.",
+     "options": [],
+     "answer": "1.6",
+     "accept": [],
+     "hint": "80,000 ÷ 50,000.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlvyj441nz9kcw",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why is inventory excluded from the acid test ratio?",
+     "options": [
+      "It may be difficult to turn into cash quickly",
+      "It is not owned by the business",
+      "It is a long-term liability",
+      "It is always worth zero"
+     ],
+     "answer": "It may be difficult to turn into cash quickly",
+     "accept": [],
+     "hint": "Ask how fast stock can be sold.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ratjoayc2243f",
+     "subject": "bus",
+     "type": "mc",
+     "q": "An acid test ratio of 0.5 suggests that a business:",
+     "options": [
+      "may struggle to pay its short-term debts",
+      "has too much cash",
+      "has no inventory",
+      "is very profitable"
+     ],
+     "answer": "may struggle to pay its short-term debts",
+     "accept": [],
+     "hint": "The result is below 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3qgr59m3gguz",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which result could suggest that a business has too much money tied up in current assets?",
+     "options": [
+      "A current ratio of 4",
+      "A current ratio of 1.5",
+      "An acid test ratio of 1",
+      "A current ratio of 0.8"
+     ],
+     "answer": "A current ratio of 4",
+     "accept": [],
+     "hint": "Very high is not always good.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1proh0kmotjv7",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which user of accounts is most interested in whether a business can repay a loan?",
+     "options": [
+      "Banks",
+      "Customers",
+      "Local residents",
+      "Competitors"
+     ],
+     "answer": "Banks",
+     "accept": [],
+     "hint": "Who lends the money?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rolst9x682pdr",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which user of accounts would mainly look at profitability to decide whether to buy shares?",
+     "options": [
+      "Potential investors",
+      "Suppliers",
+      "Government",
+      "Employees' families"
+     ],
+     "answer": "Potential investors",
+     "accept": [],
+     "hint": "They want a return on their money.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1viapam1dkpcjl",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might suppliers look at a business's liquidity ratios?",
+     "options": [
+      "To decide whether to offer credit",
+      "To set the business's prices",
+      "To choose the business's managers",
+      "To calculate corporation tax"
+     ],
+     "answer": "To decide whether to offer credit",
+     "accept": [],
+     "hint": "Suppliers want to be paid on time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sp18km1my6vgq",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might the government use a business's accounts?",
+     "options": [
+      "To check the correct amount of tax is paid",
+      "To decide the business's product range",
+      "To set its share price",
+      "To hire its workers"
+     ],
+     "answer": "To check the correct amount of tax is paid",
+     "accept": [],
+     "hint": "Think about what the government collects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1opb304kr4qpj",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which action would most directly improve a business's current ratio?",
+     "options": [
+      "Using a long-term loan to pay off short-term debts",
+      "Buying new machinery with cash",
+      "Paying suppliers early with cash from the bank",
+      "Selling shares to buy a new factory"
+     ],
+     "answer": "Using a long-term loan to pay off short-term debts",
+     "accept": [],
+     "hint": "Reduce current liabilities without reducing current assets.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lbw0bn40msgr",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one limitation of using liquidity ratios to judge a business's performance.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Ratios are based on one moment and one set of figures.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg998teru6783",
+     "subject": "bus",
+     "type": "open",
+     "q": "A shop has a current ratio of 1.8 but an acid test ratio of 0.6. Analyse what this suggests about its liquidity.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare the two results and think about inventory.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem": {
+   "topic": "Carboxylic acids and esterification",
+   "questions": [
+    {
+     "id": "rvx2bqn1swiopb",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the name of the functional group found in carboxylic acids.",
+     "options": [],
+     "answer": "carboxyl",
+     "accept": [
+      "carboxyl group",
+      "-COOH",
+      "COOH",
+      "carboxylic acid group"
+     ],
+     "hint": "It is –COOH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r24tqwtcikfqv",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the molecular formula of ethanoic acid.",
+     "options": [],
+     "answer": "CH3COOH",
+     "accept": [
+      "C2H4O2",
+      "CH₃COOH"
+     ],
+     "hint": "It has two carbon atoms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rku8vnrwdvcbt",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Ethanoic acid is described as a weak acid because it:",
+     "options": [
+      "only partially ionises in water",
+      "does not dissolve in water",
+      "has a pH of 7",
+      "fully ionises in water"
+     ],
+     "answer": "only partially ionises in water",
+     "accept": [],
+     "hint": "Think about how many molecules release H⁺ ions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd1jg1g17mr0xt",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which pH value is most likely for a dilute solution of ethanoic acid?",
+     "options": [
+      "4",
+      "1",
+      "7",
+      "12"
+     ],
+     "answer": "4",
+     "accept": [],
+     "hint": "Weak acids have a higher pH than strong acids of the same concentration.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r57g6fi1gsrb0s",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which gas is produced when ethanoic acid reacts with magnesium?",
+     "options": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Chlorine"
+     ],
+     "answer": "Hydrogen",
+     "accept": [],
+     "hint": "Acid + metal gives a salt and a gas that 'pops'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j6bi71yzez0n",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which gas is produced when ethanoic acid reacts with sodium carbonate?",
+     "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen",
+      "Ammonia"
+     ],
+     "answer": "Carbon dioxide",
+     "accept": [],
+     "hint": "It turns limewater milky.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oe6yjtcuo20z",
+     "subject": "chem",
+     "type": "short",
+     "q": "Name the salt formed when ethanoic acid reacts with sodium hydroxide.",
+     "options": [],
+     "answer": "sodium ethanoate",
+     "accept": [
+      "sodium acetate"
+     ],
+     "hint": "Salts of ethanoic acid end in -ethanoate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iw04oq11ipdf4",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What are the products of the reaction between ethanoic acid and sodium hydroxide?",
+     "options": [
+      "Sodium ethanoate and water",
+      "Sodium ethanoate and hydrogen",
+      "Sodium ethanoate and carbon dioxide",
+      "Ethanol and water"
+     ],
+     "answer": "Sodium ethanoate and water",
+     "accept": [],
+     "hint": "Acid + base gives a salt and ...",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u134dp1ipyp9y",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Compared with hydrochloric acid of the same concentration, ethanoic acid reacts with magnesium:",
+     "options": [
+      "more slowly",
+      "more quickly",
+      "at the same rate",
+      "not at all"
+     ],
+     "answer": "more slowly",
+     "accept": [],
+     "hint": "Fewer H⁺ ions are present.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzoeze816epens",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the type of reaction in which an alcohol reacts with a carboxylic acid to form an ester.",
+     "options": [],
+     "answer": "esterification",
+     "accept": [
+      "condensation"
+     ],
+     "hint": "The product gives the name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzql49inm3cot",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which substance is used as a catalyst in esterification?",
+     "options": [
+      "Concentrated sulfuric acid",
+      "Iron",
+      "Sodium chloride",
+      "Water"
+     ],
+     "answer": "Concentrated sulfuric acid",
+     "accept": [],
+     "hint": "It is a strong acid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2uhmzxx5snvs",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What are the products when ethanol reacts with ethanoic acid?",
+     "options": [
+      "Ethyl ethanoate and water",
+      "Ethyl ethanoate and hydrogen",
+      "Ethene and water",
+      "Ethanoic acid and carbon dioxide"
+     ],
+     "answer": "Ethyl ethanoate and water",
+     "accept": [],
+     "hint": "A small molecule is also released.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r159iecm1sro5jl",
+     "subject": "chem",
+     "type": "short",
+     "q": "Name the ester formed from methanol and ethanoic acid.",
+     "options": [],
+     "answer": "methyl ethanoate",
+     "accept": [
+      "methyl acetate"
+     ],
+     "hint": "The alcohol part comes first in the name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pe0rua1jqnsft",
+     "subject": "chem",
+     "type": "short",
+     "q": "Name the ester formed from ethanol and propanoic acid.",
+     "options": [],
+     "answer": "ethyl propanoate",
+     "accept": [],
+     "hint": "Alcohol gives the -yl part; acid gives the -oate part.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5hic3trgm2hm",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which property makes esters useful in perfumes and food flavourings?",
+     "options": [
+      "They have sweet, fruity smells",
+      "They are strong acids",
+      "They conduct electricity",
+      "They are very dense solids"
+     ],
+     "answer": "They have sweet, fruity smells",
+     "accept": [],
+     "hint": "Think about the senses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwf843l4vuzss",
+     "subject": "chem",
+     "type": "open",
+     "q": "Describe how ethanoic acid can be made from ethanol, and give one condition needed.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about oxidation or the action of bacteria.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp": {
+   "topic": "SQL: SELECT, FROM, WHERE, ORDER BY, SUM and COUNT",
+   "questions": [
+    {
+     "id": "rfz31q5u8cei2",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the SQL keyword used to choose which fields are shown in the result of a query.",
+     "options": [],
+     "answer": "SELECT",
+     "accept": [
+      "select"
+     ],
+     "hint": "It is the first word of a query.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q5er1o1qaaqsa",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the SQL keyword used to name the table being searched.",
+     "options": [],
+     "answer": "FROM",
+     "accept": [
+      "from"
+     ],
+     "hint": "It comes after the field list.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nhbuih161ta7m",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the SQL keyword used to give a condition that records must meet.",
+     "options": [],
+     "answer": "WHERE",
+     "accept": [
+      "where"
+     ],
+     "hint": "It filters the records.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r168y5rn6judck",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which clause sorts the results of a query?",
+     "options": [
+      "ORDER BY",
+      "SORT",
+      "GROUP",
+      "ARRANGE"
+     ],
+     "answer": "ORDER BY",
+     "accept": [],
+     "hint": "Two words.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nivbm31agnnvi",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What does SELECT * FROM Pupils; return?",
+     "options": [
+      "All fields of all records in Pupils",
+      "Only the first record",
+      "Only the primary key",
+      "Nothing"
+     ],
+     "answer": "All fields of all records in Pupils",
+     "accept": [],
+     "hint": "* means everything.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rack2ff16mdrhf",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which query lists the Name of every book with more than 300 pages from the table Books?",
+     "options": [
+      "SELECT Name FROM Books WHERE Pages > 300;",
+      "SELECT Books FROM Name WHERE Pages > 300;",
+      "SELECT Name WHERE Pages > 300 FROM Books;",
+      "FROM Books SELECT Name WHERE Pages > 300;"
+     ],
+     "answer": "SELECT Name FROM Books WHERE Pages > 300;",
+     "accept": [],
+     "hint": "Order: SELECT, FROM, WHERE.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19khkk4oyzrf8",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which clause sorts results from the highest price to the lowest?",
+     "options": [
+      "ORDER BY Price DESC",
+      "ORDER BY Price ASC",
+      "ORDER Price DOWN",
+      "SORT BY Price"
+     ],
+     "answer": "ORDER BY Price DESC",
+     "accept": [],
+     "hint": "DESC means descending.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1op8er9y23zb7",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the default sort order when ORDER BY is used without ASC or DESC.",
+     "options": [],
+     "answer": "ascending",
+     "accept": [
+      "ASC",
+      "asc"
+     ],
+     "hint": "Smallest first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn5v15hkc3fn1",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What does SELECT COUNT(*) FROM Orders WHERE Paid = 'No'; return?",
+     "options": [
+      "The number of unpaid orders",
+      "The total value of unpaid orders",
+      "The list of unpaid orders",
+      "The first unpaid order"
+     ],
+     "answer": "The number of unpaid orders",
+     "accept": [],
+     "hint": "COUNT counts records.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raxr405kcerbv",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which function adds up the values in a numeric field?",
+     "options": [
+      "SUM",
+      "COUNT",
+      "ADD",
+      "TOTAL"
+     ],
+     "answer": "SUM",
+     "accept": [],
+     "hint": "Think about a total.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r134m1iao68omt",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which query returns the total of the Score field for the team Red in the table Results?",
+     "options": [
+      "SELECT SUM(Score) FROM Results WHERE Team = 'Red';",
+      "SELECT COUNT(Score) FROM Results WHERE Team = 'Red';",
+      "SELECT Score FROM Results ORDER BY Team;",
+      "SELECT SUM(Team) FROM Results WHERE Score = 'Red';"
+     ],
+     "answer": "SELECT SUM(Score) FROM Results WHERE Team = 'Red';",
+     "accept": [],
+     "hint": "You want a total, filtered by team.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16vnl6ntxbado",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which condition finds records where City is London and Age is under 16?",
+     "options": [
+      "WHERE City = 'London' AND Age < 16",
+      "WHERE City = 'London' OR Age < 16",
+      "WHERE City, Age = 'London', 16",
+      "WHERE City = London < 16"
+     ],
+     "answer": "WHERE City = 'London' AND Age < 16",
+     "accept": [],
+     "hint": "Both conditions must be true.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r138jni81xxsajy",
+     "subject": "comp",
+     "type": "num",
+     "q": "A table Pets has 5 records with Type values Dog, Cat, Dog, Fish, Dog. How many does SELECT COUNT(*) FROM Pets WHERE Type = 'Dog'; return?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Count only the Dog records.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rojumdg1a3pz5n",
+     "subject": "comp",
+     "type": "num",
+     "q": "A table Sales has Amount values 10, 25, 5 and 40. What does SELECT SUM(Amount) FROM Sales WHERE Amount > 8; return?",
+     "options": [],
+     "answer": "75",
+     "accept": [],
+     "hint": "Leave out values that are not greater than 8.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ko1flm18qrd9a",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why are text values such as 'Red' written in quotation marks in a WHERE clause?",
+     "options": [
+      "To show they are text, not field names or numbers",
+      "To make the query run faster",
+      "To sort them alphabetically",
+      "To hide them from users"
+     ],
+     "answer": "To show they are text, not field names or numbers",
+     "accept": [],
+     "hint": "Compare Team = Red with Team = 'Red'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11pf8gyiboo6k",
+     "subject": "comp",
+     "type": "open",
+     "q": "Write an SQL query to show the FirstName and Surname of all students in the table Students whose Year is 11, sorted alphabetically by Surname.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use SELECT, FROM, WHERE and ORDER BY in that order.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Applied macroeconomics: inflation, unemployment and growth in the news",
+   "questions": [
+    {
+     "id": "r11nb8a080qjj0",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A news report says 'prices rose by 6% over the last year'. Which macroeconomic indicator is this?",
+     "options": [
+      "Inflation rate",
+      "Unemployment rate",
+      "Economic growth rate",
+      "Exchange rate"
+     ],
+     "answer": "Inflation rate",
+     "accept": [],
+     "hint": "It is about the general price level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3e1f8o18c3ujo",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A report says 'real GDP fell for two consecutive quarters'. This is usually described as a:",
+     "options": [
+      "recession",
+      "boom",
+      "period of inflation",
+      "trade surplus"
+     ],
+     "answer": "recession",
+     "accept": [],
+     "hint": "Think about the definition used by economists.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpceff8htqqvp",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A headline says 'More people out of work and looking for jobs'. Which indicator has risen?",
+     "options": [
+      "Unemployment",
+      "Inflation",
+      "GDP",
+      "Interest rates"
+     ],
+     "answer": "Unemployment",
+     "accept": [],
+     "hint": "They are actively seeking work.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz8co2ibhwszw",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which policy is a central bank most likely to use to reduce high inflation?",
+     "options": [
+      "Raise interest rates",
+      "Lower interest rates",
+      "Cut income tax",
+      "Increase government spending"
+     ],
+     "answer": "Raise interest rates",
+     "accept": [],
+     "hint": "Make borrowing more expensive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k0o9m95oj9bf",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A government cuts taxes and increases spending during a recession. This is an example of:",
+     "options": [
+      "expansionary fiscal policy",
+      "contractionary monetary policy",
+      "supply-side policy",
+      "protectionism"
+     ],
+     "answer": "expansionary fiscal policy",
+     "accept": [],
+     "hint": "Taxes and spending are fiscal tools.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rebiqyf1n1d4r",
+     "subject": "econ",
+     "type": "short",
+     "q": "State the name of the measure of price changes based on a typical basket of goods and services bought by households.",
+     "options": [],
+     "answer": "Consumer Price Index",
+     "accept": [
+      "CPI",
+      "consumer price index"
+     ],
+     "hint": "Its initials are CPI.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4ykpf01ma4icp",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why does economic growth usually reduce unemployment?",
+     "options": [
+      "Firms produce more and need more workers",
+      "Prices always fall",
+      "Workers retire earlier",
+      "Imports fall to zero"
+     ],
+     "answer": "Firms produce more and need more workers",
+     "accept": [],
+     "hint": "Labour is a derived demand.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vgd7um1geu9yx",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A news report says 'oil prices doubled, pushing up costs for firms'. This is most likely to cause:",
+     "options": [
+      "cost-push inflation",
+      "demand-pull inflation",
+      "deflation",
+      "a fall in GDP growth to zero immediately"
+     ],
+     "answer": "cost-push inflation",
+     "accept": [],
+     "hint": "The cause is on the supply side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x1ndysew93fj",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Strong consumer spending pushes demand above what the economy can produce. This is likely to lead to:",
+     "options": [
+      "demand-pull inflation",
+      "cost-push inflation",
+      "deflation",
+      "structural unemployment"
+     ],
+     "answer": "demand-pull inflation",
+     "accept": [],
+     "hint": "Too much spending chasing too few goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjfh5h5u6e2l3",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a possible conflict between macroeconomic aims?",
+     "options": [
+      "Faster growth may increase inflation",
+      "Lower inflation always reduces unemployment",
+      "Growth always reduces the trade deficit",
+      "Higher unemployment raises GDP"
+     ],
+     "answer": "Faster growth may increase inflation",
+     "accept": [],
+     "hint": "Think of an economy growing too fast.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lx6x58em568z",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Workers lose jobs because a whole industry declines as technology changes. This type of unemployment is:",
+     "options": [
+      "structural",
+      "frictional",
+      "seasonal",
+      "cyclical"
+     ],
+     "answer": "structural",
+     "accept": [],
+     "hint": "It is linked to the structure of the economy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fbhq241sn9p5j",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why might a rise in interest rates take time to reduce inflation?",
+     "options": [
+      "Households and firms adjust borrowing and spending gradually",
+      "Banks ignore the central bank",
+      "Prices are fixed by law",
+      "Interest rates only affect exports"
+     ],
+     "answer": "Households and firms adjust borrowing and spending gradually",
+     "accept": [],
+     "hint": "Think about time lags.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7hqr6h1x42npe",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A report says nominal GDP grew by 5% while inflation was 3%. Approximately what was real GDP growth?",
+     "options": [
+      "2%",
+      "8%",
+      "5%",
+      "15%"
+     ],
+     "answer": "2%",
+     "accept": [],
+     "hint": "Remove the effect of price rises.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf5twdg1crcclr",
+     "subject": "econ",
+     "type": "num",
+     "q": "The CPI rose from 200 to 210 in one year. Calculate the inflation rate as a percentage.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Change ÷ original × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12n6n8x17iljqa",
+     "subject": "econ",
+     "type": "open",
+     "q": "A news report says unemployment has risen sharply in a recession. Explain one policy the government could use and one possible drawback.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Link the policy to aggregate demand, then think about debt or inflation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r757qepb37leh",
+     "subject": "econ",
+     "type": "open",
+     "q": "Discuss whether a central bank should always raise interest rates when inflation is above its target.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the cause of inflation and the effects on growth and jobs.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Crafting tension and suspense",
+   "questions": [
+    {
+     "id": "rgeyx7dnz0lwf",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which technique creates suspense by keeping important details from the reader?",
+     "options": [
+      "Withholding information",
+      "Detailed description of the setting",
+      "Using a happy ending",
+      "Listing every character's thoughts"
+     ],
+     "answer": "Withholding information",
+     "accept": [],
+     "hint": "What the reader does not know can create tension.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9kmim1hk1l91",
+     "subject": "en",
+     "type": "mc",
+     "q": "Pacing in a narrative refers to:",
+     "options": [
+      "the speed at which events unfold",
+      "the number of characters",
+      "the length of the title",
+      "the point of view"
+     ],
+     "answer": "the speed at which events unfold",
+     "accept": [],
+     "hint": "Think about fast and slow moments.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l4s00qb4p1n",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence structure most often speeds up the pace at a tense moment?",
+     "options": [
+      "Short, simple sentences",
+      "Long, complex sentences with many clauses",
+      "Lists of adjectives",
+      "Rhetorical questions in every line"
+     ],
+     "answer": "Short, simple sentences",
+     "accept": [],
+     "hint": "Fewer words, faster reading.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11uej9x19snuua",
+     "subject": "en",
+     "type": "short",
+     "q": "State the term for the point of highest tension in a story.",
+     "options": [],
+     "answer": "climax",
+     "accept": [
+      "the climax"
+     ],
+     "hint": "It comes before the resolution.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18u14il4n4gml",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence best creates suspense?",
+     "options": [
+      "Something moved behind the door.",
+      "The room had a blue carpet.",
+      "Tom ate his breakfast.",
+      "It was a normal Tuesday."
+     ],
+     "answer": "Something moved behind the door.",
+     "accept": [],
+     "hint": "Which one leaves a question unanswered?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpjahvy9hymdj",
+     "subject": "en",
+     "type": "mc",
+     "q": "A writer ends a chapter with a character opening a letter but does not reveal its contents. This technique is a:",
+     "options": [
+      "cliffhanger",
+      "flashback",
+      "prologue",
+      "resolution"
+     ],
+     "answer": "cliffhanger",
+     "accept": [],
+     "hint": "The reader is left hanging.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru9ao6p1trahfp",
+     "subject": "en",
+     "type": "mc",
+     "q": "Slowing the pace just before a frightening event can build tension because it:",
+     "options": [
+      "makes the reader wait and anticipate",
+      "removes all danger",
+      "explains everything immediately",
+      "ends the story"
+     ],
+     "answer": "makes the reader wait and anticipate",
+     "accept": [],
+     "hint": "Waiting can be worse than knowing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr41tjnxwp99k",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which detail would best help build an atmosphere of unease?",
+     "options": [
+      "The only sound was the slow drip of a tap somewhere in the dark.",
+      "The kitchen was painted yellow.",
+      "She had three sisters.",
+      "The bus arrived on time."
+     ],
+     "answer": "The only sound was the slow drip of a tap somewhere in the dark.",
+     "accept": [],
+     "hint": "Look for sound, darkness and uncertainty.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rebvn2w1rrixpq",
+     "subject": "en",
+     "type": "mc",
+     "q": "Telling the reader about danger that a character does not know about is called:",
+     "options": [
+      "dramatic irony",
+      "personification",
+      "onomatopoeia",
+      "alliteration"
+     ],
+     "answer": "dramatic irony",
+     "accept": [],
+     "hint": "The reader knows more than the character.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fj3rx01w3wdww",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is an example of foreshadowing?",
+     "options": [
+      "Her grandmother's warning about the river echoed in her mind as she stepped onto the ice.",
+      "She walked to the shop.",
+      "The end.",
+      "He was twelve years old."
+     ],
+     "answer": "Her grandmother's warning about the river echoed in her mind as she stepped onto the ice.",
+     "accept": [],
+     "hint": "A hint of what might happen later.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v169omnfznqt",
+     "subject": "en",
+     "type": "mc",
+     "q": "A one-sentence paragraph at a key moment is most likely used to:",
+     "options": [
+      "emphasise a shocking moment",
+      "introduce a long description",
+      "list the characters",
+      "slow the story down to a stop"
+     ],
+     "answer": "emphasise a shocking moment",
+     "accept": [],
+     "hint": "White space draws the eye.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rypzs6wdn75bn",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which ending most effectively releases built-up tension?",
+     "options": [
+      "A clear resolution after the climax",
+      "Introducing a new character in the last line",
+      "Repeating the opening paragraph word for word",
+      "Stopping mid-sentence with no reason"
+     ],
+     "answer": "A clear resolution after the climax",
+     "accept": [],
+     "hint": "Tension needs a release.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17d2hpvld69ab",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which verb choice creates more tension: 'The figure ___ towards her.'",
+     "options": [
+      "crept",
+      "went",
+      "moved",
+      "came"
+     ],
+     "answer": "crept",
+     "accept": [],
+     "hint": "Choose the verb with the most menace.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb6phv21fwb3nx",
+     "subject": "en",
+     "type": "open",
+     "q": "Write two or three sentences describing a character waiting outside an exam hall, using sentence length to build tension.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mix a long sentence with very short ones.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r53kq791nciv8q",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how withholding information about a character's identity could keep a reader engaged.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about questions the reader wants answered.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcip8us75ryxx",
+     "subject": "en",
+     "type": "open",
+     "q": "Rewrite this sentence to create more suspense: 'The dog barked and the burglar ran away.'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Delay the reveal and add sensory detail.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "Unseen prose under timed conditions",
+   "questions": [
+    {
+     "id": "rm9krah1mk8e94",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "When responding to an unseen prose extract, what should you do first?",
+     "options": [
+      "Read the extract and the question carefully",
+      "Start writing immediately",
+      "Write about the author's life",
+      "Copy out the whole passage"
+     ],
+     "answer": "Read the extract and the question carefully",
+     "accept": [],
+     "hint": "Planning saves time later.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3195st1giv6cg",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Narrative perspective refers to:",
+     "options": [
+      "who is telling the story and from what point of view",
+      "the number of paragraphs",
+      "the setting of the story",
+      "the length of sentences"
+     ],
+     "answer": "who is telling the story and from what point of view",
+     "accept": [],
+     "hint": "First person or third person?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rigquo6s58g5t",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which narrative voice uses 'I' and 'me'?",
+     "options": [
+      "First person",
+      "Second person",
+      "Third person omniscient",
+      "Third person limited"
+     ],
+     "answer": "First person",
+     "accept": [],
+     "hint": "The narrator is a character.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt08jli10lzp4f",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A narrator who knows the thoughts and feelings of all characters is described as:",
+     "options": [
+      "omniscient",
+      "limited",
+      "unreliable",
+      "first person"
+     ],
+     "answer": "omniscient",
+     "accept": [],
+     "hint": "Think 'all-knowing'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg382u1367gem",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A narrator whose account the reader cannot fully trust is called:",
+     "options": [
+      "unreliable",
+      "omniscient",
+      "objective",
+      "second person"
+     ],
+     "answer": "unreliable",
+     "accept": [],
+     "hint": "They may be mistaken or hiding something.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qukayp2lmqhe",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is the best way to use a quotation in a timed answer?",
+     "options": [
+      "Embed a short quotation and analyse key words",
+      "Copy several lines and say nothing about them",
+      "Avoid quotations entirely",
+      "Quote the whole first paragraph"
+     ],
+     "answer": "Embed a short quotation and analyse key words",
+     "accept": [],
+     "hint": "Short and focused works best.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz9r1pw1l6ytel",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In the sentence 'The house watched them silently as they left', which technique is used?",
+     "options": [
+      "Personification",
+      "Simile",
+      "Onomatopoeia",
+      "Hyperbole"
+     ],
+     "answer": "Personification",
+     "accept": [],
+     "hint": "A house is given a human action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfuk9gys6omhb",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What effect does a sudden shift from long sentences to a very short sentence often have?",
+     "options": [
+      "It creates emphasis or shock",
+      "It makes the passage calmer",
+      "It shows the setting is large",
+      "It always shows humour"
+     ],
+     "answer": "It creates emphasis or shock",
+     "accept": [],
+     "hint": "Notice the sudden change of rhythm.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsncub0156k4g",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why might a writer use a flashback in a prose extract?",
+     "options": [
+      "To reveal a past event that explains a character's present feelings",
+      "To end the story quickly",
+      "To introduce the title",
+      "To avoid describing the setting"
+     ],
+     "answer": "To reveal a past event that explains a character's present feelings",
+     "accept": [],
+     "hint": "It moves back in time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lml73kp5xfgo",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which sentence best analyses a writer's method?",
+     "options": [
+      "The verb 'trudged' suggests the boy is exhausted and reluctant.",
+      "The boy walks home.",
+      "I liked this story a lot.",
+      "The passage has four paragraphs."
+     ],
+     "answer": "The verb 'trudged' suggests the boy is exhausted and reluctant.",
+     "accept": [],
+     "hint": "Method + effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5eifpt1y1zzjw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Pathetic fallacy is when:",
+     "options": [
+      "weather or setting reflects a character's mood",
+      "a character speaks to the reader",
+      "the story is told backwards",
+      "two opposite ideas are placed together"
+     ],
+     "answer": "weather or setting reflects a character's mood",
+     "accept": [],
+     "hint": "Think of rain at a sad moment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11a3vyi14ch6bm",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In a timed unseen prose answer, a good paragraph usually includes:",
+     "options": [
+      "a point, evidence and analysis of effect",
+      "only a retelling of the plot",
+      "a list of techniques with no examples",
+      "the author's biography"
+     ],
+     "answer": "a point, evidence and analysis of effect",
+     "accept": [],
+     "hint": "Think PEA or PEE.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sj2dvhu5va37",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A writer describes a kitchen in detail: cold tea, an unopened letter, a clock ticking loudly. What is the most likely effect?",
+     "options": [
+      "It creates a tense, uneasy atmosphere",
+      "It makes the scene cheerful",
+      "It shows the story is set in the future",
+      "It introduces a new character"
+     ],
+     "answer": "It creates a tense, uneasy atmosphere",
+     "accept": [],
+     "hint": "Small details can suggest something is wrong.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g9jmwl8rvzi4",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which phrase best introduces a tentative interpretation?",
+     "options": [
+      "This could suggest that",
+      "It is a fact that",
+      "The author definitely meant",
+      "Everyone agrees that"
+     ],
+     "answer": "This could suggest that",
+     "accept": [],
+     "hint": "Literary analysis allows more than one reading.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6qadq018rqi75",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain how a writer might use the ending of a prose extract to leave the reader thinking.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about open endings, unanswered questions and final images.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13q1qc8uo3c2l",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Read this sentence: 'She folded the letter into smaller and smaller squares until it disappeared into her fist.' Analyse what it suggests about the character.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Focus on the repeated action and the final word choice.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fmath": {
+   "topic": "Definite integrals",
+   "questions": [
+    {
+     "id": "rrvsy9f1eyylsb",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Evaluate ∫ from 0 to 2 of 3x² dx.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Integrate to x³, then substitute the limits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4nf71214smoe2",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Evaluate ∫ from 1 to 3 of 2x dx.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "The integral of 2x is x².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r173jxl31eojgw8",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Evaluate ∫ from 0 to 1 of (4x³ + 1) dx.",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Integrate each term separately.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kgs63s1uocev7",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Evaluate ∫ from -1 to 1 of x² dx. Give your answer as a fraction.",
+     "options": [],
+     "answer": "2/3",
+     "accept": [],
+     "hint": "Substitute 1 and −1 into x³/3.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12qh9611abzz92",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Evaluate ∫ from 1 to 4 of √x dx. Give your answer as a fraction.",
+     "options": [],
+     "answer": "14/3",
+     "accept": [],
+     "hint": "Write √x as x^(1/2).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnnmjmjes1fuu",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Evaluate ∫ from 1 to 2 of 6/x² dx.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Write 6/x² as 6x⁻².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10a7m0bq4r350",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact value of ∫ from 1 to e of 1/x dx.",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "The integral of 1/x is ln x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u7z7ei1m79g9z",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact value of ∫ from 1 to 4 of 2/x dx, giving your answer in the form a ln b.",
+     "options": [],
+     "answer": "2 ln 4",
+     "accept": [
+      "4 ln 2",
+      "2ln4",
+      "4ln2",
+      "ln 16",
+      "ln16"
+     ],
+     "hint": "Integrate to 2 ln x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr98hw91sw73gn",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact value of ∫ from 0 to 1 of eˣ dx.",
+     "options": [],
+     "answer": "e − 1",
+     "accept": [
+      "e-1",
+      "e - 1"
+     ],
+     "hint": "eˣ integrates to itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2zfcxp1k9hwft",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact value of ∫ from 0 to ln 3 of eˣ dx.",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "e^(ln 3) = 3.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1frrj8b1pnluxu",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact value of ∫ from 0 to 1 of e^(2x) dx.",
+     "options": [],
+     "answer": "(e² − 1)/2",
+     "accept": [
+      "(e^2-1)/2",
+      "(e²-1)/2",
+      "½(e² − 1)",
+      "0.5(e^2-1)"
+     ],
+     "hint": "Remember to divide by the coefficient of x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb1gvre9lcjt",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Given that ∫ from 0 to k of 2x dx = 9 and k > 0, find k.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "The integral gives k².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12yddndtm1fn8",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the area enclosed between y = x(4 − x) and the x-axis. Give your answer as a fraction.",
+     "options": [],
+     "answer": "32/3",
+     "accept": [],
+     "hint": "Find where the curve meets the x-axis first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr71qag1docnql",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Why does ∫ from -2 to 2 of x³ dx equal 0?",
+     "options": [
+      "The areas above and below the x-axis cancel",
+      "The function is always zero",
+      "The limits are both positive",
+      "Integration of odd powers is impossible"
+     ],
+     "answer": "The areas above and below the x-axis cancel",
+     "accept": [],
+     "hint": "Sketch y = x³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qua7hhcwxor0",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact value of ∫ from 2 to 3 of 1/(x − 1) dx.",
+     "options": [],
+     "answer": "ln 2",
+     "accept": [
+      "ln2"
+     ],
+     "hint": "Integrate to ln(x − 1).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r190e5oglqq2c7",
+     "subject": "fmath",
+     "type": "open",
+     "q": "Explain why the definite integral of a curve that lies below the x-axis gives a negative value, and how you would find the actual area.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the sign of y and use the modulus.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "Grammar consolidation: object pronouns y and en and pronoun order",
+   "questions": [
+    {
+     "id": "rolt6ti1ooyict",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Je vois Marie. → Je ___ vois.",
+     "options": [
+      "la",
+      "le",
+      "lui",
+      "en"
+     ],
+     "answer": "la",
+     "accept": [],
+     "hint": "Marie is the direct object and feminine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl3mv121wzst4",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Il parle à son frère. → Il ___ parle.",
+     "options": [
+      "lui",
+      "le",
+      "leur",
+      "y"
+     ],
+     "answer": "lui",
+     "accept": [],
+     "hint": "à + one person = indirect object.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19iz5e01wkfap9",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Nous téléphonons à nos parents. → Nous ___ téléphonons.",
+     "options": [
+      "leur",
+      "les",
+      "lui",
+      "en"
+     ],
+     "answer": "leur",
+     "accept": [],
+     "hint": "à + more than one person.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz2mzmp5w8wy",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Je vais à Paris. → J'___ vais.",
+     "options": [
+      "y",
+      "en",
+      "le",
+      "lui"
+     ],
+     "answer": "y",
+     "accept": [],
+     "hint": "It replaces a place introduced by à.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a2lmzrrj47jq",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Elle mange des pommes. → Elle ___ mange.",
+     "options": [
+      "en",
+      "les",
+      "y",
+      "leur"
+     ],
+     "answer": "en",
+     "accept": [],
+     "hint": "It replaces de/des + noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg13oxp1p4jouf",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Tu as trois chats ? → Oui, j'___ ai trois.",
+     "options": [
+      "en",
+      "les",
+      "y",
+      "lui"
+     ],
+     "answer": "en",
+     "accept": [],
+     "hint": "Use it with quantities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkv06c01d7lkku",
+     "subject": "fre",
+     "type": "short",
+     "q": "Replace the underlined words with a pronoun and write the full sentence: Il pense à son voyage. (à son voyage)",
+     "options": [],
+     "answer": "Il y pense.",
+     "accept": [
+      "Il y pense",
+      "il y pense"
+     ],
+     "hint": "à + a thing or idea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sv94301fn764v",
+     "subject": "fre",
+     "type": "short",
+     "q": "Replace the object with a pronoun and write the full sentence: Je donne le livre. (le livre)",
+     "options": [],
+     "answer": "Je le donne.",
+     "accept": [
+      "Je le donne",
+      "je le donne"
+     ],
+     "hint": "Direct object, masculine singular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sk5p051wz8luf",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which word order is correct?",
+     "options": [
+      "Je le lui donne.",
+      "Je lui le donne.",
+      "Je donne le lui.",
+      "Le je lui donne."
+     ],
+     "answer": "Je le lui donne.",
+     "accept": [],
+     "hint": "le/la/les comes before lui/leur.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8kvparhklqvw",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct sentence: 'I gave it (the letter) to them.'",
+     "options": [
+      "Je la leur ai donnée.",
+      "Je leur la ai donné.",
+      "Je l'ai leur donné.",
+      "Je les leur ai donnée."
+     ],
+     "answer": "Je la leur ai donnée.",
+     "accept": [],
+     "hint": "la before leur; agreement with a preceding direct object.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hfznrt1ndd6yw",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct sentence: 'There are some (bread) there.'",
+     "options": [
+      "Il y en a.",
+      "Il en y a.",
+      "Il y a en.",
+      "En il y a."
+     ],
+     "answer": "Il y en a.",
+     "accept": [],
+     "hint": "y always comes before en.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1akszk8qc69h5",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Where do the pronouns go in a positive command? 'Give it to me!'",
+     "options": [
+      "Donne-le-moi !",
+      "Me le donne !",
+      "Le me donne !",
+      "Donne-moi-le !"
+     ],
+     "answer": "Donne-le-moi !",
+     "accept": [],
+     "hint": "In positive commands, the pronouns follow the verb and me becomes moi.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhw6re7dv7eg",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct negative: 'I don't speak to him.'",
+     "options": [
+      "Je ne lui parle pas.",
+      "Je lui ne parle pas.",
+      "Je ne parle lui pas.",
+      "Ne je lui parle pas."
+     ],
+     "answer": "Je ne lui parle pas.",
+     "accept": [],
+     "hint": "ne goes before the pronoun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwriozj1p8q24k",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French using pronouns: 'I'm going to buy them.' (les livres)",
+     "options": [],
+     "answer": "Je vais les acheter.",
+     "accept": [
+      "Je vais les acheter",
+      "je vais les acheter"
+     ],
+     "hint": "With aller + infinitive, the pronoun goes before the infinitive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qc7jgzugaaoa",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two sentences in French about your weekend, using at least one of y or en and one other object pronoun.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Example themes: going to a place, eating something, phoning a friend.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bdaf1c1mmwjkg",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the sentence with the correct pronoun order: 'He shows it to me.'",
+     "options": [
+      "Il me le montre.",
+      "Il le me montre.",
+      "Il montre me le.",
+      "Me il le montre."
+     ],
+     "answer": "Il me le montre.",
+     "accept": [],
+     "hint": "me/te/nous/vous come before le/la/les.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
