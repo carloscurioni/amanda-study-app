@@ -1015,6 +1015,993 @@
      "errors": []
     }
    ]
+  },
+  "chem-hl": {
+   "topic": "R1.2 Energy cycles in reactions",
+   "questions": [
+    {
+     "id": "r1kuwy1l1bi148v",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which equation represents the standard enthalpy of formation of water?",
+     "options": [
+      "H₂(g) + ½O₂(g) → H₂O(l)",
+      "2H₂(g) + O₂(g) → 2H₂O(l)",
+      "H₂O(l) → H₂(g) + ½O₂(g)",
+      "2H(g) + O(g) → H₂O(g)"
+     ],
+     "answer": "H₂(g) + ½O₂(g) → H₂O(l)",
+     "accept": [],
+     "hint": "One mole of product, from elements in their standard states.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16rj6zq1v5ggsi",
+     "subject": "chem",
+     "type": "short",
+     "q": "What is the standard enthalpy of formation of O₂(g), in kJ mol⁻¹?",
+     "options": [],
+     "answer": "0",
+     "accept": [
+      "zero",
+      "0 kJ mol⁻¹"
+     ],
+     "hint": "Consider an element already in its standard state.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dhfjmo2zrcn5",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which expression gives ΔH of reaction from enthalpies of formation?",
+     "options": [
+      "ΣΔHf(products) − ΣΔHf(reactants)",
+      "ΣΔHf(reactants) − ΣΔHf(products)",
+      "ΣΔHf(products) + ΣΔHf(reactants)",
+      "Σ(bonds broken) − Σ(bonds formed)"
+     ],
+     "answer": "ΣΔHf(products) − ΣΔHf(reactants)",
+     "accept": [],
+     "hint": "It is the reverse order of the bond enthalpy expression.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r94dsv51mlk8g9",
+     "subject": "chem",
+     "type": "num",
+     "q": "ΔHf (kJ mol⁻¹): CH₄(g) −75, CO₂(g) −394, H₂O(l) −286. Calculate ΔH, in kJ mol⁻¹, for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l).",
+     "options": [],
+     "answer": "-891",
+     "accept": [],
+     "hint": "Remember the coefficient of 2 for water, and the value for O₂.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dg9ijo1khkxke",
+     "subject": "chem",
+     "type": "num",
+     "q": "Use bond enthalpies (kJ mol⁻¹): C=C 614, H–H 436, C–C 346, C–H 414. Calculate ΔH, in kJ mol⁻¹, for C₂H₄(g) + H₂(g) → C₂H₆(g).",
+     "options": [],
+     "answer": "-124",
+     "accept": [],
+     "hint": "The C=C becomes C–C and two new C–H bonds form; the other C–H bonds cancel.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rli576nolwhd",
+     "subject": "chem",
+     "type": "num",
+     "q": "Given 2H₂(g) + O₂(g) → 2H₂O(l), ΔH = −572 kJ mol⁻¹, what is ΔHf of H₂O(l), in kJ mol⁻¹?",
+     "options": [],
+     "answer": "-286",
+     "accept": [],
+     "hint": "Formation enthalpy is per mole of product.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ii07vbmqcg2o",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why does a calculation using ΔHf values usually give a more accurate ΔH than one using average bond enthalpies?",
+     "options": [
+      "ΔHf values are specific to each compound",
+      "ΔHf values ignore states",
+      "Bond enthalpies include lattice energies",
+      "ΔHf values are always negative"
+     ],
+     "answer": "ΔHf values are specific to each compound",
+     "accept": [],
+     "hint": "Average values are not specific to the molecule in question.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r46zjtprdffi4",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Lattice enthalpy (as defined by the IB) is the enthalpy change for…",
+     "options": [
+      "1 mol of solid ionic compound → gaseous ions",
+      "gaseous ions → 1 mol of solid ionic compound",
+      "elements → 1 mol of ionic compound",
+      "1 mol of ionic compound dissolving in water"
+     ],
+     "answer": "1 mol of solid ionic compound → gaseous ions",
+     "accept": [],
+     "hint": "IB data booklet values are positive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs7h7gb16hop5o",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which step in the Born–Haber cycle for NaCl is exothermic?",
+     "options": [
+      "First electron affinity of Cl",
+      "First ionisation energy of Na",
+      "Atomisation of Na",
+      "Atomisation of Cl"
+     ],
+     "answer": "First electron affinity of Cl",
+     "accept": [],
+     "hint": "Chlorine atoms release energy when they gain an electron.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16lrfaaavnkl6",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which equation represents the atomisation of chlorine?",
+     "options": [
+      "½Cl₂(g) → Cl(g)",
+      "Cl₂(g) → 2Cl(g)",
+      "Cl(g) → Cl⁻(g)",
+      "Cl₂(l) → Cl₂(g)"
+     ],
+     "answer": "½Cl₂(g) → Cl(g)",
+     "accept": [],
+     "hint": "Atomisation enthalpy is per mole of atoms formed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rrg8n214xw7j",
+     "subject": "chem",
+     "type": "num",
+     "q": "Born–Haber data (kJ mol⁻¹) for NaCl: ΔHatom(Na) +107, IE₁(Na) +496, ΔHatom(Cl) +121, EA₁(Cl) −349, ΔHf(NaCl) −411. Calculate the lattice enthalpy of NaCl, in kJ mol⁻¹ (endothermic convention).",
+     "options": [],
+     "answer": "786",
+     "accept": [],
+     "hint": "Formation = atomisation + ionisation + electron affinity − lattice enthalpy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d2br70swr65b",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which compound has the largest lattice enthalpy?",
+     "options": [
+      "MgO",
+      "NaCl",
+      "KBr",
+      "NaF"
+     ],
+     "answer": "MgO",
+     "accept": [],
+     "hint": "Consider ionic charge first, then ionic radius.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw055tx178s7em",
+     "subject": "chem",
+     "type": "mc",
+     "q": "The second electron affinity of oxygen, O⁻(g) + e⁻ → O²⁻(g), is endothermic because…",
+     "options": [
+      "the electron is added to a negative ion and is repelled",
+      "oxygen has a full outer shell",
+      "oxygen is a gas",
+      "energy is released by the nucleus"
+     ],
+     "answer": "the electron is added to a negative ion and is repelled",
+     "accept": [],
+     "hint": "Like charges repel.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r134u2sf1s08mlq",
+     "subject": "chem",
+     "type": "num",
+     "q": "Given ΔHc(C, graphite) = −394, ΔHc(H₂) = −286 and ΔHc(C₂H₅OH) = −1367 kJ mol⁻¹, calculate ΔHf of ethanol, in kJ mol⁻¹, for 2C(s) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l).",
+     "options": [],
+     "answer": "-279",
+     "accept": [],
+     "hint": "ΔHf = ΣΔHc(reactants) − ΣΔHc(products).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17dnambfoje60",
+     "subject": "chem",
+     "type": "open",
+     "q": "Construct, in words, the Born–Haber cycle steps needed to form MgCl₂(s) from its elements, and state which steps are endothermic.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mg needs two ionisation energies; chlorine needs two atoms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gab4h71rbwvzu",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain why the lattice enthalpy of MgO is much greater than that of NaCl.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare charges and ionic radii, and their effect on electrostatic attraction.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem-sl": {
+   "topic": "R1.2 Energy cycles in reactions",
+   "questions": [
+    {
+     "id": "r1bed0l71itltlj",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Breaking a chemical bond is always…",
+     "options": [
+      "endothermic",
+      "exothermic",
+      "thermoneutral",
+      "spontaneous"
+     ],
+     "answer": "endothermic",
+     "accept": [],
+     "hint": "Energy must be supplied to pull atoms apart.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryyfy2422u8jh",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which expression gives ΔH from average bond enthalpies?",
+     "options": [
+      "Σ(bonds broken) − Σ(bonds formed)",
+      "Σ(bonds formed) − Σ(bonds broken)",
+      "Σ(bonds broken) + Σ(bonds formed)",
+      "Σ(products) − Σ(reactants)"
+     ],
+     "answer": "Σ(bonds broken) − Σ(bonds formed)",
+     "accept": [],
+     "hint": "Energy in for breaking, energy out for making.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d9man1jgh4g2",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Standard conditions for enthalpy changes (IB) are…",
+     "options": [
+      "100 kPa and 298 K",
+      "101 kPa and 273 K",
+      "1 kPa and 298 K",
+      "100 kPa and 373 K"
+     ],
+     "answer": "100 kPa and 298 K",
+     "accept": [],
+     "hint": "Room temperature in kelvin and a pressure of about one atmosphere.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtltkus1ehp5uh",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the law which says the total enthalpy change of a reaction is independent of the route taken.",
+     "options": [],
+     "answer": "Hess's law",
+     "accept": [
+      "Hess law",
+      "Hess’s law",
+      "law of Hess"
+     ],
+     "hint": "It is named after a Swiss-Russian chemist.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1949yt7i6teyq",
+     "subject": "chem",
+     "type": "num",
+     "q": "Use bond enthalpies (kJ mol⁻¹): H–H 436, Cl–Cl 242, H–Cl 431. Calculate ΔH, in kJ mol⁻¹, for H₂(g) + Cl₂(g) → 2HCl(g).",
+     "options": [],
+     "answer": "-184",
+     "accept": [],
+     "hint": "Two H–Cl bonds are formed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsyb08u1q4c3hb",
+     "subject": "chem",
+     "type": "num",
+     "q": "Use bond enthalpies (kJ mol⁻¹): N≡N 945, H–H 436, N–H 391. Calculate ΔH, in kJ mol⁻¹, for N₂(g) + 3H₂(g) → 2NH₃(g).",
+     "options": [],
+     "answer": "-93",
+     "accept": [],
+     "hint": "Each NH₃ molecule contains three N–H bonds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kpfp0c13njugb",
+     "subject": "chem",
+     "type": "num",
+     "q": "Use bond enthalpies (kJ mol⁻¹): C–H 414, O=O 498, C=O 804, O–H 463. Calculate ΔH, in kJ mol⁻¹, for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g).",
+     "options": [],
+     "answer": "-808",
+     "accept": [],
+     "hint": "Count every bond: 4 C–H and 2 O=O broken; 2 C=O and 4 O–H formed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sma0kxl3idkp",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is ΔH calculated from average bond enthalpies only an estimate?",
+     "options": [
+      "Bond enthalpies are averaged over many different compounds",
+      "Bonds do not contain energy",
+      "Hess's law does not apply to gases",
+      "Temperature is not measured"
+     ],
+     "answer": "Bond enthalpies are averaged over many different compounds",
+     "accept": [],
+     "hint": "The same bond type has slightly different strengths in different molecules.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t6xh281ob97jt",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Bond enthalpy values strictly apply to substances in which state?",
+     "options": [
+      "gaseous",
+      "liquid",
+      "solid",
+      "aqueous"
+     ],
+     "answer": "gaseous",
+     "accept": [],
+     "hint": "Intermolecular forces must not be involved.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1il4ygq4l5qqc",
+     "subject": "chem",
+     "type": "num",
+     "q": "For A → B, ΔH = +60 kJ mol⁻¹. What is ΔH, in kJ mol⁻¹, for B → A?",
+     "options": [],
+     "answer": "-60",
+     "accept": [],
+     "hint": "Reversing a reaction reverses the sign.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fif519i0j5tc",
+     "subject": "chem",
+     "type": "num",
+     "q": "For X → 2Y, ΔH = −45 kJ mol⁻¹. What is ΔH, in kJ mol⁻¹, for 2X → 4Y?",
+     "options": [],
+     "answer": "-90",
+     "accept": [],
+     "hint": "Scaling the equation scales ΔH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c0huo5xl27rk",
+     "subject": "chem",
+     "type": "num",
+     "q": "Given C(s) + O₂(g) → CO₂(g), ΔH = −394 kJ mol⁻¹ and CO(g) + ½O₂(g) → CO₂(g), ΔH = −283 kJ mol⁻¹, calculate ΔH, in kJ mol⁻¹, for C(s) + ½O₂(g) → CO(g).",
+     "options": [],
+     "answer": "-111",
+     "accept": [],
+     "hint": "Go from C to CO₂ directly, then come back from CO₂ to CO.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4i6mc01l7nbpy",
+     "subject": "chem",
+     "type": "mc",
+     "q": "In an energy cycle, two routes connect the same reactants and products. What must be true?",
+     "options": [
+      "Both routes have the same total enthalpy change",
+      "The direct route is always more exothermic",
+      "The indirect route has a larger ΔH",
+      "Only one route can be exothermic"
+     ],
+     "answer": "Both routes have the same total enthalpy change",
+     "accept": [],
+     "hint": "Enthalpy is a state function.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs3mn3n93jgs8",
+     "subject": "chem",
+     "type": "mc",
+     "q": "If the bonds formed in a reaction are stronger overall than the bonds broken, the reaction is…",
+     "options": [
+      "exothermic",
+      "endothermic",
+      "at equilibrium",
+      "impossible"
+     ],
+     "answer": "exothermic",
+     "accept": [],
+     "hint": "More energy is released than absorbed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16384z21ufe6ba",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain why the enthalpy change of combustion of methane measured in the laboratory may differ from the value calculated using average bond enthalpies.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the state of water and the meaning of 'average'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v9l3jtn67iaj",
+     "subject": "chem",
+     "type": "open",
+     "q": "Outline how an energy cycle can be used to find an enthalpy change that cannot be measured directly. Use an example.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "The formation of CO from carbon is a classic case.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-hl": {
+   "topic": "B3.1 Constructors, accessors, mutators and UML class diagrams",
+   "questions": [
+    {
+     "id": "r1ue7lzkve2go4",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What happens if a Java class defines no constructor at all?",
+     "options": [
+      "The compiler provides a default no-argument constructor",
+      "The class cannot be instantiated",
+      "A runtime error occurs",
+      "All attributes become static"
+     ],
+     "answer": "The compiler provides a default no-argument constructor",
+     "accept": [],
+     "hint": "Java supplies one automatically.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpwkxw6oa61cv",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A class has two constructors: Point() and Point(int x, int y). This is an example of…",
+     "options": [
+      "constructor overloading",
+      "inheritance",
+      "encapsulation",
+      "recursion"
+     ],
+     "answer": "constructor overloading",
+     "accept": [],
+     "hint": "Same name, different parameter lists.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n7jfmq163raym",
+     "subject": "comp",
+     "type": "short",
+     "q": "In Java, which keyword refers to the current object, e.g. to distinguish an attribute from a parameter with the same name?",
+     "options": [],
+     "answer": "this",
+     "accept": [
+      "this."
+     ],
+     "hint": "In Python the equivalent is usually called self.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzcbyfl9omtkh",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Inside a static method, which of these can be used directly without an object?",
+     "options": [
+      "other static members",
+      "instance attributes",
+      "the keyword this",
+      "instance methods"
+     ],
+     "answer": "other static members",
+     "accept": [],
+     "hint": "A static method has no current object.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kp7afjwphw8v",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A Car class has a private attribute speed. Which design best preserves encapsulation?",
+     "options": [
+      "A public method accelerate(int amount) that checks limits",
+      "Make speed public",
+      "Make speed static",
+      "Remove the attribute"
+     ],
+     "answer": "A public method accelerate(int amount) that checks limits",
+     "accept": [],
+     "hint": "Let the object control how its own state changes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruepmd11a3mbs",
+     "subject": "comp",
+     "type": "num",
+     "q": "A class Counter has static int total = 0 and instance int value = 0. Its method add() does value++ and total++. Two objects a and b are created; a.add() is called twice and b.add() once. What is Counter.total?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "total is shared by both objects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgwzqag12r9pss",
+     "subject": "comp",
+     "type": "num",
+     "q": "Using the same Counter class (a.add() twice, b.add() once), what is the value attribute of object a?",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "value belongs to each object separately.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7whn5m1osh3om",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is the best reason to make a constant such as MAX_PLAYERS static and final?",
+     "options": [
+      "One fixed value is shared by all objects",
+      "It allows each object to change it",
+      "It hides it from the class",
+      "It makes it an instance method"
+     ],
+     "answer": "One fixed value is shared by all objects",
+     "accept": [],
+     "hint": "Think about memory and consistency.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvlak2os1bz1w",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is a read-only attribute?",
+     "options": [
+      "One with a getter but no setter",
+      "One with a setter but no getter",
+      "One that is static",
+      "One declared inside the constructor only"
+     ],
+     "answer": "One with a getter but no setter",
+     "accept": [],
+     "hint": "It can be seen from outside but not changed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r75rv7012u7kw0",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In UML, what does the symbol # indicate?",
+     "options": [
+      "protected",
+      "private",
+      "public",
+      "static"
+     ],
+     "answer": "protected",
+     "accept": [],
+     "hint": "It is between public and private in its visibility.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fv5n4ajcepwh",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which UML attribute line is correct for a private integer called age?",
+     "options": [
+      "- age : int",
+      "+ age : int",
+      "- int : age",
+      "age - int"
+     ],
+     "answer": "- age : int",
+     "accept": [],
+     "hint": "Visibility, name, colon, type.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd0bbq1v793aw",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In UML, how is a parameter list shown for a constructor Book(String title, int pages)?",
+     "options": [
+      "+ Book(title : String, pages : int)",
+      "+ Book(String, int) : Book",
+      "- Book : String, int",
+      "+ Book() : title, pages"
+     ],
+     "answer": "+ Book(title : String, pages : int)",
+     "accept": [],
+     "hint": "Each parameter is written as name : type.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzjsfp9d698vb",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A method getItems() returns a direct reference to a private ArrayList. What is the main risk?",
+     "options": [
+      "Outside code can modify the list, breaking encapsulation",
+      "The list will be deleted",
+      "The method cannot compile",
+      "The list becomes static"
+     ],
+     "answer": "Outside code can modify the list, breaking encapsulation",
+     "accept": [],
+     "hint": "A reference gives access to the same object, not a copy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wt2vlfbwwts7",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why might a class's constructor call a setter rather than assign attributes directly?",
+     "options": [
+      "So that the same validation rules are applied",
+      "Because constructors cannot access attributes",
+      "To make the attribute static",
+      "To return a value"
+     ],
+     "answer": "So that the same validation rules are applied",
+     "accept": [],
+     "hint": "Avoid repeating checking code.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r22jkw9199p5zc",
+     "subject": "comp",
+     "type": "open",
+     "q": "Draw, in words, a UML class diagram for a class Library with a private list of books, a static count of libraries, a constructor and two public methods. Include visibility and types.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Three compartments; remember underlining for static.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6wm0wg1spx04k",
+     "subject": "comp",
+     "type": "open",
+     "q": "Evaluate the use of getters and setters for every private attribute in a class.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider encapsulation versus simply exposing the data indirectly.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-sl": {
+   "topic": "B3.1 Constructors, accessors, mutators and UML class diagrams",
+   "questions": [
+    {
+     "id": "r8gl6mttelrh1",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of a constructor?",
+     "options": [
+      "To initialise a new object's attributes",
+      "To delete an object",
+      "To print an object",
+      "To compare two objects"
+     ],
+     "answer": "To initialise a new object's attributes",
+     "accept": [],
+     "hint": "It runs automatically when an object is created.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "redl7x9g9h2rh",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In Java, which statement about a constructor is true?",
+     "options": [
+      "It has the same name as the class and no return type",
+      "It must return void",
+      "It must be declared static",
+      "It can only take one parameter"
+     ],
+     "answer": "It has the same name as the class and no return type",
+     "accept": [],
+     "hint": "Look at how a constructor's header differs from a method's.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10kawsf1123zsj",
+     "subject": "comp",
+     "type": "short",
+     "q": "What is the name of the method in Python that acts as the constructor?",
+     "options": [],
+     "answer": "__init__",
+     "accept": [
+      "init",
+      "__init__()"
+     ],
+     "hint": "It is surrounded by double underscores.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ytr78irri7er",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A method getName() that returns the value of a private attribute name is called…",
+     "options": [
+      "an accessor",
+      "a mutator",
+      "a constructor",
+      "a destructor"
+     ],
+     "answer": "an accessor",
+     "accept": [],
+     "hint": "It gives access to read the value.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmohmtg92qfb5",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A method setAge(int a) that changes the value of a private attribute is called…",
+     "options": [
+      "a mutator",
+      "an accessor",
+      "a constructor",
+      "an interface"
+     ],
+     "answer": "a mutator",
+     "accept": [],
+     "hint": "It mutates, or changes, the state.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlcpia119lla0m",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why are attributes usually declared private, with public getters and setters?",
+     "options": [
+      "To support encapsulation and control access",
+      "To make the program run faster",
+      "To allow any class to change them directly",
+      "Because Java requires all attributes to be private"
+     ],
+     "answer": "To support encapsulation and control access",
+     "accept": [],
+     "hint": "Think about protecting an object's data.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n66pi116306ah",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A static attribute belongs to…",
+     "options": [
+      "the class, shared by all objects",
+      "each object separately",
+      "only the first object created",
+      "the main method"
+     ],
+     "answer": "the class, shared by all objects",
+     "accept": [],
+     "hint": "There is only one copy of it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfp5tc3wlf7pw",
+     "subject": "comp",
+     "type": "num",
+     "q": "A class Ticket has a static int count = 0 that is increased by 1 in the constructor. After the statements new Ticket(); new Ticket(); new Ticket(); what is Ticket.count?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Every object creation runs the constructor once.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruerzv71xkrol9",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is an instance attribute of a class Student?",
+     "options": [
+      "the name of one particular student",
+      "the total number of students created",
+      "the school's opening year shared by all",
+      "a constant for the maximum class size"
+     ],
+     "answer": "the name of one particular student",
+     "accept": [],
+     "hint": "It varies from one object to another.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzweplj4s986a",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a UML class diagram, a class box has three compartments. What does the top one contain?",
+     "options": [
+      "the class name",
+      "the attributes",
+      "the methods",
+      "the constructor parameters"
+     ],
+     "answer": "the class name",
+     "accept": [],
+     "hint": "Attributes and methods go below it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xv9v7q5j404p",
+     "subject": "comp",
+     "type": "short",
+     "q": "In UML, which symbol shows that a member is private?",
+     "options": [],
+     "answer": "-",
+     "accept": [
+      "minus",
+      "minus sign",
+      "−"
+     ],
+     "hint": "It is the opposite of the public symbol.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr1ef3q1ht43sz",
+     "subject": "comp",
+     "type": "short",
+     "q": "In UML, which symbol shows that a member is public?",
+     "options": [],
+     "answer": "+",
+     "accept": [
+      "plus",
+      "plus sign"
+     ],
+     "hint": "It is the opposite of the private symbol.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1szuzyjv509zv",
+     "subject": "comp",
+     "type": "mc",
+     "q": "How is a static member shown in a UML class diagram?",
+     "options": [
+      "underlined",
+      "in italics",
+      "in capital letters",
+      "with a # symbol"
+     ],
+     "answer": "underlined",
+     "accept": [],
+     "hint": "It is a text formatting convention.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9t4kib15lhd2j",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which UML entry correctly shows a public method that returns a String?",
+     "options": [
+      "+ getName() : String",
+      "- getName() : String",
+      "String getName +",
+      "+ String : getName()"
+     ],
+     "answer": "+ getName() : String",
+     "accept": [],
+     "hint": "Visibility, name and parameters, then a colon and the return type.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ndise01ffig63",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why a setter method for an attribute balance in a BankAccount class might include validation.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about values that would not make sense for a balance.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqdaj4v1irvafz",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe the difference between a static method and an instance method, with an example of each.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Does the method need data from a particular object?",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
