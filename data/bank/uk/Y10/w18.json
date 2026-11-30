@@ -1276,6 +1276,982 @@
      "errors": []
     }
    ]
+  },
+  "econ": {
+   "topic": "Households: spending, saving and borrowing",
+   "questions": [
+    {
+     "id": "r15zkry61agnzlx",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following best defines disposable income?",
+     "options": [
+      "Income after direct taxes are deducted and state benefits are added",
+      "Total income before any tax is paid",
+      "Money spent on luxury goods",
+      "Money kept in a savings account"
+     ],
+     "answer": "Income after direct taxes are deducted and state benefits are added",
+     "accept": [],
+     "hint": "Think about what a household actually has available to spend or save.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rczcb9kkkps19",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following is an example of household saving?",
+     "options": [
+      "Putting part of a monthly salary into a bank account",
+      "Buying a new laptop",
+      "Paying the electricity bill",
+      "Taking out a car loan"
+     ],
+     "answer": "Putting part of a monthly salary into a bank account",
+     "accept": [],
+     "hint": "Saving means income that is not spent.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwc942kfjzllr",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is the price of borrowing money, and the reward for saving, called?",
+     "options": [
+      "The interest rate",
+      "The exchange rate",
+      "The inflation rate",
+      "The tax rate"
+     ],
+     "answer": "The interest rate",
+     "accept": [],
+     "hint": "Banks charge borrowers this and pay it to savers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r181nqk811go9oo",
+     "subject": "econ",
+     "type": "short",
+     "q": "What term describes spending more than current disposable income by using past savings or borrowing?",
+     "options": [],
+     "answer": "dissaving",
+     "accept": [
+      "dis-saving",
+      "negative saving"
+     ],
+     "hint": "It is the opposite of saving.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s41wwtbdwt7g",
+     "subject": "econ",
+     "type": "num",
+     "q": "A household has a disposable income of $2,500 a month and spends $2,000. How much does it save each month (in $)?",
+     "options": [],
+     "answer": "500",
+     "accept": [],
+     "hint": "Saving = disposable income − spending.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q5ras1xjr1no",
+     "subject": "econ",
+     "type": "num",
+     "q": "A household has a disposable income of $3,000 a month and saves $450. What percentage of its disposable income does it save?",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Divide saving by disposable income and multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7q7lr51tju699",
+     "subject": "econ",
+     "type": "num",
+     "q": "A family borrows $10,000 at a simple interest rate of 6% per year. How much interest (in $) does it pay in one year?",
+     "options": [],
+     "answer": "600",
+     "accept": [],
+     "hint": "Find 6% of the amount borrowed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14g8rcz1m1qpwr",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is the most likely effect of a rise in interest rates on households?",
+     "options": [
+      "More saving and less borrowing",
+      "Less saving and more borrowing",
+      "More spending on imported luxuries",
+      "No change in saving or borrowing"
+     ],
+     "answer": "More saving and less borrowing",
+     "accept": [],
+     "hint": "Consider the reward for saving and the cost of loans.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15z9cnk1ljetoj",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following would most likely encourage households to borrow more?",
+     "options": [
+      "A fall in interest rates",
+      "A rise in income tax",
+      "Rising unemployment",
+      "Falling consumer confidence"
+     ],
+     "answer": "A fall in interest rates",
+     "accept": [],
+     "hint": "What makes loans cheaper?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru32v4d13rg7hq",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Compared with high-income households, low-income households usually spend:",
+     "options": [
+      "A higher proportion of their income",
+      "A lower proportion of their income",
+      "Exactly the same proportion of their income",
+      "None of their income"
+     ],
+     "answer": "A higher proportion of their income",
+     "accept": [],
+     "hint": "Think about how much of their income goes on necessities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlbwy831o5samd",
+     "subject": "econ",
+     "type": "short",
+     "q": "What term describes how optimistic households feel about their future income and jobs?",
+     "options": [],
+     "answer": "consumer confidence",
+     "accept": [
+      "confidence",
+      "consumer sentiment"
+     ],
+     "hint": "It rises when people feel secure about the future.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7683ob5tao6g",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why might a rise in house prices increase household spending?",
+     "options": [
+      "Homeowners feel wealthier, so they are willing to spend more",
+      "Houses become cheaper to buy",
+      "Interest rates automatically fall",
+      "Income tax is reduced"
+     ],
+     "answer": "Homeowners feel wealthier, so they are willing to spend more",
+     "accept": [],
+     "hint": "This is sometimes called the wealth effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4pijsy1ogou5p",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following is a likely reason why a household saves?",
+     "options": [
+      "To pay for future spending, such as retirement or a deposit on a house",
+      "Because interest rates are zero",
+      "To increase its current spending",
+      "Because prices are expected to fall immediately"
+     ],
+     "answer": "To pay for future spending, such as retirement or a deposit on a house",
+     "accept": [],
+     "hint": "Saving is about the future.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1absusa1ciwohd",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain how an increase in income tax is likely to affect household spending and saving.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Start with what happens to disposable income.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr1byrr1bfqn6y",
+     "subject": "econ",
+     "type": "open",
+     "q": "Analyse how a fall in interest rates may affect household spending.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider both borrowers and savers, and the cost of existing loans such as mortgages.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18pbi0pejova3",
+     "subject": "econ",
+     "type": "open",
+     "q": "Discuss whether an increase in a household's income will always lead to an increase in its saving.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about debts, confidence, prices and what the household needs to buy.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Attitudes and opinions in non-fiction texts",
+   "questions": [
+    {
+     "id": "rj2oz57sq5afo",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a writer's attitude?",
+     "options": [
+      "The writer's feelings or point of view about a topic",
+      "The number of facts in the text",
+      "The way the text is laid out",
+      "The length of the paragraphs"
+     ],
+     "answer": "The writer's feelings or point of view about a topic",
+     "accept": [],
+     "hint": "Think about how the writer feels.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1beak1s16o60fb",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which of the following is an opinion rather than a fact?",
+     "options": [
+      "Zoos are cruel places that should all close.",
+      "The zoo opened over fifty years ago.",
+      "The zoo is home to more than 300 animals.",
+      "An adult ticket costs £15."
+     ],
+     "answer": "Zoos are cruel places that should all close.",
+     "accept": [],
+     "hint": "An opinion cannot be proved true or false.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a55jk01n8jh6z",
+     "subject": "en",
+     "type": "mc",
+     "q": "\"The so-called 'improvements' to the town centre have left it emptier than ever.\" What is the writer's attitude to the improvements?",
+     "options": [
+      "Critical",
+      "Enthusiastic",
+      "Neutral",
+      "Grateful"
+     ],
+     "answer": "Critical",
+     "accept": [],
+     "hint": "Look at what the writer says the result has been.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm2eb1og36hp7",
+     "subject": "en",
+     "type": "short",
+     "q": "\"The so-called 'improvements' to the town centre have left it emptier than ever.\" Which hyphenated word shows the writer doubts the changes really are improvements?",
+     "options": [],
+     "answer": "so-called",
+     "accept": [
+      "so called"
+     ],
+     "hint": "It comes just before the inverted commas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10cvp2r1jsfei4",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is bias in a non-fiction text?",
+     "options": [
+      "Presenting a one-sided view that favours one side",
+      "Giving equal weight to both sides",
+      "Using only statistics",
+      "Writing in the first person"
+     ],
+     "answer": "Presenting a one-sided view that favours one side",
+     "accept": [],
+     "hint": "Think about fairness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1olji7d1udyrp2",
+     "subject": "en",
+     "type": "mc",
+     "q": "\"Surely nobody could believe that four hours of homework a night is good for a child?\" Which technique is used here?",
+     "options": [
+      "Rhetorical question",
+      "Statistic",
+      "Anecdote",
+      "Alliteration"
+     ],
+     "answer": "Rhetorical question",
+     "accept": [],
+     "hint": "Does the writer expect an answer?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhjli571p1dwx",
+     "subject": "en",
+     "type": "mc",
+     "q": "\"The view from the summit was, quite simply, breathtaking.\" What attitude does the writer show towards the view?",
+     "options": [
+      "Amazement",
+      "Disappointment",
+      "Boredom",
+      "Fear"
+     ],
+     "answer": "Amazement",
+     "accept": [],
+     "hint": "How would you feel if something took your breath away?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpf72s21mo97h5",
+     "subject": "en",
+     "type": "mc",
+     "q": "\"Once again, the council has spent a fortune on a car park nobody asked for.\" Which word best describes the writer's tone?",
+     "options": [
+      "Frustrated",
+      "Joyful",
+      "Sympathetic",
+      "Uncertain"
+     ],
+     "answer": "Frustrated",
+     "accept": [],
+     "hint": "Notice \"Once again\" and \"nobody asked for\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrcrbkf12foj9x",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase shows that a writer is completely certain of their opinion?",
+     "options": [
+      "It is undeniable that",
+      "Perhaps",
+      "It might be argued that",
+      "Some people feel that"
+     ],
+     "answer": "It is undeniable that",
+     "accept": [],
+     "hint": "Look for the option that leaves no room for doubt.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsy6x1d1vplm8v",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why might a writer use the pronoun \"we\" in an opinion article?",
+     "options": [
+      "To make the reader feel they share the writer's view",
+      "To show the text is a diary",
+      "To avoid giving an opinion",
+      "To make the text sound more formal"
+     ],
+     "answer": "To make the reader feel they share the writer's view",
+     "accept": [],
+     "hint": "Think about how \"we\" includes the reader.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry5fmh61o88l9e",
+     "subject": "en",
+     "type": "short",
+     "q": "What is the term for words chosen to provoke strong feelings in the reader?",
+     "options": [],
+     "answer": "emotive language",
+     "accept": [
+      "emotive words",
+      "emotive"
+     ],
+     "hint": "It comes from the word \"emotion\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wtolmrl9tzsh",
+     "subject": "en",
+     "type": "mc",
+     "q": "\"Every day, plastic is choking our oceans.\" Which technique is mainly used to convey the writer's concern?",
+     "options": [
+      "Emotive language",
+      "Statistic",
+      "Anecdote",
+      "Rhetorical question"
+     ],
+     "answer": "Emotive language",
+     "accept": [],
+     "hint": "Look at the verb the writer chooses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15wlu9s14erevi",
+     "subject": "en",
+     "type": "mc",
+     "q": "\"I used to dread Mondays. Now, thanks to the new four-day week, I actually look forward to them.\" How has the writer's attitude changed?",
+     "options": [
+      "From negative to positive",
+      "From positive to negative",
+      "From neutral to angry",
+      "It has not changed"
+     ],
+     "answer": "From negative to positive",
+     "accept": [],
+     "hint": "Compare \"dread\" with \"look forward\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r775dykzatypt",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the most effective way to answer \"How does the writer convey their attitude towards city life?\"",
+     "options": [
+      "Identify the attitude, quote evidence and explain the effect of the language",
+      "Retell everything that happens in the text",
+      "Give your own opinion of city life",
+      "List every adjective in the text"
+     ],
+     "answer": "Identify the attitude, quote evidence and explain the effect of the language",
+     "accept": [],
+     "hint": "Think: point, evidence, explanation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsklzh2ry37a4",
+     "subject": "en",
+     "type": "open",
+     "q": "\"Camping, I was told, would be fun. Three days of rain, a collapsed tent and a sleepless night beside a snoring stranger later, I remain unconvinced.\" Explain the writer's attitude towards camping and how it is conveyed.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look at the list of events and the phrase \"I remain unconvinced\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgqnj8a19tnoq9",
+     "subject": "en",
+     "type": "open",
+     "q": "\"Libraries are not dusty relics; they are the beating heart of every community, open to all and free to everyone.\" Explain how the writer conveys their opinion of libraries.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the contrast and the metaphor.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "An Inspector Calls: the Inspector as a dramatic device",
+   "questions": [
+    {
+     "id": "r15sp5yh1eb13bl",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In An Inspector Calls, what does the Inspector's surname, Goole, sound like?",
+     "options": [
+      "Ghoul",
+      "Gold",
+      "Goal",
+      "Gull"
+     ],
+     "answer": "Ghoul",
+     "accept": [],
+     "hint": "Think of a word linked to ghosts and spirits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb7pxsh1bwmsn9",
+     "subject": "en_lit",
+     "type": "num",
+     "q": "In which year is An Inspector Calls set?",
+     "options": [],
+     "answer": "1912",
+     "accept": [],
+     "hint": "It is just before the First World War.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ldp3e7s2hi8n",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What has Mr Birling just been telling Gerald and Eric when the Inspector arrives?",
+     "options": [
+      "That a man has to look after himself and his own",
+      "That everyone is responsible for each other",
+      "That he is going to retire",
+      "That war with Germany is certain"
+     ],
+     "answer": "That a man has to look after himself and his own",
+     "accept": [],
+     "hint": "The Inspector's arrival interrupts a speech about individualism.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17g0b2xehpsn",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How do the stage directions say the lighting should change when the Inspector arrives?",
+     "options": [
+      "From pink and intimate to brighter and harder",
+      "From bright to completely dark",
+      "From blue to red",
+      "It stays exactly the same"
+     ],
+     "answer": "From pink and intimate to brighter and harder",
+     "accept": [],
+     "hint": "The new lighting suggests closer examination.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhpy5k1eicq6w",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How does the Inspector control the questioning?",
+     "options": [
+      "He deals with one person and one line of inquiry at a time",
+      "He questions the whole family at once",
+      "He lets Mr Birling lead the questions",
+      "He only questions the servants"
+     ],
+     "answer": "He deals with one person and one line of inquiry at a time",
+     "accept": [],
+     "hint": "Think about how this builds tension.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ravfyuh14hep3o",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What object does the Inspector show to each character separately?",
+     "options": [],
+     "answer": "a photograph",
+     "accept": [
+      "photograph",
+      "photo",
+      "a photo",
+      "the photograph"
+     ],
+     "hint": "It shows the young woman who has died.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3d4uko1ddac9h",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is a dramatic device?",
+     "options": [
+      "A character or technique a playwright uses to create an effect on the audience",
+      "A piece of scenery on the stage",
+      "The interval in a play",
+      "A list of the characters"
+     ],
+     "answer": "A character or technique a playwright uses to create an effect on the audience",
+     "accept": [],
+     "hint": "Think about why a writer includes something.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvybgij17czbi2",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does it mean to call the Inspector Priestley's \"mouthpiece\"?",
+     "options": [
+      "He expresses the playwright's own views",
+      "He has the most lines in the play",
+      "He speaks only in questions",
+      "He narrates the play to the audience"
+     ],
+     "answer": "He expresses the playwright's own views",
+     "accept": [],
+     "hint": "Whose message does the Inspector deliver?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhwdh7t1vsi22k",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "Which character says that the Inspector is \"giving us the rope - so that we'll hang ourselves\"?",
+     "options": [],
+     "answer": "Sheila",
+     "accept": [
+      "Sheila Birling"
+     ],
+     "hint": "She is the character who realises most quickly what the Inspector is doing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtp8j3fku1dm7",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "Complete the Inspector's line: \"We are members of one ___.\"",
+     "options": [],
+     "answer": "body",
+     "accept": [
+      "Body"
+     ],
+     "hint": "Think of a single living thing made of many parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rduy06j3oawo",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "The Inspector warns that if people will not learn responsibility, they will be taught it in \"fire and blood and ___\". What is the missing word?",
+     "options": [],
+     "answer": "anguish",
+     "accept": [
+      "Anguish"
+     ],
+     "hint": "It means great suffering.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gr0isb12600fr",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why would the Inspector's final warning have had a powerful effect on audiences in the 1940s?",
+     "options": [
+      "They had lived through two world wars since 1912",
+      "They knew the Inspector was a real person",
+      "They had never seen a play before",
+      "They agreed with Mr Birling's views"
+     ],
+     "answer": "They had lived through two world wars since 1912",
+     "accept": [],
+     "hint": "Think about the gap between when the play is set and when it was first performed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8yndws7whvic",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which two characters are most changed by the Inspector's visit?",
+     "options": [
+      "Sheila and Eric",
+      "Mr and Mrs Birling",
+      "Gerald and Mr Birling",
+      "Mrs Birling and Gerald"
+     ],
+     "answer": "Sheila and Eric",
+     "accept": [],
+     "hint": "Think about the younger generation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13cptif12mzds7",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does Gerald discover after the Inspector leaves?",
+     "options": [
+      "There is no Inspector Goole on the local police force",
+      "The Inspector is Eva Smith's father",
+      "The Inspector was a newspaper reporter",
+      "The Inspector is Mrs Birling's brother"
+     ],
+     "answer": "There is no Inspector Goole on the local police force",
+     "accept": [],
+     "hint": "He speaks to a police sergeant.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg5az1ry1fvrq",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain how Priestley uses the Inspector to present his ideas about social responsibility.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider his methods, his final speech and how he contrasts with Mr Birling.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5919uy22d36q",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "How does the mystery surrounding the Inspector's identity make him an effective dramatic device?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the ending, his name and how the audience is left feeling.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fmath": {
+   "topic": "Solving exponential and logarithmic equations; change of base",
+   "questions": [
+    {
+     "id": "rfhbqx11kwawe0",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve 2ˣ = 32.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Write 32 as a power of 2.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3rsnylouinwr",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve 3ˣ⁺¹ = 81.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Write 81 as a power of 3, then compare indices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzgger9hdv6um",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve 4ˣ = 8. Give your answer as an exact fraction.",
+     "options": [],
+     "answer": "3/2",
+     "accept": [],
+     "hint": "Write both sides as powers of 2.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4iu8cq1112uxf",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve log₂ x = 5.",
+     "options": [],
+     "answer": "32",
+     "accept": [],
+     "hint": "Rewrite the logarithm in exponential form.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fiihpo1numj57",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve log₃ (x + 1) = 2.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Rewrite as a power of 3 first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8sntgtqt3xb",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Which of these is the change of base formula (lg means log base 10)?",
+     "options": [
+      "logₐ b = lg b ÷ lg a",
+      "logₐ b = lg a ÷ lg b",
+      "logₐ b = lg b − lg a",
+      "logₐ b = lg (b ÷ a)"
+     ],
+     "answer": "logₐ b = lg b ÷ lg a",
+     "accept": [],
+     "hint": "Test it with a simple case such as log₂ 8.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10d4rx740uuwp",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the exact value of log₄ 8.",
+     "options": [],
+     "answer": "3/2",
+     "accept": [],
+     "hint": "Change both numbers to base 2.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgr9k8ks3pgi",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the exact value of log₈ 2.",
+     "options": [],
+     "answer": "1/3",
+     "accept": [],
+     "hint": "What power of 8 gives 2?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzzls7h1eszhfh",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve 5ˣ = 20. Give your answer to 3 significant figures.",
+     "options": [],
+     "answer": "1.86",
+     "accept": [],
+     "hint": "Take logs of both sides.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqycm5f18riwtf",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve 3²ˣ = 7. Give your answer to 3 significant figures.",
+     "options": [],
+     "answer": "0.886",
+     "accept": [],
+     "hint": "Take logs, then divide by the coefficient of x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7m7z0z1g5pgp6",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve 2ˣ = 3ˣ⁻¹. Give your answer to 3 significant figures.",
+     "options": [],
+     "answer": "2.71",
+     "accept": [],
+     "hint": "Take logs of both sides and collect the x terms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x7y7lo1g0lnyo",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Solve 2²ˣ − 6(2ˣ) + 8 = 0.",
+     "options": [],
+     "answer": "x = 1 or x = 2",
+     "accept": [
+      "x=1 or x=2",
+      "1 or 2",
+      "1, 2",
+      "x = 1, x = 2",
+      "x=1, x=2",
+      "1 and 2",
+      "x = 1 and x = 2"
+     ],
+     "hint": "Let y = 2ˣ to obtain a quadratic in y.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcaqu9lug6ys3",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve lg x + lg (x − 3) = 1, where lg means log base 10.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Combine the logs, then remember logarithms are only defined for positive numbers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y0nr6k1dh6s41",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Solve log₂ x + log₄ x = 6.",
+     "options": [],
+     "answer": "16",
+     "accept": [],
+     "hint": "Use the change of base formula to write log₄ x in terms of log₂ x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn102i1ej155r",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Solve 2 log₃ x = log₃ (5x − 6).",
+     "options": [],
+     "answer": "x = 2 or x = 3",
+     "accept": [
+      "x=2 or x=3",
+      "2 or 3",
+      "2, 3",
+      "x = 2, x = 3",
+      "x=2, x=3",
+      "2 and 3",
+      "x = 2 and x = 3"
+     ],
+     "hint": "Use the power law, then form a quadratic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ug8z9599p3dl",
+     "subject": "fmath",
+     "type": "open",
+     "q": "When solving lg x + lg (x − 3) = 1, a student obtains x = 5 and x = −2. Explain why x = −2 must be rejected.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Substitute it into the original equation.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
