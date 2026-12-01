@@ -2195,6 +2195,39 @@
      "hint": "Antes de B também usamos a mesma regra.",
      "text": "",
      "errors": []
+    },
+    {
+     "id": "r16novxl175xha3",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado no texto do piquenique.",
+     "options": [],
+     "answer": "canpo → campo; tanpa → tampa; bunbo → bumbo; ponbo → pombo; sonbra → sombra",
+     "accept": [],
+     "hint": "Procure palavras em que vem N antes de P ou B.",
+     "text": "No sábado, a turma foi ao canpo para um piquenique. A professora levou uma tanpa de pote cheia de frutas. Ouvimos um bunbo tocando longe e vimos um ponbo bem gordinho. Quando o sol ficou forte, todos descansaram na sonbra de uma árvore.",
+     "errors": [
+      {
+       "wrong": "canpo",
+       "right": "campo"
+      },
+      {
+       "wrong": "tanpa",
+       "right": "tampa"
+      },
+      {
+       "wrong": "bunbo",
+       "right": "bumbo"
+      },
+      {
+       "wrong": "ponbo",
+       "right": "pombo"
+      },
+      {
+       "wrong": "sonbra",
+       "right": "sombra"
+      }
+     ]
     }
    ]
   }
@@ -3064,6 +3097,868 @@
        "answer": "",
        "accept": [],
        "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "Seven Cinderellas",
+   "premise": "Each night, Gran tells twins Milo and Tia a different version of Cinderella from around the world, and they compare what stays the same and what changes.",
+   "chapters": [
+    {
+     "title": "Chapter 1: Gran's Story Box",
+     "synopsis": "Gran tells the twins the version of Cinderella they already know, and promises a new one each night.",
+     "text": "It was raining, so Milo and Tia sat with Gran by the fire.\n\"Tell us a story,\" said Tia.\nGran opened her old wooden story box. Inside were seven little cards. \"This week,\" she said, \"I will tell you Cinderella. But each night it will be a different Cinderella, from a different part of the world.\"\nMilo frowned. \"There is only one Cinderella!\"\nGran smiled. \"Let's start with the one you know.\"\nShe told them about a kind girl with a mean stepmother and two unkind stepsisters. A fairy godmother turned a pumpkin into a coach. The girl danced at the ball with the prince, but she ran away at midnight and lost a glass slipper. The prince searched the land, and the slipper fitted only her.\n\"That's the real one,\" said Milo.\n\"We'll see,\" said Gran, and she put the first card back in the box. \"Tomorrow, we travel to China.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did the twins sit by the fire?",
+       "options": [
+        "It was raining.",
+        "It was snowing.",
+        "It was night-time."
+       ],
+       "answer": "It was raining.",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many cards were in Gran's story box?",
+       "options": [],
+       "answer": "seven",
+       "accept": [
+        "7"
+       ],
+       "hint": "Count the cards Gran had.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did the fairy godmother turn into a coach?",
+       "options": [
+        "a pumpkin",
+        "a mouse",
+        "a shoe"
+       ],
+       "answer": "a pumpkin",
+       "accept": [],
+       "hint": "Think of a big orange vegetable.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did the girl lose when she ran away?",
+       "options": [
+        "a glass slipper",
+        "a ring",
+        "a necklace"
+       ],
+       "answer": "a glass slipper",
+       "accept": [],
+       "hint": "The prince used it to find her.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what time did the girl run away?",
+       "options": [
+        "midnight",
+        "midday",
+        "sunrise"
+       ],
+       "answer": "midnight",
+       "accept": [],
+       "hint": "Think of twelve o'clock at night.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Milo think at the start?",
+       "options": [
+        "There is only one Cinderella.",
+        "Cinderella is boring.",
+        "Gran should read a different story."
+       ],
+       "answer": "There is only one Cinderella.",
+       "accept": [],
+       "hint": "Look at what Milo said with a frown.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do you think Gran said \"We'll see\"?",
+       "options": [
+        "She knew other versions would surprise Milo.",
+        "She was tired of talking.",
+        "She forgot the story."
+       ],
+       "answer": "She knew other versions would surprise Milo.",
+       "accept": [],
+       "hint": "Gran has more stories planned.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the story of Cinderella is told in so many different countries?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about why people like this kind of story.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: The Golden Fish",
+     "synopsis": "Gran tells a Chinese version where a magic fish's bones help a kind girl.",
+     "text": "The next night, Gran picked a red card. \"Long ago in China, there was a girl called Yeh-Shen,\" she began.\nYeh-Shen lived with a stepmother who gave her hard work and little food. Her only friend was a beautiful fish with golden eyes. She shared her rice with it every day. But the stepmother tricked the fish and caught it. Yeh-Shen cried and cried.\nThen a wise old man appeared. \"Keep the bones of the fish,\" he said. \"They are magic. They will help you.\"\nWhen the spring festival came, the bones gave Yeh-Shen a cloak of feathers and tiny golden shoes. She went to the festival, but she lost one shoe as she hurried home. A king found the shoe and searched for the girl whose foot was small enough to fit it.\n\"There's no fairy godmother!\" said Tia.\n\"No,\" said Milo slowly, \"but there is still a lost shoe.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which country is this version from?",
+       "options": [
+        "China",
+        "France",
+        "Egypt"
+       ],
+       "answer": "China",
+       "accept": [],
+       "hint": "Gran says it at the start.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the girl's name?",
+       "options": [],
+       "answer": "Yeh-Shen",
+       "accept": [
+        "Yeh Shen"
+       ],
+       "hint": "Look at the first line of Gran's story.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who was Yeh-Shen's only friend?",
+       "options": [
+        "a fish",
+        "a cat",
+        "a bird"
+       ],
+       "answer": "a fish",
+       "accept": [],
+       "hint": "It had golden eyes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did the wise old man tell her to keep?",
+       "options": [
+        "the bones of the fish",
+        "her old shoes",
+        "a golden coin"
+       ],
+       "answer": "the bones of the fish",
+       "accept": [],
+       "hint": "They were magic.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Yeh-Shen wear to the festival?",
+       "options": [
+        "a cloak of feathers and golden shoes",
+        "a glass slipper and a ball gown",
+        "a red hat and boots"
+       ],
+       "answer": "a cloak of feathers and golden shoes",
+       "accept": [],
+       "hint": "The bones gave her these.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what helps Yeh-Shen instead of a fairy godmother?",
+       "options": [
+        "magic fish bones",
+        "a talking mouse",
+        "a kind prince"
+       ],
+       "answer": "magic fish bones",
+       "accept": [],
+       "hint": "Think about what the old man said.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Milo notice stays the same?",
+       "options": [
+        "There is a lost shoe.",
+        "There is a pumpkin coach.",
+        "The story ends at midnight."
+       ],
+       "answer": "There is a lost shoe.",
+       "accept": [],
+       "hint": "Read the last line.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Milo said his words \"slowly\" at the end?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Is he starting to change his mind?",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: The Rose-Red Slipper",
+     "synopsis": "Gran tells an Egyptian tale in which a bird carries off a girl's slipper to the king.",
+     "text": "On the third night, Gran chose a yellow card. \"This story comes from Egypt, long, long ago.\"\nA girl named Rhodopis worked for a rich old man. The other servant girls teased her because she looked different. Only the animals by the river were her friends. She danced for them, and her bare feet hardly touched the ground.\nThe old man saw her dance and gave her a pair of rose-red slippers. The other girls were jealous.\nOne day, a big falcon swooped down and snatched one of the slippers. It flew far away and dropped it right in the lap of the king! The king thought it was a sign. He sailed up and down the river to find the owner.\nWhen he found Rhodopis, the slipper fitted perfectly.\n\"A bird took the shoe!\" laughed Tia. \"That's new.\"\n\"And there is no ball,\" added Milo. He took out a notebook. \"I'm going to make a list of what changes.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which country does this story come from?",
+       "options": [
+        "Egypt",
+        "China",
+        "Russia"
+       ],
+       "answer": "Egypt",
+       "accept": [],
+       "hint": "Gran says it on the yellow card night.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who were Rhodopis's friends?",
+       "options": [
+        "the animals by the river",
+        "the other servant girls",
+        "the king's soldiers"
+       ],
+       "answer": "the animals by the river",
+       "accept": [],
+       "hint": "She danced for them.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what colour were the slippers?",
+       "options": [
+        "rose-red",
+        "golden",
+        "blue"
+       ],
+       "answer": "rose-red",
+       "accept": [],
+       "hint": "Look at the chapter title.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which bird took the slipper?",
+       "options": [
+        "a falcon",
+        "an owl",
+        "a duck"
+       ],
+       "answer": "a falcon",
+       "accept": [],
+       "hint": "It swooped down.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where did the bird drop the slipper?",
+       "options": [
+        "in the king's lap",
+        "in the river",
+        "on a roof"
+       ],
+       "answer": "in the king's lap",
+       "accept": [],
+       "hint": "It reached someone important.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how did the king look for the owner?",
+       "options": [
+        "He sailed along the river.",
+        "He held a ball.",
+        "He sent letters."
+       ],
+       "answer": "He sailed along the river.",
+       "accept": [],
+       "hint": "Think about where Rhodopis lived.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Milo start a list?",
+       "options": [
+        "to note what changes in each version",
+        "to plan a party",
+        "to remember Gran's birthday"
+       ],
+       "answer": "to note what changes in each version",
+       "accept": [],
+       "hint": "Read what Milo says at the end.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the other servant girls were jealous of Rhodopis?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what the old man gave her.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: The Little Doll",
+     "synopsis": "Gran tells a Russian version where a tiny doll helps a brave girl.",
+     "text": "On the fourth night, Gran chose a blue card. \"This one is from Russia. It is called Vasilisa.\"\nBefore she died, Vasilisa's mother gave her a tiny wooden doll. \"Feed her and tell her your troubles,\" she whispered. \"She will help you.\"\nVasilisa's stepmother and stepsisters were cruel. One dark night they let the fire go out and sent Vasilisa into the forest to fetch a light from Baba Yaga, a scary old witch.\nBaba Yaga gave Vasilisa impossible jobs. But each night Vasilisa fed her doll, and by morning the jobs were done. At last the witch gave her a glowing skull lantern and sent her home.\nLater, Vasilisa wove the finest cloth in the land. It reached the Tsar, and he asked to meet the girl who made it.\nTia gasped. \"No shoe at all this time!\"\nMilo wrote in his notebook: Helper: doll. Lost shoe: NO. Kind girl: YES.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which country is this story from?",
+       "options": [
+        "Russia",
+        "Egypt",
+        "France"
+       ],
+       "answer": "Russia",
+       "accept": [],
+       "hint": "Gran chose a blue card for it.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Vasilisa's mother give her?",
+       "options": [
+        "a tiny wooden doll",
+        "a golden shoe",
+        "a magic fish"
+       ],
+       "answer": "a tiny wooden doll",
+       "accept": [],
+       "hint": "She whispered about it.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why was Vasilisa sent into the forest?",
+       "options": [
+        "to fetch a light",
+        "to find a prince",
+        "to pick berries"
+       ],
+       "answer": "to fetch a light",
+       "accept": [],
+       "hint": "The fire had gone out.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the scary old witch?",
+       "options": [],
+       "answer": "Baba Yaga",
+       "accept": [
+        "Baba-Yaga"
+       ],
+       "hint": "She lives in the forest.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who helped Vasilisa finish the impossible jobs?",
+       "options": [
+        "her doll",
+        "Baba Yaga",
+        "her stepsisters"
+       ],
+       "answer": "her doll",
+       "accept": [],
+       "hint": "Vasilisa fed it every night.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how did the Tsar hear about Vasilisa?",
+       "options": [
+        "through her fine cloth",
+        "from a lost shoe",
+        "from a bird"
+       ],
+       "answer": "through her fine cloth",
+       "accept": [],
+       "hint": "Think about what she wove.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Milo's list show is still the same?",
+       "options": [
+        "There is a kind girl.",
+        "There is a lost shoe.",
+        "There is a ball."
+       ],
+       "answer": "There is a kind girl.",
+       "accept": [],
+       "hint": "Look at his notebook.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the doll is important in this version?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about who gave it to Vasilisa.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: The Hazel Tree",
+     "synopsis": "Gran tells a German version where a tree and birds help Ashputtel.",
+     "text": "On the fifth night, the card was green. \"This version is from Germany,\" said Gran. \"The girl is called Ashputtel.\"\nAshputtel planted a hazel twig on her mother's grave. She watered it with her tears, and it grew into a beautiful tree. A little white bird lived in its branches and gave her whatever she wished for.\nWhen the king held a festival, the stepmother threw lentils into the ashes. \"Pick them all out, then you may go,\" she said. But the birds flew down and picked them out in no time.\nThe tree gave Ashputtel a silver and gold dress, and she danced with the prince for three nights. On the third night, the prince put sticky tar on the steps, and one golden shoe got stuck!\n\"Clever prince,\" said Milo.\n\"So the helper can be a fairy, a fish, a doll or a tree,\" said Tia. \"But somebody always helps.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which country is this version from?",
+       "options": [
+        "Germany",
+        "China",
+        "Russia"
+       ],
+       "answer": "Germany",
+       "accept": [],
+       "hint": "The card was green.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Ashputtel plant?",
+       "options": [
+        "a hazel twig",
+        "a pumpkin seed",
+        "a rose"
+       ],
+       "answer": "a hazel twig",
+       "accept": [],
+       "hint": "It grew into a tree.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what lived in the tree?",
+       "options": [
+        "a little white bird",
+        "a squirrel",
+        "an owl"
+       ],
+       "answer": "a little white bird",
+       "accept": [],
+       "hint": "It granted wishes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did the stepmother throw into the ashes?",
+       "options": [
+        "lentils",
+        "coins",
+        "buttons"
+       ],
+       "answer": "lentils",
+       "accept": [],
+       "hint": "They are small seeds you can eat.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, for how many nights did Ashputtel dance with the prince?",
+       "options": [],
+       "answer": "three",
+       "accept": [
+        "3"
+       ],
+       "hint": "Count the nights.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how did the prince get the shoe?",
+       "options": [
+        "He put sticky tar on the steps.",
+        "A bird gave it to him.",
+        "He found it in the ashes."
+       ],
+       "answer": "He put sticky tar on the steps.",
+       "accept": [],
+       "hint": "Milo calls him clever.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Tia say always happens?",
+       "options": [
+        "Somebody always helps.",
+        "There is always a fairy.",
+        "The girl always loses a glass slipper."
+       ],
+       "answer": "Somebody always helps.",
+       "accept": [],
+       "hint": "Read the last line.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Do you think the prince's plan with the tar was fair? Why?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how Ashputtel might feel.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Little Ashes",
+     "synopsis": "Gran tells the French version, and the twins argue about which is best.",
+     "text": "On the sixth night, Gran chose a purple card. \"This one is from France. Here she is called Cendrillon, which means 'little ashes'.\"\nIn this telling, Cendrillon's fairy godmother turned a pumpkin into a coach and mice into horses. Cendrillon went to the ball twice. On the second night she forgot the time and ran out as the clock struck twelve, leaving a glass slipper on the stairs.\n\"That's the one we know!\" said Milo.\n\"Yes,\" said Gran. \"It became famous in many books, so lots of people think it is the only one.\"\nTia folded her arms. \"I like the fish one best. It's more magical.\"\n\"No, the falcon one is best,\" said Milo. \"Birds are cool.\"\nThey argued until Gran laughed. \"You don't have to choose. Every country added something of its own, like adding a new flavour to the same soup.\"\nMilo looked at his list. It was nearly full.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which country is this version from?",
+       "options": [
+        "France",
+        "Germany",
+        "Egypt"
+       ],
+       "answer": "France",
+       "accept": [],
+       "hint": "The card was purple.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the name Cendrillon mean?",
+       "options": [
+        "little ashes",
+        "little shoe",
+        "little princess"
+       ],
+       "answer": "little ashes",
+       "accept": [],
+       "hint": "Gran explains it.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did the mice become?",
+       "options": [
+        "horses",
+        "coachmen",
+        "dresses"
+       ],
+       "answer": "horses",
+       "accept": [],
+       "hint": "They pulled the coach.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many times did Cendrillon go to the ball?",
+       "options": [],
+       "answer": "twice",
+       "accept": [
+        "two",
+        "2",
+        "two times"
+       ],
+       "hint": "Read carefully.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which version does Tia like best?",
+       "options": [
+        "the fish one",
+        "the falcon one",
+        "the doll one"
+       ],
+       "answer": "the fish one",
+       "accept": [],
+       "hint": "She says it is more magical.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do many people think this is the only Cinderella?",
+       "options": [
+        "It became famous in many books.",
+        "It is the oldest.",
+        "It is the shortest."
+       ],
+       "answer": "It became famous in many books.",
+       "accept": [],
+       "hint": "Gran explains why.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Gran compare the different versions to?",
+       "options": [
+        "adding a flavour to the same soup",
+        "different shoes in a shop",
+        "colours in a rainbow"
+       ],
+       "answer": "adding a flavour to the same soup",
+       "accept": [],
+       "hint": "Look at what Gran says when she laughs.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Which version of Cinderella from Gran's box do you like best so far? Why?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about the helpers and the magic in each one.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: Milo's Big List",
+     "synopsis": "The twins read Milo's list and make up their own version of Cinderella.",
+     "text": "On the last night, there was one card left. It was blank.\n\"Where is the story?\" asked Tia.\n\"Tonight, you tell it,\" said Gran.\nFirst, Milo read his list aloud. \"What stays the same: a kind girl who is treated badly, someone who helps her, and a happy ending. What changes: the helper, the country, and how she is found.\"\n\"So the bones of the story stay,\" said Gran, \"but the clothes change.\"\nThe twins whispered together. Then Tia began. \"Once, in a city by the sea, there was a kind boy who cleaned boats all day.\"\n\"A boy?\" said Gran, surprised.\n\"Why not?\" said Milo. \"His helper is a seagull. And instead of a shoe, he loses his special whistle!\"\nGran clapped. She wrote Our Cinderella on the blank card and put it in the box with the others.\n\"Now there are seven Cinderellas in the box,\" said Tia happily.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what was special about the last card?",
+       "options": [
+        "It was blank.",
+        "It was gold.",
+        "It was torn."
+       ],
+       "answer": "It was blank.",
+       "accept": [],
+       "hint": "There was no story on it.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who tells the story on the last night?",
+       "options": [
+        "the twins",
+        "Gran",
+        "a neighbour"
+       ],
+       "answer": "the twins",
+       "accept": [],
+       "hint": "Gran says \"you tell it\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which of these is on Milo's list of things that stay the same?",
+       "options": [
+        "a happy ending",
+        "a glass slipper",
+        "a fairy godmother"
+       ],
+       "answer": "a happy ending",
+       "accept": [],
+       "hint": "Listen to what Milo reads first.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Milo say changes in each version?",
+       "options": [
+        "the helper, the country and how she is found",
+        "only the name of the girl",
+        "nothing at all"
+       ],
+       "answer": "the helper, the country and how she is found",
+       "accept": [],
+       "hint": "Read the second part of his list.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what job did the kind boy do?",
+       "options": [
+        "cleaned boats",
+        "baked bread",
+        "fed horses"
+       ],
+       "answer": "cleaned boats",
+       "accept": [],
+       "hint": "He lived in a city by the sea.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the boy lose instead of a shoe?",
+       "options": [
+        "a special whistle",
+        "a hat",
+        "a ring"
+       ],
+       "answer": "a special whistle",
+       "accept": [],
+       "hint": "Milo says it.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Gran mean by \"the bones of the story stay\"?",
+       "options": [
+        "The main parts stay the same.",
+        "The story is about skeletons.",
+        "The story is very old."
+       ],
+       "answer": "The main parts stay the same.",
+       "accept": [],
+       "hint": "Think about what Milo's list showed.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "If you made your own Cinderella story, who would the helper be? Why?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think of an animal or object that could help.",
        "text": "",
        "errors": []
       }
