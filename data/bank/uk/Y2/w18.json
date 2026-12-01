@@ -1458,7 +1458,1618 @@
      "errors": []
     }
    ]
+  },
+  "pt": {
+   "topic": "Singular e plural na frase",
+   "questions": [
+    {
+     "id": "r16ygg9jx4o4rc",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual palavra está no singular (uma coisa só)?",
+     "options": [
+      "gato",
+      "gatos",
+      "casas"
+     ],
+     "answer": "gato",
+     "accept": [],
+     "hint": "Singular fala de uma coisa só.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11haxl81e1mh67",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual palavra está no plural (várias coisas)?",
+     "options": [
+      "flor",
+      "bola",
+      "pipas"
+     ],
+     "answer": "pipas",
+     "accept": [],
+     "hint": "Procure a palavra que termina com S.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1skvhrhyjvr9t",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva o plural de \"bola\".",
+     "options": [],
+     "answer": "bolas",
+     "accept": [
+      "as bolas"
+     ],
+     "hint": "Para falar de várias, acrescente uma letra no final.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr3wib51x8td2h",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva o plural de \"menino\".",
+     "options": [],
+     "answer": "meninos",
+     "accept": [
+      "os meninos"
+     ],
+     "hint": "Pense em mais de um menino.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o82r48v6m61s",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva o singular de \"cadernos\".",
+     "options": [],
+     "answer": "caderno",
+     "accept": [
+      "o caderno"
+     ],
+     "hint": "Tire a letra que mostra que são vários.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vggbkv7r6wju",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete a frase: \"Os ___ estão no ninho.\"",
+     "options": [
+      "passarinho",
+      "passarinhos",
+      "passarinha"
+     ],
+     "answer": "passarinhos",
+     "accept": [],
+     "hint": "A palavra \"Os\" mostra que são vários.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n4p9oe1yuju47",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete a frase: \"A ___ está na mesa.\"",
+     "options": [
+      "xícara",
+      "xícaras",
+      "xícaros"
+     ],
+     "answer": "xícara",
+     "accept": [],
+     "hint": "A palavra \"A\" fala de uma coisa só.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18l8sg71td8c40",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase está certa?",
+     "options": [
+      "As menina pulam corda.",
+      "As meninas pulam corda.",
+      "A meninas pulam corda."
+     ],
+     "answer": "As meninas pulam corda.",
+     "accept": [],
+     "hint": "Todas as palavras precisam combinar entre si.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sfcjtq12ts5j5",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: \"O peixe nada. Os peixes ___.\"",
+     "options": [
+      "nada",
+      "nadam",
+      "nadou"
+     ],
+     "answer": "nadam",
+     "accept": [],
+     "hint": "Quando são vários, a ação também muda.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra1rigabyx0n8",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: \"Meu lápis é azul. Meus lápis são ___.\"",
+     "options": [
+      "azul",
+      "azuis",
+      "azules"
+     ],
+     "answer": "azuis",
+     "accept": [],
+     "hint": "Pense em como falamos de várias coisas dessa cor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qdrncu1gvcls9",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva o plural de \"flor\".",
+     "options": [],
+     "answer": "flores",
+     "accept": [
+      "as flores"
+     ],
+     "hint": "Palavras que terminam em R ganham duas letras no plural.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjceerd573060",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva o plural de \"pão\".",
+     "options": [],
+     "answer": "pães",
+     "accept": [
+      "os pães"
+     ],
+     "hint": "Pense na padaria: o padeiro faz muitos...",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u423yx67j5bc",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Passe para o plural: \"A boneca é bonita.\"",
+     "options": [
+      "As bonecas são bonitas.",
+      "As boneca é bonita.",
+      "A bonecas são bonitas."
+     ],
+     "answer": "As bonecas são bonitas.",
+     "accept": [],
+     "hint": "Todas as palavras da frase mudam juntas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx7it1c199qup7",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Passe para o singular: \"Os sapos pulam no lago.\"",
+     "options": [
+      "O sapo pula no lago.",
+      "O sapos pula no lago.",
+      "Os sapo pulam no lago."
+     ],
+     "answer": "O sapo pula no lago.",
+     "accept": [],
+     "hint": "Fale de um sapo só e mude a ação também.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hl81uj1ak4a8z",
+     "subject": "pt",
+     "type": "open",
+     "q": "Escreva uma frase com a palavra \"balões\".",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use \"os\" antes da palavra e pense no que os balões fazem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzyj58rmuj9nn",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase está certa: um cachorro só?",
+     "options": [
+      "O cachorro late alto.",
+      "Os cachorro late alto.",
+      "O cachorros late alto."
+     ],
+     "answer": "O cachorro late alto.",
+     "accept": [],
+     "hint": "Se é um cachorro só, tudo fica no singular.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_leit": {
+   "topic": "Sequência dos fatos: começo, meio e fim de um conto",
+   "questions": [
+    {
+     "id": "r44b7tg13iyodm",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Num conto, o que costuma vir no começo?",
+     "options": [
+      "a apresentação dos personagens",
+      "a solução do problema",
+      "o final feliz"
+     ],
+     "answer": "a apresentação dos personagens",
+     "accept": [],
+     "hint": "Pense em como uma história se inicia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gbuqa81htnztc",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Em que parte da história o problema costuma acontecer?",
+     "options": [
+      "no começo",
+      "no meio",
+      "depois do fim"
+     ],
+     "answer": "no meio",
+     "accept": [],
+     "hint": "É a parte em que as coisas se complicam.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx4jqjqxn9i62",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Em que parte da história o problema é resolvido?",
+     "options": [
+      "no começo",
+      "no fim",
+      "no título"
+     ],
+     "answer": "no fim",
+     "accept": [],
+     "hint": "É a última parte do conto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5o66pb7dg6xr",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual expressão costuma abrir um conto?",
+     "options": [
+      "Era uma vez",
+      "E viveram felizes",
+      "Fim"
+     ],
+     "answer": "Era uma vez",
+     "accept": [],
+     "hint": "Pense nos contos de fadas que você conhece.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11d6qhy115x3u",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual expressão costuma terminar um conto?",
+     "options": [
+      "Era uma vez",
+      "Certo dia",
+      "E viveram felizes para sempre"
+     ],
+     "answer": "E viveram felizes para sempre",
+     "accept": [],
+     "hint": "É uma frase de despedida da história.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nj7plpgufyg4",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia: \"A gatinha Mimi subiu na árvore. Ela não conseguiu descer. O bombeiro pegou uma escada e a ajudou.\" Qual era o problema?",
+     "options": [
+      "Mimi não conseguia descer",
+      "O bombeiro perdeu a escada",
+      "A árvore caiu"
+     ],
+     "answer": "Mimi não conseguia descer",
+     "accept": [],
+     "hint": "Procure o que deu errado para a personagem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8drl2d1dxefve",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Na mesma história da gatinha Mimi, qual foi a solução?",
+     "options": [
+      "o bombeiro a ajudou com uma escada",
+      "Mimi dormiu na árvore",
+      "Mimi pulou no lago"
+     ],
+     "answer": "o bombeiro a ajudou com uma escada",
+     "accept": [],
+     "hint": "Veja como o problema terminou.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lqo4nu6sfs9h",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Coloque em ordem: (1) Rui plantou a semente. (2) Nasceu uma flor. (3) Rui regou todos os dias. Qual é a ordem certa?",
+     "options": [
+      "1, 3, 2",
+      "2, 1, 3",
+      "3, 2, 1"
+     ],
+     "answer": "1, 3, 2",
+     "accept": [],
+     "hint": "O que precisa acontecer antes de a flor nascer?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx5ayhu3rn2ph",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Coloque em ordem: (1) Bia comeu o bolo. (2) Bia fez a massa. (3) Bia assou o bolo no forno. Qual é a ordem certa?",
+     "options": [
+      "2, 3, 1",
+      "1, 2, 3",
+      "3, 1, 2"
+     ],
+     "answer": "2, 3, 1",
+     "accept": [],
+     "hint": "Não dá para comer antes de assar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w5m7vc2exrz4",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual palavra ajuda a mostrar o que aconteceu no final?",
+     "options": [
+      "certo dia",
+      "era uma vez",
+      "por fim"
+     ],
+     "answer": "por fim",
+     "accept": [],
+     "hint": "Essa palavra fecha a sequência.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m4avlw1epkbuf",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia: \"Certo dia, o coelho perdeu a cenoura. Ele procurou no jardim e na horta. Por fim, achou a cenoura embaixo da cama.\" Onde o coelho achou a cenoura?",
+     "options": [
+      "embaixo da cama",
+      "no jardim",
+      "na horta"
+     ],
+     "answer": "embaixo da cama",
+     "accept": [],
+     "hint": "Leia a última frase.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e9nrsz19auu67",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Na história do coelho, o que ele fez no meio da história?",
+     "options": [
+      "procurou no jardim e na horta",
+      "achou a cenoura",
+      "comeu a cenoura"
+     ],
+     "answer": "procurou no jardim e na horta",
+     "accept": [],
+     "hint": "O meio fica entre o problema e a solução.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzzqapp17zflb4",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Complete: uma história tem começo, meio e ___.",
+     "options": [],
+     "answer": "fim",
+     "accept": [
+      "final",
+      "o fim"
+     ],
+     "hint": "É a última parte.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri0vfsc1srxye5",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Por que é importante contar uma história na ordem certa?",
+     "options": [
+      "para quem ouve entender o que aconteceu",
+      "para a história ficar mais curta",
+      "para não ter personagens"
+     ],
+     "answer": "para quem ouve entender o que aconteceu",
+     "accept": [],
+     "hint": "Imagine contar o final antes do começo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2rizbn1q80jon",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Pense num conto que você conhece. Qual era o problema e como ele foi resolvido?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Lembre do momento difícil e de como tudo terminou.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uzipqv1f0sucw",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual palavra ajuda a mostrar o que aconteceu antes de tudo?",
+     "options": [
+      "primeiro",
+      "finalmente",
+      "no fim"
+     ],
+     "answer": "primeiro",
+     "accept": [],
+     "hint": "Pense na palavra que abre uma lista de passos.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_ort": {
+   "topic": "M antes de P e B",
+   "questions": [
+    {
+     "id": "r16xhgs7fnbmfw",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual letra vem antes de P e B nas palavras?",
+     "options": [
+      "M",
+      "N",
+      "L"
+     ],
+     "answer": "M",
+     "accept": [],
+     "hint": "Pense em \"campo\" e \"bomba\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4pspcqzkru8r",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra está escrita certo?",
+     "options": [
+      "tampa",
+      "tanpa",
+      "tãpa"
+     ],
+     "answer": "tampa",
+     "accept": [],
+     "hint": "Antes de P usamos sempre a mesma letra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrixbpkscq6t2",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: po_bo (um pássaro da praça).",
+     "options": [],
+     "answer": "pombo",
+     "accept": [],
+     "hint": "Antes de B vem M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2adipt786bdq",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: so_bra (aparece quando bloqueamos o sol).",
+     "options": [],
+     "answer": "sombra",
+     "accept": [],
+     "hint": "Antes de B vem M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rreaxsaymj13p",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: lâ_pada (ilumina a sala).",
+     "options": [],
+     "answer": "lâmpada",
+     "accept": [
+      "lampada"
+     ],
+     "hint": "Antes de P vem M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8h60erlffxx7",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: e_pada (um salgadinho).",
+     "options": [],
+     "answer": "empada",
+     "accept": [],
+     "hint": "Antes de P vem M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwno3b91ewnxd5",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: bu_bo (um tambor grande).",
+     "options": [],
+     "answer": "bumbo",
+     "accept": [],
+     "hint": "Antes de B vem M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgqm8lb1mnqo09",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: te_po (o relógio mostra).",
+     "options": [],
+     "answer": "tempo",
+     "accept": [],
+     "hint": "Antes de P vem M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r59yhqb8zf6nb",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: li_po (o contrário de sujo).",
+     "options": [],
+     "answer": "limpo",
+     "accept": [],
+     "hint": "Antes de P vem M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m5bhz81p2ymh2",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Em \"campo\", o M deixa a vogal A com som...",
+     "options": [
+      "nasal, pelo nariz",
+      "mudo",
+      "de S"
+     ],
+     "answer": "nasal, pelo nariz",
+     "accept": [],
+     "hint": "Fale devagar e sinta o ar saindo pelo nariz.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bsmz5lqcrnee",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra NÃO segue a regra do M antes de P e B?",
+     "options": [
+      "santo",
+      "tempo",
+      "sombra"
+     ],
+     "answer": "santo",
+     "accept": [],
+     "hint": "Veja qual letra vem depois do M ou do N.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rexgrj9q8dgev",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual destas palavras tem M antes de B?",
+     "options": [
+      "pombo",
+      "tampa",
+      "limpo"
+     ],
+     "answer": "pombo",
+     "accept": [],
+     "hint": "Procure o B depois do M.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tm7r0n5v27bw",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado.",
+     "options": [],
+     "answer": "tenpo → tempo; canpo → campo; enpada → empada; ponbo → pombo; sonbra → sombra",
+     "accept": [],
+     "hint": "Olhe as palavras com P ou B logo depois de uma vogal com som nasal.",
+     "text": "Ontem fez um tenpo lindo. Fui ao canpo com meu avô e levei uma enpada na mochila. Vimos um ponbo branco descansando na sonbra de uma árvore. Na volta, o céu ficou escuro e acendemos a lâmpada da varanda.",
+     "errors": [
+      {
+       "wrong": "tenpo",
+       "right": "tempo"
+      },
+      {
+       "wrong": "canpo",
+       "right": "campo"
+      },
+      {
+       "wrong": "enpada",
+       "right": "empada"
+      },
+      {
+       "wrong": "ponbo",
+       "right": "pombo"
+      },
+      {
+       "wrong": "sonbra",
+       "right": "sombra"
+      }
+     ]
+    },
+    {
+     "id": "r1tv0sx5f8k8gd",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é a escrita certa da palavra que fala de um lugar com grama e flores?",
+     "options": [
+      "canpo",
+      "campo",
+      "capo"
+     ],
+     "answer": "campo",
+     "accept": [],
+     "hint": "Antes de P, qual letra deixa o som nasal?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ranamx21x539rp",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é a escrita certa da palavra que quer dizer o mesmo que explosivo?",
+     "options": [
+      "bonba",
+      "bomba",
+      "bõba"
+     ],
+     "answer": "bomba",
+     "accept": [],
+     "hint": "Antes de B também usamos a mesma regra.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "Tito e o Chapéu de Palha",
+   "premise": "Tito, um tatu de chapéu de palha, vive pequenas confusões na beira do rio. Em cada episódio aparece um problema, e ele e seus amigos encontram uma solução, passo a passo.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O chapéu voador",
+     "synopsis": "O vento leva o chapéu de palha de Tito. Com a ajuda da coruja Fifi, ele recupera o chapéu no alto de um galho.",
+     "text": "Na beira do rio morava Tito, um tatu que adorava seu chapéu de palha.\nPrimeiro, Tito saiu de casa para colher amoras. O sol brilhava e ele cantarolava feliz.\nDe repente, veio um vento forte. VUUUSH! O chapéu voou da cabeça dele e foi parar no alto de uma árvore.\n— Ai, não! Meu chapéu! — gritou Tito.\nEle tentou pular, mas tatus não pulam muito alto. Tentou subir no tronco, mas escorregou.\nEntão, Fifi, uma coruja muito esperta, apareceu num galho.\n— Precisa de ajuda, Tito?\n— Preciso! Meu chapéu está lá em cima.\nFifi voou devagar, pegou o chapéu com o bico e desceu com cuidado.\nPor fim, Tito colocou o chapéu de volta na cabeça e deu a Fifi as amoras mais doces da cesta.\n— Obrigado, amiga! Agora vou amarrar uma fita no chapéu.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que bicho é o Tito?",
+       "options": [
+        "um tatu",
+        "uma coruja",
+        "um sapo"
+       ],
+       "answer": "um tatu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Tito foi fazer primeiro?",
+       "options": [
+        "colher amoras",
+        "nadar no rio",
+        "dormir"
+       ],
+       "answer": "colher amoras",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que levou o chapéu de Tito?",
+       "options": [],
+       "answer": "o vento",
+       "accept": [
+        "vento",
+        "um vento forte",
+        "o vento forte"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o chapéu foi parar?",
+       "options": [
+        "no alto de uma árvore",
+        "no fundo do rio",
+        "dentro da cesta"
+       ],
+       "answer": "no alto de uma árvore",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema de Tito?",
+       "options": [
+        "o chapéu estava alto e ele não alcançava",
+        "ele perdeu a cesta",
+        "ele estava com fome"
+       ],
+       "answer": "o chapéu estava alto e ele não alcançava",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a solução?",
+       "options": [
+        "Fifi voou e pegou o chapéu",
+        "Tito cortou a árvore",
+        "o vento devolveu o chapéu"
+       ],
+       "answer": "Fifi voou e pegou o chapéu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Tito quer amarrar uma fita no chapéu?",
+       "options": [
+        "para o vento não levar o chapéu de novo",
+        "para o chapéu ficar colorido",
+        "para dar o chapéu a Fifi"
+       ],
+       "answer": "para o vento não levar o chapéu de novo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Fifi conseguiu ajudar quando Tito não conseguiu?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A ponte quebrada",
+     "synopsis": "Tito e Fifi querem visitar a tia Lola do outro lado do rio, mas a ponte está quebrada. A tartaruga Dóris os leva nas costas.",
+     "text": "Certo dia, Tito recebeu um bilhete da tia Lola: \"Venham comer bolo de milho na minha casa!\"\nTito chamou Fifi e os dois foram até a ponte do rio.\nMas, quando chegaram, levaram um susto. A ponte estava quebrada! Uma tábua tinha caído na água.\n— E agora? Eu não sei nadar — disse Tito, triste.\nFifi podia voar, mas não queria ir sem o amigo.\nOs dois sentaram na margem para pensar. Foi aí que a tartaruga Dóris colocou a cabeça para fora da água.\n— Por que essas caras tristes?\nTito contou tudo. Dóris sorriu:\n— Subam nas minhas costas. Meu casco é forte!\nTito subiu, Fifi pousou no chapéu dele, e Dóris nadou devagarinho até o outro lado.\nNo fim da tarde, os três comeram bolo de milho na casa da tia Lola. Dóris ganhou o maior pedaço.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem mandou o bilhete?",
+       "options": [
+        "a tia Lola",
+        "a Fifi",
+        "a Dóris"
+       ],
+       "answer": "a tia Lola",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a tia Lola ia servir?",
+       "options": [
+        "bolo de milho",
+        "sopa de abóbora",
+        "suco de amora"
+       ],
+       "answer": "bolo de milho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com a ponte?",
+       "options": [
+        "estava quebrada",
+        "estava pintada",
+        "tinha sumido"
+       ],
+       "answer": "estava quebrada",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Tito ficou triste?",
+       "options": [
+        "porque não sabia nadar",
+        "porque perdeu o chapéu",
+        "porque não gostava de bolo"
+       ],
+       "answer": "porque não sabia nadar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu logo depois de os amigos sentarem na margem?",
+       "options": [
+        "Dóris colocou a cabeça para fora da água",
+        "a ponte foi consertada",
+        "começou a chover"
+       ],
+       "answer": "Dóris colocou a cabeça para fora da água",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como os amigos atravessaram o rio?",
+       "options": [
+        "nas costas de Dóris",
+        "voando com Fifi",
+        "num barco"
+       ],
+       "answer": "nas costas de Dóris",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Dóris ganhou o maior pedaço de bolo?",
+       "options": [
+        "para agradecer a ajuda dela",
+        "porque ela chegou primeiro",
+        "porque era aniversário dela"
+       ],
+       "answer": "para agradecer a ajuda dela",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Fifi não quis atravessar o rio sozinha?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O sumiço das amoras",
+     "synopsis": "As amoras da cesta de Tito desaparecem. Os amigos seguem as pistas roxas e descobrem um filhote de gambá com fome.",
+     "text": "Era uma manhã fresca. Tito deixou a cesta cheia de amoras na porta de casa e foi buscar água.\nQuando voltou, a cesta estava vazia!\n— Quem pegou minhas amoras? — perguntou Tito.\nFifi olhou o chão com seus olhos grandes.\n— Veja, Tito! Tem manchinhas roxas na terra.\nOs dois seguiram as manchinhas. Primeiro, passaram pela pedra grande. Depois, pelo pé de bananeira. Por fim, chegaram a um tronco oco.\nLá dentro estava Nino, um filhote de gambá, com a boca toda roxa.\n— Desculpa — disse Nino, baixinho. — Eu estava com muita fome e me perdi da minha mãe.\nTito não ficou bravo. Ele dividiu o resto do lanche com Nino.\nFifi voou alto e avistou a mamãe gambá perto do rio.\nNo fim, Nino voltou para a mãe, e prometeu pedir antes de pegar as coisas dos outros.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Tito deixou a cesta?",
+       "options": [
+        "na porta de casa",
+        "em cima da árvore",
+        "na beira do rio"
+       ],
+       "answer": "na porta de casa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Fifi achou no chão?",
+       "options": [
+        "manchinhas roxas",
+        "penas brancas",
+        "pegadas de pato"
+       ],
+       "answer": "manchinhas roxas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por onde os amigos passaram primeiro?",
+       "options": [
+        "pela pedra grande",
+        "pelo pé de bananeira",
+        "pelo tronco oco"
+       ],
+       "answer": "pela pedra grande",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem tinha comido as amoras?",
+       "options": [],
+       "answer": "Nino",
+       "accept": [
+        "o Nino",
+        "o filhote de gambá",
+        "um filhote de gambá"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nino pegou as amoras?",
+       "options": [
+        "estava com fome e perdido",
+        "queria fazer uma brincadeira",
+        "não gostava de Tito"
+       ],
+       "answer": "estava com fome e perdido",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como o problema de Nino foi resolvido?",
+       "options": [
+        "Fifi achou a mamãe gambá",
+        "Nino ficou morando com Tito",
+        "Tito comprou mais amoras"
+       ],
+       "answer": "Fifi achou a mamãe gambá",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a boca de Nino estava roxa?",
+       "options": [
+        "porque ele comeu as amoras",
+        "porque ele pintou a boca",
+        "porque estava com frio"
+       ],
+       "answer": "porque ele comeu as amoras",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Tito não ficou bravo com Nino?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A noite sem lanterna",
+     "synopsis": "Os amigos se atrasam na volta para casa e fica escuro. Um grupo de vaga-lumes ilumina o caminho.",
+     "text": "Naquele dia, Tito, Fifi e Dóris brincaram de esconde-esconde até tarde.\nQuando perceberam, o sol já tinha ido embora. A mata ficou escura.\n— Eu enxergo bem de noite — disse Fifi. — Mas vocês não!\nTito tropeçou numa raiz. Dóris bateu o casco numa pedra. Ninguém sabia qual era o caminho de volta.\n— Precisamos de luz — disse Tito.\nEntão, Fifi teve uma ideia. Ela voou até o campo e chamou:\n— Amigos vaga-lumes, vocês podem nos ajudar?\nLogo, dezenas de pontinhos de luz apareceram. Os vaga-lumes formaram uma fila brilhante no ar.\nTito e Dóris seguiram a fila, passo a passo. Fifi ia na frente, mostrando as curvas.\nPor fim, chegaram à casa de Tito. Todos agradeceram aos vaga-lumes.\n— Da próxima vez — riu Dóris —, a gente volta antes de escurecer!",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, do que os amigos brincaram?",
+       "options": [
+        "de esconde-esconde",
+        "de pega-pega",
+        "de bola"
+       ],
+       "answer": "de esconde-esconde",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema?",
+       "options": [
+        "ficou escuro e eles não achavam o caminho",
+        "Fifi ficou doente",
+        "choveu muito"
+       ],
+       "answer": "ficou escuro e eles não achavam o caminho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem enxerga bem de noite?",
+       "options": [
+        "Fifi",
+        "Tito",
+        "Dóris"
+       ],
+       "answer": "Fifi",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com Tito no escuro?",
+       "options": [
+        "tropeçou numa raiz",
+        "caiu no rio",
+        "perdeu o chapéu"
+       ],
+       "answer": "tropeçou numa raiz",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem iluminou o caminho?",
+       "options": [],
+       "answer": "os vaga-lumes",
+       "accept": [
+        "vaga-lumes",
+        "vagalumes",
+        "os vagalumes"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu primeiro?",
+       "options": [
+        "os amigos brincaram até tarde",
+        "os vaga-lumes formaram uma fila",
+        "eles chegaram em casa"
+       ],
+       "answer": "os amigos brincaram até tarde",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que os amigos aprenderam?",
+       "options": [
+        "voltar para casa antes de escurecer",
+        "nunca brincar",
+        "dormir na mata"
+       ],
+       "answer": "voltar para casa antes de escurecer",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Fifi chamou os vaga-lumes em vez de guiar os amigos sozinha?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O bolo da Dóris",
+     "synopsis": "É aniversário de Dóris e o bolo surpresa cai no chão. Os amigos fazem um novo bolo de frutas juntos.",
+     "text": "Era o aniversário de Dóris. Tito e Fifi prepararam uma surpresa: um bolo de cenoura com cobertura de mel.\nPrimeiro, Tito misturou a massa. Depois, Fifi colocou no forno. Quando ficou pronto, os dois cobriram o bolo com mel.\nTito levou o bolo com cuidado até a casa de Dóris. Mas, no caminho, tropeçou numa pedra. PLOFT! O bolo caiu e se desmanchou no chão.\nTito começou a chorar.\n— A surpresa acabou!\nFifi pensou um pouco e disse:\n— Ainda dá tempo. Vamos colher frutas e fazer um bolo de frutas sem forno!\nOs dois colheram bananas, amoras e mangas. Arrumaram as frutas em camadas sobre uma folha grande, como se fosse um bolo.\nQuando chegaram, Dóris abriu um sorriso enorme.\n— É o bolo mais lindo que já vi!\nNo fim, todos cantaram parabéns e comeram até a última fruta.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que era um dia especial?",
+       "options": [
+        "era o aniversário de Dóris",
+        "era o primeiro dia de chuva",
+        "era o dia da feira"
+       ],
+       "answer": "era o aniversário de Dóris",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que era o primeiro bolo?",
+       "options": [
+        "de cenoura com mel",
+        "de chocolate",
+        "de milho"
+       ],
+       "answer": "de cenoura com mel",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu logo depois de Tito misturar a massa?",
+       "options": [
+        "Fifi colocou o bolo no forno",
+        "Tito comeu o bolo",
+        "Dóris chegou"
+       ],
+       "answer": "Fifi colocou o bolo no forno",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com o primeiro bolo?",
+       "options": [
+        "caiu e se desmanchou",
+        "queimou no forno",
+        "foi comido pelo Nino"
+       ],
+       "answer": "caiu e se desmanchou",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a ideia de Fifi?",
+       "options": [
+        "fazer um bolo de frutas sem forno",
+        "comprar outro bolo",
+        "cancelar a festa"
+       ],
+       "answer": "fazer um bolo de frutas sem forno",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais frutas os amigos colheram?",
+       "options": [
+        "bananas, amoras e mangas",
+        "maçãs e uvas",
+        "laranjas e limões"
+       ],
+       "answer": "bananas, amoras e mangas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Dóris se sentiu com o bolo de frutas?",
+       "options": [
+        "muito feliz",
+        "brava",
+        "com sono"
+       ],
+       "answer": "muito feliz",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "O que você faria se a sua surpresa para um amigo desse errado?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: O barco de folha",
+     "synopsis": "O barquinho de folha de Nino fica preso nas pedras do rio. Tito tem a ideia de usar um galho comprido para soltá-lo.",
+     "text": "Nino, o filhote de gambá, agora era amigo de todos. Um dia, ele chegou com um barquinho feito de folha de bananeira.\n— Vamos soltar no rio? — convidou.\nOs amigos foram até a margem. Primeiro, Nino colocou o barco na água. Depois, todos correram ao lado, torcendo.\nMas o barquinho bateu num monte de pedras no meio do rio e ficou preso.\n— Meu barco! — disse Nino, quase chorando.\nDóris estava dormindo longe dali, e Fifi tinha ido visitar a avó.\nTito olhou em volta e viu um galho comprido caído no chão.\n— Já sei!\nEle segurou uma ponta do galho e esticou a outra até as pedras. Com um empurrãozinho, o barco se soltou e voltou a flutuar.\nNino pulou de alegria.\nPor fim, os dois seguiram o barquinho até ele parar na areia da prainha do rio.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que era feito o barquinho?",
+       "options": [
+        "de folha de bananeira",
+        "de papel",
+        "de madeira"
+       ],
+       "answer": "de folha de bananeira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Nino fez primeiro?",
+       "options": [
+        "colocou o barco na água",
+        "pegou um galho",
+        "chamou a Dóris"
+       ],
+       "answer": "colocou o barco na água",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o problema?",
+       "options": [
+        "o barco ficou preso nas pedras",
+        "o barco afundou",
+        "Nino caiu no rio"
+       ],
+       "answer": "o barco ficou preso nas pedras",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estava Fifi?",
+       "options": [
+        "visitando a avó",
+        "dormindo",
+        "na prainha"
+       ],
+       "answer": "visitando a avó",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que Tito usou para soltar o barco?",
+       "options": [],
+       "answer": "um galho",
+       "accept": [
+        "galho",
+        "um galho comprido",
+        "o galho"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o barquinho parou no fim?",
+       "options": [
+        "na areia da prainha",
+        "nas pedras",
+        "na casa de Tito"
+       ],
+       "answer": "na areia da prainha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que foi Tito quem resolveu o problema desta vez?",
+       "options": [
+        "Fifi e Dóris não estavam por perto",
+        "Tito sabia nadar",
+        "Nino pediu para ele voar"
+       ],
+       "answer": "Fifi e Dóris não estavam por perto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Tito ficou orgulhoso no fim deste capítulo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A grande festa do rio",
+     "synopsis": "Os amigos organizam uma festa, mas começa a chover. Eles levam a festa para dentro do tronco oco e se divertem do mesmo jeito.",
+     "text": "Tito teve uma ideia:\n— Vamos fazer uma festa para todos os amigos que nos ajudaram!\nPrimeiro, eles fizeram a lista: tia Lola, os vaga-lumes, Nino e a mamãe gambá. Depois, prepararam bolo de milho, amoras e suco de manga.\nQuando tudo estava arrumado na beira do rio, o céu ficou cinza. Começou a chover forte!\n— A festa vai estragar! — disse Nino.\nDóris olhou para o tronco oco onde Nino tinha se escondido um dia.\n— Ali dentro é seco e cabe todo mundo!\nOs amigos carregaram a comida para dentro do tronco. Os vaga-lumes entraram também e deixaram tudo iluminado.\nLá dentro, contaram histórias de todas as aventuras: o chapéu voador, a ponte quebrada, o barco de folha…\nPor fim, a chuva parou e um arco-íris apareceu no céu.\n— Foi a melhor festa de todas! — disse Tito, ajeitando seu chapéu de palha.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para quem era a festa?",
+       "options": [
+        "para os amigos que ajudaram",
+        "só para Tito",
+        "para os peixes do rio"
+       ],
+       "answer": "para os amigos que ajudaram",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que os amigos fizeram primeiro?",
+       "options": [
+        "a lista de convidados",
+        "a comida",
+        "a decoração"
+       ],
+       "answer": "a lista de convidados",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o problema?",
+       "options": [
+        "começou a chover forte",
+        "faltou comida",
+        "ninguém veio"
+       ],
+       "answer": "começou a chover forte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, para onde levaram a festa?",
+       "options": [],
+       "answer": "para o tronco oco",
+       "accept": [
+        "tronco oco",
+        "o tronco oco",
+        "dentro do tronco oco",
+        "para dentro do tronco oco"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem iluminou o tronco?",
+       "options": [
+        "os vaga-lumes",
+        "Fifi",
+        "o sol"
+       ],
+       "answer": "os vaga-lumes",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que apareceu no céu no final?",
+       "options": [
+        "um arco-íris",
+        "a lua cheia",
+        "um balão"
+       ],
+       "answer": "um arco-íris",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Dóris lembrou do tronco oco?",
+       "options": [
+        "porque era um lugar seco onde cabia todo mundo",
+        "porque lá tinha bolo",
+        "porque era a casa dela"
+       ],
+       "answer": "porque era um lugar seco onde cabia todo mundo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Qual das aventuras de Tito você mais gostou? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
