@@ -1753,6 +1753,503 @@
      "errors": []
     }
    ]
+  },
+  "pt_leit": {
+   "topic": "Notícias e reportagens infantis: fato e opinião",
+   "questions": [
+    {
+     "id": "r1ghww1u1pkavmx",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que é um fato em uma notícia?",
+     "options": [
+      "Algo que aconteceu e pode ser comprovado",
+      "O que o repórter acha bonito",
+      "Uma ideia inventada"
+     ],
+     "answer": "Algo que aconteceu e pode ser comprovado",
+     "accept": [],
+     "hint": "Pense em algo que qualquer pessoa pode conferir.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rji299huv2mec",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que é uma opinião?",
+     "options": [
+      "O que alguém pensa ou sente sobre um assunto",
+      "Um número tirado de uma pesquisa",
+      "A data em que algo aconteceu"
+     ],
+     "answer": "O que alguém pensa ou sente sobre um assunto",
+     "accept": [],
+     "hint": "Duas pessoas podem discordar sobre ela.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uuqqwzgcec17",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "A frase \"A feira de ciências aconteceu na sexta-feira\" é fato ou opinião?",
+     "options": [
+      "fato",
+      "opinião"
+     ],
+     "answer": "fato",
+     "accept": [],
+     "hint": "Dá para conferir no calendário da escola?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lb2r84t1s11w",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "A frase \"A feira de ciências foi o evento mais divertido do ano\" é fato ou opinião?",
+     "options": [
+      "fato",
+      "opinião"
+     ],
+     "answer": "opinião",
+     "accept": [],
+     "hint": "Todo mundo precisa concordar com isso?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xp3d161eubi31",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "A frase \"O parque da cidade tem 300 árvores\" é fato ou opinião?",
+     "options": [
+      "fato",
+      "opinião"
+     ],
+     "answer": "fato",
+     "accept": [],
+     "hint": "Um número pode ser contado e conferido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v3k2l312rq8u1",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "A frase \"O parque da cidade é lindo\" é fato ou opinião?",
+     "options": [
+      "fato",
+      "opinião"
+     ],
+     "answer": "opinião",
+     "accept": [],
+     "hint": "Repare na palavra que mostra um gosto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwwf09v1o5736z",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual destas palavras costuma indicar uma opinião?",
+     "options": [
+      "acho",
+      "ontem",
+      "metros"
+     ],
+     "answer": "acho",
+     "accept": [],
+     "hint": "Qual palavra mostra o que alguém pensa?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rafvnkcpmc6an",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual destas frases é uma opinião?",
+     "options": [
+      "Na minha opinião, o novo ônibus é confortável.",
+      "O novo ônibus tem 40 lugares.",
+      "O novo ônibus começou a circular em março."
+     ],
+     "answer": "Na minha opinião, o novo ônibus é confortável.",
+     "accept": [],
+     "hint": "Procure a frase que mostra o que alguém pensa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rejmtcl2xkusu",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Em uma notícia, o que é a fonte da informação?",
+     "options": [
+      "Quem ou de onde veio a informação",
+      "O título da notícia",
+      "A foto que ilustra o texto"
+     ],
+     "answer": "Quem ou de onde veio a informação",
+     "accept": [],
+     "hint": "Pense em quem contou aquilo ao repórter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bixk9t1mtp0nf",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Na frase \"Segundo a prefeitura, a nova biblioteca abrirá em maio\", qual é a fonte?",
+     "options": [
+      "a prefeitura",
+      "a biblioteca",
+      "maio"
+     ],
+     "answer": "a prefeitura",
+     "accept": [],
+     "hint": "Veja quem é citado depois de \"segundo\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mh97pvp6qkp1",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Na frase \"De acordo com os bombeiros, ninguém se feriu\", quem é a fonte da informação?",
+     "options": [],
+     "answer": "os bombeiros",
+     "accept": [
+      "bombeiros"
+     ],
+     "hint": "Leia o que vem depois de \"De acordo com\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj7vyjd2p97wl",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual fonte é mais confiável para saber quantos alunos há na escola?",
+     "options": [
+      "A secretaria da escola",
+      "Um boato no recreio",
+      "Um desenho animado"
+     ],
+     "answer": "A secretaria da escola",
+     "accept": [],
+     "hint": "Quem guarda os registros oficiais?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pltuvf63hb90",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual é a principal diferença entre uma notícia e uma reportagem?",
+     "options": [
+      "A reportagem é mais longa e aprofunda o assunto",
+      "A notícia nunca tem título",
+      "A reportagem só tem opiniões"
+     ],
+     "answer": "A reportagem é mais longa e aprofunda o assunto",
+     "accept": [],
+     "hint": "Pense em qual texto traz mais detalhes e entrevistas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ratqarkmszgmg",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Por que um bom repórter separa fatos de opiniões?",
+     "options": [
+      "Para o leitor saber o que foi comprovado e o que é o ponto de vista de alguém",
+      "Para o texto ficar mais curto",
+      "Para não precisar de título"
+     ],
+     "answer": "Para o leitor saber o que foi comprovado e o que é o ponto de vista de alguém",
+     "accept": [],
+     "hint": "Pense em como o leitor forma a própria ideia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc0rb4z1nzjvmx",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Escreva uma frase que seja um fato e outra que seja uma opinião sobre a sua escola.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Um fato pode ser conferido; uma opinião mostra o que você pensa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u8e9st19un4ab",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Uma notícia diz que um cachorro salvou um gatinho, mas não informa de onde veio a informação. Por que isso pode ser um problema?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como o leitor saberia se aquilo é verdade.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_ort": {
+   "topic": "L ou U no final da sílaba",
+   "questions": [
+    {
+     "id": "r1yfsgj92vdaiw",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra está escrita corretamente?",
+     "options": [
+      "chapéu",
+      "chapél"
+     ],
+     "answer": "chapéu",
+     "accept": [],
+     "hint": "Pense na palavra \"chapeuzinho\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rytwqzelnxrlf",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete com L ou U e escreva a palavra inteira: minga_",
+     "options": [],
+     "answer": "mingau",
+     "accept": [],
+     "hint": "É um doce de milho ou aveia; a palavra termina como \"degrau\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wm8ll8xjq1f",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete com L ou U e escreva a palavra inteira: degra_",
+     "options": [],
+     "answer": "degrau",
+     "accept": [],
+     "hint": "É um pedaço da escada; termina como \"mingau\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtiaana1jssuk7",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete com L ou U e escreva a palavra inteira: berimba_",
+     "options": [],
+     "answer": "berimbau",
+     "accept": [],
+     "hint": "É um instrumento da capoeira; termina como \"mingau\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t5319tkztfxs",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete com L ou U e escreva a palavra inteira: aventa_ (peça que protege a roupa na cozinha)",
+     "options": [],
+     "answer": "avental",
+     "accept": [],
+     "hint": "Pense em \"aventais\", o plural.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jcf6i81clqvs2",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "A palavra \"Brasil\" termina com L. Que palavra da mesma família confirma isso?",
+     "options": [
+      "brasileiro",
+      "brasa",
+      "bravo"
+     ],
+     "answer": "brasileiro",
+     "accept": [],
+     "hint": "Procure a palavra que vem de \"Brasil\" e ainda tem o L.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6yesxnlcsnk5",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual dica ajuda a saber se a palavra termina com L ou U?",
+     "options": [
+      "Pensar em uma palavra da mesma família",
+      "Contar as letras da palavra",
+      "Ler a palavra de trás para frente"
+     ],
+     "answer": "Pensar em uma palavra da mesma família",
+     "accept": [],
+     "hint": "Pense em \"azul\" e \"azulado\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x3uio1cfl5qt",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é o plural de \"avental\"?",
+     "options": [
+      "aventais",
+      "aventals",
+      "aventaus"
+     ],
+     "answer": "aventais",
+     "accept": [],
+     "hint": "Palavras terminadas em -al trocam o L por -is.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmq0sxhbc328l",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é o plural de \"chapéu\"?",
+     "options": [
+      "chapéus",
+      "chapéis",
+      "chapéls"
+     ],
+     "answer": "chapéus",
+     "accept": [],
+     "hint": "Palavras terminadas em -éu só ganham S.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15hfwo017yjjxw",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Em qual frase todas as palavras estão escritas corretamente?",
+     "options": [
+      "O céu azul brilhou no carnaval.",
+      "O céu azu brilhou no carnavau.",
+      "O cél azul brilhou no carnaval."
+     ],
+     "answer": "O céu azul brilhou no carnaval.",
+     "accept": [],
+     "hint": "Confira o final de cada palavra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r113miu334dtlv",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado.",
+     "options": [],
+     "answer": "museul → museu; chapél → chapéu; azu → azul; futebou → futebol; berimbal → berimbau",
+     "accept": [],
+     "hint": "Pense nas palavras da mesma família, como \"azulado\" e \"futebolista\".",
+     "text": "No domingo, fui ao museul com meu avô. Ele usava um chapél de palha e uma camisa azu. Depois, vimos um jogo de futebou na praça e um mestre tocando berimbal. À noite, comemos mingau quentinho e subimos cada degrau da escada cantando.",
+     "errors": [
+      {
+       "wrong": "museul",
+       "right": "museu"
+      },
+      {
+       "wrong": "chapél",
+       "right": "chapéu"
+      },
+      {
+       "wrong": "azu",
+       "right": "azul"
+      },
+      {
+       "wrong": "futebou",
+       "right": "futebol"
+      },
+      {
+       "wrong": "berimbal",
+       "right": "berimbau"
+      }
+     ]
+    },
+    {
+     "id": "r1gnqscq1b65g50",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra está escrita corretamente? (esporte jogado com bola e gols)",
+     "options": [
+      "futebol",
+      "futebou"
+     ],
+     "answer": "futebol",
+     "accept": [],
+     "hint": "Pense na palavra da mesma família que nomeia quem joga esse esporte.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wf345c13q755p",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra está escrita corretamente? (a cor do céu num dia limpo)",
+     "options": [
+      "azul",
+      "azu"
+     ],
+     "answer": "azul",
+     "accept": [],
+     "hint": "Pense em como se diz que algo tem um tom dessa cor: \"…ado\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roeqh7c1vn4kg9",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete com L ou U e escreva a palavra inteira: carnava_ (festa com fantasias e desfiles)",
+     "options": [],
+     "answer": "carnaval",
+     "accept": [],
+     "hint": "Pense no adjetivo da mesma família: \"carnava…esco\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cpd8r07a8zb9",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra está escrita corretamente? (parte da escada onde pisamos)",
+     "options": [
+      "degrau",
+      "degral"
+     ],
+     "answer": "degrau",
+     "accept": [],
+     "hint": "O plural dessa palavra termina em -aus.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jbxwi91tolllx",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Escreva o plural da palavra \"carnaval\".",
+     "options": [],
+     "answer": "carnavais",
+     "accept": [],
+     "hint": "Palavras terminadas em -al trocam o final por -ais.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": [
@@ -2607,6 +3104,869 @@
        "answer": "",
        "accept": [],
        "hint": "Lembre as regras que ela escreveu no caderno.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "The Island in the Mist",
+   "premise": "Cousins Ellie and Ravi are stranded on a small island when fog rolls in and the tide steals their dinghy. In each episode, the island's setting brings a new challenge, and they use Grandad's rules of water, shelter and signal to survive until help arrives.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Island in the Mist",
+     "synopsis": "Ellie and her cousin Ravi row ashore to explore a small island while Grandad stays on his boat, but a thick fog rolls in.",
+     "text": "The island rose out of the blue sea like the back of a sleeping whale. Ellie leaned over the side of Grandad's little sailing boat, the Puffin, and stared at it. There was a curve of white sand, a fringe of tall palm trees and, in the middle, a rocky green hill.\n\"Can we go ashore?\" she asked.\nGrandad checked the sky, then his watch. \"One hour,\" he said. \"Take the dinghy, take the red backpack and stay on the beach where I can see you.\"\nEllie and her cousin Ravi rowed the tiny dinghy across the bay. The water was so clear that they could see orange fish darting over the ripples of sand below. When the bottom of the boat scraped the beach, Ravi jumped out with a whoop.\nThe sand was hot and soft. Crabs scuttled sideways into their holes. A warm breeze rattled the palm leaves above them, and somewhere on the hill a bird gave a long, lonely cry.\nThey pulled the dinghy up the beach, but not very far. They were too excited. Ravi wanted to find shells. Ellie wanted to climb the rocks at the end of the bay.\nFor a while, everything was perfect. Then Ellie noticed that the air had turned cool. She looked out to sea. A grey wall of fog was sliding over the water towards them, swallowing the waves one by one.\n\"Ravi,\" she said quietly. \"Where's the Puffin?\"\nRavi looked up. The boat had vanished into the mist.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the island look like from the boat?",
+       "options": [
+        "The back of a sleeping whale",
+        "A giant sandcastle",
+        "A floating cloud"
+       ],
+       "answer": "The back of a sleeping whale",
+       "accept": [],
+       "hint": "Look at the very first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of Grandad's sailing boat?",
+       "options": [],
+       "answer": "the Puffin",
+       "accept": [
+        "Puffin"
+       ],
+       "hint": "It is also the name of a seabird.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how long does Grandad say they can stay on the island?",
+       "options": [
+        "One hour",
+        "All day",
+        "Ten minutes"
+       ],
+       "answer": "One hour",
+       "accept": [],
+       "hint": "Grandad checks his watch before he answers.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what colour is the backpack Grandad tells them to take?",
+       "options": [],
+       "answer": "red",
+       "accept": [
+        "red backpack"
+       ],
+       "hint": "Read Grandad's instructions again.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what could the children see through the clear water?",
+       "options": [
+        "Orange fish",
+        "A shipwreck",
+        "Dolphins"
+       ],
+       "answer": "Orange fish",
+       "accept": [],
+       "hint": "Look at the paragraph about rowing across the bay.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what mistake do the children make with the dinghy?",
+       "options": [
+        "They do not pull it far enough up the beach",
+        "They leave the oars on the boat",
+        "They paint it a new colour"
+       ],
+       "answer": "They do not pull it far enough up the beach",
+       "accept": [],
+       "hint": "Why were they in such a hurry?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does the author show that something is going wrong at the end?",
+       "options": [
+        "The air turns cool and a grey fog swallows the waves",
+        "The children start laughing",
+        "The sun gets brighter"
+       ],
+       "answer": "The air turns cool and a grey fog swallows the waves",
+       "accept": [],
+       "hint": "Look at how the weather changes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the author describes the island as perfect before the fog arrives?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how a sudden change makes the reader feel.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: Gone",
+     "synopsis": "The dinghy has drifted away with the tide, and Ellie and Ravi must decide what to do while they wait for help.",
+     "text": "They ran back along the beach. Ellie's heart was thumping. The place where they had left the dinghy was just a smooth patch of wet sand. The tide had come in quietly and taken it.\n\"It can't be gone,\" Ravi said. \"It was right here.\"\nThey shouted for Grandad. Their voices disappeared into the fog as if it were cotton wool. No answer came back. Only the hiss of the waves.\nEllie made herself breathe slowly. In, out. Grandad always said that the sea punishes people who panic. She knelt down and opened the red backpack. Inside were two bottles of water, a packet of biscuits, a torch, a whistle and a small round mirror.\n\"Grandad will come back for us,\" she said. \"He knows where we are. But the fog might last a long time. We need a plan.\"\nRavi wiped his eyes with the back of his hand and nodded. \"Grandad's survival rules,\" he said. \"Water. Shelter. Signal.\"\n\"Exactly,\" said Ellie. \"Two bottles won't last long, so we'll need to find fresh water. We need somewhere dry to sleep in case we're still here tonight. And we need a way for people to spot us.\"\nRavi blew the whistle three times. Three long blasts. They waited. Somewhere out in the grey, something answered: a faint, deep horn. Then silence.\n\"Was that the Puffin?\" Ravi whispered.\nEllie didn't know. But for the first time since the fog came, she smiled. Somebody was out there.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what has happened to the dinghy?",
+       "options": [
+        "The tide has taken it",
+        "A crab has broken it",
+        "Grandad has rowed it away"
+       ],
+       "answer": "The tide has taken it",
+       "accept": [],
+       "hint": "Look at the wet sand where it used to be.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the fog do to the children's voices?",
+       "options": [
+        "It swallows them like cotton wool",
+        "It makes them echo loudly",
+        "It turns them into songs"
+       ],
+       "answer": "It swallows them like cotton wool",
+       "accept": [],
+       "hint": "Find the comparison the author uses.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Grandad say the sea does to people who panic?",
+       "options": [
+        "It punishes them",
+        "It forgets them",
+        "It rewards them"
+       ],
+       "answer": "It punishes them",
+       "accept": [],
+       "hint": "Ellie remembers this when she breathes slowly.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many bottles of water are in the backpack?",
+       "options": [],
+       "answer": "two",
+       "accept": [
+        "2",
+        "two bottles",
+        "2 bottles"
+       ],
+       "hint": "Look at the list of things inside.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what are Grandad's three survival rules?",
+       "options": [
+        "Water, shelter, signal",
+        "Food, fire, friends",
+        "Run, hide, shout"
+       ],
+       "answer": "Water, shelter, signal",
+       "accept": [],
+       "hint": "Ravi says them out loud.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many times does Ravi blow the whistle?",
+       "options": [],
+       "answer": "three",
+       "accept": [
+        "3",
+        "three times",
+        "3 times"
+       ],
+       "hint": "Count the long blasts.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Ellie feel at the very end?",
+       "options": [
+        "A little hopeful",
+        "Very angry",
+        "Completely bored"
+       ],
+       "answer": "A little hopeful",
+       "accept": [],
+       "hint": "What does she do for the first time since the fog came?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the author uses very short sentences like \"Gone\" and \"Then silence\" in this chapter?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how short sentences change the speed and feeling of the story.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: Something in the Trees",
+     "synopsis": "Searching for fresh water, the cousins climb the hill and hear something moving through the bushes.",
+     "text": "By midday the fog had thinned a little, but it still hid the sea. Ellie and Ravi each took a small sip of water and set off up the hill to look for more.\nThe beach was bright and open, but the forest was different. The palm trees gave way to thick, twisted bushes with leaves as big as umbrellas. The air was hot and damp, and it smelled of mud and rotting fruit. Insects buzzed in their ears.\nThey followed a narrow path that wound between the rocks. Ravi went first, pushing the branches aside.\nThen he stopped.\n\"Did you hear that?\" he whispered.\nEllie held her breath. Crack. A twig snapped somewhere to their left. Then came a rustle, and another, closer this time. The leaves shook.\n\"There's something in there,\" Ravi breathed. \"Something big.\"\nEllie's mouth went dry. She gripped the torch like a sword. The rustling grew louder. The bushes parted.\nOut stepped a small brown goat with a beard and two curly horns. It looked at them, chewed slowly and gave a loud \"Meh-eh-eh!\"\nRavi burst out laughing, and so did Ellie, so hard that her knees went wobbly.\n\"Wait,\" she said suddenly. \"Goats need to drink. If there are goats here, there must be water.\"\nThey followed the goat as it trotted up the path. Soon they heard a new sound: a gentle trickle. Between two mossy rocks, a thin stream of clear water was running down into a pool.\nRavi cupped his hands and grinned. \"Rule number one,\" he said. \"Done.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do Ellie and Ravi climb the hill?",
+       "options": [
+        "To look for fresh water",
+        "To find the dinghy",
+        "To pick coconuts"
+       ],
+       "answer": "To look for fresh water",
+       "accept": [],
+       "hint": "Think about Grandad's first rule.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how is the forest different from the beach?",
+       "options": [
+        "It is hot, damp and dark with thick bushes",
+        "It is cold and covered in snow",
+        "It is flat and sandy"
+       ],
+       "answer": "It is hot, damp and dark with thick bushes",
+       "accept": [],
+       "hint": "Read the description of the forest.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how big are some of the leaves?",
+       "options": [
+        "As big as umbrellas",
+        "As small as coins",
+        "As big as houses"
+       ],
+       "answer": "As big as umbrellas",
+       "accept": [],
+       "hint": "Find the comparison.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Ellie hold like a sword?",
+       "options": [
+        "The torch",
+        "A stick",
+        "The whistle"
+       ],
+       "answer": "The torch",
+       "accept": [],
+       "hint": "What does she grip when she feels scared?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what animal comes out of the bushes?",
+       "options": [],
+       "answer": "a goat",
+       "accept": [
+        "goat",
+        "a brown goat",
+        "brown goat"
+       ],
+       "hint": "It has a beard and curly horns.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Ellie decide to follow the animal?",
+       "options": [
+        "Animals need to drink, so it may lead them to water",
+        "She wants to take it home",
+        "It is blocking the path to the beach"
+       ],
+       "answer": "Animals need to drink, so it may lead them to water",
+       "accept": [],
+       "hint": "What does Ellie say goats need?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does the author build tension before the animal appears?",
+       "options": [
+        "Sounds get closer and the children whisper",
+        "The sun comes out and birds sing",
+        "The children start a race"
+       ],
+       "answer": "Sounds get closer and the children whisper",
+       "accept": [],
+       "hint": "Look at the crack, the rustle and the whispering.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the author makes the scary noise turn out to be a funny goat?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how the reader feels after being tense for a long time.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: The Storm",
+     "synopsis": "As night falls, a storm hits the island, and the cousins shelter under a rock overhang and keep each other brave.",
+     "text": "In the late afternoon, the wind changed. The palm trees began to bend and creak, and the sea turned from blue to a dark, angry grey. Far away, thunder grumbled.\n\"Shelter,\" said Ellie. \"Now.\"\nNear the stream they had seen a big rock that leaned out from the hillside like a roof. Underneath it was a dry hollow, just big enough for two. They dragged palm leaves inside to sit on and piled more across the front to keep out the wind.\nThey had only just crawled in when the rain arrived. It didn't fall; it hammered. It drummed on the rock and poured off the edge in a silver curtain. Lightning split the sky, and for one second the whole island glowed white. Then everything went black again, and the thunder came so loud that the ground seemed to shake.\nRavi pressed himself against Ellie. \"What if the rock falls?\" he said in a tiny voice.\n\"It's been here for thousands of years,\" said Ellie, trying to sound sure. \"It's not going to fall tonight.\"\nTo keep their minds busy, they played a game. Ellie named an animal, and Ravi had to name one starting with the last letter. Elephant. Tiger. Rabbit. Turtle. Eagle. Slowly, between the crashes of thunder, Ravi's voice grew stronger.\nAt last the storm moved away across the sea, grumbling to itself. The rain softened to a patter. Ellie switched on the torch for a moment. Ravi was asleep, his head on the backpack.\nShe lay awake, listening to the drips, until the sky outside turned pale pink. They had made it through the night.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the first sign that a storm is coming?",
+       "options": [
+        "The wind changes",
+        "The goat runs away",
+        "The stream dries up"
+       ],
+       "answer": "The wind changes",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what colour does the sea turn?",
+       "options": [
+        "Dark, angry grey",
+        "Bright green",
+        "Golden yellow"
+       ],
+       "answer": "Dark, angry grey",
+       "accept": [],
+       "hint": "Read the description of the sea.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do the children use as a shelter?",
+       "options": [
+        "A big rock that leans out like a roof",
+        "A cave full of bats",
+        "An old wooden hut"
+       ],
+       "answer": "A big rock that leans out like a roof",
+       "accept": [],
+       "hint": "It is near the stream.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the author say the rain does instead of falling?",
+       "options": [
+        "It hammers",
+        "It whispers",
+        "It floats"
+       ],
+       "answer": "It hammers",
+       "accept": [],
+       "hint": "Find the strong verb about the rain.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is Ravi afraid of?",
+       "options": [
+        "That the rock will fall",
+        "That the goat will come back",
+        "That the torch will break"
+       ],
+       "answer": "That the rock will fall",
+       "accept": [],
+       "hint": "Read what he says in a tiny voice.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what game do the cousins play to stay calm?",
+       "options": [],
+       "answer": "an animal game",
+       "accept": [
+        "animal game",
+        "naming animals",
+        "animal names",
+        "a naming game"
+       ],
+       "hint": "They name animals using the last letter of the previous word.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how can we tell that Ellie is also frightened?",
+       "options": [
+        "She is trying to sound sure",
+        "She laughs loudly",
+        "She falls asleep first"
+       ],
+       "answer": "She is trying to sound sure",
+       "accept": [],
+       "hint": "Look carefully at how she answers Ravi.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the storm is described as if it were alive, \"grumbling to itself\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how this helps you imagine the storm.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: The Lighthouse",
+     "synopsis": "On the far side of the hill, the cousins find an old ruined lighthouse and climb it to see over the island.",
+     "text": "In the morning, everything sparkled. Raindrops hung from every leaf, and the air smelled fresh and green. Best of all, the fog had gone. But when Ellie looked out to sea, there was no sign of the Puffin, only water stretching to the edge of the world.\n\"We need to get higher,\" she said. \"Then we can see further.\"\nThey climbed past the stream and over the top of the hill. On the other side, standing on a cliff above the crashing waves, was a tall white tower with a rusty iron top.\n\"A lighthouse!\" cried Ravi.\nUp close, it was clear that no one had lived there for a very long time. The paint was peeling, and the wooden door hung from one hinge. Inside, a spiral staircase of stone steps curled up into the gloom.\nThey began to climb. Their footsteps echoed. Thirty steps. Fifty. Seventy. The steps grew narrower, and through the cracks in the wall Ellie could see the waves smashing on the rocks far below. Her legs began to shake.\nOn the ninety-ninth step, Ravi's foot slipped on a loose stone. It clattered down, down, down into the darkness. Ellie grabbed his arm and held on tight.\n\"Keep going,\" she said through her teeth. \"Slowly.\"\nAt the top, they stepped out onto a narrow balcony. The wind whipped their hair. The whole island lay below them like a map: the beach, the green hill, the silver thread of their stream.\nAnd far away on the shining sea, Ravi spotted a tiny white sail.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how has the weather changed since the night before?",
+       "options": [
+        "The fog has gone and everything sparkles",
+        "It is snowing",
+        "The storm is even worse"
+       ],
+       "answer": "The fog has gone and everything sparkles",
+       "accept": [],
+       "hint": "Read the first paragraph.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Ellie want to get higher?",
+       "options": [
+        "To see further",
+        "To hide from Grandad",
+        "To find more goats"
+       ],
+       "answer": "To see further",
+       "accept": [],
+       "hint": "What does she say?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where is the lighthouse?",
+       "options": [
+        "On a cliff above the crashing waves",
+        "In the middle of the forest",
+        "On the beach next to the stream"
+       ],
+       "answer": "On a cliff above the crashing waves",
+       "accept": [],
+       "hint": "Look at where they find it.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which detail shows that no one has lived in the lighthouse for a long time?",
+       "options": [
+        "The paint is peeling and the door hangs from one hinge",
+        "There are fresh flowers by the door",
+        "The lamp is still shining"
+       ],
+       "answer": "The paint is peeling and the door hangs from one hinge",
+       "accept": [],
+       "hint": "Look at the description when they get close.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, on which step does Ravi slip?",
+       "options": [],
+       "answer": "99",
+       "accept": [],
+       "hint": "Look for a number in words near the top of the stairs.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the island look like from the top of the lighthouse?",
+       "options": [
+        "A map",
+        "A painting of the sky",
+        "A sleeping dragon"
+       ],
+       "answer": "A map",
+       "accept": [],
+       "hint": "Find the comparison at the end.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does the author build tension on the staircase?",
+       "options": [
+        "By counting the steps and showing the waves far below",
+        "By making the stairs short and safe",
+        "By having the children sing a song"
+       ],
+       "answer": "By counting the steps and showing the waves far below",
+       "accept": [],
+       "hint": "Think about the numbers and the danger.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the author ends the chapter with Ravi spotting a tiny white sail?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what the reader will want to know next.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Signals",
+     "synopsis": "The cousins try to signal the distant boat with the mirror, and when that fails they build a giant message on the beach.",
+     "text": "\"Is it the Puffin?\" Ravi shouted against the wind.\n\"It's too far to tell,\" said Ellie. She pulled the small round mirror out of the backpack. \"But Grandad showed me this. If you catch the sun in a mirror, the flash can be seen for miles.\"\nShe held the mirror up and tilted it until a bright spot of light danced on her hand. Then she aimed it towards the sail. Flash. Flash. Flash.\nThey waited, hardly breathing. The tiny sail kept moving along the horizon. It did not turn. Slowly, it slid out of sight behind the end of the island.\nRavi kicked the wall. \"They didn't see us.\"\nEllie felt like crying too, but she remembered Grandad's third rule. \"Then we'll make a signal that nobody can miss,\" she said.\nThey hurried back down the stairs, holding the wall, and ran all the way to the beach. Ellie drew three huge letters in the sand with a stick: S O S. Each letter was as long as a bus. Then they collected the darkest rocks and pieces of driftwood they could find and laid them along the lines, so the letters would show up from far away and wouldn't be washed off by the next tide.\nIt was hard work. The sun burned their necks, and their hands grew sore. They drank from the stream and kept going. By the afternoon, the message was finished.\nThey sat in the shade of a palm tree, too tired to speak. Then, faintly, over the sound of the waves, came a low hum.\nAn engine.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Ellie use to try to signal the boat?",
+       "options": [
+        "A mirror",
+        "The torch",
+        "A flag"
+       ],
+       "answer": "A mirror",
+       "accept": [],
+       "hint": "She takes it out of the backpack.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does a mirror need to make a flash?",
+       "options": [
+        "Sunlight",
+        "Batteries",
+        "Water"
+       ],
+       "answer": "Sunlight",
+       "accept": [],
+       "hint": "Read what Grandad taught Ellie.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what happens to the distant sail?",
+       "options": [
+        "It slides out of sight without turning",
+        "It sails straight to the beach",
+        "It sinks"
+       ],
+       "answer": "It slides out of sight without turning",
+       "accept": [],
+       "hint": "Did the boat see them?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, which three letters does Ellie draw in the sand?",
+       "options": [],
+       "answer": "SOS",
+       "accept": [
+        "S O S",
+        "S.O.S."
+       ],
+       "hint": "It is a famous call for help.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how big is each letter?",
+       "options": [
+        "As long as a bus",
+        "As small as a shell",
+        "As tall as the lighthouse"
+       ],
+       "answer": "As long as a bus",
+       "accept": [],
+       "hint": "Find the comparison.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do they put dark rocks and driftwood along the letters?",
+       "options": [
+        "So the letters show up and are not washed away",
+        "To build a fire",
+        "To make a wall against the goats"
+       ],
+       "answer": "So the letters show up and are not washed away",
+       "accept": [],
+       "hint": "Think about the tide.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Ellie remember that makes her keep trying?",
+       "options": [
+        "Grandad's third rule",
+        "Her favourite song",
+        "The goat's footprints"
+       ],
+       "answer": "Grandad's third rule",
+       "accept": [],
+       "hint": "The rules were water, shelter and signal.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the chapter ends with just two words: \"An engine.\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how a short last line makes the reader feel.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: Home Across the Water",
+     "synopsis": "A rescue boat spots the giant SOS, and the cousins are reunited with Grandad, looking back at the island with new eyes.",
+     "text": "Ellie and Ravi jumped to their feet. Round the end of the bay came an orange boat with a blue stripe, bouncing over the waves. On its side was the word RESCUE. And standing at the front, waving both arms, was Grandad.\nThe children ran into the shallow water, shouting and splashing. The boat slowed, and Grandad climbed down and waded towards them. He hugged them so tightly that Ellie could hardly breathe.\n\"The fog was so thick that I couldn't see the island,\" he said. \"I sounded the Puffin's horn all night, and this morning I called the rescue team. Then the helicopter pilot radioed us. She'd spotted a giant SOS on a beach.\"\n\"That was us!\" said Ravi proudly.\nThe rescue crew wrapped them in silver blankets and gave them hot chocolate from a flask. Ellie told Grandad everything: the lost dinghy, the goat, the storm, the lighthouse. Grandad listened, nodding.\n\"Water, shelter, signal,\" he said softly. \"You did everything right. I'm very proud of you both.\"\n\"We didn't pull the dinghy up far enough,\" Ellie admitted.\n\"No,\" said Grandad, with a small smile. \"And I'm sure you'll never forget that lesson.\"\nAs the rescue boat headed out to sea, Ellie looked back. Yesterday the island had been a paradise. Last night it had been a frightening place. Now, in the golden evening light, it just looked small and peaceful, with its green hill, its white lighthouse and three giant letters on the sand.\nOn the cliff, a little brown goat watched them go.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what colour is the rescue boat?",
+       "options": [
+        "Orange with a blue stripe",
+        "White with a red stripe",
+        "Green and yellow"
+       ],
+       "answer": "Orange with a blue stripe",
+       "accept": [],
+       "hint": "Read the first paragraph.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who is standing at the front of the rescue boat?",
+       "options": [
+        "Grandad",
+        "The goat",
+        "A fisherman"
+       ],
+       "answer": "Grandad",
+       "accept": [],
+       "hint": "Who is waving both arms?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Grandad do all night?",
+       "options": [
+        "He sounded the Puffin's horn",
+        "He slept on the boat",
+        "He sailed home"
+       ],
+       "answer": "He sounded the Puffin's horn",
+       "accept": [],
+       "hint": "This explains a sound from Chapter 2.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who first spotted the SOS?",
+       "options": [],
+       "answer": "the helicopter pilot",
+       "accept": [
+        "helicopter pilot",
+        "a helicopter pilot",
+        "the pilot",
+        "pilot"
+       ],
+       "hint": "Someone saw it from the air.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the crew give the children?",
+       "options": [
+        "Silver blankets and hot chocolate",
+        "New shoes and sandwiches",
+        "Fishing rods"
+       ],
+       "answer": "Silver blankets and hot chocolate",
+       "accept": [],
+       "hint": "Read how the crew looks after them.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what mistake does Ellie admit?",
+       "options": [
+        "They did not pull the dinghy up far enough",
+        "They lost the mirror",
+        "They drank all the water"
+       ],
+       "answer": "They did not pull the dinghy up far enough",
+       "accept": [],
+       "hint": "Think back to Chapter 1.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how has Ellie's view of the island changed by the end?",
+       "options": [
+        "It now looks small and peaceful",
+        "It now looks like a monster",
+        "She cannot see it at all"
+       ],
+       "answer": "It now looks small and peaceful",
+       "accept": [],
+       "hint": "Read how she describes it from the rescue boat.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the author ends the story with the goat watching them go?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what the goat did earlier in the story.",
        "text": "",
        "errors": []
       }
