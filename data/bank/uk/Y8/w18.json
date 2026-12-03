@@ -1804,7 +1804,1926 @@
      "errors": []
     }
    ]
+  },
+  "math": {
+   "topic": "Real-life graphs: distance-time and conversion",
+   "questions": [
+    {
+     "id": "r1imruac1atm66n",
+     "subject": "math",
+     "type": "mc",
+     "q": "On a distance-time graph, what does a horizontal (flat) line show?",
+     "options": [
+      "The object is stationary",
+      "The object is speeding up",
+      "The object is moving at a constant speed",
+      "The object is going backwards"
+     ],
+     "answer": "The object is stationary",
+     "accept": [],
+     "hint": "Think about whether the distance is changing as time goes on.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mt2jxw1nxq5jg",
+     "subject": "math",
+     "type": "mc",
+     "q": "Two straight lines on the same distance-time graph start at the origin. Line P is steeper than line Q. What does this tell you?",
+     "options": [
+      "P is moving faster than Q",
+      "Q is moving faster than P",
+      "They are moving at the same speed",
+      "P has stopped"
+     ],
+     "answer": "P is moving faster than Q",
+     "accept": [],
+     "hint": "A steeper line covers more distance in the same time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmzh5bn3vpsjj",
+     "subject": "math",
+     "type": "short",
+     "q": "On a distance-time graph, which quantity is usually shown on the horizontal axis?",
+     "options": [],
+     "answer": "time",
+     "accept": [
+      "Time",
+      "the time"
+     ],
+     "hint": "Look at the name of the graph: distance against what?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r891u811i5rm7u",
+     "subject": "math",
+     "type": "mc",
+     "q": "On a distance-time graph, what does the gradient (steepness) of a straight line represent?",
+     "options": [
+      "Speed",
+      "Distance",
+      "Time",
+      "Acceleration"
+     ],
+     "answer": "Speed",
+     "accept": [],
+     "hint": "Gradient = change in distance ÷ change in time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb8ea1mxsejh",
+     "subject": "math",
+     "type": "num",
+     "q": "A distance-time graph is a straight line from (0 minutes, 0 m) to (5 minutes, 1500 m). What is the speed in metres per minute?",
+     "options": [],
+     "answer": "300",
+     "accept": [],
+     "hint": "Divide the distance by the time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m7mo61sa4m80",
+     "subject": "math",
+     "type": "num",
+     "q": "A cyclist's distance-time graph shows she travelled 12 km in 40 minutes at a steady speed. What was her speed in km/h?",
+     "options": [],
+     "answer": "18",
+     "accept": [],
+     "hint": "How far would she go in 60 minutes?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cbp5xt1o047tx",
+     "subject": "math",
+     "type": "num",
+     "q": "A walker's graph rises from 0 km to 8 km between 0 and 2 hours, is flat from 2 to 3 hours, then rises from 8 km to 14 km between 3 and 5 hours. For how many hours did the walker stop?",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "Find the flat section and read off its start and end times.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvy5t7d1qel5it",
+     "subject": "math",
+     "type": "num",
+     "q": "Using the same walk (0 to 8 km in the first 2 hours), what was the walker's speed in km/h during the first 2 hours?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Distance ÷ time for that section only.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2ykp2q5g7qld",
+     "subject": "math",
+     "type": "num",
+     "q": "A walker travels 14 km in a total of 5 hours, including a 1-hour stop. What is the average speed for the whole journey in km/h? Give your answer as a decimal.",
+     "options": [],
+     "answer": "2.8",
+     "accept": [],
+     "hint": "Average speed = total distance ÷ total time, including the stop.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r500naanwoafs",
+     "subject": "math",
+     "type": "mc",
+     "q": "On a distance-time graph showing distance from home, a line slopes downwards until it reaches the time axis. What does this show?",
+     "options": [
+      "The person is returning home",
+      "The person is moving further away",
+      "The person has stopped",
+      "The person is speeding up"
+     ],
+     "answer": "The person is returning home",
+     "accept": [],
+     "hint": "What happens to the distance from home on that section?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ofvb28uxnmzk",
+     "subject": "math",
+     "type": "num",
+     "q": "A car travels at a constant speed of 60 km/h. How far does it travel in 2.5 hours, in km?",
+     "options": [],
+     "answer": "150",
+     "accept": [],
+     "hint": "Distance = speed × time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqu4ii610ae57d",
+     "subject": "math",
+     "type": "num",
+     "q": "A conversion graph between miles and kilometres is a straight line through (0, 0) and (50 miles, 80 km). Use it to convert 25 miles into kilometres.",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "25 is half of 50.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nmf731uaxpkr",
+     "subject": "math",
+     "type": "num",
+     "q": "Using the same conversion graph (50 miles = 80 km), convert 120 km into miles.",
+     "options": [],
+     "answer": "75",
+     "accept": [],
+     "hint": "Find how many km are in 1 mile first, or scale 80 km up to 120 km.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c3on141ob8p32",
+     "subject": "math",
+     "type": "mc",
+     "q": "Why does a conversion graph between miles and kilometres pass through the origin?",
+     "options": [
+      "Because 0 miles is equal to 0 km",
+      "Because miles and km are the same",
+      "Because all graphs start at zero",
+      "Because the line is steep"
+     ],
+     "answer": "Because 0 miles is equal to 0 km",
+     "accept": [],
+     "hint": "What is zero distance in the other unit?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g4irjg1wwyc0n",
+     "subject": "math",
+     "type": "num",
+     "q": "A taxi cost graph starts at £3 on the cost axis and goes up by £2 for every mile travelled. What is the cost of a 6-mile journey, in pounds?",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Start with the fixed charge, then add the cost per mile.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1441hn8kdf38z",
+     "subject": "math",
+     "type": "open",
+     "q": "Two runners are shown on the same distance-time graph. Explain how you could use the graph to decide which runner was faster and who finished first.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the steepness of each line and where each line reaches the finishing distance.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Argumentação: tese e argumentos",
+   "questions": [
+    {
+     "id": "r4sjb571uz117y",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em um texto argumentativo, o que é a tese?",
+     "options": [
+      "A opinião principal que o autor defende",
+      "O título do texto",
+      "Um exemplo usado no texto",
+      "A última frase do texto"
+     ],
+     "answer": "A opinião principal que o autor defende",
+     "accept": [],
+     "hint": "Pense no ponto de vista que o texto inteiro quer provar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1aag2d11413ogr",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é um argumento?",
+     "options": [
+      "Uma razão ou prova que sustenta a tese",
+      "Uma pergunta feita ao leitor",
+      "A apresentação do autor",
+      "Uma descrição de personagem"
+     ],
+     "answer": "Uma razão ou prova que sustenta a tese",
+     "accept": [],
+     "hint": "Ele responde à pergunta: por que eu deveria concordar?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrwymxy839e2e",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Leia: \"As escolas deveriam ter mais aulas ao ar livre, pois o contato com a natureza melhora a concentração.\" Qual é a tese?",
+     "options": [
+      "As escolas deveriam ter mais aulas ao ar livre",
+      "O contato com a natureza melhora a concentração",
+      "A natureza é bonita",
+      "Os alunos não gostam da sala de aula"
+     ],
+     "answer": "As escolas deveriam ter mais aulas ao ar livre",
+     "accept": [],
+     "hint": "A tese é o que o autor quer que aconteça ou que o leitor aceite.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruavwf55mxq2n",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na mesma frase (\"As escolas deveriam ter mais aulas ao ar livre, pois o contato com a natureza melhora a concentração.\"), qual parte é o argumento?",
+     "options": [
+      "O contato com a natureza melhora a concentração",
+      "As escolas deveriam ter mais aulas",
+      "Aulas ao ar livre",
+      "As escolas deveriam"
+     ],
+     "answer": "O contato com a natureza melhora a concentração",
+     "accept": [],
+     "hint": "Veja o que vem depois da palavra que indica explicação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "repmjt71aky2nu",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas palavras costuma introduzir um argumento (uma causa ou explicação)?",
+     "options": [
+      "porque",
+      "embora",
+      "portanto",
+      "mas"
+     ],
+     "answer": "porque",
+     "accept": [],
+     "hint": "Procure a palavra que responde \"por quê?\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xni0c41z7p62",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas palavras costuma introduzir uma conclusão?",
+     "options": [
+      "portanto",
+      "porque",
+      "pois",
+      "embora"
+     ],
+     "answer": "portanto",
+     "accept": [],
+     "hint": "Ela indica uma consequência do que foi dito antes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l1lyfbmxjtvl",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama a parte final de um texto argumentativo, que retoma a tese e fecha o raciocínio?",
+     "options": [],
+     "answer": "conclusão",
+     "accept": [
+      "conclusao",
+      "a conclusão"
+     ],
+     "hint": "É o contrário de introdução.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri82q2k7g1da",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em que parte do texto argumentativo a tese costuma aparecer pela primeira vez?",
+     "options": [
+      "Na introdução",
+      "Só na conclusão",
+      "No título apenas",
+      "Em nenhuma parte"
+     ],
+     "answer": "Na introdução",
+     "accept": [],
+     "hint": "O leitor precisa saber logo o que será defendido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ua8cf63onjjy",
+     "subject": "pt",
+     "type": "mc",
+     "q": "\"Segundo uma pesquisa feita com os alunos da escola, 7 em cada 10 preferem o recreio mais longo.\" Que tipo de argumento é esse?",
+     "options": [
+      "Argumento por dados",
+      "Argumento de autoridade",
+      "Argumento por exemplo",
+      "Argumento por comparação"
+     ],
+     "answer": "Argumento por dados",
+     "accept": [],
+     "hint": "Repare nos números.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r161qehzjdafxj",
+     "subject": "pt",
+     "type": "mc",
+     "q": "\"Como afirmam médicos especialistas em sono, adolescentes precisam dormir de 8 a 10 horas por noite.\" Que tipo de argumento é esse?",
+     "options": [
+      "Argumento de autoridade",
+      "Argumento por exemplo",
+      "Argumento por dados",
+      "Argumento por comparação"
+     ],
+     "answer": "Argumento de autoridade",
+     "accept": [],
+     "hint": "Quem está sendo citado como fonte?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2d5k7l1kwu5iq",
+     "subject": "pt",
+     "type": "mc",
+     "q": "\"Na minha turma, depois que o recreio aumentou, as brigas diminuíram.\" Que tipo de argumento é esse?",
+     "options": [
+      "Argumento por exemplo",
+      "Argumento de autoridade",
+      "Argumento por dados",
+      "Argumento por definição"
+     ],
+     "answer": "Argumento por exemplo",
+     "accept": [],
+     "hint": "É um caso concreto que aconteceu.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xaw9bz1aibcxn",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama o ponto de vista contrário que o autor apresenta para depois mostrar que ele é fraco?",
+     "options": [],
+     "answer": "contra-argumento",
+     "accept": [
+      "contra argumento",
+      "contra-argumentos",
+      "contra-argumentação",
+      "contra argumentação"
+     ],
+     "hint": "A palavra começa com o prefixo \"contra\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtg48e71y8b9nv",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase apresenta um fato, e não uma opinião?",
+     "options": [
+      "A água ferve a 100 °C ao nível do mar.",
+      "Matemática é a matéria mais legal.",
+      "O inverno é a melhor estação.",
+      "Ler no papel é mais gostoso."
+     ],
+     "answer": "A água ferve a 100 °C ao nível do mar.",
+     "accept": [],
+     "hint": "Um fato pode ser comprovado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xtf2681ejd5e2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Tese: \"O uso do celular deveria ser limitado no recreio.\" Qual argumento sustenta melhor essa tese?",
+     "options": [
+      "Sem o celular, os alunos conversam e brincam mais entre si.",
+      "Os celulares têm câmeras muito boas.",
+      "Muitos alunos ganharam celular no aniversário.",
+      "O recreio dura vinte minutos."
+     ],
+     "answer": "Sem o celular, os alunos conversam e brincam mais entre si.",
+     "accept": [],
+     "hint": "Procure a frase que dá um motivo para limitar o celular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8rnsf6u15gtj",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual evidência é mais confiável para defender que a leitura melhora o vocabulário?",
+     "options": [
+      "Uma pesquisa com centenas de estudantes",
+      "Um boato ouvido no ônibus",
+      "A opinião de um colega sem explicação",
+      "Um comentário anônimo sem fonte"
+     ],
+     "answer": "Uma pesquisa com centenas de estudantes",
+     "accept": [],
+     "hint": "Pense em qual delas pode ser verificada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r65bb7k1x3b6h5",
+     "subject": "pt",
+     "type": "open",
+     "q": "Escreva uma tese sobre o uso de uniforme escolar e um argumento que a sustente.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Comece dizendo se você é a favor ou contra e depois explique o porquê.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_leit": {
+   "topic": "Literatura indígena contemporânea",
+   "questions": [
+    {
+     "id": "r11vi8se1achh1m",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que caracteriza a literatura indígena contemporânea?",
+     "options": [
+      "Obras escritas por autores indígenas, a partir do próprio ponto de vista",
+      "Histórias sobre indígenas escritas apenas por viajantes europeus",
+      "Lendas inventadas por autores de outros países",
+      "Textos escritos só em séculos passados"
+     ],
+     "answer": "Obras escritas por autores indígenas, a partir do próprio ponto de vista",
+     "accept": [],
+     "hint": "Pense em quem escreve e de onde fala.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rntemddw50u5a",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Antes de serem publicadas em livros, muitas histórias dos povos indígenas eram passadas de geração em geração principalmente pela…",
+     "options": [
+      "oralidade",
+      "televisão",
+      "internet",
+      "pintura em tela"
+     ],
+     "answer": "oralidade",
+     "accept": [],
+     "hint": "Pense nos mais velhos contando histórias aos mais novos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roi814h1v3ooou",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Como se chama a tradição de transmitir histórias, saberes e memórias pela fala, dos mais velhos para os mais novos?",
+     "options": [],
+     "answer": "tradição oral",
+     "accept": [
+      "oralidade",
+      "tradicao oral",
+      "a oralidade",
+      "a tradição oral"
+     ],
+     "hint": "A palavra vem de \"boca\" em latim.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry6ikut194gbva",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Na literatura indígena contemporânea, o território costuma aparecer como…",
+     "options": [
+      "um lugar ligado à memória, aos ancestrais e ao modo de vida",
+      "apenas um terreno para vender",
+      "um cenário sem importância",
+      "um lugar onde ninguém vive"
+     ],
+     "answer": "um lugar ligado à memória, aos ancestrais e ao modo de vida",
+     "accept": [],
+     "hint": "Pense na relação entre a terra e as histórias de um povo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l8rqwb1yigsub",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual é a principal diferença entre um texto escrito POR um autor indígena e um texto escrito SOBRE indígenas por alguém de fora?",
+     "options": [
+      "A voz e o ponto de vista de quem conta",
+      "O tamanho da letra",
+      "O número de páginas",
+      "A cor da capa"
+     ],
+     "answer": "A voz e o ponto de vista de quem conta",
+     "accept": [],
+     "hint": "Quem fala sobre a própria experiência?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j8r1c11ygr4io",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "A frase \"Indígena de verdade vive na floresta e não usa celular\" é um exemplo de…",
+     "options": [
+      "estereótipo",
+      "argumento científico",
+      "metáfora",
+      "rima"
+     ],
+     "answer": "estereótipo",
+     "accept": [],
+     "hint": "É uma ideia simplificada e generalizada sobre um grupo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6d95kkbpnnvb",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Um jovem indígena que mora em uma grande cidade e usa celular deixa de ser indígena?",
+     "options": [
+      "Não, a identidade depende do pertencimento a um povo, não de onde a pessoa mora",
+      "Sim, porque mudou de lugar",
+      "Sim, porque usa tecnologia",
+      "Só se ele quiser"
+     ],
+     "answer": "Não, a identidade depende do pertencimento a um povo, não de onde a pessoa mora",
+     "accept": [],
+     "hint": "Identidade tem a ver com origem, cultura e comunidade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lg9u1p1duuhrj",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Quantos povos indígenas diferentes existem hoje no Brasil, aproximadamente?",
+     "options": [
+      "Mais de 200",
+      "Cerca de 10",
+      "Apenas 1",
+      "Exatamente 50"
+     ],
+     "answer": "Mais de 200",
+     "accept": [],
+     "hint": "Lembre que há muitos povos, cada um com sua cultura.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jyy8tw1weduh7",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Em 2008, uma lei brasileira tornou obrigatório nas escolas o ensino de…",
+     "options": [
+      "história e cultura afro-brasileira e indígena",
+      "apenas língua inglesa",
+      "programação de computadores",
+      "xadrez"
+     ],
+     "answer": "história e cultura afro-brasileira e indígena",
+     "accept": [],
+     "hint": "A lei trata das raízes do povo brasileiro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r136gwghehi67w",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Como se chama a área reconhecida oficialmente pelo Estado brasileiro como de posse permanente de um povo indígena?",
+     "options": [],
+     "answer": "terra indígena",
+     "accept": [
+      "terras indígenas",
+      "terra indigena",
+      "TI"
+     ],
+     "hint": "São duas palavras: a segunda é \"indígena\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbuhq4yb8ap8a",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que significa \"demarcação\" de uma terra indígena?",
+     "options": [
+      "A definição oficial dos limites dessa terra",
+      "A venda da terra para empresas",
+      "A construção de uma estrada",
+      "A mudança de nome de uma cidade"
+     ],
+     "answer": "A definição oficial dos limites dessa terra",
+     "accept": [],
+     "hint": "Pense na palavra \"marca\" ou \"marco\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxen7od1cpa8pv",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Um recurso comum em obras de autores indígenas contemporâneos é…",
+     "options": [
+      "misturar narrativas tradicionais com a vida atual",
+      "evitar falar da natureza",
+      "escrever só sobre o passado distante",
+      "usar apenas personagens estrangeiros"
+     ],
+     "answer": "misturar narrativas tradicionais com a vida atual",
+     "accept": [],
+     "hint": "Pense em passado e presente juntos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uqhsbbv3a8pv",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Em muitos textos de autores indígenas, a natureza aparece como…",
+     "options": [
+      "parte da comunidade, com quem se convive e se tem respeito",
+      "um simples recurso para ser explorado",
+      "algo distante e sem valor",
+      "um inimigo a ser vencido"
+     ],
+     "answer": "parte da comunidade, com quem se convive e se tem respeito",
+     "accept": [],
+     "hint": "Pense em relação, e não em uso.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e10orb1k15v2b",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Por que a escrita é importante para muitos autores indígenas hoje?",
+     "options": [
+      "Para registrar a memória do seu povo e combater preconceitos",
+      "Para substituir completamente a tradição oral",
+      "Para esconder suas histórias",
+      "Para copiar autores de outros países"
+     ],
+     "answer": "Para registrar a memória do seu povo e combater preconceitos",
+     "accept": [],
+     "hint": "Pense em memória e em respeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wdiv5y152vj8k",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Na literatura indígena, a palavra \"identidade\" se refere principalmente a…",
+     "options": [
+      "quem a pessoa é e a que povo e cultura ela pertence",
+      "o documento com foto",
+      "o apelido usado na escola",
+      "a roupa que a pessoa veste"
+     ],
+     "answer": "quem a pessoa é e a que povo e cultura ela pertence",
+     "accept": [],
+     "hint": "Não é o documento, é o sentimento de pertencer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fcrryq1cc28o2",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Por que você acha que é importante ler histórias contadas por autores indígenas, e não apenas histórias sobre eles?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em quem conhece melhor a própria experiência.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "sci": {
+   "topic": "Electric circuits and current",
+   "questions": [
+    {
+     "id": "r663lvz1fkszce",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is the unit of electric current?",
+     "options": [
+      "Ampere",
+      "Volt",
+      "Ohm",
+      "Watt"
+     ],
+     "answer": "Ampere",
+     "accept": [],
+     "hint": "It is often shortened to 'amp'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qs2u5qv48hv",
+     "subject": "sci",
+     "type": "short",
+     "q": "Which instrument is used to measure electric current?",
+     "options": [],
+     "answer": "ammeter",
+     "accept": [
+      "an ammeter",
+      "Ammeter"
+     ],
+     "hint": "Its name comes from the unit of current.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqy0ynftcgp6e",
+     "subject": "sci",
+     "type": "mc",
+     "q": "How must an ammeter be connected in a circuit?",
+     "options": [
+      "In series",
+      "In parallel",
+      "Across the cell only",
+      "It does not need to be connected"
+     ],
+     "answer": "In series",
+     "accept": [],
+     "hint": "The current has to flow through the meter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18s3pvicl7r2e",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is electric current?",
+     "options": [
+      "A flow of electric charge",
+      "A store of energy in a battery",
+      "The push from a cell",
+      "The resistance of a wire"
+     ],
+     "answer": "A flow of electric charge",
+     "accept": [],
+     "hint": "Think of something moving around the circuit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw39lpxuw456t",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which circuit symbol represents a lamp (bulb)?",
+     "options": [
+      "A circle with a cross inside",
+      "A circle with the letter A inside",
+      "A long thin line next to a short thick line",
+      "A zigzag line"
+     ],
+     "answer": "A circle with a cross inside",
+     "accept": [],
+     "hint": "The ammeter symbol also uses a circle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6d9jsh1igmel5",
+     "subject": "sci",
+     "type": "short",
+     "q": "A circle with the letter A inside it is the circuit symbol for which component?",
+     "options": [],
+     "answer": "ammeter",
+     "accept": [
+      "an ammeter",
+      "Ammeter"
+     ],
+     "hint": "The letter stands for the unit it measures.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri2qwyfwhc8z",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which circuit symbol represents a single cell?",
+     "options": [
+      "A long thin line next to a short thick line",
+      "A circle with a cross inside",
+      "A rectangle",
+      "A circle with the letter V inside"
+     ],
+     "answer": "A long thin line next to a short thick line",
+     "accept": [],
+     "hint": "A battery symbol is made of two or more of these.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r164nyxdvl3mfb",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What does an open switch do in a circuit?",
+     "options": [
+      "It breaks the circuit so no current flows",
+      "It makes the current bigger",
+      "It stores charge",
+      "It measures the current"
+     ],
+     "answer": "It breaks the circuit so no current flows",
+     "accept": [],
+     "hint": "A complete loop is needed for current to flow.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j5sajy13i78rs",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which of these materials is a good electrical conductor?",
+     "options": [
+      "Copper",
+      "Plastic",
+      "Rubber",
+      "Wood"
+     ],
+     "answer": "Copper",
+     "accept": [],
+     "hint": "Electrical wires are usually made of it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcikw421d0wnld",
+     "subject": "sci",
+     "type": "mc",
+     "q": "In a series circuit with two lamps, one lamp breaks. What happens to the other lamp?",
+     "options": [
+      "It goes out",
+      "It gets brighter",
+      "It stays the same",
+      "It flashes"
+     ],
+     "answer": "It goes out",
+     "accept": [],
+     "hint": "In series there is only one path for the current.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmza6tbyw842r",
+     "subject": "sci",
+     "type": "num",
+     "q": "In a series circuit, an ammeter next to the cell reads 0.4 A. What will an ammeter placed between the two lamps read, in amps?",
+     "options": [],
+     "answer": "0.4",
+     "accept": [],
+     "hint": "In a series circuit, is the current the same everywhere?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpgbbud1cittdh",
+     "subject": "sci",
+     "type": "num",
+     "q": "In a parallel circuit, the ammeter in the main wire reads 0.9 A. One branch has a current of 0.3 A. What is the current in the other branch, in amps?",
+     "options": [],
+     "answer": "0.6",
+     "accept": [],
+     "hint": "The currents in the branches add up to the current in the main wire.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9k3q571c1rbct",
+     "subject": "sci",
+     "type": "num",
+     "q": "Convert 250 mA (milliamps) into amps.",
+     "options": [],
+     "answer": "0.25",
+     "accept": [],
+     "hint": "There are 1000 mA in 1 A.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzzs92dwhcz2y",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Why do scientists draw circuit diagrams using standard symbols?",
+     "options": [
+      "So that anyone can understand the diagram",
+      "Because pictures of components are not allowed",
+      "To make circuits work faster",
+      "To show the colour of the wires"
+     ],
+     "answer": "So that anyone can understand the diagram",
+     "accept": [],
+     "hint": "Think about people in different countries reading the same diagram.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtdqxxcxb9pz6",
+     "subject": "sci",
+     "type": "mc",
+     "q": "A student adds a second cell, facing the same way, to a series circuit with one lamp. What happens to the current?",
+     "options": [
+      "It increases",
+      "It decreases",
+      "It stays the same",
+      "It becomes zero"
+     ],
+     "answer": "It increases",
+     "accept": [],
+     "hint": "More cells give a bigger push to the charge.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cjo30y2kc2jx",
+     "subject": "sci",
+     "type": "open",
+     "q": "Explain why the lights in a house are usually connected in parallel rather than in series.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what happens to the other lights if one bulb breaks or is switched off.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Rio que Não Desistiu",
+   "premise": "Kauã, um menino guarani de 13 anos que mora em São Paulo, recebe um trabalho escolar sobre a história da família e, ouvindo a avó na aldeia, descobre o valor da memória, da identidade e do território, enquanto a comunidade enfrenta uma cerca que ameaça suas terras.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Quem conta a minha história?",
+     "synopsis": "Kauã recebe um trabalho da escola sobre a história da família e decide passar o fim de semana na aldeia da avó, perto da serra.",
+     "text": "Na segunda-feira, o professor Renato escreveu no quadro uma pergunta que ocupou a lousa inteira: “Quem conta a minha história?”. Depois explicou que cada aluno do oitavo ano teria um mês para descobrir as histórias da própria família e transformá-las em um texto. Kauã copiou a pergunta no caderno e ficou olhando para ela como quem olha para uma porta trancada.\nEle tinha treze anos, morava com a mãe em um apartamento pequeno na zona oeste de São Paulo e sabia de cor o caminho do metrô até a escola. O que ele não sabia direito era a história do lado da família da mãe, que é guarani. A avó, Vó Jaciara, morava numa aldeia perto da serra, a duas horas de ônibus da cidade. Kauã ia lá nas férias, comia mandioca assada, jogava bola com os primos e voltava. Nunca tinha perguntado muita coisa.\n— Mãe, a senhora sabe as histórias da Vó? — perguntou ele no jantar.\nA mãe sorriu de um jeito cansado.\n— Sei algumas. Mas quem sabe mesmo é ela. Histórias assim não moram em livro, filho. Moram na boca de quem lembra.\nNa sexta-feira à tarde, Kauã pegou o ônibus com a mochila, o carregador do celular e um caderno novo. Pela janela, os prédios foram ficando baixos, depois viraram casas, depois viraram mato. Quando desceu no ponto de terra, a avó já esperava, de chinelo e lenço na cabeça, como se adivinhasse a hora.\nÀ noite, perto do fogo, os primos menores pediram uma história. Vó Jaciara ajeitou-se no banquinho e começou a contar sobre um rio que, muito tempo atrás, mudou de caminho para fugir de quem queria prendê-lo. “O rio não foi embora”, ela disse. “Ele só aprendeu a andar por outro lugar, mas continuou sendo rio.” As crianças riram quando ela imitou o barulho da água batendo nas pedras.\nKauã percebeu que não estava ouvindo só uma lenda. Era como se a avó estivesse falando de pessoas, de gente que precisou mudar de lugar e continuou sendo quem era. Ele pegou o celular, hesitou e perguntou baixinho:\n— Vó, posso gravar a senhora contando?\nEla olhou para o aparelho, depois para o neto.\n— Pode. Mas não basta gravar. Tem que escutar com o corpo inteiro. A história só fica com quem presta atenção.\nNaquela noite, deitado na rede, Kauã escreveu a primeira frase do trabalho: “A minha história começa num rio que não desistiu de ser rio.” Ainda não sabia o que viria depois, mas já não via a pergunta do professor como uma porta trancada. Via como uma trilha.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é a pergunta que o professor Renato escreve no quadro?",
+       "options": [],
+       "answer": "Quem conta a minha história?",
+       "accept": [
+        "Quem conta a minha história",
+        "quem conta a minha história?"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Kauã mora com a mãe?",
+       "options": [
+        "Em um apartamento na zona oeste de São Paulo",
+        "Na aldeia perto da serra",
+        "Em uma casa no litoral",
+        "Em outra cidade, longe de São Paulo"
+       ],
+       "answer": "Em um apartamento na zona oeste de São Paulo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quanto tempo de ônibus leva da cidade até a aldeia da avó?",
+       "options": [
+        "Duas horas",
+        "Meia hora",
+        "Cinco horas",
+        "Um dia inteiro"
+       ],
+       "answer": "Duas horas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que é a história que Vó Jaciara conta perto do fogo?",
+       "options": [
+        "Um rio que mudou de caminho",
+        "Uma onça que aprendeu a voar",
+        "Uma árvore que falava",
+        "Uma estrela que caiu na serra"
+       ],
+       "answer": "Um rio que mudou de caminho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a mãe quer dizer com “Histórias assim não moram em livro. Moram na boca de quem lembra”?",
+       "options": [
+        "Que essas histórias são transmitidas pela fala dos mais velhos",
+        "Que a avó não sabe ler",
+        "Que os livros são proibidos na aldeia",
+        "Que as histórias são inventadas na hora"
+       ],
+       "answer": "Que essas histórias são transmitidas pela fala dos mais velhos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauã percebe ao ouvir a história do rio?",
+       "options": [
+        "Que ela também fala de pessoas que mudaram de lugar sem deixar de ser quem eram",
+        "Que o rio da história fica em outro país",
+        "Que a avó estava brincando com os primos",
+        "Que a história era igual a um filme que ele viu"
+       ],
+       "answer": "Que ela também fala de pessoas que mudaram de lugar sem deixar de ser quem eram",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a pergunta do professor deixa de parecer uma “porta trancada” para Kauã?",
+       "options": [
+        "Porque ele encontra um caminho para começar o trabalho ouvindo a avó",
+        "Porque o professor muda o trabalho",
+        "Porque a mãe faz o trabalho por ele",
+        "Porque ele desiste do trabalho"
+       ],
+       "answer": "Porque ele encontra um caminho para começar o trabalho ouvindo a avó",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a avó diz que não basta gravar, que é preciso “escutar com o corpo inteiro”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Índio de verdade",
+     "synopsis": "Na escola, um colega repete um estereótipo sobre indígenas, e Kauã precisa decidir se responde ou fica calado.",
+     "text": "Na segunda-feira, a turma se dividiu em grupos para contar o que tinha descoberto. Lívia, colega de Kauã desde o quinto ano, falou do bisavô italiano que chegou de navio. Téo contou que os avós vieram do Nordeste num caminhão, com uma panela de barro no colo. Quando chegou a vez de Kauã, ele mostrou o áudio da avó contando a história do rio.\nDavi, que estava no grupo ao lado, esticou o pescoço.\n— Peraí. Você é índio? Mas você tem celular, mora em prédio e joga videogame. Índio de verdade mora na floresta.\nAlguns riram. Kauã sentiu o rosto esquentar. Por um segundo quis fingir que não tinha ouvido, como já tinha feito outras vezes. Mas lembrou do rio da história, que não deixava de ser rio só porque mudava de caminho.\n— Eu sou guarani, como a minha mãe e a minha avó — disse, devagar. — E você, que usa celular, deixou de ser brasileiro?\nDavi ficou sem resposta. O professor Renato, que tinha escutado tudo, se aproximou e pediu licença para transformar aquilo numa conversa com a sala inteira.\n— Vamos pensar juntos — disse ele. — Uma pessoa deixa de pertencer ao seu povo porque usa tecnologia ou porque mora na cidade?\nOs alunos começaram a responder. Lívia lembrou que a família dela fala português e não italiano, mas continua fazendo a receita de macarrão da bisavó todo domingo. Téo disse que o avô mora em São Paulo há quarenta anos e ainda fala com o sotaque do sertão. O professor escreveu no quadro a palavra “estereótipo” e explicou que é uma ideia simplificada, repetida tantas vezes que parece verdade, mas que apaga as diferenças entre as pessoas.\n— A identidade não é uma fotografia antiga — disse ele. — Ela tem raízes, mas também cresce.\nNo fim da aula, Davi se aproximou da mesa de Kauã, meio sem jeito.\n— Foi mal. Eu só repeti o que vi num desenho animado.\n— Tudo bem — respondeu Kauã. — Eu também não sabia muita coisa até sexta-feira.\nOs dois riram, e Davi perguntou se podia ouvir o resto do áudio. Ouviram juntos, dividindo o fone.\nNaquela noite, Kauã ligou para a avó e contou o que tinha acontecido. Do outro lado da linha, Vó Jaciara ficou um tempo em silêncio.\n— Quando eu era menina, também me perguntavam isso — disse ela. — Eu ficava quieta. Que bom que você falou. Mas lembra: responder com raiva fecha a porta; responder com a verdade abre.\nKauã anotou a frase no caderno, logo abaixo da primeira. O trabalho já tinha duas páginas.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de onde vieram os avós de Téo?",
+       "options": [
+        "Do Nordeste",
+        "Da Itália",
+        "Do Japão",
+        "Do Sul do Brasil"
+       ],
+       "answer": "Do Nordeste",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do colega que diz que “índio de verdade mora na floresta”?",
+       "options": [],
+       "answer": "Davi",
+       "accept": [
+        "davi"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauã pergunta a Davi como resposta?",
+       "options": [
+        "Se ele deixou de ser brasileiro por usar celular",
+        "Se ele já foi à floresta",
+        "Se ele sabe falar guarani",
+        "Se ele gosta de videogame"
+       ],
+       "answer": "Se ele deixou de ser brasileiro por usar celular",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que palavra o professor escreve no quadro?",
+       "options": [],
+       "answer": "estereótipo",
+       "accept": [
+        "estereotipo",
+        "Estereótipo"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual exemplo Lívia dá sobre a própria família?",
+       "options": [
+        "Continuam fazendo a receita de macarrão da bisavó",
+        "Ainda falam italiano em casa",
+        "Voltaram a morar na Itália",
+        "Vieram de navio no ano passado"
+       ],
+       "answer": "Continuam fazendo a receita de macarrão da bisavó",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o professor quer dizer com “A identidade não é uma fotografia antiga”?",
+       "options": [
+        "Que a identidade tem raízes, mas pode mudar e crescer com o tempo",
+        "Que as fotos antigas devem ser jogadas fora",
+        "Que ninguém tem identidade",
+        "Que a identidade depende da aparência"
+       ],
+       "answer": "Que a identidade tem raízes, mas pode mudar e crescer com o tempo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Davi parece se sentir no fim da aula?",
+       "options": [
+        "Arrependido e curioso para ouvir mais",
+        "Orgulhoso do que disse",
+        "Irritado com o professor",
+        "Indiferente a tudo"
+       ],
+       "answer": "Arrependido e curioso para ouvir mais",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a avó diz que “responder com raiva fecha a porta; responder com a verdade abre”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: A figueira e a cerca",
+     "synopsis": "Na aldeia, a avó leva Kauã até uma figueira antiga e explica por que a terra guarda memórias; no caminho, eles encontram uma cerca nova.",
+     "text": "No sábado seguinte, Kauã voltou à aldeia. Dessa vez levou duas perguntas escritas no caderno: “O que é território para a senhora?” e “Por que a gente fala da terra como se ela fosse gente?”. A avó leu as perguntas, riu e calçou as botinas.\n— Pergunta assim não se responde sentada. Vem.\nEles subiram uma trilha estreita, passando por uma roça de milho e por um pequeno córrego. A avó andava devagar, mas sem parar, cumprimentando árvores como quem cumprimenta vizinhos. Depois de meia hora, chegaram a uma figueira enorme, com raízes que pareciam braços abraçando o chão.\n— Foi aqui que meu avô me contou a história do rio — disse Vó Jaciara. — E foi aqui que sua mãe aprendeu a subir em árvore. Embaixo desta figueira a gente fazia reunião, festa, despedida. Entende agora? Território não é só o chão onde a gente pisa. É onde a nossa memória mora.\nKauã olhou para a árvore e tentou imaginar todas aquelas pessoas ali, de épocas diferentes, sentadas na mesma sombra. Pela primeira vez, a palavra “ancestral” pareceu ter rosto.\n— Então, se alguém derrubar a figueira…\n— Derruba um pedaço da nossa história junto — completou a avó.\nNa volta, pegaram outro caminho, mais perto da estrada. Foi ali que viram a cerca. Era de arame novo, brilhante, com estacas de madeira ainda cheirando a serragem. Uma placa dizia: “Propriedade particular. Futuro empreendimento.”\nA avó parou. O rosto dela, que tinha ficado leve perto da figueira, endureceu.\n— Isso não estava aqui no mês passado.\n— Eles podem fazer isso, vó?\n— Essa parte da terra está em discussão faz muitos anos. A gente espera a demarcação, que é quando o governo reconhece oficialmente os limites da terra indígena. Enquanto não sai, aparece cerca.\nKauã tirou o celular do bolso e fotografou a placa, a cerca e o caminho de terra que ela cortava. Não sabia bem para quê, mas sentiu que precisava guardar aquilo.\nÀ noite, a comunidade se reuniu na casa de reza para conversar sobre a cerca. Os mais velhos falaram primeiro, depois os adultos, depois os jovens. Kauã ficou num canto, ouvindo. Ninguém gritou, mas todo mundo estava preocupado.\nAntes de dormir, ele escreveu no caderno a resposta para as duas perguntas da manhã: “Território é onde a memória mora. A gente fala da terra como se fosse gente porque, para nós, ela é parente.” Depois desenhou, numa margem, uma figueira com raízes em forma de braços e, do lado, uma linha cheia de pontinhos de arame.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantas perguntas Kauã leva escritas no caderno?",
+       "options": [
+        "Duas",
+        "Uma",
+        "Três",
+        "Cinco"
+       ],
+       "answer": "Duas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que árvore a avó mostra a Kauã?",
+       "options": [
+        "Uma figueira",
+        "Um ipê",
+        "Uma mangueira",
+        "Uma palmeira"
+       ],
+       "answer": "Uma figueira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que acontecia embaixo da árvore, segundo a avó?",
+       "options": [
+        "Reuniões, festas e despedidas",
+        "Aulas de matemática",
+        "Uma feira de frutas",
+        "Jogos de futebol"
+       ],
+       "answer": "Reuniões, festas e despedidas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que Kauã e a avó encontram no caminho de volta, perto da estrada?",
+       "options": [],
+       "answer": "uma cerca",
+       "accept": [
+        "cerca",
+        "uma cerca nova",
+        "a cerca",
+        "cerca de arame"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como a avó explica a palavra “demarcação”?",
+       "options": [
+        "Quando o governo reconhece oficialmente os limites da terra indígena",
+        "Quando se planta uma nova roça",
+        "Quando se faz uma festa na aldeia",
+        "Quando se constrói uma estrada"
+       ],
+       "answer": "Quando o governo reconhece oficialmente os limites da terra indígena",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa dizer que a palavra “ancestral” “pareceu ter rosto” para Kauã?",
+       "options": [
+        "Que ele passou a imaginar pessoas reais da família ligadas àquele lugar",
+        "Que ele viu um rosto desenhado na árvore",
+        "Que ele encontrou uma fotografia antiga",
+        "Que ele esqueceu o significado da palavra"
+       ],
+       "answer": "Que ele passou a imaginar pessoas reais da família ligadas àquele lugar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o rosto da avó “endureceu” ao ver a cerca?",
+       "options": [
+        "Porque a cerca ameaçava uma parte da terra ligada à história da comunidade",
+        "Porque ela estava cansada da caminhada",
+        "Porque a placa estava escrita errado",
+        "Porque ela queria comprar o terreno"
+       ],
+       "answer": "Porque a cerca ameaçava uma parte da terra ligada à história da comunidade",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Kauã sentiu que precisava fotografar a cerca, mesmo sem saber para quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: Caderno de dois mundos",
+     "synopsis": "Kauã escreve um conto que mistura a história do rio com a vida na cidade e decide lê-lo no sarau da escola.",
+     "text": "Durante a semana, Kauã tentou escrever o trabalho como um relatório, com datas e explicações. Ficou chato. Apagou. Tentou escrever como poema. Ficou forçado. Apagou de novo. Na quarta-feira, sentado no metrô lotado, teve uma ideia: e se o rio da história da avó passasse por São Paulo?\nComeçou a escrever ali mesmo, de pé, apoiando o caderno no ombro. No conto, um menino guarani chamado Ara ouvia, debaixo do asfalto da avenida, o barulho de um rio escondido. Ninguém mais ouvia. Ara seguia o som pelas ruas, passando por bancas de jornal, pontos de ônibus e prédios espelhados, até descobrir que o rio continuava vivo, só que correndo por baixo da cidade, esperando alguém lembrar dele.\nNo intervalo, mostrou o texto para Lívia.\n— Isso é seu? — ela perguntou, os olhos arregalados. — Kauã, você tem que ler no sarau!\nO sarau da escola seria na sexta-feira. Kauã sentiu o estômago dar voltas só de pensar em ler na frente de todo mundo. Mas Lívia não desistiu: ajudou a cortar frases repetidas, sugeriu um final mais forte e treinou com ele a leitura em voz alta, marcando com lápis as pausas.\n— Você lê rápido demais quando fica nervoso — disse ela. — Respira nos pontos. A história da sua avó também tinha pausa, não tinha?\nNa quinta-feira, Kauã ligou para Vó Jaciara e leu o conto pelo telefone. Quando terminou, ouviu só o barulho da chuva do outro lado.\n— Vó? A senhora não gostou?\n— Gostei — disse ela, com a voz diferente. — Você pegou uma história velha e deu uma casa nova para ela. É isso que os nossos escritores fazem. Escrevem para a memória não ficar só na boca dos velhos, porque um dia os velhos vão embora.\nNo sarau, a quadra estava cheia de cadeiras de plástico. Kauã subiu no palco improvisado com o caderno tremendo na mão. Respirou nos pontos, como Lívia ensinou. Quando chegou na parte em que Ara encosta o ouvido no chão da avenida e escuta o rio, a quadra ficou em silêncio total. No final, ele levantou os olhos e viu Davi aplaudindo de pé, ao lado do professor Renato.\nDepois, uma menina do sexto ano veio perguntar se o rio existia de verdade.\n— Muitos rios de São Paulo estão debaixo das ruas — respondeu Kauã, lembrando de uma aula de geografia. — A gente só esqueceu de escutar.\nEm casa, ele colou no caderno um papelzinho com o título do conto: “O rio debaixo da avenida”. Embaixo, escreveu: “Escrever também é um jeito de defender a memória.”",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Kauã tem a ideia para o conto?",
+       "options": [
+        "No metrô lotado",
+        "Na aldeia, perto do fogo",
+        "Na biblioteca da escola",
+        "No ponto de ônibus"
+       ],
+       "answer": "No metrô lotado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do menino guarani do conto de Kauã?",
+       "options": [],
+       "answer": "Ara",
+       "accept": [
+        "ara"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Ara ouve debaixo do asfalto da avenida?",
+       "options": [
+        "O barulho de um rio escondido",
+        "Um trem subterrâneo",
+        "Vozes de pessoas",
+        "Uma música antiga"
+       ],
+       "answer": "O barulho de um rio escondido",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual conselho Lívia dá a Kauã para a leitura em voz alta?",
+       "options": [
+        "Respirar nos pontos",
+        "Ler o mais rápido possível",
+        "Ler sem olhar para o caderno",
+        "Ler bem baixinho"
+       ],
+       "answer": "Respirar nos pontos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o título do conto de Kauã?",
+       "options": [],
+       "answer": "O rio debaixo da avenida",
+       "accept": [
+        "o rio debaixo da avenida"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó quer dizer com “Você pegou uma história velha e deu uma casa nova para ela”?",
+       "options": [
+        "Que Kauã recontou uma narrativa tradicional em um cenário atual",
+        "Que Kauã mudou de casa",
+        "Que a história foi esquecida",
+        "Que Kauã copiou um livro"
+       ],
+       "answer": "Que Kauã recontou uma narrativa tradicional em um cenário atual",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a quadra fica em silêncio total durante a leitura?",
+       "options": [
+        "Porque o público está envolvido com a história",
+        "Porque a luz acabou",
+        "Porque ninguém está prestando atenção",
+        "Porque o professor pediu silêncio"
+       ],
+       "answer": "Porque o público está envolvido com a história",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Kauã escreveu que “escrever também é um jeito de defender a memória”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A voz dos jovens",
+     "synopsis": "A comunidade organiza uma reunião sobre a cerca, e os jovens da aldeia pedem a Kauã que ajude a escrever uma carta.",
+     "text": "Duas semanas depois, a cerca tinha avançado mais cinquenta metros. Os mais velhos decidiram fazer uma grande reunião e convidaram também os parentes que moravam na cidade. Kauã e a mãe foram juntos, num sábado de céu fechado.\nNa casa de reza, as pessoas se sentaram em roda. O cacique falou sobre os anos de espera pela demarcação, sobre os documentos já entregues e sobre a importância de agir com calma e união. Uma liderança explicou que a comunidade tinha direito de ser ouvida antes de qualquer obra que afetasse a terra. Kauã anotava tudo, com medo de esquecer.\nDepois, Yara, uma prima dois anos mais velha, levantou a mão.\n— Os jovens querem ajudar — disse ela. — A gente pensou em escrever uma carta para ser lida na audiência da prefeitura e publicada nas redes da aldeia. Mas a carta precisa explicar por que essa terra importa, de um jeito que quem é de fora entenda.\nTodos os olhares foram para Kauã. A avó tinha contado para a comunidade sobre o conto e o sarau.\n— Eu? — ele perguntou, quase sem voz.\n— Você sabe falar com as duas pontas — disse Yara. — Com a aldeia e com a cidade.\nNaquela tarde, sentados na varanda, os jovens trabalharam juntos. Yara sabia as datas e os nomes dos documentos. Outro primo, Tiago, sabia desenhar mapas. Kauã organizou as ideias. Começaram com a tese, como o professor Renato ensinava: “Esta terra deve ser protegida, porque nela vivem a nossa memória, o nosso alimento e o nosso futuro.” Depois listaram os argumentos: a figueira onde as gerações se reuniam, o córrego que abastece as roças, as fotos da cerca com data, os anos de espera pela demarcação.\n— Falta uma coisa — disse Kauã. — Uma história. Se a gente só colocar dados, as pessoas leem e esquecem. Se tiver uma história, elas lembram.\nEntão ele escreveu um parágrafo sobre a figueira com raízes em forma de braços, sobre a mãe dele subindo nos galhos quando era criança e sobre a avó ouvindo, embaixo da sombra, a história do rio que não desistiu de ser rio.\nQuando leram a carta em voz alta para os mais velhos, Vó Jaciara fechou os olhos. Ao final, o cacique acenou com a cabeça.\n— Está boa. Mas quem vai ler na audiência é a Yara. E você, Kauã, vai ao lado dela.\nNa volta para a cidade, a mãe segurou a mão do filho no ônibus.\n— Sabe o que eu vi hoje? — ela perguntou. — Eu vi você sendo ponte.\nKauã não respondeu. Ficou olhando pela janela, onde o mato ia virando casa e as casas iam virando prédio, e pensou que, talvez, ser ponte fosse exatamente isso: ligar dois lados sem deixar de pertencer a nenhum deles.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quanto a cerca tinha avançado depois de duas semanas?",
+       "options": [
+        "Cinquenta metros",
+        "Cinco metros",
+        "Um quilômetro",
+        "Nada"
+       ],
+       "answer": "Cinquenta metros",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da prima que propõe escrever uma carta?",
+       "options": [],
+       "answer": "Yara",
+       "accept": [
+        "yara"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a carta seria lida?",
+       "options": [
+        "Na audiência da prefeitura",
+        "No sarau da escola",
+        "Em um programa de rádio",
+        "Na festa da aldeia"
+       ],
+       "answer": "Na audiência da prefeitura",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a habilidade de Tiago?",
+       "options": [
+        "Desenhar mapas",
+        "Tocar violão",
+        "Falar inglês",
+        "Fotografar"
+       ],
+       "answer": "Desenhar mapas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a tese da carta?",
+       "options": [
+        "Esta terra deve ser protegida, porque nela vivem a nossa memória, o nosso alimento e o nosso futuro",
+        "A prefeitura deve construir uma escola na aldeia",
+        "Os jovens devem morar na cidade",
+        "A figueira deve ser cortada"
+       ],
+       "answer": "Esta terra deve ser protegida, porque nela vivem a nossa memória, o nosso alimento e o nosso futuro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Kauã insiste em colocar uma história na carta?",
+       "options": [
+        "Porque as pessoas esquecem dados, mas lembram de histórias",
+        "Porque a carta estava curta demais",
+        "Porque o cacique pediu",
+        "Porque ele não sabia os dados"
+       ],
+       "answer": "Porque as pessoas esquecem dados, mas lembram de histórias",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a mãe quer dizer ao chamar Kauã de “ponte”?",
+       "options": [
+        "Que ele liga a aldeia e a cidade sem deixar de pertencer às duas",
+        "Que ele gosta de engenharia",
+        "Que ele vai construir uma ponte na aldeia",
+        "Que ele está sempre viajando"
+       ],
+       "answer": "Que ele liga a aldeia e a cidade sem deixar de pertencer às duas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o cacique decidiu que Yara leria a carta, e não Kauã?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A estrada alagada",
+     "synopsis": "Uma chuva forte impede Kauã de ir à aldeia no dia combinado, e uma conversa por telefone com a avó muda o jeito como ele vê o próprio papel.",
+     "text": "Na véspera da audiência, choveu como Kauã nunca tinha visto. A água desceu a serra com força, o córrego da aldeia transbordou e a estrada de terra virou um rio de lama. O ônibus que levaria Kauã e a mãe foi cancelado. A audiência também foi adiada para a semana seguinte.\nKauã passou a manhã inteira andando pelo apartamento, olhando as notícias no celular e a chuva escorrendo pela janela. Tinha medo pela figueira, pelas casas, pela roça de milho. Às onze horas, o telefone tocou. Era a avó.\n— Está todo mundo bem — disse ela antes de qualquer coisa. — A água entrou em duas casas, mas os parentes já estão ajudando. A figueira está lá, firme. Ela já viu muita chuva.\nKauã soltou o ar que nem sabia que estava segurando.\n— Vó, eu queria estar aí.\n— Eu sei. Mas escuta: hoje você vai fazer outra coisa. Pega o caderno.\nDurante quase uma hora, Vó Jaciara contou histórias que Kauã nunca tinha ouvido. Contou da avó dela, que sabia o nome de todas as plantas que curavam dor de barriga. Contou da primeira vez que viu a cidade grande e achou que os prédios eram montanhas quadradas. Contou de uma festa em que todo mundo dançou até o sol nascer debaixo da figueira. Kauã escrevia rápido, abreviando palavras, desenhando setas.\n— Por que a senhora está me contando tudo isso agora? — ele perguntou, quando ela fez uma pausa.\nA avó demorou a responder.\n— Porque eu estou ficando velha, menino. E porque eu percebi uma coisa vendo a chuva levar a estrada: as histórias também podem ser levadas, se ninguém segurar. Eu contei para a sua mãe. Agora conto para você. Um dia, você vai contar para alguém. É assim que a gente continua.\nKauã olhou para o caderno, cheio de letras tortas. De repente, aquilo pesou na mão de um jeito novo. Não era mais só um trabalho da escola. Era um pedaço da família guardado em papel.\n— Vó, e se eu esquecer alguma coisa?\n— Vai esquecer. Todo mundo esquece. Por isso a gente conta de novo, e de novo, e de novo. A história não precisa ser igual toda vez. Precisa ser verdadeira.\nÀ tarde, a chuva parou. Kauã copiou as anotações a limpo e, com a ajuda da mãe, gravou um áudio lendo cada história, para mandar de volta para a avó. No fim da gravação, acrescentou uma frase que não estava no caderno:\n— Vó, essas histórias agora também moram em mim.\nDo outro lado, horas depois, chegou uma mensagem de voz curta. Era só a avó rindo, e depois dizendo: “Então elas estão bem guardadas.”",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Kauã e a mãe não conseguem ir à aldeia?",
+       "options": [
+        "Porque a chuva alagou a estrada e o ônibus foi cancelado",
+        "Porque a mãe precisou trabalhar",
+        "Porque Kauã ficou doente",
+        "Porque a avó pediu que não fossem"
+       ],
+       "answer": "Porque a chuva alagou a estrada e o ônibus foi cancelado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com a audiência?",
+       "options": [
+        "Foi adiada para a semana seguinte",
+        "Foi cancelada para sempre",
+        "Aconteceu sem a comunidade",
+        "Foi feita por telefone"
+       ],
+       "answer": "Foi adiada para a semana seguinte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em quantas casas da aldeia a água entrou?",
+       "options": [
+        "Duas",
+        "Nenhuma",
+        "Dez",
+        "Todas"
+       ],
+       "answer": "Duas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que a avó pede para Kauã pegar ao telefone?",
+       "options": [],
+       "answer": "o caderno",
+       "accept": [
+        "caderno",
+        "um caderno",
+        "seu caderno"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como a avó descreveu os prédios quando viu a cidade grande pela primeira vez?",
+       "options": [
+        "Como montanhas quadradas",
+        "Como árvores de pedra",
+        "Como caixas de sapato",
+        "Como gigantes dormindo"
+       ],
+       "answer": "Como montanhas quadradas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que relação a avó faz entre a chuva e as histórias?",
+       "options": [
+        "Assim como a chuva leva a estrada, as histórias podem se perder se ninguém as guardar",
+        "Que as histórias só podem ser contadas em dias de chuva",
+        "Que a chuva apaga a memória das pessoas",
+        "Que as histórias falam sempre da chuva"
+       ],
+       "answer": "Assim como a chuva leva a estrada, as histórias podem se perder se ninguém as guardar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o caderno passa a “pesar na mão de um jeito novo”?",
+       "options": [
+        "Porque Kauã percebe que ele guarda um pedaço da memória da família",
+        "Porque ficou molhado com a chuva",
+        "Porque tinha muitas folhas",
+        "Porque ele estava cansado"
+       ],
+       "answer": "Porque Kauã percebe que ele guarda um pedaço da memória da família",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a avó diz que a história “não precisa ser igual toda vez. Precisa ser verdadeira”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: Vozes da Terra",
+     "synopsis": "Na feira de trabalhos da escola, a turma apresenta a revista que criou, e Vó Jaciara visita a cidade com uma notícia sobre a audiência.",
+     "text": "No último dia do projeto, a turma do oitavo ano transformou a biblioteca em uma feira. Cada aluno colou seu texto numa revista feita à mão, que ganhou o nome escolhido em votação: “Vozes da Terra”. Na capa, Tiago desenhou, a pedido de Kauã, uma figueira cujas raízes se transformavam em ruas, linhas de metrô e rios.\nKauã ficou na porta, olhando o relógio. A avó tinha prometido vir. Era a primeira vez em muitos anos que ela vinha à cidade sem ser para consulta médica ou para resolver documento. Quando ela apareceu, de saia comprida e colar de sementes, acompanhada da mãe e de Yara, Kauã sentiu um orgulho que não cabia no peito.\nNa mesa dele estavam o conto “O rio debaixo da avenida”, as histórias copiadas do telefonema na chuva e uma cópia da carta dos jovens. Os visitantes paravam, liam, faziam perguntas. Davi, que agora andava sempre perto, explicava para os pais de outros alunos o que era demarcação, usando as palavras que tinha aprendido nas últimas semanas.\nLívia trouxe a mãe para conhecer Vó Jaciara.\n— Foi a senhora que contou a história do rio? — perguntou a mulher.\n— Fui eu. Mas agora ela é dele também — respondeu a avó, apontando para Kauã.\nNo meio da tarde, o professor Renato pediu silêncio e convidou Yara para falar. Ela subiu num banquinho e contou que a audiência, finalmente, tinha acontecido. A carta foi lida, as fotos da cerca foram mostradas, e a comunidade conseguiu um compromisso: a obra ficaria parada até que o processo de demarcação fosse analisado. Não era o fim da luta, explicou ela, mas era um passo importante.\n— E a parte da carta que mais tocou as pessoas — acrescentou Yara — foi a da figueira. Teve gente que veio perguntar onde ela fica.\nOs alunos aplaudiram. Kauã olhou para a avó, que enxugava os olhos com a ponta do lenço.\nNo fim da feira, o professor juntou a turma em roda e perguntou:\n— Então, depois de um mês: quem conta a nossa história?\nVárias respostas surgiram ao mesmo tempo: “os avós”, “a gente mesmo”, “quem escuta”, “todo mundo junto”. Kauã esperou a sala ficar quieta e disse:\n— Acho que quem conta é quem não deixa ela parar. Às vezes é a avó, às vezes é a gente, às vezes é uma árvore.\nNaquela noite, já em casa, Vó Jaciara pediu para dormir na sala, perto da janela, porque queria ver as luzes da cidade. Antes de pegar no sono, chamou o neto.\n— Kauã, no próximo verão, você vai contar uma história para os seus primos pequenos, perto do fogo.\n— Qual, vó?\nEla sorriu, com os olhos já fechando.\n— A sua.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da revista criada pela turma?",
+       "options": [],
+       "answer": "Vozes da Terra",
+       "accept": [
+        "vozes da terra"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Tiago desenhou na capa da revista?",
+       "options": [
+        "Uma figueira com raízes que viram ruas, linhas de metrô e rios",
+        "Um mapa do Brasil",
+        "O rosto de Vó Jaciara",
+        "Um ônibus na estrada de terra"
+       ],
+       "answer": "Uma figueira com raízes que viram ruas, linhas de metrô e rios",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Davi faz durante a feira?",
+       "options": [
+        "Explica aos visitantes o que é demarcação",
+        "Lê o conto de Kauã no palco",
+        "Desenha a capa da revista",
+        "Fica longe da mesa de Kauã"
+       ],
+       "answer": "Explica aos visitantes o que é demarcação",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o resultado da audiência?",
+       "options": [
+        "A obra ficaria parada até a análise do processo de demarcação",
+        "A cerca foi aumentada",
+        "A comunidade perdeu a terra",
+        "A audiência foi adiada de novo"
+       ],
+       "answer": "A obra ficaria parada até a análise do processo de demarcação",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual parte da carta mais tocou as pessoas, segundo Yara?",
+       "options": [
+        "A parte da figueira",
+        "A lista de datas",
+        "O mapa de Tiago",
+        "A assinatura dos jovens"
+       ],
+       "answer": "A parte da figueira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó quer dizer quando afirma que a história do rio “agora é dele também”?",
+       "options": [
+        "Que Kauã passou a guardar e recontar a história da família",
+        "Que Kauã comprou o direito da história",
+        "Que a avó esqueceu a história",
+        "Que a história foi publicada em um jornal"
+       ],
+       "answer": "Que Kauã passou a guardar e recontar a história da família",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que Davi mudou desde o capítulo em que repetiu um estereótipo?",
+       "options": [
+        "Agora ele ajuda a explicar a luta da comunidade a outras pessoas",
+        "Ele continua fazendo piadas",
+        "Ele não vai à feira",
+        "Ele pede para trocar de turma"
+       ],
+       "answer": "Agora ele ajuda a explicar a luta da comunidade a outras pessoas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a avó diz que a história que Kauã vai contar aos primos é “a sua”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
