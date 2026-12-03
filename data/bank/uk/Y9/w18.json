@@ -3030,5 +3030,898 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "Versos da Varanda",
+   "premise": "Lia, uma menina da capital, passa as férias no sertão e ajuda um poeta cego a escrever seus versos, descobrindo o valor da poesia nordestina e da variação linguística.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A varanda do Seu Joaquim",
+     "synopsis": "Lia chega para passar as férias na casa da avó, no sertão, e ouve pela primeira vez os versos de um vizinho cego que todos chamam de poeta.",
+     "text": "O ônibus deixou Lia na praça de Serra Branca no fim da tarde, quando o sol já pintava de laranja as paredes da igreja. Ela tinha catorze anos, uma mochila pesada e a certeza de que as férias na casa da avó Zefa seriam as mais compridas da vida. Não havia shopping, o sinal do celular ia e voltava, e o vento trazia um pó fino que grudava no cabelo.\n— Vem, minha filha, que o café tá passando — disse a avó, puxando a neta pela mão.\nA casa ficava numa rua de terra, ao lado de uma varanda baixa onde um senhor magro, de chapéu de palha, balançava numa rede. Os olhos dele eram claros e parados, como água de açude. A avó contou baixinho que Seu Joaquim tinha perdido a vista havia muitos anos, mas não tinha perdido mais nada.\n— Ele é poeta — explicou. — Poeta de verdade, desses que fazem verso de cabeça.\nLia achou graça. Poeta, para ela, era nome em capa de livro da escola, gente que tinha morrido havia muito tempo. Mas, naquela mesma noite, enquanto os vizinhos se juntavam na calçada para fugir do calor, Seu Joaquim limpou a garganta e começou:\n— \"Nóis mora aqui nesse chão / onde a chuva é visitante, / mas o povo do sertão / tem o peito de diamante...\"\nOs vizinhos bateram palmas. Uma menina pequena repetiu o último verso cantando. Lia, porém, franziu a testa. \"Nóis mora\"? A professora de Português teria sublinhado aquilo de vermelho.\n— Vó, ele fala errado — cochichou.\nA avó Zefa não respondeu de imediato. Serviu o café, sentou-se devagar e olhou para a neta por cima dos óculos.\n— Errado pra quem, Lia?\n— Ué, pra gramática.\n— E você entendeu o que ele disse?\nLia pensou. Tinha entendido tudo: a chuva que quase nunca vinha, o povo que aguentava firme, o peito duro como pedra preciosa. Tinha entendido até mais do que gostaria, porque a imagem do diamante ficou batendo na cabeça dela como um sino.\n— Entendi — admitiu.\n— Então guarde essa pergunta, que ela ainda vai lhe ensinar muita coisa — disse a avó.\nDo outro lado da cerca, Seu Joaquim riu. Tinha ouvido a conversa inteira.\n— A menina da capital tem ouvido bom — falou, virando o rosto na direção dela. — Só falta descobrir que palavra tem sotaque, igual gente.\nNaquela noite, deitada na rede do quarto, Lia escreveu no celular, sem sinal para enviar a ninguém: \"Hoje conheci um poeta. Ele fala diferente. Não sei ainda se isso é bom ou ruim.\" Depois apagou a luz e dormiu ouvindo os grilos.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem Lia foi visitar nas férias?",
+       "options": [
+        "A avó Zefa",
+        "A tia Marta",
+        "Um primo na capital",
+        "Uma amiga da escola"
+       ],
+       "answer": "A avó Zefa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da cidade onde a avó mora?",
+       "options": [],
+       "answer": "Serra Branca",
+       "accept": [
+        "serra branca"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com a visão de Seu Joaquim?",
+       "options": [
+        "Ele perdeu a vista havia muitos anos",
+        "Ele usava óculos muito fortes",
+        "Ele enxergava só de dia",
+        "Ele tinha machucado um olho na feira"
+       ],
+       "answer": "Ele perdeu a vista havia muitos anos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, com que pedra preciosa o poema compara o peito do povo do sertão?",
+       "options": [],
+       "answer": "Diamante",
+       "accept": [
+        "diamante",
+        "o diamante"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual expressão do poema fez Lia franzir a testa?",
+       "options": [
+        "Nóis mora",
+        "Chuva é visitante",
+        "Peito de diamante",
+        "Povo do sertão"
+       ],
+       "answer": "Nóis mora",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó quis mostrar ao perguntar \"Errado pra quem?\"",
+       "options": [
+        "Que Lia tinha entendido o poema, mesmo com o jeito diferente de falar",
+        "Que a gramática não existe",
+        "Que Seu Joaquim nunca erra",
+        "Que Lia deveria voltar para a capital"
+       ],
+       "answer": "Que Lia tinha entendido o poema, mesmo com o jeito diferente de falar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Seu Joaquim quis dizer com \"palavra tem sotaque, igual gente\"?",
+       "options": [
+        "Que o jeito de falar muda de lugar para lugar e faz parte de quem fala",
+        "Que as palavras são pessoas",
+        "Que só gente do sertão tem sotaque",
+        "Que Lia precisava falar mais alto"
+       ],
+       "answer": "Que o jeito de falar muda de lugar para lugar e faz parte de quem fala",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia ficou em dúvida se falar diferente era bom ou ruim?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Os folhetos da feira",
+     "synopsis": "Na feira de sábado, Lia descobre os folhetos de cordel e aprende com Seu Joaquim como se monta uma sextilha.",
+     "text": "No sábado, a avó acordou Lia antes do sol para irem à feira. A rua principal de Serra Branca estava irreconhecível: barracas de lona, cheiro de queijo coalho na brasa, sacos de feijão abertos como bocas, galinhas reclamando nas gaiolas. E, no meio de tudo, um varal de barbante cheio de livrinhos finos pendurados por pregadores de roupa.\n— São folhetos de cordel — explicou a avó. — Por isso o nome: ficam pendurados no cordão.\nLia pegou um. A capa tinha um desenho em preto e branco, com traços grossos, de um vaqueiro montado num cavalo magro. O vendedor, um rapaz de boné chamado Davi, contou que o desenho era feito numa tábua de madeira entalhada, depois passada na tinta e apertada no papel.\n— Xilogravura — disse ele, com orgulho. — Meu pai que fez.\nSeu Joaquim estava ali perto, sentado num banquinho, porque todo sábado Davi lia em voz alta um folheto novo e o poeta gostava de ouvir. Quando percebeu a voz de Lia, chamou:\n— Já sabe contar verso, menina?\n— Contar como?\n— Escute. — E ele recitou, marcando com a mão no joelho:\n— \"Lá na feira de sábado / tem de tudo pra vender, / tem farinha, tem gado, / tem rapadura e lazer, / mas o que eu mais acho bom / é o verso pra se ler.\"\n— Quantas linhas? — perguntou ele.\n— Seis — respondeu Lia, contando nos dedos.\n— Isso se chama sextilha. Agora diga: quais palavras combinam no fim?\nLia repetiu os versos devagar. \"Vender\", \"lazer\", \"ler\"... Eram a segunda, a quarta e a sexta linha. As outras, \"sábado\", \"gado\", \"bom\", ficavam soltas, sem precisar rimar entre si.\n— A segunda, a quarta e a sexta — disse ela, surpresa com a própria descoberta.\n— Pois é. Tem regra, viu? Muita gente pensa que poeta matuto faz verso de qualquer jeito. Faz nada. Tem métrica, tem rima, tem o lugar certo de cada coisa. Só que a régua é o ouvido.\nLia ficou calada. Na escola, tinha estudado rima e estrofe com poemas de livro, e nunca imaginou que um senhor que dizia \"nóis mora\" soubesse tanta regra de cor. Comprou dois folhetos com a mesada: um sobre um cavalo encantado, outro sobre uma enchente que levou uma ponte.\nNa volta, carregando a sacola de frutas, ela perguntou à avó:\n— Vó, então ele sabe a regra da poesia, mas não segue a regra da gramática?\nA avó riu.\n— Ele segue a regra do jeito de falar daqui. Cada lugar tem as suas. O poema dele não é uma prova de redação, Lia. É a voz de um povo.\nÀ noite, Lia leu os dois folhetos inteiros, em voz alta, na varanda. Seu Joaquim, do outro lado da cerca, ia corrigindo o ritmo quando ela tropeçava.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde os folhetos de cordel ficavam expostos na feira?",
+       "options": [
+        "Pendurados num barbante com pregadores",
+        "Empilhados numa mesa de madeira",
+        "Dentro de caixas de papelão",
+        "Colados numa parede"
+       ],
+       "answer": "Pendurados num barbante com pregadores",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da técnica de desenho feita com uma tábua de madeira entalhada?",
+       "options": [],
+       "answer": "Xilogravura",
+       "accept": [
+        "xilogravura",
+        "a xilogravura"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem fez o desenho da capa que Lia segurou?",
+       "options": [
+        "O pai de Davi",
+        "Seu Joaquim",
+        "A avó Zefa",
+        "Um artista da capital"
+       ],
+       "answer": "O pai de Davi",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chama a estrofe de seis versos?",
+       "options": [],
+       "answer": "Sextilha",
+       "accept": [
+        "sextilha",
+        "a sextilha"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais versos da sextilha rimam entre si?",
+       "options": [
+        "O segundo, o quarto e o sexto",
+        "O primeiro, o terceiro e o quinto",
+        "Todos os seis",
+        "Apenas o primeiro e o último"
+       ],
+       "answer": "O segundo, o quarto e o sexto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Seu Joaquim quis dizer com \"a régua é o ouvido\"?",
+       "options": [
+        "Que ele mede o ritmo e a rima escutando os versos",
+        "Que ele usa uma régua para escrever",
+        "Que poesia não tem regra nenhuma",
+        "Que só quem enxerga pode fazer poesia"
+       ],
+       "answer": "Que ele mede o ritmo e a rima escutando os versos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual ideia a avó defende sobre o jeito de falar de Seu Joaquim?",
+       "options": [
+        "Cada lugar tem suas próprias regras de fala",
+        "Ele deveria aprender a falar como na capital",
+        "Poesia não precisa ser entendida",
+        "Só a escola sabe o que é certo"
+       ],
+       "answer": "Cada lugar tem suas próprias regras de fala",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia ficou surpresa ao descobrir que a poesia de Seu Joaquim tinha tantas regras?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O caderno de capa azul",
+     "synopsis": "Seu Joaquim pede a Lia que escreva os poemas que ele guarda de memória, e ela precisa decidir se deve ou não 'corrigir' as palavras dele.",
+     "text": "Numa manhã de calor parado, Seu Joaquim bateu com a bengala no portão.\n— Menina Lia, tem um favor pra lhe pedir.\nEle trazia nas mãos um caderno de capa azul, novinho, ainda com a etiqueta da mercearia. Explicou que tinha mais de cem poemas guardados na cabeça, mas que a cabeça, como a cacimba, um dia seca.\n— Quero que alguém escreva antes que eu esqueça. Você tem letra bonita?\n— Tenho letra normal — respondeu Lia, rindo.\n— Serve.\nComeçaram depois do almoço, na sombra do pé de juazeiro. Seu Joaquim recitava devagar, verso por verso, e Lia escrevia. O primeiro poema era sobre o pai dele, que plantava milho mesmo nos anos sem chuva, \"pruquê quem não planta a esperança / não colhe nem a tristeza\".\nLia parou a caneta no ar. \"Pruquê\". O certo era \"porque\". Ela olhou para o poeta, que esperava com a cabeça inclinada.\n— Seu Joaquim, posso escrever \"porque\" do jeito da escola?\nEle ficou um tempo em silêncio.\n— Diga o verso dos dois jeitos, em voz alta.\nLia leu: \"pruquê quem não planta a esperança\". Depois: \"porque quem não planta a esperança\". Na segunda vez, a frase pareceu andar com um sapato apertado. Ficou mais dura, mais longe do homem que estava ali na frente dela.\n— Mudou alguma coisa? — perguntou ele.\n— Mudou. Parece que... que não é mais o senhor falando.\n— Pois é isso. A palavra do meu verso é a palavra que meu pai falava, que minha mãe falava, que o povo daqui fala. Se você trocar tudo, o poema fica bem penteado, mas perde a alma. Não é que eu não saiba que na escola é diferente. Eu sei. É que aqui é aqui.\nLia pensou nas aulas de Português, em que a professora sempre falava da \"norma-padrão\" para textos formais, como cartas para órgãos públicos ou redações de prova. Pela primeira vez, ela entendeu que a norma-padrão era uma das formas de falar, importante em certas situações, e não a única forma certa de existir.\n— Então vou escrever do seu jeito — decidiu. — Mas posso fazer uma coisa? No fim do caderno, faço uma lista das palavras daqui com o significado, pra quem é de fora entender.\nSeu Joaquim abriu um sorriso que mostrava a falta de um dente.\n— Um dicionário matuto! Essa menina é das minhas.\nNaquela tarde escreveram sete poemas. Na última página, Lia começou a lista: \"pruquê — porque\"; \"cacimba — poço cavado para tirar água\"; \"arribar — ir embora, partir\". A avó, passando com a vassoura, espiou o caderno e não disse nada. Mas Lia viu que ela estava contente.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Seu Joaquim queria que os poemas fossem escritos?",
+       "options": [
+        "Para não se perderem caso ele esquecesse",
+        "Para vender na feira de sábado",
+        "Para participar de uma prova",
+        "Para mandar para um jornal"
+       ],
+       "answer": "Para não se perderem caso ele esquecesse",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de que cor era a capa do caderno?",
+       "options": [],
+       "answer": "Azul",
+       "accept": [
+        "azul"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, debaixo de qual árvore eles trabalharam?",
+       "options": [
+        "Juazeiro",
+        "Mangueira",
+        "Cajueiro",
+        "Pé de milho"
+       ],
+       "answer": "Juazeiro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual palavra do poema Lia pensou em trocar por \"porque\"?",
+       "options": [],
+       "answer": "Pruquê",
+       "accept": [
+        "pruquê",
+        "pruque"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia percebeu ao ler o verso dos dois jeitos?",
+       "options": [
+        "Que, com \"porque\", o verso deixava de soar como a voz do poeta",
+        "Que os dois jeitos soavam iguais",
+        "Que \"pruquê\" não tinha significado",
+        "Que o poema ficava mais curto"
+       ],
+       "answer": "Que, com \"porque\", o verso deixava de soar como a voz do poeta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia passou a entender a norma-padrão?",
+       "options": [
+        "Como uma forma de falar importante em certas situações, mas não a única certa",
+        "Como algo inútil que ninguém usa",
+        "Como o jeito de falar só dos poetas",
+        "Como uma língua estrangeira"
+       ],
+       "answer": "Como uma forma de falar importante em certas situações, mas não a única certa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual solução Lia encontrou para quem é de fora entender os poemas?",
+       "options": [
+        "Fazer uma lista de palavras com seus significados no fim do caderno",
+        "Reescrever todos os poemas na norma-padrão",
+        "Gravar os poemas no celular",
+        "Pedir que a avó explicasse cada verso"
+       ],
+       "answer": "Fazer uma lista de palavras com seus significados no fim do caderno",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a avó ficou contente, mesmo sem dizer nada?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O poema da chuva",
+     "synopsis": "Uma chuva rara cai sobre Serra Branca, e Seu Joaquim compõe um poema que faz Lia entender por que a poesia do sertão fala tanto da terra.",
+     "text": "Fazia duas semanas que Lia estava em Serra Branca quando o céu, de repente, ficou escuro no meio da tarde. As galinhas correram para debaixo do alpendre, o cachorro latiu para o trovão, e a avó Zefa largou a panela no fogo para ir até o terreiro.\n— Vai chover — disse, como quem conta um segredo.\nLia não entendeu por que todo mundo da rua saiu de casa. Na capital, chuva era motivo para correr, reclamar do trânsito, abrir o guarda-chuva. Ali, quando as primeiras gotas grossas bateram no chão de terra e levantaram aquele cheiro de barro quente, os vizinhos ficaram parados, de rosto para cima. Davi, o rapaz da feira, tirou o boné. Uma senhora fez o sinal da cruz. As crianças começaram a pular nas poças que nem existiam ainda.\nSeu Joaquim saiu na varanda com as mãos estendidas, sentindo a água escorrer entre os dedos. Depois falou, sem pressa, como se o verso já estivesse pronto dentro dele havia muito tempo:\n— \"Chegou a chuva, meu povo, / desceu do céu sem aviso, / o sertão nasceu de novo / com a cara de um sorriso; / quem plantou, vai ter o ovo, / o milho e o que for preciso.\"\nA avó secou os olhos com a ponta do avental, e Lia não soube se era chuva ou choro.\nMais tarde, com o caderno azul aberto, Lia perguntou:\n— Seu Joaquim, por que quase todos os seus poemas falam de seca, de chuva, de roça?\n— Porque é a vida da gente, menina. Poeta escreve do que conhece. O povo daqui passou muita precisão. Já vi família arribar pra São Paulo porque a terra não dava nada. Já vi menino sem ter o que comer. O verso é o jeito de contar isso sem ninguém esquecer. E também é o jeito de ter esperança.\nLia escreveu o poema da chuva e, embaixo, anotou uma ideia para não perder: \"A poesia dele não é só bonita. Ela denuncia e consola ao mesmo tempo.\"\nNaquela noite, a chuva parou e a lua apareceu lavada. A avó contou que, quando era moça, tinha passado três anos sem ver uma chuva daquelas. Contou dos carros-pipa, das filas para pegar água, da alegria quando o açude enchia.\n— Por isso a gente comemora — disse. — Quem nunca teve sede não sabe o valor de um copo d'água.\nLia lembrou de todas as vezes que tinha deixado a torneira aberta escovando os dentes. Sentiu um pouco de vergonha, mas também uma coisa nova: vontade de contar aquilo para os amigos da escola. Não do jeito de uma notícia de jornal, mas do jeito que Seu Joaquim contava, com ritmo e com rima, para a história entrar pelo ouvido e ficar no coração.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que os vizinhos fizeram quando começou a chover?",
+       "options": [
+        "Saíram de casa e ficaram olhando para o céu",
+        "Fecharam portas e janelas",
+        "Correram para a igreja",
+        "Foram dormir mais cedo"
+       ],
+       "answer": "Saíram de casa e ficaram olhando para o céu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem tirou o boné quando a chuva começou?",
+       "options": [],
+       "answer": "Davi",
+       "accept": [
+        "davi",
+        "o Davi"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos versos tem o poema da chuva de Seu Joaquim?",
+       "options": [
+        "Seis",
+        "Quatro",
+        "Oito",
+        "Dez"
+       ],
+       "answer": "Seis",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo Seu Joaquim, por que seus poemas falam tanto de seca e de chuva?",
+       "options": [
+        "Porque é a vida que ele e seu povo conhecem",
+        "Porque é um tema fácil de rimar",
+        "Porque a professora pediu",
+        "Porque ele nunca saiu de casa"
+       ],
+       "answer": "Porque é a vida que ele e seu povo conhecem",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos anos a avó disse ter passado sem ver uma chuva forte quando era moça?",
+       "options": [],
+       "answer": "Três",
+       "accept": [
+        "três",
+        "3",
+        "três anos",
+        "3 anos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia quis dizer ao anotar que a poesia \"denuncia e consola\"?",
+       "options": [
+        "Que ela mostra os problemas do povo e também dá esperança",
+        "Que ela é triste e alegre ao mesmo tempo sem motivo",
+        "Que ela acusa as pessoas da cidade",
+        "Que ela serve só para divertir"
+       ],
+       "answer": "Que ela mostra os problemas do povo e também dá esperança",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia sentiu um pouco de vergonha?",
+       "options": [
+        "Lembrou que desperdiçava água ao escovar os dentes",
+        "Tinha chorado na frente dos vizinhos",
+        "Esqueceu o caderno na chuva",
+        "Não sabia fazer um poema"
+       ],
+       "answer": "Lembrou que desperdiçava água ao escovar os dentes",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que contar uma história com ritmo e rima pode fazer as pessoas lembrarem mais dela?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O concurso da escola",
+     "synopsis": "A escola de Serra Branca anuncia um concurso de poesia, e Lia precisa escolher em que voz vai escrever o seu poema.",
+     "text": "Na praça, um cartaz colado no poste anunciava: \"Concurso de Poesia da Escola Municipal de Serra Branca — tema: A minha terra. Aberto a todos os jovens da cidade e visitantes.\" Davi leu o cartaz em voz alta e logo olhou para Lia.\n— Visitante é você.\n— Eu nem sou daqui.\n— Pois então escreve sobre a sua terra.\nLia passou o resto do dia pensando. Sua terra era a capital: prédios, buzinas, metrô lotado, o apartamento no nono andar de onde se via uma faixa estreita de céu. Nada daquilo parecia poesia. Poesia era chuva no sertão, era cavalo magro na xilogravura, era o peito de diamante de Seu Joaquim.\nÀ noite, ela tentou escrever imitando o poeta. \"Nóis vive na capitar / onde o carro é que manda...\" Leu em voz alta e fez careta. Ficou falso, como roupa emprestada que não serve. Ela não falava assim. Usar aquele jeito só para parecer poeta seria quase como zombar dele.\nFoi até a varanda e contou o problema. Seu Joaquim escutou balançando a rede.\n— Você quer escrever igual a mim?\n— Achei que poesia de verdade era assim.\n— Ô, menina. Poesia de verdade é a que tem a voz de quem escreve. A minha voz é do sertão. A sua é da cidade grande, com as gírias de lá, com o jeito dos seus amigos. Não é melhor nem pior. Escreva com a sua língua, mas use o que aprendeu aqui: a métrica, a rima, o olho atento pras coisas pequenas.\nLia voltou para o quarto e começou de novo. Dessa vez falou do porteiro que cumprimentava todo mundo pelo nome, da vizinha que cuidava das plantas na varanda minúscula, do barulho do metrô que parecia um rio de ferro debaixo da terra. Usou \"mano\" num verso e \"tipo assim\" em outro, porque era assim que ela falava com os amigos. E manteve as sextilhas, com rima na segunda, quarta e sexta linhas, do jeito que tinha aprendido na feira.\nNo dia do concurso, o pátio da escola estava cheio. Uma menina leu um poema sobre o rio seco. Um menino, sobre a avó benzedeira. Quando chegou a vez de Lia, as pernas tremeram. Mas ela leu.\nNinguém riu do \"mano\". Pelo contrário: uma garotinha da primeira fila repetiu a palavra baixinho, achando graça e gostando. No fim, Lia não ganhou o primeiro lugar, que ficou com o poema do rio seco. Ganhou uma menção honrosa e um aplauso comprido.\nNa volta para casa, Seu Joaquim, que tinha ido de braço dado com a avó, disse só uma frase:\n— Agora o sertão conhece a sua terra, e você conhece a nossa. Isso vale mais do que medalha.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o tema do concurso de poesia?",
+       "options": [],
+       "answer": "A minha terra",
+       "accept": [
+        "minha terra",
+        "a minha terra"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia morava na capital?",
+       "options": [
+        "Num apartamento no nono andar",
+        "Numa casa com quintal grande",
+        "Numa chácara afastada",
+        "Num sobrado perto da praia"
+       ],
+       "answer": "Num apartamento no nono andar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o primeiro poema de Lia ficou ruim?",
+       "options": [
+        "Ela tentou imitar um jeito de falar que não era o dela",
+        "Ela esqueceu de colocar rimas",
+        "O poema era muito curto",
+        "Ela escreveu em outra língua"
+       ],
+       "answer": "Ela tentou imitar um jeito de falar que não era o dela",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual conselho Seu Joaquim deu a Lia?",
+       "options": [
+        "Escrever com a própria voz, usando o que aprendeu sobre métrica e rima",
+        "Copiar um poema da feira",
+        "Desistir do concurso",
+        "Escrever só na norma-padrão"
+       ],
+       "answer": "Escrever com a própria voz, usando o que aprendeu sobre métrica e rima",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, a que Lia comparou o barulho do metrô?",
+       "options": [
+        "Um rio de ferro debaixo da terra",
+        "Um trovão no sertão",
+        "Uma cantoria de viola",
+        "Um bando de galinhas"
+       ],
+       "answer": "Um rio de ferro debaixo da terra",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que prêmio Lia recebeu no concurso?",
+       "options": [],
+       "answer": "Menção honrosa",
+       "accept": [
+        "uma menção honrosa",
+        "menção honrosa"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra a reação da garotinha da primeira fila ao ouvir \"mano\"?",
+       "options": [
+        "Que o jeito de falar de outro lugar despertou curiosidade, e não deboche",
+        "Que ela não entendeu nada do poema",
+        "Que ela achou a palavra errada",
+        "Que ela queria ir embora"
+       ],
+       "answer": "Que o jeito de falar de outro lugar despertou curiosidade, e não deboche",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Seu Joaquim disse que conhecer a terra do outro vale mais do que medalha?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A cantoria do sábado",
+     "synopsis": "Dois cantadores se enfrentam num desafio de viola, e Lia descobre que o improviso também tem regras e respeito.",
+     "text": "A notícia correu pela cidade na quarta-feira: no sábado haveria cantoria no galpão da associação. Dois cantadores de viola viriam de cidades vizinhas para um desafio. A avó Zefa passou o vestido de flores e Seu Joaquim engraxou as botinas.\n— Cantoria é coisa séria — explicou ele a Lia. — É poesia feita na hora, na frente de todo mundo. Não tem borracha.\nO galpão estava cheio de cadeiras de plástico e de gente abanando chapéu. No pequeno palco, dois homens afinavam as violas: um baixinho de camisa vermelha, chamado Expedito, e um alto e calado, de nome Benedito. Davi sussurrou que os dois eram amigos havia trinta anos, mas que no palco pareciam inimigos.\nO apresentador pediu ao público um mote, que é o assunto ou o verso final que os cantadores precisam usar. Uma senhora gritou do fundo:\n— \"Quem tem fé não perde o rumo!\"\nE os dois começaram. Expedito cantava uma estrofe, Benedito respondia outra, sempre terminando com o mote. Um provocava o outro: falava da barriga do colega, da viola desafinada, do time de futebol que nunca ganhava. O público ria e batia palmas a cada rima bem encaixada. Lia percebeu que cada um precisava pegar a última rima do outro para começar a sua estrofe, como num jogo de passar a bola.\n— Eles combinaram isso antes? — perguntou ela.\n— Combinaram nada — disse Seu Joaquim. — É tudo de cabeça. Por isso é difícil. Tem que pensar na rima, na métrica, no mote e ainda achar graça, tudo ao mesmo tempo.\nNo meio da cantoria, Benedito fez uma brincadeira um pouco mais pesada sobre a cidade de Expedito. O público ficou em silêncio. Expedito parou de tocar por um segundo, sorriu e respondeu com uma estrofe tão bonita sobre a amizade dos dois que o galpão inteiro se levantou para aplaudir. Benedito tirou o chapéu e fez uma reverência.\n— Viu? — disse Seu Joaquim. — No desafio, a gente pode provocar, mas não pode humilhar. Quem humilha perde, mesmo que rime melhor.\nNo fim, o apresentador declarou empate, como quase sempre acontecia. Os dois cantadores se abraçaram e desceram do palco para tomar café com o público.\nNa volta, Lia ia contando sílabas nos dedos sem perceber. Tinha decorado uma das estrofes de Expedito e a repetia baixinho.\n— Seu Joaquim, o senhor já cantou desafio?\n— Cantei muito, na mocidade. Depois que perdi a vista, preferi o verso mais calmo, de varanda. Mas a cabeça ainda dá suas voltas.\nE, como para provar, improvisou ali mesmo, no meio da rua escura, uma sextilha sobre a menina da capital que agora contava verso até andando. Lia riu tanto que precisou parar para respirar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, onde aconteceu a cantoria?",
+       "options": [],
+       "answer": "No galpão da associação",
+       "accept": [
+        "galpão da associação",
+        "no galpão",
+        "galpão"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem eram os dois cantadores?",
+       "options": [
+        "Expedito e Benedito",
+        "Davi e Joaquim",
+        "Expedito e Davi",
+        "Benedito e Joaquim"
+       ],
+       "answer": "Expedito e Benedito",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que é um mote na cantoria?",
+       "options": [
+        "O assunto ou verso final que os cantadores precisam usar",
+        "O nome da viola",
+        "O prêmio do vencedor",
+        "A música de abertura"
+       ],
+       "answer": "O assunto ou verso final que os cantadores precisam usar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual foi o mote pedido pela senhora do fundo?",
+       "options": [],
+       "answer": "Quem tem fé não perde o rumo",
+       "accept": [
+        "quem tem fé não perde o rumo",
+        "Quem tem fé não perde o rumo!"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Expedito reagiu à brincadeira pesada de Benedito?",
+       "options": [
+        "Respondeu com uma estrofe bonita sobre a amizade dos dois",
+        "Saiu do palco irritado",
+        "Fez uma piada ainda mais pesada",
+        "Parou de cantar até o fim"
+       ],
+       "answer": "Respondeu com uma estrofe bonita sobre a amizade dos dois",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual regra do desafio Seu Joaquim explica a Lia?",
+       "options": [
+        "Pode provocar, mas não pode humilhar",
+        "Quem rima melhor sempre vence",
+        "Não se pode rir durante a cantoria",
+        "Os versos precisam ser combinados antes"
+       ],
+       "answer": "Pode provocar, mas não pode humilhar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que indica que Lia estava cada vez mais envolvida com a poesia?",
+       "options": [
+        "Ela contava sílabas nos dedos sem perceber e repetia uma estrofe",
+        "Ela comprou uma viola na saída",
+        "Ela subiu no palco para cantar",
+        "Ela pediu para voltar para a capital"
+       ],
+       "answer": "Ela contava sílabas nos dedos sem perceber e repetia uma estrofe",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o público aplaudiu de pé a resposta de Expedito?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O folheto de Seu Joaquim",
+     "synopsis": "No fim das férias, o caderno azul vira um folheto impresso, e Lia volta para casa levando uma nova forma de ouvir as palavras.",
+     "text": "Faltava uma semana para Lia voltar à capital quando ela teve a ideia. O caderno azul já tinha quarenta e dois poemas e um dicionário matuto de três páginas. Ela conversou com Davi, e Davi conversou com o pai, aquele que fazia as xilogravuras.\n— Dá pra imprimir — disse o rapaz. — Na gráfica da cidade vizinha. Meu pai faz a capa de presente.\nLia escolheu doze poemas com Seu Joaquim, que pediu para ouvir cada um antes de aprovar. Alguns ele mudou na última hora: trocou uma palavra aqui, um verso ali. Nenhuma das mudanças foi para deixar o texto \"mais correto\". Todas foram para deixar o verso mais bonito no ouvido.\nA capa ficou pronta em três dias: uma xilogravura de um homem de chapéu de palha sentado numa rede, com um pé de juazeiro ao fundo e uma nuvem de chuva chegando. Embaixo, em letras grossas: \"Versos da Varanda\".\nNa sexta-feira, Davi trouxe uma caixa com cem folhetos. Seu Joaquim passou os dedos pela capa, sentindo os sulcos da tinta, e ficou muito tempo calado.\n— Meu pai nunca viu um verso dele em papel — disse, por fim. — Eu tô vendo. Do meu jeito, mas tô vendo.\nNo sábado, os folhetos foram pendurados no varal de barbante da feira, ao lado dos outros. Davi leu o primeiro poema em voz alta, e o povo reconheceu o vizinho. Em duas horas, metade dos folhetos tinha sido vendida. O dinheiro, decidiram juntos, iria para a biblioteca da escola.\nNa última noite, a avó Zefa fez canjica e chamou os vizinhos. Lia leu, na varanda, a última página do folheto, que ela mesma tinha escrito: uma pequena apresentação explicando que aqueles poemas usavam o português falado no sertão, com suas palavras e seus jeitos próprios, e que isso não era erro, mas variação linguística, a riqueza de uma língua que muda conforme o lugar, a idade e a história de quem fala.\n— Quem escreveu isso? — perguntou um vizinho.\n— A menina da capital — respondeu Seu Joaquim, com orgulho. — Que agora é um pouquinho daqui.\nDe manhã, no ônibus, Lia abriu o celular. O sinal tinha voltado. Ela releu a mensagem que tinha escrito na primeira noite: \"Ele fala diferente. Não sei ainda se isso é bom ou ruim.\" Apagou a última frase e escreveu no lugar: \"Ele fala do jeito dele. E é por isso que a poesia dele é tão verdadeira.\"\nPela janela, a serra ia ficando pequena. No colo, Lia levava um folheto autografado com a impressão do polegar de Seu Joaquim, porque ele não podia assinar. Era a dedicatória mais bonita que ela já tinha recebido.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos poemas havia no caderno azul?",
+       "options": [],
+       "answer": "Quarenta e dois",
+       "accept": [
+        "42",
+        "quarenta e dois",
+        "42 poemas"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos poemas foram escolhidos para o folheto?",
+       "options": [
+        "Doze",
+        "Sete",
+        "Quarenta e dois",
+        "Cem"
+       ],
+       "answer": "Doze",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual foi o título do folheto?",
+       "options": [],
+       "answer": "Versos da Varanda",
+       "accept": [
+        "versos da varanda"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Seu Joaquim mudou alguns versos na última hora?",
+       "options": [
+        "Para deixá-los mais bonitos no ouvido",
+        "Para deixá-los mais corretos segundo a gramática",
+        "Porque a gráfica pediu",
+        "Porque Lia não tinha entendido"
+       ],
+       "answer": "Para deixá-los mais bonitos no ouvido",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para onde foi o dinheiro da venda dos folhetos?",
+       "options": [
+        "Para a biblioteca da escola",
+        "Para a gráfica",
+        "Para Seu Joaquim comprar uma viola",
+        "Para a viagem de Lia"
+       ],
+       "answer": "Para a biblioteca da escola",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo o texto de apresentação de Lia, o que é variação linguística?",
+       "options": [
+        "A riqueza de uma língua que muda conforme o lugar, a idade e a história de quem fala",
+        "Um erro comum de quem não estudou",
+        "Uma língua diferente do português",
+        "O jeito de escrever só na poesia"
+       ],
+       "answer": "A riqueza de uma língua que muda conforme o lugar, a idade e a história de quem fala",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a troca da frase na mensagem do celular mostra sobre Lia?",
+       "options": [
+        "Que ela mudou de opinião e passou a valorizar o jeito de falar do poeta",
+        "Que ela esqueceu o que tinha escrito",
+        "Que ela ficou triste por ir embora",
+        "Que ela não gostou das férias"
+       ],
+       "answer": "Que ela mudou de opinião e passou a valorizar o jeito de falar do poeta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a impressão do polegar foi a dedicatória mais bonita que Lia já recebeu?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,1038 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y11",
+ "academic_week": 18,
+ "subjects": {
+  "bio": {
+   "topic": "Codominance, blood groups and sex-linked inheritance",
+   "questions": [
+    {
+     "id": "r14ujip712uwjel",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is meant by codominance?",
+     "options": [
+      "Both alleles in a heterozygote are fully expressed in the phenotype",
+      "One allele completely hides the other",
+      "The two alleles blend to give an intermediate",
+      "Only the recessive allele is expressed"
+     ],
+     "answer": "Both alleles in a heterozygote are fully expressed in the phenotype",
+     "accept": [],
+     "hint": "Think about blood group AB.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2pstp3csz40e",
+     "subject": "bio",
+     "type": "short",
+     "q": "How many different alleles of the gene for ABO blood groups are there?",
+     "options": [],
+     "answer": "3",
+     "accept": [
+      "three",
+      "3 alleles"
+     ],
+     "hint": "Count IA, IB and the recessive one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7fpjcf10g6sld",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which allele for ABO blood groups is recessive?",
+     "options": [
+      "Iᴼ",
+      "Iᴬ",
+      "Iᴮ",
+      "None of them"
+     ],
+     "answer": "Iᴼ",
+     "accept": [],
+     "hint": "It is the allele for blood group O.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c17ijmanwbe",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What blood group does a person with genotype IᴬIᴮ have?",
+     "options": [
+      "AB",
+      "A",
+      "B",
+      "O"
+     ],
+     "answer": "AB",
+     "accept": [],
+     "hint": "Neither allele is dominant over the other.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4jgebl93x7v3",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What blood group does a person with genotype IᴮIᴼ have?",
+     "options": [
+      "B",
+      "O",
+      "AB",
+      "A"
+     ],
+     "answer": "B",
+     "accept": [],
+     "hint": "Iᴼ is recessive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kjq0422bckh",
+     "subject": "bio",
+     "type": "short",
+     "q": "Which genotype is the only one that gives blood group O?",
+     "options": [],
+     "answer": "IᴼIᴼ",
+     "accept": [
+      "IoIo",
+      "IOIO",
+      "Io Io"
+     ],
+     "hint": "The recessive allele must appear twice.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rndfkyc1y9zsls",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A parent with genotype IᴬIᴼ has a child with a parent of genotype IᴮIᴼ. Which blood groups are possible for their children?",
+     "options": [
+      "A, B, AB and O",
+      "A and B only",
+      "AB only",
+      "A, B and AB only"
+     ],
+     "answer": "A, B, AB and O",
+     "accept": [],
+     "hint": "Draw a Punnett square with four boxes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rajccx1fwph85",
+     "subject": "bio",
+     "type": "num",
+     "q": "Parents with genotypes IᴬIᴼ and IᴮIᴼ have a child. What is the probability, as a percentage, that the child has blood group O?",
+     "options": [],
+     "answer": "25",
+     "accept": [],
+     "hint": "Only one of the four boxes in the Punnett square is IᴼIᴼ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roa43nu1ed3o0f",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which pair of sex chromosomes does a human male have?",
+     "options": [
+      "XY",
+      "XX",
+      "YY",
+      "XO"
+     ],
+     "answer": "XY",
+     "accept": [],
+     "hint": "Females are XX.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ej052v2owyp5",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which parent determines the sex of a child?",
+     "options": [
+      "The father, because his sperm can carry X or Y",
+      "The mother, because her eggs can carry X or Y",
+      "Both parents equally",
+      "Neither; it depends on the environment"
+     ],
+     "answer": "The father, because his sperm can carry X or Y",
+     "accept": [],
+     "hint": "All eggs carry the same sex chromosome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cu7xq8dldluv",
+     "subject": "bio",
+     "type": "num",
+     "q": "What is the probability, as a percentage, that any child of two parents will be female?",
+     "options": [],
+     "answer": "50",
+     "accept": [],
+     "hint": "Draw a cross between XX and XY.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fsy35fa1f96l",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is a sex-linked characteristic?",
+     "options": [
+      "One controlled by a gene carried on a sex chromosome",
+      "One that only appears in males",
+      "One that is caused by the environment",
+      "One found only on the Y chromosome in females"
+     ],
+     "answer": "One controlled by a gene carried on a sex chromosome",
+     "accept": [],
+     "hint": "Think about where the gene is located.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lrk4ne12tt6jq",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why is red-green colour blindness more common in males than in females?",
+     "options": [
+      "Males have only one X chromosome, so one recessive allele is expressed",
+      "The allele is on the Y chromosome",
+      "Females cannot inherit the allele",
+      "Males have two copies of the allele"
+     ],
+     "answer": "Males have only one X chromosome, so one recessive allele is expressed",
+     "accept": [],
+     "hint": "The Y chromosome does not carry this gene.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1raf2vi82163t",
+     "subject": "bio",
+     "type": "short",
+     "q": "What term describes a woman with genotype XᴮXᵇ, who has normal colour vision but can pass on the colour-blindness allele?",
+     "options": [],
+     "answer": "Carrier",
+     "accept": [
+      "a carrier",
+      "carrier"
+     ],
+     "hint": "She 'carries' the allele without showing it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x6q6fu1v48j4m",
+     "subject": "bio",
+     "type": "num",
+     "q": "A carrier woman (XᴮXᵇ) and a man with normal vision (XᴮY) have a son. What is the probability, as a percentage, that the son is colour blind?",
+     "options": [],
+     "answer": "50",
+     "accept": [],
+     "hint": "Sons get their X chromosome from their mother.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vuu5q14sn2y5",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain why a colour-blind father cannot pass colour blindness to his sons.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about which sex chromosome a father gives to a son.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bss": {
+   "topic": "Hidrografia: as bacias hidrográficas brasileiras",
+   "questions": [
+    {
+     "id": "r1977h2a9xpfgw",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O que é uma bacia hidrográfica?",
+     "options": [
+      "Área drenada por um rio principal e seus afluentes",
+      "Um lago artificial formado por uma barragem",
+      "O ponto onde o rio deságua no mar",
+      "Um conjunto de poços subterrâneos"
+     ],
+     "answer": "Área drenada por um rio principal e seus afluentes",
+     "accept": [],
+     "hint": "Pense em toda a terra cuja água escorre para o mesmo rio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pef9o91agpu9g",
+     "subject": "bss",
+     "type": "short",
+     "q": "Como se chama a linha de terras mais altas que separa duas bacias hidrográficas?",
+     "options": [],
+     "answer": "Divisor de águas",
+     "accept": [
+      "divisor de águas",
+      "divisores de águas"
+     ],
+     "hint": "É de onde as águas 'se dividem' para lados diferentes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gwkstq1tz5usd",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual é a maior bacia hidrográfica do Brasil e do mundo em área?",
+     "options": [
+      "Bacia Amazônica",
+      "Bacia do São Francisco",
+      "Bacia do Paraná",
+      "Bacia do Tocantins-Araguaia"
+     ],
+     "answer": "Bacia Amazônica",
+     "accept": [],
+     "hint": "Ela ocupa grande parte da Região Norte.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc8ex9714z5tv1",
+     "subject": "bss",
+     "type": "short",
+     "q": "Como se chama o rio que nasce na Serra da Canastra (MG) e é conhecido como 'rio da integração nacional'?",
+     "options": [],
+     "answer": "São Francisco",
+     "accept": [
+      "rio São Francisco",
+      "Velho Chico",
+      "são francisco"
+     ],
+     "hint": "Ele liga o Sudeste ao Nordeste.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pl2e4gzze49s",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual característica do relevo favorece a navegação na maior parte dos rios da Bacia Amazônica?",
+     "options": [
+      "Predomínio de planícies, com rios de baixa declividade",
+      "Predomínio de serras íngremes",
+      "Rios que secam todo ano",
+      "Grande número de cachoeiras"
+     ],
+     "answer": "Predomínio de planícies, com rios de baixa declividade",
+     "accept": [],
+     "hint": "Rios de planalto costumam ter muitas quedas-d'água.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mwo82vmfcct2",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual é o principal aproveitamento econômico da Bacia do Paraná?",
+     "options": [
+      "Geração de energia hidrelétrica",
+      "Pesca em alto-mar",
+      "Transporte de petróleo",
+      "Mineração de ouro no leito"
+     ],
+     "answer": "Geração de energia hidrelétrica",
+     "accept": [],
+     "hint": "Seus rios correm em planaltos, com muitos desníveis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cvi8w6yuojnw",
+     "subject": "bss",
+     "type": "short",
+     "q": "Qual grande usina hidrelétrica binacional fica no rio Paraná, na fronteira entre Brasil e Paraguai?",
+     "options": [],
+     "answer": "Itaipu",
+     "accept": [
+      "itaipu",
+      "usina de Itaipu"
+     ],
+     "hint": "O nome vem do tupi.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r141k0xz1fl1jwy",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Por que os rios de planalto têm grande potencial hidrelétrico?",
+     "options": [
+      "Porque têm desníveis e quedas-d'água",
+      "Porque são sempre mais largos",
+      "Porque correm em planícies",
+      "Porque têm água salgada"
+     ],
+     "answer": "Porque têm desníveis e quedas-d'água",
+     "accept": [],
+     "hint": "A força da água que cai move as turbinas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16j6t10d1k43z",
+     "subject": "bss",
+     "type": "short",
+     "q": "Como se chama uma via de transporte que usa rios navegáveis para levar cargas e pessoas?",
+     "options": [],
+     "answer": "Hidrovia",
+     "accept": [
+      "hidrovia",
+      "hidrovias"
+     ],
+     "hint": "Rodovia usa estradas; ferrovia usa trilhos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk8dzr5gpsmub",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual hidrovia é importante para escoar a produção de grãos do Centro-Oeste e liga cinco países da Bacia do Prata?",
+     "options": [
+      "Hidrovia Paraguai-Paraná",
+      "Hidrovia do São Francisco",
+      "Hidrovia do Amazonas",
+      "Hidrovia do Tietê"
+     ],
+     "answer": "Hidrovia Paraguai-Paraná",
+     "accept": [],
+     "hint": "Ela usa dois rios da Bacia do Prata.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5bceibglkpe9",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual é uma vantagem do transporte hidroviário em relação ao rodoviário?",
+     "options": [
+      "Menor custo para grandes volumes de carga",
+      "Maior velocidade",
+      "Chega a qualquer cidade",
+      "Não depende do nível dos rios"
+     ],
+     "answer": "Menor custo para grandes volumes de carga",
+     "accept": [],
+     "hint": "Pense em quantos caminhões cabem em uma barcaça.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19xz4rxvqu8pm",
+     "subject": "bss",
+     "type": "mc",
+     "q": "No semiárido nordestino, qual é um uso muito importante do rio São Francisco?",
+     "options": [
+      "Irrigação de lavouras, como a fruticultura",
+      "Transporte de minério de ferro para exportação",
+      "Pesca de baleias",
+      "Abastecimento de navios transatlânticos"
+     ],
+     "answer": "Irrigação de lavouras, como a fruticultura",
+     "accept": [],
+     "hint": "Pense no clima seco da região.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1199p2615rm9gp",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O que é um rio intermitente, comum no semiárido?",
+     "options": [
+      "Um rio que seca em parte do ano",
+      "Um rio que nunca seca",
+      "Um rio que corre debaixo da terra",
+      "Um rio que deságua em outro país"
+     ],
+     "answer": "Um rio que seca em parte do ano",
+     "accept": [],
+     "hint": "Pense na estação seca.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx2k7bg1q2kldf",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual é um impacto ambiental comum da construção de grandes barragens?",
+     "options": [
+      "Alagamento de áreas de vegetação e deslocamento de populações",
+      "Aumento da área de florestas",
+      "Fim da erosão no litoral",
+      "Redução do volume do reservatório"
+     ],
+     "answer": "Alagamento de áreas de vegetação e deslocamento de populações",
+     "accept": [],
+     "hint": "A água do reservatório ocupa uma grande área.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xre5gm1vob376",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Por que muitos rios da Bacia Amazônica são usados como 'estradas' pela população local?",
+     "options": [
+      "Porque há poucas rodovias e os rios são extensos e navegáveis",
+      "Porque são proibidos para pesca",
+      "Porque têm pouca água",
+      "Porque correm só em áreas urbanas"
+     ],
+     "answer": "Porque há poucas rodovias e os rios são extensos e navegáveis",
+     "accept": [],
+     "hint": "Pense na densa floresta e nas distâncias da região.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rdgvdu1ig6nyr",
+     "subject": "bss",
+     "type": "open",
+     "q": "Explique por que o rio São Francisco é chamado de 'rio da integração nacional' e cite um uso econômico de suas águas.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense nas regiões que ele atravessa e no clima de parte do seu curso.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus": {
+   "topic": "Economic issues: the business cycle and government economic objectives",
+   "questions": [
+    {
+     "id": "r79sj76rhv8ne",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is the business cycle?",
+     "options": [
+      "The pattern of rises and falls in economic activity over time",
+      "The life cycle of a single product",
+      "The cycle of hiring and training staff",
+      "The order in which a business pays its bills"
+     ],
+     "answer": "The pattern of rises and falls in economic activity over time",
+     "accept": [],
+     "hint": "Think about GDP over several years.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ia9tvo5cnxaf",
+     "subject": "bus",
+     "type": "short",
+     "q": "What do the letters GDP stand for?",
+     "options": [],
+     "answer": "Gross Domestic Product",
+     "accept": [
+      "gross domestic product"
+     ],
+     "hint": "It measures the total value of output in a country.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhdb0jnwj1xlc",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which stage of the business cycle has high demand, low unemployment and rising prices?",
+     "options": [
+      "Boom",
+      "Recession",
+      "Slump",
+      "Recovery"
+     ],
+     "answer": "Boom",
+     "accept": [],
+     "hint": "It is the peak of the cycle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1livvu8yspj08",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A recession is usually defined as GDP falling for at least how long?",
+     "options": [
+      "Two consecutive quarters",
+      "One month",
+      "Five years",
+      "One week"
+     ],
+     "answer": "Two consecutive quarters",
+     "accept": [],
+     "hint": "A quarter is three months.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ubjqkrfubn4q",
+     "subject": "bus",
+     "type": "mc",
+     "q": "During a recession, which type of business is likely to suffer most?",
+     "options": [
+      "A seller of luxury holidays",
+      "A supermarket selling basic food",
+      "A discount store",
+      "A shoe repair shop"
+     ],
+     "answer": "A seller of luxury holidays",
+     "accept": [],
+     "hint": "Which products do consumers give up first when incomes fall?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbnziy8mbpmm",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which stage follows a slump, when output and confidence start to rise again?",
+     "options": [
+      "Recovery",
+      "Boom",
+      "Recession",
+      "Inflation"
+     ],
+     "answer": "Recovery",
+     "accept": [],
+     "hint": "The economy 'recovers' from its lowest point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d8hcn9yukrg0",
+     "subject": "bus",
+     "type": "short",
+     "q": "What is the term for a general rise in the prices of goods and services over time?",
+     "options": [],
+     "answer": "Inflation",
+     "accept": [
+      "inflation"
+     ],
+     "hint": "It reduces the purchasing power of money.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12fer3e1gl6t8o",
+     "subject": "bus",
+     "type": "mc",
+     "q": "How can high inflation affect a business that exports its products?",
+     "options": [
+      "Its products may become less price competitive abroad",
+      "Its exports will always become cheaper",
+      "It will have no effect on exports",
+      "It will pay lower wages"
+     ],
+     "answer": "Its products may become less price competitive abroad",
+     "accept": [],
+     "hint": "Think about prices compared with foreign competitors.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o4gvcs18758t3",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is a government economic objective?",
+     "options": [
+      "Low unemployment",
+      "High inflation",
+      "Falling GDP",
+      "A large trade deficit"
+     ],
+     "answer": "Low unemployment",
+     "accept": [],
+     "hint": "Governments want more people in work.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh862wyjsxznn",
+     "subject": "bus",
+     "type": "num",
+     "q": "A country's GDP rises from $500 billion to $520 billion in one year. What is the percentage economic growth?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Divide the increase by the original value and multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm8i1m21w3szo8",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why does high unemployment cause problems for businesses?",
+     "options": [
+      "Consumers have less income, so demand falls",
+      "Wages always rise quickly",
+      "It is harder to find any workers at all",
+      "Taxes on businesses must be removed"
+     ],
+     "answer": "Consumers have less income, so demand falls",
+     "accept": [],
+     "hint": "Unemployed people have less money to spend.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12y26nuctfnda",
+     "subject": "bus",
+     "type": "short",
+     "q": "What is the term for the unemployment caused by a fall in demand during a recession?",
+     "options": [],
+     "answer": "Cyclical unemployment",
+     "accept": [
+      "cyclical",
+      "cyclical unemployment"
+     ],
+     "hint": "It is linked to the business cycle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14i3fmz1ywi1x9",
+     "subject": "bus",
+     "type": "mc",
+     "q": "During a boom, what is a likely problem for businesses?",
+     "options": [
+      "Shortages of skilled workers and rising costs",
+      "Very low demand for products",
+      "Falling prices for raw materials",
+      "High levels of unemployment"
+     ],
+     "answer": "Shortages of skilled workers and rising costs",
+     "accept": [],
+     "hint": "When everyone is busy, resources become scarce.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k7j6f41xskh4x",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which government objective is supported when exports are greater than imports?",
+     "options": [
+      "A balance of payments surplus",
+      "Higher inflation",
+      "Higher unemployment",
+      "A budget deficit"
+     ],
+     "answer": "A balance of payments surplus",
+     "accept": [],
+     "hint": "It is about money flowing into and out of the country.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raxc2ty11fhx3x",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one way a car manufacturer might respond to the start of a recession.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about demand, costs and prices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc8cxoz1qy5soo",
+     "subject": "bus",
+     "type": "open",
+     "q": "Discuss whether low inflation is always good for businesses. Give a reason for and a reason against.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider stable costs and also the demand for products.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem": {
+   "topic": "Polymers: addition polymerisation and plastics",
+   "questions": [
+    {
+     "id": "resj35310kdxyd",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What is a polymer?",
+     "options": [
+      "A large molecule made from many small repeating units",
+      "A small molecule with a double bond",
+      "An ionic compound",
+      "A mixture of metals"
+     ],
+     "answer": "A large molecule made from many small repeating units",
+     "accept": [],
+     "hint": "'Poly' means many.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn8why07cm15b",
+     "subject": "chem",
+     "type": "short",
+     "q": "What name is given to the small molecules that join together to make a polymer?",
+     "options": [],
+     "answer": "Monomers",
+     "accept": [
+      "monomer",
+      "monomers"
+     ],
+     "hint": "'Mono' means one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a61v1jf92okv",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which feature must a monomer have to undergo addition polymerisation?",
+     "options": [
+      "A carbon–carbon double bond",
+      "Only single bonds",
+      "An -OH group at both ends",
+      "A metal atom"
+     ],
+     "answer": "A carbon–carbon double bond",
+     "accept": [],
+     "hint": "Think about alkenes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3svifs1jszxkf",
+     "subject": "chem",
+     "type": "short",
+     "q": "Name the polymer made from ethene monomers.",
+     "options": [],
+     "answer": "Poly(ethene)",
+     "accept": [
+      "polyethene",
+      "polyethylene",
+      "poly(ethene)",
+      "polythene"
+     ],
+     "hint": "Put 'poly' in front of the monomer's name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc4naa41pvkbbu",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which polymer is made from propene?",
+     "options": [
+      "Poly(propene)",
+      "Poly(ethene)",
+      "Poly(chloroethene)",
+      "Nylon"
+     ],
+     "answer": "Poly(propene)",
+     "accept": [],
+     "hint": "Use the monomer's name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d7ldvi11vzf6y",
+     "subject": "chem",
+     "type": "mc",
+     "q": "In addition polymerisation, what happens to the C=C double bond of each monomer?",
+     "options": [
+      "It opens to form single bonds with neighbouring monomers",
+      "It becomes a triple bond",
+      "It is removed as water",
+      "It stays unchanged"
+     ],
+     "answer": "It opens to form single bonds with neighbouring monomers",
+     "accept": [],
+     "hint": "No other product is formed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xcx1pkiev2jz",
+     "subject": "chem",
+     "type": "mc",
+     "q": "How many products are formed in addition polymerisation?",
+     "options": [
+      "Only one: the polymer",
+      "Two: the polymer and water",
+      "Two: the polymer and carbon dioxide",
+      "Three"
+     ],
+     "answer": "Only one: the polymer",
+     "accept": [],
+     "hint": "Nothing is lost when the monomers join.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bcpk5flgpbbc",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What is the repeat unit of poly(ethene)?",
+     "options": [
+      "–CH₂–CH₂–",
+      "–CH=CH–",
+      "CH₂=CH₂",
+      "–CH₃–CH₃–"
+     ],
+     "answer": "–CH₂–CH₂–",
+     "accept": [],
+     "hint": "The double bond is no longer present in the polymer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d6b32ole2shi",
+     "subject": "chem",
+     "type": "short",
+     "q": "What is the name of the monomer used to make PVC, poly(chloroethene)?",
+     "options": [],
+     "answer": "Chloroethene",
+     "accept": [
+      "chloroethene",
+      "vinyl chloride"
+     ],
+     "hint": "Remove 'poly' from the polymer's name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r179d1b618ykkx6",
+     "subject": "chem",
+     "type": "num",
+     "q": "Ethene has the formula C₂H₄. What is the relative formula mass of ethene? (Ar: C = 12, H = 1)",
+     "options": [],
+     "answer": "28",
+     "accept": [],
+     "hint": "Add 2 × 12 and 4 × 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqgn8bi1hj9yxr",
+     "subject": "chem",
+     "type": "num",
+     "q": "A poly(ethene) chain contains 2000 ethene monomers. What is its relative formula mass, ignoring the end groups? (Mr of ethene = 28)",
+     "options": [],
+     "answer": "56000",
+     "accept": [],
+     "hint": "Each monomer adds the same mass.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xvfinj1pz1btk",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why are most addition polymers described as non-biodegradable?",
+     "options": [
+      "Microorganisms cannot break them down easily",
+      "They dissolve quickly in water",
+      "They react with oxygen in air",
+      "They are made from living things"
+     ],
+     "answer": "Microorganisms cannot break them down easily",
+     "accept": [],
+     "hint": "Think about what decomposes waste in nature.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl2fxx41qmnn25",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What is a problem with burning plastic waste?",
+     "options": [
+      "It can release toxic gases and carbon dioxide",
+      "It produces only water",
+      "It makes the plastic biodegradable",
+      "It requires no energy at all"
+     ],
+     "answer": "It can release toxic gases and carbon dioxide",
+     "accept": [],
+     "hint": "Consider what is released into the atmosphere.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbx330wumru5u",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which is a problem of disposing of plastics in landfill sites?",
+     "options": [
+      "They remain for a very long time and take up space",
+      "They decompose in a few days",
+      "They produce oxygen",
+      "They improve soil quality"
+     ],
+     "answer": "They remain for a very long time and take up space",
+     "accept": [],
+     "hint": "Think about how long plastics last.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfe64xq96or1e",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is it difficult to recycle mixed plastic waste?",
+     "options": [
+      "Different polymers must be sorted and separated first",
+      "Plastics cannot be melted",
+      "All plastics are the same polymer",
+      "Recycling plastics produces gold"
+     ],
+     "answer": "Different polymers must be sorted and separated first",
+     "accept": [],
+     "hint": "Think about how many types of plastic there are.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dirdig9soq42",
+     "subject": "chem",
+     "type": "open",
+     "q": "Describe how ethene molecules form poly(ethene). Refer to the bonds involved.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention the double bond and what it becomes.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
