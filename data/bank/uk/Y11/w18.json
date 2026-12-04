@@ -1032,6 +1032,1024 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Boolean logic: logic gates and their symbols",
+   "questions": [
+    {
+     "id": "r1og690tnh2gbz",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which logic gate has only one input and reverses it?",
+     "options": [
+      "NOT",
+      "AND",
+      "OR",
+      "NAND"
+     ],
+     "answer": "NOT",
+     "accept": [],
+     "hint": "It is also called an inverter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13m0xt6i1fidn",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which logic gate outputs 1 when at least one input is 1?",
+     "options": [
+      "OR",
+      "AND",
+      "NOT",
+      "NOR"
+     ],
+     "answer": "OR",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry8qn1u1cl4hg5",
+     "subject": "comp",
+     "type": "num",
+     "q": "An AND gate has inputs A = 1 and B = 0. What is the output?",
+     "options": [],
+     "answer": "0",
+     "accept": [],
+     "hint": "Are both inputs 1?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r130sbqt12qyblv",
+     "subject": "comp",
+     "type": "num",
+     "q": "An OR gate has inputs A = 0 and B = 1. What is the output?",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "Is at least one input 1?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rek1smx1pj733y",
+     "subject": "comp",
+     "type": "num",
+     "q": "A NOT gate has input A = 0. What is the output?",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "The gate flips the input.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r26ylyt15gacqs",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which logic gate outputs 1 only when its two inputs are different?",
+     "options": [
+      "XOR",
+      "OR",
+      "AND",
+      "NAND"
+     ],
+     "answer": "XOR",
+     "accept": [],
+     "hint": "The name means 'exclusive OR'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg3e90f1ahu87c",
+     "subject": "comp",
+     "type": "num",
+     "q": "A NAND gate has inputs A = 1 and B = 1. What is the output?",
+     "options": [],
+     "answer": "0",
+     "accept": [],
+     "hint": "Work out AND first, then invert it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vhzdjwt0tafg",
+     "subject": "comp",
+     "type": "num",
+     "q": "A NOR gate has inputs A = 0 and B = 0. What is the output?",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "Work out OR first, then invert it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r144rh823ydbef",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many rows (not counting the header) are needed in a truth table for a gate with two inputs?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Each input can be 0 or 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1povsnfl0bd4",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which gate gives the inverted output of an OR gate?",
+     "options": [
+      "NOR",
+      "NAND",
+      "XOR",
+      "AND"
+     ],
+     "answer": "NOR",
+     "accept": [],
+     "hint": "Add 'N' for NOT.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz4adt21pwx96b",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a logic gate symbol, what does the small circle drawn at the output show?",
+     "options": [
+      "The output is inverted",
+      "The gate has three inputs",
+      "The output is always 1",
+      "The gate needs a power supply"
+     ],
+     "answer": "The output is inverted",
+     "accept": [],
+     "hint": "Compare the AND and NAND symbols.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19ctyjgct0jt6",
+     "subject": "comp",
+     "type": "mc",
+     "q": "For inputs 00, 01, 10, 11 a gate gives outputs 1, 1, 1, 0. Which gate is it?",
+     "options": [
+      "NAND",
+      "NOR",
+      "XOR",
+      "OR"
+     ],
+     "answer": "NAND",
+     "accept": [],
+     "hint": "The output is 0 only when both inputs are 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gf7c9bahqyg2",
+     "subject": "comp",
+     "type": "num",
+     "q": "An XOR gate has inputs A = 1 and B = 1. What is the output?",
+     "options": [],
+     "answer": "0",
+     "accept": [],
+     "hint": "Are the inputs different?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq1friv14a9b1t",
+     "subject": "comp",
+     "type": "mc",
+     "q": "The logic expression Q = NOT (A AND B) describes which single gate?",
+     "options": [
+      "NAND",
+      "NOR",
+      "XOR",
+      "OR"
+     ],
+     "answer": "NAND",
+     "accept": [],
+     "hint": "An AND gate followed by an inverter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r132fgc5zxrc90",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain the difference between an OR gate and an XOR gate. Use one row of a truth table to support your answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look at what happens when both inputs are 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mwbi40l1jzo5",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which logic gate outputs 1 only when both inputs are 1?",
+     "options": [
+      "AND",
+      "OR",
+      "XOR",
+      "NOR"
+     ],
+     "answer": "AND",
+     "accept": [],
+     "hint": "Every input must be on for the output to be on.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Case study: Brazil and other emerging economies",
+   "questions": [
+    {
+     "id": "r1j9khlbbuoxs4",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which term describes a country moving from low or middle income towards high income, with rapid growth and industrialisation?",
+     "options": [
+      "Emerging economy",
+      "Command economy",
+      "Developed economy",
+      "Closed economy"
+     ],
+     "answer": "Emerging economy",
+     "accept": [],
+     "hint": "It is 'emerging' onto the world stage.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qjia8c1b9ihxo",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Brazil is a member of which group of large emerging economies?",
+     "options": [
+      "BRICS",
+      "G7",
+      "OPEC",
+      "EU"
+     ],
+     "answer": "BRICS",
+     "accept": [],
+     "hint": "The group's name is made from the first letters of its original members.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15jmmb31xj4xb2",
+     "subject": "econ",
+     "type": "short",
+     "q": "What is the name of Brazil's currency?",
+     "options": [],
+     "answer": "real",
+     "accept": [
+      "the real",
+      "brazilian real",
+      "reais",
+      "the brazilian real"
+     ],
+     "hint": "It was introduced in the 1990s to replace older currencies.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8w43pk1teo3yf",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is one of Brazil's largest exports?",
+     "options": [
+      "Soybeans",
+      "Tea",
+      "Wool",
+      "Whisky"
+     ],
+     "answer": "Soybeans",
+     "accept": [],
+     "hint": "Think about Brazil's huge areas of farmland.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz7timxy8kxcu",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which measure of income inequality runs from 0 to 1, where a higher number means more unequal?",
+     "options": [
+      "Gini coefficient",
+      "Human Development Index",
+      "Consumer Price Index",
+      "Balance of payments"
+     ],
+     "answer": "Gini coefficient",
+     "accept": [],
+     "hint": "It is often shown with a Lorenz curve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcbryng1cwit43",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Brazil has historically had a relatively high Gini coefficient. What does this suggest?",
+     "options": [
+      "Income is unequally distributed",
+      "Income is evenly shared",
+      "Inflation is very low",
+      "Exports are falling"
+     ],
+     "answer": "Income is unequally distributed",
+     "accept": [],
+     "hint": "Higher on this scale means a bigger gap.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bwrrp45piv3x",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What type of policy is Brazil's Bolsa Família programme?",
+     "options": [
+      "A conditional cash transfer to low-income families",
+      "A tariff on imported goods",
+      "A tax on exports",
+      "An interest rate set by the central bank"
+     ],
+     "answer": "A conditional cash transfer to low-income families",
+     "accept": [],
+     "hint": "Families receive money if they meet conditions such as school attendance.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rick48uthut4j",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Brazil's Plano Real, launched in 1994, was mainly designed to tackle which problem?",
+     "options": [
+      "Hyperinflation",
+      "Deforestation",
+      "Rural unemployment",
+      "A trade surplus"
+     ],
+     "answer": "Hyperinflation",
+     "accept": [],
+     "hint": "Prices had been rising extremely quickly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eip6t01xf1gz5",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Clearing the Amazon rainforest for cattle and crops creates costs for third parties, such as climate damage. What are these called?",
+     "options": [
+      "Negative externalities",
+      "Positive externalities",
+      "Economies of scale",
+      "Deflation"
+     ],
+     "answer": "Negative externalities",
+     "accept": [],
+     "hint": "These costs fall on people outside the transaction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r195exjl1jxkkd2",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Many Brazilian workers have jobs without formal contracts or tax registration. What is this part of the economy called?",
+     "options": [
+      "The informal sector",
+      "The public sector",
+      "The quaternary sector",
+      "The primary sector"
+     ],
+     "answer": "The informal sector",
+     "accept": [],
+     "hint": "These jobs are outside official records.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sxll1yclm4tj",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why can depending heavily on exports of primary commodities be risky for an emerging economy?",
+     "options": [
+      "World commodity prices can change sharply",
+      "Commodities can never be sold abroad",
+      "It always causes deflation",
+      "Commodities cannot be taxed"
+     ],
+     "answer": "World commodity prices can change sharply",
+     "accept": [],
+     "hint": "Think about what happens to export earnings when prices fall.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q0wk441odhw5g",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a likely benefit of foreign direct investment (FDI) into an emerging economy such as Brazil?",
+     "options": [
+      "New jobs and technology",
+      "Guaranteed lower inequality",
+      "No need for taxation",
+      "An end to all imports"
+     ],
+     "answer": "New jobs and technology",
+     "accept": [],
+     "hint": "Foreign firms build factories and offices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x98zljypk4ao",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which indicator is most useful for comparing average living standards in Brazil and another country?",
+     "options": [
+      "GDP per capita at purchasing power parity",
+      "Total value of exports",
+      "Population size",
+      "Number of banks"
+     ],
+     "answer": "GDP per capita at purchasing power parity",
+     "accept": [],
+     "hint": "Adjust for population and for differences in prices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u4xmgyf7alsx",
+     "subject": "econ",
+     "type": "short",
+     "q": "What does HDI stand for?",
+     "options": [],
+     "answer": "Human Development Index",
+     "accept": [
+      "human development index"
+     ],
+     "hint": "It combines income, education and life expectancy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruom9bh1qgd4mc",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain one reason why rapid economic growth in an emerging economy such as Brazil may not reduce poverty for everyone.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about who receives the gains from growth and where they live.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dwgcho1ued6f4",
+     "subject": "econ",
+     "type": "open",
+     "q": "Discuss whether conditional cash transfers are an effective way to promote development in emerging economies.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider short-term effects on poverty and long-term effects on education and health, plus costs.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Openings and endings that engage the reader",
+   "questions": [
+    {
+     "id": "rb4vsjjiajnbw",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a 'hook' in a piece of writing?",
+     "options": [
+      "An opening that grabs the reader's attention",
+      "The final paragraph",
+      "A list of the characters",
+      "A type of punctuation"
+     ],
+     "answer": "An opening that grabs the reader's attention",
+     "accept": [],
+     "hint": "Think of fishing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lzy7ofl9we4b",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which opening starts 'in the middle of the action'?",
+     "options": [
+      "The door crashed open and Leo sprinted for the stairs.",
+      "It was a normal Tuesday morning.",
+      "Once upon a time there lived a girl.",
+      "My name is Ava and this is my story."
+     ],
+     "answer": "The door crashed open and Leo sprinted for the stairs.",
+     "accept": [],
+     "hint": "Which one drops the reader straight into events?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf4405klira7v",
+     "subject": "en",
+     "type": "short",
+     "q": "Which Latin phrase means starting a story 'in the middle of things'?",
+     "options": [],
+     "answer": "in medias res",
+     "accept": [
+      "in media res"
+     ],
+     "hint": "It begins with 'in'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kz8qkp1t05dxn",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which technique does this opening use: 'Nobody believed me about the lighthouse.'",
+     "options": [
+      "Intriguing statement",
+      "Dialogue",
+      "Weather description",
+      "Onomatopoeia"
+     ],
+     "answer": "Intriguing statement",
+     "accept": [],
+     "hint": "It makes the reader ask 'why not?'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p15ytuxapq9m",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which opening uses a rhetorical question?",
+     "options": [
+      "Have you ever wondered what silence sounds like?",
+      "The rain hammered on the roof.",
+      "'Get down!' shouted Mira.",
+      "Silence."
+     ],
+     "answer": "Have you ever wondered what silence sounds like?",
+     "accept": [],
+     "hint": "Look for a question that expects no real answer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8izffy1rjq0sb",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which of these is the weakest opening for an exam story?",
+     "options": [
+      "One day I woke up and had my breakfast.",
+      "The smell of smoke reached me before the sound of the alarm.",
+      "I had exactly four minutes to find the key.",
+      "'Don't open that box,' Grandad had said."
+     ],
+     "answer": "One day I woke up and had my breakfast.",
+     "accept": [],
+     "hint": "Which one creates no tension or curiosity?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rme9odd1opweb8",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a 'circular' (cyclical) ending?",
+     "options": [
+      "One that returns to an image or idea from the opening",
+      "One that ends in the middle of a sentence",
+      "One that introduces a new character",
+      "One that lists every event again"
+     ],
+     "answer": "One that returns to an image or idea from the opening",
+     "accept": [],
+     "hint": "Think of a circle coming back to its starting point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mha9y6e61mea",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a 'cliffhanger' ending?",
+     "options": [
+      "One that leaves the outcome unresolved and full of suspense",
+      "One that ties up every loose end",
+      "One that repeats the title",
+      "One that states the moral directly"
+     ],
+     "answer": "One that leaves the outcome unresolved and full of suspense",
+     "accept": [],
+     "hint": "Imagine a character literally hanging from a cliff.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14ccgd3wig3vg",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is an 'open' or ambiguous ending?",
+     "options": [
+      "One that leaves the reader to decide what happens",
+      "One that is always happy",
+      "One that uses only dialogue",
+      "One that explains everything"
+     ],
+     "answer": "One that leaves the reader to decide what happens",
+     "accept": [],
+     "hint": "The door is left 'open'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k9cyhsmzrqmd",
+     "subject": "en",
+     "type": "short",
+     "q": "What do we call an unexpected turn at the end that changes how the reader sees the whole story?",
+     "options": [],
+     "answer": "twist",
+     "accept": [
+      "plot twist",
+      "a twist",
+      "twist ending"
+     ],
+     "hint": "The plot suddenly turns in a new direction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr6i69a1gls953",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why might a writer avoid ending with 'and then I woke up and it was all a dream'?",
+     "options": [
+      "It can feel like a cheat that cancels the story",
+      "It is too short",
+      "It is grammatically wrong",
+      "It is too exciting"
+     ],
+     "answer": "It can feel like a cheat that cancels the story",
+     "accept": [],
+     "hint": "What happens to everything the reader has just experienced?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ap8sc81cezwz5",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which ending 'resonates' rather than simply 'resolves'?",
+     "options": [
+      "She looked back once at the empty harbour, and then never looked back again.",
+      "They all lived happily ever after.",
+      "The police caught the thief and everyone went home.",
+      "The end."
+     ],
+     "answer": "She looked back once at the empty harbour, and then never looked back again.",
+     "accept": [],
+     "hint": "Which one leaves a feeling lingering in the reader's mind?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbmru5u1f647tm",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which opening is mainly sensory?",
+     "options": [
+      "The sharp smell of burnt toast drifted up the stairs.",
+      "I am going to tell you about my holiday.",
+      "There were three reasons I left home.",
+      "'Where are you going?' she asked."
+     ],
+     "answer": "The sharp smell of burnt toast drifted up the stairs.",
+     "accept": [],
+     "hint": "Which one appeals to the senses?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qgd64s4rzo8j",
+     "subject": "en",
+     "type": "mc",
+     "q": "In an exam narrative, what is the main purpose of the opening paragraph?",
+     "options": [
+      "To establish character, setting or tension and engage the reader",
+      "To explain how the story ends",
+      "To list all the events in order",
+      "To repeat the question"
+     ],
+     "answer": "To establish character, setting or tension and engage the reader",
+     "accept": [],
+     "hint": "What does a reader need in the first few lines?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r132sg28kgcrvv",
+     "subject": "en",
+     "type": "open",
+     "q": "Write an arresting opening sentence for a story called 'The Last Train', then explain which technique you used and its effect.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Try in medias res, an intriguing statement or a sensory detail.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19o4e6719bg5fd",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how a circular ending can give a story a sense of completeness.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about echoing an image from the first paragraph and how it has changed.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "Brooklyn: close analysis of key passages",
+   "questions": [
+    {
+     "id": "r5dpw627fivgd",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "In Brooklyn, what is the name of Eilis's home town in Ireland?",
+     "options": [],
+     "answer": "Enniscorthy",
+     "accept": [],
+     "hint": "It is a town in County Wexford.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gvumvg15yfcdk",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "In Brooklyn, what is the name of Eilis's older sister?",
+     "options": [],
+     "answer": "Rose",
+     "accept": [],
+     "hint": "She stays at home with their mother.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lkt2iof05kz",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, which priest arranges for Eilis to emigrate to America?",
+     "options": [
+      "Father Flood",
+      "Father Brennan",
+      "Father Doyle",
+      "Father Moran"
+     ],
+     "answer": "Father Flood",
+     "accept": [],
+     "hint": "He is an Irish priest working in Brooklyn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13098eo2qyak5",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, where does Eilis work after she arrives in America?",
+     "options": [
+      "Bartocci's department store",
+      "A hospital",
+      "A bakery",
+      "A school"
+     ],
+     "answer": "Bartocci's department store",
+     "accept": [],
+     "hint": "She works on the shop floor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1py0hek3x0r5e",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "In Brooklyn, whose boarding house does Eilis live in?",
+     "options": [],
+     "answer": "Mrs Kehoe",
+     "accept": [
+      "mrs kehoe's",
+      "kehoe",
+      "mrs. kehoe"
+     ],
+     "hint": "The landlady is an Irish widow.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9pok971uqo9uh",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, what does Eilis suffer from during the voyage across the Atlantic?",
+     "options": [
+      "Severe seasickness",
+      "A broken arm",
+      "Snow blindness",
+      "Sunburn"
+     ],
+     "answer": "Severe seasickness",
+     "accept": [],
+     "hint": "Think about the rough sea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rln8231kz9h42",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In the early Brooklyn passages, what feeling overwhelms Eilis and makes her cry in her room?",
+     "options": [
+      "Homesickness",
+      "Jealousy",
+      "Anger",
+      "Boredom"
+     ],
+     "answer": "Homesickness",
+     "accept": [],
+     "hint": "She misses everything familiar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8etyhr1wokjuz",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, what does Eilis study at evening classes at Brooklyn College?",
+     "options": [
+      "Bookkeeping",
+      "Nursing",
+      "Law",
+      "Music"
+     ],
+     "answer": "Bookkeeping",
+     "accept": [],
+     "hint": "It links to her skills with numbers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxdgxzvqzxfb2",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, where does Eilis first meet Tony?",
+     "options": [
+      "At a parish dance",
+      "At work",
+      "On the ship",
+      "At the beach"
+     ],
+     "answer": "At a parish dance",
+     "accept": [],
+     "hint": "It is organised by the church.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdk3s6t17zslhv",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, what is Tony's family background?",
+     "options": [
+      "Italian-American",
+      "Irish",
+      "Polish",
+      "Swedish"
+     ],
+     "answer": "Italian-American",
+     "accept": [],
+     "hint": "His family is Catholic too.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkppm7hzsgsy3",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, what news brings Eilis back to Ireland?",
+     "options": [
+      "The sudden death of her sister",
+      "Her mother's wedding",
+      "A job offer in Dublin",
+      "A letter from her old school"
+     ],
+     "answer": "The sudden death of her sister",
+     "accept": [],
+     "hint": "It is a shock to the whole family.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhslshp113kji7",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "In Brooklyn, which young man does Eilis grow close to during her return to Enniscorthy?",
+     "options": [],
+     "answer": "Jim Farrell",
+     "accept": [
+      "jim",
+      "farrell"
+     ],
+     "hint": "His family owns a pub.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqpl5v714hjrq4",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, why is Eilis's final meeting with Miss Kelly a turning point?",
+     "options": [
+      "Miss Kelly reveals she knows Eilis is married",
+      "Miss Kelly offers Eilis a job",
+      "Miss Kelly tells her Rose is ill",
+      "Miss Kelly asks her to stay in Ireland"
+     ],
+     "answer": "Miss Kelly reveals she knows Eilis is married",
+     "accept": [],
+     "hint": "Her secret is no longer safe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1141mzy1u8s2xx",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "When analysing a key passage, why should you link it to the whole novel?",
+     "options": [
+      "To show how it develops wider themes and characters",
+      "To retell the plot in order",
+      "To avoid quoting",
+      "To count how many words it has"
+     ],
+     "answer": "To show how it develops wider themes and characters",
+     "accept": [],
+     "hint": "Examiners reward an overview of the text.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcjqf2wwbydwp",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Analyse how Eilis's homesickness is presented in her early weeks in Brooklyn. Refer closely to a key passage.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look at her letters from home, her feelings of being 'nobody' and the language of loss.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m7j0ir14zcr3u",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explore how the final pages of Brooklyn connect to the novel's wider ideas about choice and passivity.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider how often others make decisions for Eilis and whether her last decision is truly her own.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
