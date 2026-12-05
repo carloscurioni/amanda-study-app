@@ -5736,6 +5736,2587 @@
      "errors": []
     }
    ]
+  },
+  "phys-sl": {
+   "topic": "Synthesis: the particulate nature of matter (theme B)",
+   "questions": [
+    {
+     "id": "r1wutlle2gjq4x",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which quantity is a measure of the average random kinetic energy of the particles in a substance?",
+     "options": [
+      "Temperature",
+      "Internal energy",
+      "Specific heat capacity",
+      "Specific latent heat"
+     ],
+     "answer": "Temperature",
+     "accept": [],
+     "hint": "Think about what a thermometer actually indicates.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbf927tkm8x7u",
+     "subject": "phys",
+     "type": "num",
+     "q": "Calculate the energy, in J, needed to raise the temperature of 2.0 kg of water by 5.0 K. (c = 4200 J kg⁻¹ K⁻¹)",
+     "options": [],
+     "answer": "42000",
+     "accept": [],
+     "hint": "Use Q = mcΔT.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r180hsse9gvu3p",
+     "subject": "phys",
+     "type": "num",
+     "q": "Calculate the energy, in J, needed to melt 0.50 kg of ice at 0 °C. (L = 3.3 × 10⁵ J kg⁻¹)",
+     "options": [],
+     "answer": "165000",
+     "accept": [],
+     "hint": "Use Q = mL; the temperature does not change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jihz2v1qh96vv",
+     "subject": "phys",
+     "type": "mc",
+     "q": "While a solid melts at constant temperature, the energy supplied mainly increases the:",
+     "options": [
+      "intermolecular potential energy of the particles",
+      "average kinetic energy of the particles",
+      "mass of the substance",
+      "speed of sound in the substance"
+     ],
+     "answer": "intermolecular potential energy of the particles",
+     "accept": [],
+     "hint": "If temperature is constant, which form of energy cannot be changing?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qiopma10sc6xs",
+     "subject": "phys",
+     "type": "num",
+     "q": "An ideal gas of 2.0 mol is at 300 K in a volume of 0.050 m³. Calculate its pressure in Pa, to 3 significant figures. (R = 8.31 J mol⁻¹ K⁻¹)",
+     "options": [],
+     "answer": "99700",
+     "accept": [],
+     "hint": "Rearrange pV = nRT for p.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm1xva5i5417y",
+     "subject": "phys",
+     "type": "num",
+     "q": "The absolute temperature of an ideal gas rises from 300 K to 600 K. By what factor does the average kinetic energy of its particles increase?",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Average kinetic energy is proportional to temperature in kelvin.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw61khl1iwaay8",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A fixed mass of ideal gas is kept at constant volume and its kelvin temperature is doubled. What happens to its pressure?",
+     "options": [
+      "It doubles",
+      "It halves",
+      "It stays the same",
+      "It quadruples"
+     ],
+     "answer": "It doubles",
+     "accept": [],
+     "hint": "Use p/T = constant.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1abfkoyka3o4g",
+     "subject": "phys",
+     "type": "num",
+     "q": "A 2.0 kW electric kettle heats 1.0 kg of water from 20 °C to 100 °C. Assuming no energy losses, calculate the time taken in seconds. (c = 4200 J kg⁻¹ K⁻¹)",
+     "options": [],
+     "answer": "168",
+     "accept": [],
+     "hint": "First find Q = mcΔT, then use t = Q/P.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19cihiz1t1lk2d",
+     "subject": "phys",
+     "type": "num",
+     "q": "Resistors of 4.0 Ω and 12 Ω are connected in parallel. Calculate the total resistance in Ω.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Add the reciprocals, then take the reciprocal of the sum.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lortob1642aet",
+     "subject": "phys",
+     "type": "num",
+     "q": "A current of 2.0 A flows through a 6.0 Ω resistor. Calculate the power dissipated in W.",
+     "options": [],
+     "answer": "24",
+     "accept": [],
+     "hint": "Use P = I²R.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l37j00131twc5",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why is the terminal potential difference of a cell less than its emf when it delivers a current?",
+     "options": [
+      "Energy is dissipated in the internal resistance",
+      "The charge is used up in the cell",
+      "The current decreases around the circuit",
+      "The emf only exists in open circuits"
+     ],
+     "answer": "Energy is dissipated in the internal resistance",
+     "accept": [],
+     "hint": "Where else in the circuit is there resistance?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rexqqx7loz9je",
+     "subject": "phys",
+     "type": "num",
+     "q": "The absolute temperature of a black body doubles. By what factor does the total power it emits increase?",
+     "options": [],
+     "answer": "16",
+     "accept": [],
+     "hint": "Stefan–Boltzmann law: P is proportional to T⁴.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iykgel1ga8rx5",
+     "subject": "phys",
+     "type": "mc",
+     "q": "According to Wien's displacement law, as the temperature of a black body increases, its peak wavelength:",
+     "options": [
+      "decreases",
+      "increases",
+      "stays constant",
+      "becomes zero"
+     ],
+     "answer": "decreases",
+     "accept": [],
+     "hint": "Hotter stars look bluer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q5l611pxkce5",
+     "subject": "phys",
+     "type": "num",
+     "q": "Solar radiation of mean intensity 340 W m⁻² reaches the top of a planet's atmosphere. The planet's albedo is 0.30. Calculate the mean intensity absorbed in W m⁻².",
+     "options": [],
+     "answer": "238",
+     "accept": [],
+     "hint": "Albedo is the fraction reflected; the rest is absorbed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p3a0vr1yjegqd",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain, using the kinetic model of an ideal gas, why the pressure of a gas at constant volume increases when its temperature rises.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Link temperature to particle speed, then to collisions with the walls and the change in momentum.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19xhw8yv3lymd",
+     "subject": "phys",
+     "type": "open",
+     "q": "A student calculates the time for an electric kettle to boil water but finds the real time is longer. Discuss the energy transfers involved, linking circuits and thermal physics, and explain the difference.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Follow the energy from the electrical supply to the water and think about where some of it goes instead.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-hl": {
+   "topic": "Paper 1 Sections A and B: short-answer technique",
+   "questions": [
+    {
+     "id": "r554rp017iv5le",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In an IB Psychology exam, the command term “Describe” asks you to:",
+     "options": [
+      "give a detailed account",
+      "make an appraisal by weighing strengths and limitations",
+      "give a brief account",
+      "state a single word"
+     ],
+     "answer": "give a detailed account",
+     "accept": [],
+     "hint": "Compare it with “Outline”, which asks for less.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cj7ndemaj06s",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The command term “Explain” differs from “Describe” because it requires:",
+     "options": [
+      "reasons or causes",
+      "only a definition",
+      "a diagram",
+      "a list of studies"
+     ],
+     "answer": "reasons or causes",
+     "accept": [],
+     "hint": "Think about the question “why?”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m11uq41mo6blo",
+     "subject": "psych",
+     "type": "mc",
+     "q": "“Evaluate” asks you to:",
+     "options": [
+      "make an appraisal by weighing up strengths and limitations",
+      "give a brief summary",
+      "define a term",
+      "list examples"
+     ],
+     "answer": "make an appraisal by weighing up strengths and limitations",
+     "accept": [],
+     "hint": "Both sides must appear before a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xbn2z91s40ztz",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In a short-answer question set in a context, which sentence best shows application?",
+     "options": [
+      "Because Rafa has to remember the new list while music plays, both tasks compete for the same limited capacity.",
+      "Memory is very important in psychology.",
+      "There are many models of memory.",
+      "Studies show memory can be tested."
+     ],
+     "answer": "Because Rafa has to remember the new list while music plays, both tasks compete for the same limited capacity.",
+     "accept": [],
+     "hint": "Look for the answer that uses details from the scenario.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10i752kx9hy7a",
+     "subject": "psych",
+     "type": "num",
+     "q": "A practice paper gives 90 minutes for 45 marks. At the same rate, how many minutes should you spend on a 6-mark question?",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "First find the minutes per mark.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgsl0y51yfncsd",
+     "subject": "psych",
+     "type": "num",
+     "q": "Using the same rate (90 minutes for 45 marks), how many minutes should you spend on a 4-mark question?",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Minutes per mark × marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxuba2xqnvb39",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What is the most effective way to open a short answer?",
+     "options": [
+      "Answer the question directly in the first sentence",
+      "Write a long introduction about psychology",
+      "Copy the question out in full",
+      "Start with a quotation"
+     ],
+     "answer": "Answer the question directly in the first sentence",
+     "accept": [],
+     "hint": "Examiners reward focus from the start.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12wcifn1a6pjmt",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the cognitive bias in which people look for information that supports what they already believe.",
+     "options": [],
+     "answer": "confirmation bias",
+     "accept": [
+      "confirmation"
+     ],
+     "hint": "It “confirms” existing views.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pk9fr4bd682w",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the memory model made up of sensory memory, short-term memory and long-term memory.",
+     "options": [],
+     "answer": "multi-store model",
+     "accept": [
+      "multi-store",
+      "multistore model",
+      "MSM"
+     ],
+     "hint": "Information moves through several stores.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r689lss1le75y4",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which hormone, released by the adrenal cortex, is closely linked to long-term stress?",
+     "options": [
+      "Cortisol",
+      "Melatonin",
+      "Oxytocin",
+      "Insulin"
+     ],
+     "answer": "Cortisol",
+     "accept": [],
+     "hint": "It is often called the stress hormone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8jlvx41pkica4",
+     "subject": "psych",
+     "type": "mc",
+     "q": "According to social identity theory, people tend to:",
+     "options": [
+      "favour members of their in-group",
+      "ignore group membership",
+      "always prefer the out-group",
+      "avoid joining groups"
+     ],
+     "answer": "favour members of their in-group",
+     "accept": [],
+     "hint": "Think about self-esteem and belonging.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjgteg21t6x7ox",
+     "subject": "psych",
+     "type": "short",
+     "q": "Which research method allows a psychologist to establish cause and effect by manipulating an independent variable?",
+     "options": [],
+     "answer": "experiment",
+     "accept": [
+      "an experiment",
+      "experimental method",
+      "the experiment"
+     ],
+     "hint": "One variable is changed while others are controlled.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r3qu7e1jrwx8s",
+     "subject": "psych",
+     "type": "short",
+     "q": "What is the ethical procedure in which participants are told the true aims of a study after it ends?",
+     "options": [],
+     "answer": "debriefing",
+     "accept": [
+      "debrief",
+      "a debrief"
+     ],
+     "hint": "It happens at the end, not the start.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr3zxsy1o7lwau",
+     "subject": "psych",
+     "type": "mc",
+     "q": "When using a study as evidence in a short answer, what should you include?",
+     "options": [
+      "A brief aim, method and finding, clearly linked to the question",
+      "Every detail of the procedure",
+      "Only the researcher's name and year",
+      "Only the title of the study"
+     ],
+     "answer": "A brief aim, method and finding, clearly linked to the question",
+     "accept": [],
+     "hint": "Short answers need relevance more than detail.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wslad11k7wyk4",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes the process by which a person learns the norms and values of their own culture?",
+     "options": [],
+     "answer": "enculturation",
+     "accept": [
+      "enculturation process"
+     ],
+     "hint": "Compare it with acculturation, which involves contact with another culture.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gz1bpy1rn7bot",
+     "subject": "psych",
+     "type": "open",
+     "q": "Teo, a new student, starts copying the opinions of his new friends. Explain how one concept from the sociocultural approach could account for Teo's behaviour. (6 marks)",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name the concept, explain the mechanism, and link each step to Teo.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-sl": {
+   "topic": "Paper 1 Sections A and B: short-answer technique",
+   "questions": [
+    {
+     "id": "r7atgcz9r76r7",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In an IB Psychology exam, the command term “Describe” asks you to:",
+     "options": [
+      "give a detailed account",
+      "make an appraisal by weighing strengths and limitations",
+      "give a brief account",
+      "state a single word"
+     ],
+     "answer": "give a detailed account",
+     "accept": [],
+     "hint": "Compare it with “Outline”, which asks for less.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re2a1mv14de3jz",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The command term “Explain” differs from “Describe” because it requires:",
+     "options": [
+      "reasons or causes",
+      "only a definition",
+      "a diagram",
+      "a list of studies"
+     ],
+     "answer": "reasons or causes",
+     "accept": [],
+     "hint": "Think about the question “why?”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbvy9nf11kzibd",
+     "subject": "psych",
+     "type": "mc",
+     "q": "“Evaluate” asks you to:",
+     "options": [
+      "make an appraisal by weighing up strengths and limitations",
+      "give a brief summary",
+      "define a term",
+      "list examples"
+     ],
+     "answer": "make an appraisal by weighing up strengths and limitations",
+     "accept": [],
+     "hint": "Both sides must appear before a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg3jq8im8t6g2",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In a short-answer question set in a context, which sentence best shows application?",
+     "options": [
+      "Because Rafa has to remember the new list while music plays, both tasks compete for the same limited capacity.",
+      "Memory is very important in psychology.",
+      "There are many models of memory.",
+      "Studies show memory can be tested."
+     ],
+     "answer": "Because Rafa has to remember the new list while music plays, both tasks compete for the same limited capacity.",
+     "accept": [],
+     "hint": "Look for the answer that uses details from the scenario.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnt09411dfl4cp",
+     "subject": "psych",
+     "type": "num",
+     "q": "A practice paper gives 90 minutes for 45 marks. At the same rate, how many minutes should you spend on a 6-mark question?",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "First find the minutes per mark.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv3bwbwji9hhu",
+     "subject": "psych",
+     "type": "num",
+     "q": "Using the same rate (90 minutes for 45 marks), how many minutes should you spend on a 4-mark question?",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Minutes per mark × marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlspgsk15iv8ny",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What is the most effective way to open a short answer?",
+     "options": [
+      "Answer the question directly in the first sentence",
+      "Write a long introduction about psychology",
+      "Copy the question out in full",
+      "Start with a quotation"
+     ],
+     "answer": "Answer the question directly in the first sentence",
+     "accept": [],
+     "hint": "Examiners reward focus from the start.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmxh50w1oogp50",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the cognitive bias in which people look for information that supports what they already believe.",
+     "options": [],
+     "answer": "confirmation bias",
+     "accept": [
+      "confirmation"
+     ],
+     "hint": "It “confirms” existing views.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1la67ld1lx3z03",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the memory model made up of sensory memory, short-term memory and long-term memory.",
+     "options": [],
+     "answer": "multi-store model",
+     "accept": [
+      "multi-store",
+      "multistore model",
+      "MSM"
+     ],
+     "hint": "Information moves through several stores.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs9u9gjdn8fx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which hormone, released by the adrenal cortex, is closely linked to long-term stress?",
+     "options": [
+      "Cortisol",
+      "Melatonin",
+      "Oxytocin",
+      "Insulin"
+     ],
+     "answer": "Cortisol",
+     "accept": [],
+     "hint": "It is often called the stress hormone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdhpkpl1gymt1r",
+     "subject": "psych",
+     "type": "mc",
+     "q": "According to social identity theory, people tend to:",
+     "options": [
+      "favour members of their in-group",
+      "ignore group membership",
+      "always prefer the out-group",
+      "avoid joining groups"
+     ],
+     "answer": "favour members of their in-group",
+     "accept": [],
+     "hint": "Think about self-esteem and belonging.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtyhy9517w0gb4",
+     "subject": "psych",
+     "type": "short",
+     "q": "Which research method allows a psychologist to establish cause and effect by manipulating an independent variable?",
+     "options": [],
+     "answer": "experiment",
+     "accept": [
+      "an experiment",
+      "experimental method",
+      "the experiment"
+     ],
+     "hint": "One variable is changed while others are controlled.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjzn5edtps7dh",
+     "subject": "psych",
+     "type": "short",
+     "q": "What is the ethical procedure in which participants are told the true aims of a study after it ends?",
+     "options": [],
+     "answer": "debriefing",
+     "accept": [
+      "debrief",
+      "a debrief"
+     ],
+     "hint": "It happens at the end, not the start.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcxzxz119qa3kb",
+     "subject": "psych",
+     "type": "mc",
+     "q": "When using a study as evidence in a short answer, what should you include?",
+     "options": [
+      "A brief aim, method and finding, clearly linked to the question",
+      "Every detail of the procedure",
+      "Only the researcher's name and year",
+      "Only the title of the study"
+     ],
+     "answer": "A brief aim, method and finding, clearly linked to the question",
+     "accept": [],
+     "hint": "Short answers need relevance more than detail.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c0r83rv6pqd3",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A student spends 20 minutes on a 4-mark question. What is the most likely problem?",
+     "options": [
+      "Less time is left for higher-mark questions",
+      "The answer will be too short",
+      "The examiner will give extra marks",
+      "Nothing, time does not matter"
+     ],
+     "answer": "Less time is left for higher-mark questions",
+     "accept": [],
+     "hint": "Marks should guide how long you write.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqocbwah1z77",
+     "subject": "psych",
+     "type": "open",
+     "q": "Maya forgets a new list of words when she studies with the TV on. Explain how the working memory model could account for this. (6 marks)",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Identify the components involved and link the limited capacity to Maya's situation.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "A canção brasileira como texto literário",
+   "questions": [
+    {
+     "id": "r82ok9n14bpcbw",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual movimento musical do fim dos anos 1960 misturou ritmos brasileiros, rock, guitarras elétricas e referências da cultura de massa?",
+     "options": [
+      "Tropicália",
+      "Bossa Nova",
+      "Jovem Guarda",
+      "Modernismo de 1922"
+     ],
+     "answer": "Tropicália",
+     "accept": [],
+     "hint": "O nome lembra uma obra de arte e um clima tropical.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j9oets1imtr1v",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual ato institucional, decretado em dezembro de 1968, endureceu a ditadura militar e ampliou a censura?",
+     "options": [
+      "AI-5",
+      "AI-1",
+      "AI-2",
+      "Lei Áurea"
+     ],
+     "answer": "AI-5",
+     "accept": [],
+     "hint": "Foi o mais duro dos atos institucionais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3i5bym1swynfm",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Durante a ditadura, muitas letras precisavam ser aprovadas antes de serem gravadas ou apresentadas. Como se chama essa prática?",
+     "options": [
+      "Censura prévia",
+      "Direitos autorais",
+      "Licença poética",
+      "Crítica musical"
+     ],
+     "answer": "Censura prévia",
+     "accept": [],
+     "hint": "A palavra “prévia” indica “antes”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wjeohc1nmri04",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual recurso muitos compositores usaram para driblar a censura?",
+     "options": [
+      "Ambiguidade e duplo sentido",
+      "Letras em outro idioma apenas",
+      "Músicas sem melodia",
+      "Repetição de uma só palavra"
+     ],
+     "answer": "Ambiguidade e duplo sentido",
+     "accept": [],
+     "hint": "Uma mensagem que pode ser lida de duas maneiras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs6si3k13omy5e",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Identifique a figura de linguagem no verso inventado: “O sol é um relógio sem ponteiros”.",
+     "options": [
+      "Metáfora",
+      "Comparação",
+      "Hipérbole",
+      "Eufemismo"
+     ],
+     "answer": "Metáfora",
+     "accept": [],
+     "hint": "Há aproximação de sentidos sem o uso de “como”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrcnxs9ozi0w5",
+     "subject": "pt",
+     "type": "mc",
+     "q": "No verso inventado “A voz calada grita na madrugada”, qual figura aparece?",
+     "options": [
+      "Paradoxo",
+      "Metonímia",
+      "Aliteração",
+      "Pleonasmo"
+     ],
+     "answer": "Paradoxo",
+     "accept": [],
+     "hint": "Ideias que parecem impossíveis de existir juntas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkxv5e1113s20q",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Identifique a figura em: “Com sede, ele bebeu um copo inteiro”.",
+     "options": [
+      "Metonímia",
+      "Antítese",
+      "Onomatopeia",
+      "Hipérbato"
+     ],
+     "answer": "Metonímia",
+     "accept": [],
+     "hint": "O recipiente aparece no lugar do conteúdo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15vsfzk1sr908d",
+     "subject": "pt",
+     "type": "mc",
+     "q": "No verso inventado “Pinga a pinga, a pedra se parte”, a repetição do som /p/ é um exemplo de:",
+     "options": [
+      "Aliteração",
+      "Assonância",
+      "Rima interna",
+      "Anáfora"
+     ],
+     "answer": "Aliteração",
+     "accept": [],
+     "hint": "O som repetido é consonantal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d44jq81jej50c",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em “Que país feliz, onde ninguém pode falar!”, a figura de linguagem é:",
+     "options": [
+      "Ironia",
+      "Comparação",
+      "Prosopopeia",
+      "Gradação"
+     ],
+     "answer": "Ironia",
+     "accept": [],
+     "hint": "Diz-se o contrário do que se quer dizer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw2kji9d4qax6",
+     "subject": "pt",
+     "type": "short",
+     "q": "Na análise de uma letra de canção, como se chama a voz que fala no texto, que não deve ser confundida com o compositor?",
+     "options": [],
+     "answer": "eu lírico",
+     "accept": [
+      "eu-lírico",
+      "eu poético",
+      "sujeito lírico"
+     ],
+     "hint": "É a mesma noção usada para poemas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7y22zv1sq6xsb",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que diferencia a canção de um poema escrito apenas para ser lido?",
+     "options": [
+      "A canção também depende de melodia, ritmo e interpretação vocal",
+      "A canção nunca tem rima",
+      "O poema não pode ter metáforas",
+      "A canção não pode ser analisada"
+     ],
+     "answer": "A canção também depende de melodia, ritmo e interpretação vocal",
+     "accept": [],
+     "hint": "Pense em tudo que acompanha a letra quando ela é ouvida.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4i63wm1yz0jkf",
+     "subject": "pt",
+     "type": "mc",
+     "q": "A ideia de “antropofagia cultural”, retomada pela Tropicália, significa:",
+     "options": [
+      "absorver influências estrangeiras e transformá-las em algo novo e brasileiro",
+      "rejeitar qualquer influência estrangeira",
+      "copiar músicas estrangeiras sem mudanças",
+      "cantar apenas músicas folclóricas"
+     ],
+     "answer": "absorver influências estrangeiras e transformá-las em algo novo e brasileiro",
+     "accept": [],
+     "hint": "“Devorar” o outro para criar algo próprio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kkjng4qmf9bd",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é o nome da figura em que palavras de som parecido e sentido diferente aparecem juntas, como em “o samba que ecoa e escoa”?",
+     "options": [
+      "Paronomásia",
+      "Hipérbole",
+      "Eufemismo",
+      "Elipse"
+     ],
+     "answer": "Paronomásia",
+     "accept": [],
+     "hint": "Os termos se parecem no som, não no sentido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjouwo1taqca",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique como a ambiguidade pode funcionar como estratégia de resistência numa canção produzida sob censura.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no que o censor lê e no que o público pode entender.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o2dxa8kx7h55",
+     "subject": "pt",
+     "type": "open",
+     "q": "Interprete o verso inventado “Quando a noite passar, a janela vai se abrir”, considerando um contexto de ditadura.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "O que a noite e a janela podem simbolizar?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r77avpd35vcgz",
+     "subject": "pt",
+     "type": "open",
+     "q": "Por que a canção popular pode ser estudada como texto literário? Justifique com dois argumentos.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em recursos expressivos e em relação com o contexto histórico.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-hl": {
+   "topic": "Introduções e conclusões eficazes",
+   "questions": [
+    {
+     "id": "rxlazqi19mxcu4",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Numa análise literária, qual é a principal função da introdução?",
+     "options": [
+      "Apresentar o foco e a tese que o texto vai defender",
+      "Resumir todo o enredo da obra",
+      "Contar a biografia do autor",
+      "Listar todas as citações que serão usadas"
+     ],
+     "answer": "Apresentar o foco e a tese que o texto vai defender",
+     "accept": [],
+     "hint": "O leitor precisa saber o que será argumentado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t7cdwmf89mgk",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a afirmação central e discutível que a análise pretende comprovar?",
+     "options": [],
+     "answer": "tese",
+     "accept": [
+      "a tese",
+      "tese central"
+     ],
+     "hint": "Ela aparece normalmente no fim da introdução.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16xj0m51ljz2wq",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas frases é a melhor tese?",
+     "options": [
+      "O narrador usa a ironia para expor a hipocrisia da família, o que desloca a simpatia do leitor.",
+      "O livro é muito interessante.",
+      "O conto fala sobre uma família.",
+      "O autor escreveu muitos livros."
+     ],
+     "answer": "O narrador usa a ironia para expor a hipocrisia da família, o que desloca a simpatia do leitor.",
+     "accept": [],
+     "hint": "Uma boa tese é específica e defensável.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjr6kt9xtq8yn",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é um erro comum na introdução?",
+     "options": [
+      "Gastar muitas linhas recontando o enredo",
+      "Mencionar o recurso que será analisado",
+      "Indicar a obra e o gênero",
+      "Apresentar a tese"
+     ],
+     "answer": "Gastar muitas linhas recontando o enredo",
+     "accept": [],
+     "hint": "O examinador já conhece a obra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru6b2pc43jk8v",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Para que serve indicar brevemente o “roteiro” dos argumentos na introdução?",
+     "options": [
+      "Orientar o leitor sobre a ordem da análise",
+      "Substituir os parágrafos de desenvolvimento",
+      "Mostrar o número de palavras",
+      "Evitar escrever a conclusão"
+     ],
+     "answer": "Orientar o leitor sobre a ordem da análise",
+     "accept": [],
+     "hint": "Pense num mapa da redação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9n9dv01b9qn75",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Uma introdução que começa com “Desde o início dos tempos, os seres humanos…” é fraca porque:",
+     "options": [
+      "é genérica e não se liga à obra analisada",
+      "é curta demais",
+      "usa a primeira pessoa",
+      "cita a obra"
+     ],
+     "answer": "é genérica e não se liga à obra analisada",
+     "accept": [],
+     "hint": "Ela poderia abrir qualquer texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15b6r7a1ucldd0",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a principal função da conclusão?",
+     "options": [
+      "Retomar a tese e mostrar o que a análise revelou",
+      "Introduzir uma nova citação importante",
+      "Pedir desculpas pelas limitações",
+      "Repetir a introdução palavra por palavra"
+     ],
+     "answer": "Retomar a tese e mostrar o que a análise revelou",
+     "accept": [],
+     "hint": "Feche o argumento, não comece outro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq3xdq81bo0i6k",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que significa “ampliar” o argumento na conclusão?",
+     "options": [
+      "Mostrar implicações mais amplas, como o efeito da obra ou sua relevância",
+      "Acrescentar parágrafos de desenvolvimento novos",
+      "Mudar a tese",
+      "Resumir o enredo"
+     ],
+     "answer": "Mostrar implicações mais amplas, como o efeito da obra ou sua relevância",
+     "accept": [],
+     "hint": "Pense na pergunta “e daí?”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ep7vwuewmtz",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Por que não se deve apresentar evidência textual nova na conclusão?",
+     "options": [
+      "Porque ela não poderá ser analisada e desequilibra o fechamento",
+      "Porque citações são proibidas",
+      "Porque a conclusão deve ter uma só frase",
+      "Porque o examinador não lê a conclusão"
+     ],
+     "answer": "Porque ela não poderá ser analisada e desequilibra o fechamento",
+     "accept": [],
+     "hint": "Toda evidência precisa de análise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3grg31182kkkm",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual conclusão é mais eficaz?",
+     "options": [
+      "Assim, a ironia do narrador não apenas expõe a família, mas leva o leitor a questionar o próprio julgamento.",
+      "Concluindo, o livro é bom.",
+      "Por fim, existem muitas outras coisas a dizer.",
+      "Esse foi meu texto sobre o conto."
+     ],
+     "answer": "Assim, a ironia do narrador não apenas expõe a família, mas leva o leitor a questionar o próprio julgamento.",
+     "accept": [],
+     "hint": "Procure a frase que retoma e amplia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rztzhey8ixqvi",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Ao retomar a tese na conclusão, o ideal é:",
+     "options": [
+      "reformulá-la com novas palavras, à luz da análise",
+      "copiá-la exatamente",
+      "negá-la",
+      "omiti-la"
+     ],
+     "answer": "reformulá-la com novas palavras, à luz da análise",
+     "accept": [],
+     "hint": "A análise deve ter enriquecido a tese.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j0gqj21x965m9",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual palavra é um conector adequado para iniciar a conclusão?",
+     "options": [
+      "Portanto",
+      "Primeiramente",
+      "Além disso",
+      "Por exemplo"
+     ],
+     "answer": "Portanto",
+     "accept": [],
+     "hint": "Escolha o conector de conclusão.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbj94pefcarm4",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Escreva uma tese de uma ou duas frases sobre como um narrador pouco confiável afeta o leitor em uma obra que você estudou.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Nomeie o recurso, o efeito e o sentido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgrl1wxau6jdx",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Num ensaio comparativo, a introdução deve:",
+     "options": [
+      "apresentar as duas obras e a tese que as relaciona",
+      "analisar só uma das obras",
+      "evitar mencionar a pergunta",
+      "listar diferenças sem tese"
+     ],
+     "answer": "apresentar as duas obras e a tese que as relaciona",
+     "accept": [],
+     "hint": "A comparação precisa aparecer desde o início.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hy6qx87wio94",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas aberturas liga melhor o texto à pergunta proposta?",
+     "options": [
+      "Nas duas obras, o silêncio das personagens revela mais do que suas falas, o que responde à questão sobre a força do não dito.",
+      "Vou falar de duas obras.",
+      "Os dois autores são famosos.",
+      "Literatura é importante para a sociedade."
+     ],
+     "answer": "Nas duas obras, o silêncio das personagens revela mais do que suas falas, o que responde à questão sobre a força do não dito.",
+     "accept": [],
+     "hint": "Procure a frase que usa as palavras-chave da pergunta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtwlua21gz19o0",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Reescreva esta conclusão fraca para que ela amplie o argumento: “Concluindo, as duas obras falam de solidão.”",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Retome a tese e mostre o que a comparação revela.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-sl": {
+   "topic": "Introduções e conclusões eficazes",
+   "questions": [
+    {
+     "id": "r1p11j59an5it7",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Numa análise literária, qual é a principal função da introdução?",
+     "options": [
+      "Apresentar o foco e a tese que o texto vai defender",
+      "Resumir todo o enredo da obra",
+      "Contar a biografia do autor",
+      "Listar todas as citações que serão usadas"
+     ],
+     "answer": "Apresentar o foco e a tese que o texto vai defender",
+     "accept": [],
+     "hint": "O leitor precisa saber o que será argumentado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ggw74puhjwyf",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a afirmação central e discutível que a análise pretende comprovar?",
+     "options": [],
+     "answer": "tese",
+     "accept": [
+      "a tese",
+      "tese central"
+     ],
+     "hint": "Ela aparece normalmente no fim da introdução.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r151z4bww62e9f",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas frases é a melhor tese?",
+     "options": [
+      "O narrador usa a ironia para expor a hipocrisia da família, o que desloca a simpatia do leitor.",
+      "O livro é muito interessante.",
+      "O conto fala sobre uma família.",
+      "O autor escreveu muitos livros."
+     ],
+     "answer": "O narrador usa a ironia para expor a hipocrisia da família, o que desloca a simpatia do leitor.",
+     "accept": [],
+     "hint": "Uma boa tese é específica e defensável.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9vbs3igd6n5o",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é um erro comum na introdução?",
+     "options": [
+      "Gastar muitas linhas recontando o enredo",
+      "Mencionar o recurso que será analisado",
+      "Indicar a obra e o gênero",
+      "Apresentar a tese"
+     ],
+     "answer": "Gastar muitas linhas recontando o enredo",
+     "accept": [],
+     "hint": "O examinador já conhece a obra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vlneyv1v9jstw",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Para que serve indicar brevemente o “roteiro” dos argumentos na introdução?",
+     "options": [
+      "Orientar o leitor sobre a ordem da análise",
+      "Substituir os parágrafos de desenvolvimento",
+      "Mostrar o número de palavras",
+      "Evitar escrever a conclusão"
+     ],
+     "answer": "Orientar o leitor sobre a ordem da análise",
+     "accept": [],
+     "hint": "Pense num mapa da redação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vydp3b1hpo68i",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Uma introdução que começa com “Desde o início dos tempos, os seres humanos…” é fraca porque:",
+     "options": [
+      "é genérica e não se liga à obra analisada",
+      "é curta demais",
+      "usa a primeira pessoa",
+      "cita a obra"
+     ],
+     "answer": "é genérica e não se liga à obra analisada",
+     "accept": [],
+     "hint": "Ela poderia abrir qualquer texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v7ztgd7kfr1f",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a principal função da conclusão?",
+     "options": [
+      "Retomar a tese e mostrar o que a análise revelou",
+      "Introduzir uma nova citação importante",
+      "Pedir desculpas pelas limitações",
+      "Repetir a introdução palavra por palavra"
+     ],
+     "answer": "Retomar a tese e mostrar o que a análise revelou",
+     "accept": [],
+     "hint": "Feche o argumento, não comece outro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wdgnifa4qjj3",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que significa “ampliar” o argumento na conclusão?",
+     "options": [
+      "Mostrar implicações mais amplas, como o efeito da obra ou sua relevância",
+      "Acrescentar parágrafos de desenvolvimento novos",
+      "Mudar a tese",
+      "Resumir o enredo"
+     ],
+     "answer": "Mostrar implicações mais amplas, como o efeito da obra ou sua relevância",
+     "accept": [],
+     "hint": "Pense na pergunta “e daí?”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruh8es765cmwe",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Por que não se deve apresentar evidência textual nova na conclusão?",
+     "options": [
+      "Porque ela não poderá ser analisada e desequilibra o fechamento",
+      "Porque citações são proibidas",
+      "Porque a conclusão deve ter uma só frase",
+      "Porque o examinador não lê a conclusão"
+     ],
+     "answer": "Porque ela não poderá ser analisada e desequilibra o fechamento",
+     "accept": [],
+     "hint": "Toda evidência precisa de análise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n7lqfuwmm77t",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual conclusão é mais eficaz?",
+     "options": [
+      "Assim, a ironia do narrador não apenas expõe a família, mas leva o leitor a questionar o próprio julgamento.",
+      "Concluindo, o livro é bom.",
+      "Por fim, existem muitas outras coisas a dizer.",
+      "Esse foi meu texto sobre o conto."
+     ],
+     "answer": "Assim, a ironia do narrador não apenas expõe a família, mas leva o leitor a questionar o próprio julgamento.",
+     "accept": [],
+     "hint": "Procure a frase que retoma e amplia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4hawkd16f38fh",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Ao retomar a tese na conclusão, o ideal é:",
+     "options": [
+      "reformulá-la com novas palavras, à luz da análise",
+      "copiá-la exatamente",
+      "negá-la",
+      "omiti-la"
+     ],
+     "answer": "reformulá-la com novas palavras, à luz da análise",
+     "accept": [],
+     "hint": "A análise deve ter enriquecido a tese.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n51ai51evu0da",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual palavra é um conector adequado para iniciar a conclusão?",
+     "options": [
+      "Portanto",
+      "Primeiramente",
+      "Além disso",
+      "Por exemplo"
+     ],
+     "answer": "Portanto",
+     "accept": [],
+     "hint": "Escolha o conector de conclusão.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mevi2f3njnj5",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Escreva uma tese de uma ou duas frases sobre como um narrador pouco confiável afeta o leitor em uma obra que você estudou.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Nomeie o recurso, o efeito e o sentido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rveye5o155lvi0",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual tamanho costuma ser adequado para a introdução de uma análise de prova?",
+     "options": [
+      "Um parágrafo curto e focado",
+      "Metade do texto",
+      "Uma página inteira",
+      "Uma única palavra"
+     ],
+     "answer": "Um parágrafo curto e focado",
+     "accept": [],
+     "hint": "O tempo deve ir para a análise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv3fob314gwxco",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas aberturas liga melhor o texto à pergunta proposta?",
+     "options": [
+      "No conto, o silêncio da personagem revela mais do que suas falas, o que mostra a força do não dito.",
+      "Vou falar de um conto.",
+      "O autor é famoso.",
+      "Literatura é importante para a sociedade."
+     ],
+     "answer": "No conto, o silêncio da personagem revela mais do que suas falas, o que mostra a força do não dito.",
+     "accept": [],
+     "hint": "Procure a frase que tem foco e argumento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlom32c1idyb9w",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Reescreva esta conclusão fraca para que ela amplie o argumento: “Concluindo, o conto fala de solidão.”",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Retome a tese e diga o que a análise revelou.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Eixo temático: envelhecimento e família",
+   "questions": [
+    {
+     "id": "r1epg3jmiw64y6",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Segundo o Estatuto da Pessoa Idosa, a partir de que idade uma pessoa é considerada idosa no Brasil?",
+     "options": [
+      "60 anos",
+      "55 anos",
+      "65 anos",
+      "70 anos"
+     ],
+     "answer": "60 anos",
+     "accept": [],
+     "hint": "É a mesma idade usada pela lei desde 2003.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1icnyb41qsrmvo",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Quais dois fatores explicam principalmente o envelhecimento da população brasileira?",
+     "options": [
+      "Queda da taxa de fecundidade e aumento da expectativa de vida",
+      "Aumento da natalidade e da mortalidade",
+      "Imigração e êxodo rural",
+      "Urbanização e industrialização apenas"
+     ],
+     "answer": "Queda da taxa de fecundidade e aumento da expectativa de vida",
+     "accept": [],
+     "hint": "Pense em quem nasce e em quanto se vive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r171sbpt1wmrxd9",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Com o envelhecimento da população, a pirâmide etária tende a:",
+     "options": [
+      "estreitar a base e alargar o topo",
+      "alargar a base",
+      "ficar com o topo mais estreito",
+      "não mudar"
+     ],
+     "answer": "estreitar a base e alargar o topo",
+     "accept": [],
+     "hint": "A base representa os mais jovens.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rukzz4xp0ivlw",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Qual palavra designa o preconceito ou a discriminação contra pessoas por causa da idade?",
+     "options": [],
+     "answer": "etarismo",
+     "accept": [
+      "idadismo",
+      "ageísmo"
+     ],
+     "hint": "A palavra vem de “etário”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r123u4y99kznod",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "A Constituição de 1988 atribui o dever de amparar as pessoas idosas a:",
+     "options": [
+      "família, sociedade e Estado",
+      "apenas à família",
+      "apenas ao Estado",
+      "apenas às empresas"
+     ],
+     "answer": "família, sociedade e Estado",
+     "accept": [],
+     "hint": "A responsabilidade é compartilhada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg98eym1653t5u",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual sistema garante aposentadorias e pensões aos trabalhadores brasileiros?",
+     "options": [
+      "Previdência social",
+      "Sistema eleitoral",
+      "Defesa civil",
+      "Receita estadual"
+     ],
+     "answer": "Previdência social",
+     "accept": [],
+     "hint": "É financiado pelas contribuições de quem trabalha.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bh6oenrp4scg",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a sigla das instituições de longa permanência que acolhem pessoas idosas?",
+     "options": [
+      "ILPI",
+      "ENEM",
+      "SUS",
+      "CLT"
+     ],
+     "answer": "ILPI",
+     "accept": [],
+     "hint": "As letras formam “Instituição de Longa Permanência para Idosos”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fyvqjd14qeabs",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Na redação do ENEM, quantas competências são avaliadas?",
+     "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "5",
+     "accept": [],
+     "hint": "Lembre-se da grade de correção usada pelos corretores.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vi9t1g1bpv6b2",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual destes elementos NÃO faz parte de uma proposta de intervenção completa no ENEM?",
+     "options": [
+      "Opinião pessoal em primeira pessoa",
+      "Agente",
+      "Ação",
+      "Finalidade"
+     ],
+     "answer": "Opinião pessoal em primeira pessoa",
+     "accept": [],
+     "hint": "Os elementos respondem a quem, o quê, como e para quê.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlonkyc13ntbyk",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual tese é adequada ao tema “Desafios do cuidado com a pessoa idosa no Brasil”?",
+     "options": [
+      "O cuidado com a pessoa idosa enfrenta desafios devido à sobrecarga das famílias e à insuficiência de políticas públicas de apoio.",
+      "Os idosos são pessoas legais.",
+      "A velhice chega para todos.",
+      "Existem idosos no Brasil."
+     ],
+     "answer": "O cuidado com a pessoa idosa enfrenta desafios devido à sobrecarga das famílias e à insuficiência de políticas públicas de apoio.",
+     "accept": [],
+     "hint": "A tese aponta o problema e suas causas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10se66p1edesi6",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual conectivo é mais adequado para introduzir uma consequência?",
+     "options": [
+      "Consequentemente",
+      "Entretanto",
+      "Embora",
+      "Por exemplo"
+     ],
+     "answer": "Consequentemente",
+     "accept": [],
+     "hint": "Busque relação de causa e efeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2fw10asiwi15",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Por que a sobrecarga do cuidado costuma recair mais sobre as mulheres da família?",
+     "options": [
+      "Por uma divisão desigual e histórica das tarefas de cuidado",
+      "Porque a lei obriga apenas as mulheres",
+      "Porque os homens são proibidos de cuidar",
+      "Porque não existe cuidado remunerado"
+     ],
+     "answer": "Por uma divisão desigual e histórica das tarefas de cuidado",
+     "accept": [],
+     "hint": "Pense em papéis de gênero tradicionais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbt8re3tdhgkd",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva um parágrafo de desenvolvimento com um argumento sobre o etarismo no mercado de trabalho, usando um conectivo de causa.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Apresente a ideia, explique a causa e mostre uma consequência.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6gk8gd92wfl8",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Proponha uma intervenção completa (agente, ação, meio, finalidade e detalhamento) para valorizar a convivência entre gerações.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em escolas, bairros ou meios de comunicação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx7y6ya86mked",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Como o envelhecimento da população pode afetar a previdência social? Explique em 3 a 5 frases.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare o número de pessoas que contribuem com o de pessoas que recebem benefícios.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l12g9t6gczd",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual proposta de intervenção está mais completa?",
+     "options": [
+      "O Ministério da Saúde deve oferecer cursos gratuitos a cuidadores familiares nas unidades básicas, a fim de reduzir a sobrecarga das famílias.",
+      "É preciso cuidar melhor dos idosos.",
+      "Todos devem respeitar os mais velhos.",
+      "O governo tem que fazer alguma coisa."
+     ],
+     "answer": "O Ministério da Saúde deve oferecer cursos gratuitos a cuidadores familiares nas unidades básicas, a fim de reduzir a sobrecarga das famílias.",
+     "accept": [],
+     "hint": "Procure agente, ação, meio e finalidade.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-hl": {
+   "topic": "Vocabulary bank: social organization and sharing the planet",
+   "questions": [
+    {
+     "id": "rp4nhpt1y0leco",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “el voluntariado”.",
+     "options": [
+      "volunteering",
+      "the will",
+      "the government",
+      "the vote"
+     ],
+     "answer": "volunteering",
+     "accept": [],
+     "hint": "Think of unpaid work for a cause.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ug25s99fnrsw",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “la huella de carbono”.",
+     "options": [
+      "carbon footprint",
+      "carbon dioxide",
+      "coal mine",
+      "climate change"
+     ],
+     "answer": "carbon footprint",
+     "accept": [],
+     "hint": "“Huella” is the mark left by a foot.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15iufjq5wez9n",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “la sequía”.",
+     "options": [
+      "drought",
+      "flood",
+      "heatwave",
+      "storm"
+     ],
+     "answer": "drought",
+     "accept": [],
+     "hint": "Think of a long period without rain.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwoaneu12ogbfo",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the Spanish expression for “endangered species”.",
+     "options": [
+      "especies en peligro de extinción",
+      "especies peligrosas",
+      "especies extintas",
+      "especies salvajes"
+     ],
+     "answer": "especies en peligro de extinción",
+     "accept": [],
+     "hint": "The phrase describes risk, not certainty.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ba1t2wyhs4e7",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does the idiom “echar una mano” mean?",
+     "options": [
+      "to help",
+      "to throw something away",
+      "to wave goodbye",
+      "to steal"
+     ],
+     "answer": "to help",
+     "accept": [],
+     "hint": "Imagine offering your hand to someone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18djof4nsq426",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does the idiom “meter la pata” mean?",
+     "options": [
+      "to make a mistake",
+      "to kick a ball",
+      "to go for a walk",
+      "to be very lucky"
+     ],
+     "answer": "to make a mistake",
+     "accept": [],
+     "hint": "Imagine putting your foot in the wrong place.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rye9i5jm9kdv3",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which word is the opposite of “la igualdad”?",
+     "options": [
+      "la desigualdad",
+      "la igualación",
+      "la libertad",
+      "la solidaridad"
+     ],
+     "answer": "la desigualdad",
+     "accept": [],
+     "hint": "Look for a negative prefix.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbtzuq01gviply",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: “Para reducir los residuos, debemos ___ el plástico.”",
+     "options": [
+      "reciclar",
+      "contaminar",
+      "desperdiciar",
+      "quemar"
+     ],
+     "answer": "reciclar",
+     "accept": [],
+     "hint": "Choose the environmentally friendly action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3v3kc1fwtorg",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “el comercio justo”.",
+     "options": [
+      "fair trade",
+      "free trade",
+      "just in time",
+      "fast commerce"
+     ],
+     "answer": "fair trade",
+     "accept": [],
+     "hint": "“Justo” here relates to fairness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dwyz8167r1gy",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: “renewable energy” (two words).",
+     "options": [],
+     "answer": "energía renovable",
+     "accept": [
+      "la energía renovable",
+      "energías renovables",
+      "energia renovable"
+     ],
+     "hint": "The adjective follows the noun in Spanish.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rdmkv41feto7x",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “la brecha generacional”.",
+     "options": [
+      "generation gap",
+      "new generation",
+      "family tree",
+      "birth rate"
+     ],
+     "answer": "generation gap",
+     "accept": [],
+     "hint": "“Brecha” is an opening or gap.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrpo87h7f3cbs",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence uses vocabulary about social organisation correctly?",
+     "options": [
+      "La ciudadanía tiene derecho a participar en las decisiones del barrio.",
+      "La ciudadanía tiene sequía en el barrio.",
+      "La ciudadanía recicla la desigualdad.",
+      "La ciudadanía es una especie en peligro."
+     ],
+     "answer": "La ciudadanía tiene derecho a participar en las decisiones del barrio.",
+     "accept": [],
+     "hint": "Check which sentence makes sense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdvejicbbalwm",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does the idiom “tomar cartas en el asunto” mean?",
+     "options": [
+      "to take action on a matter",
+      "to play cards",
+      "to write letters",
+      "to ignore a problem"
+     ],
+     "answer": "to take action on a matter",
+     "accept": [],
+     "hint": "It is used when someone decides to intervene.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rauph5u1convx",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does “poner el grito en el cielo” mean?",
+     "options": [
+      "to protest loudly",
+      "to sing very well",
+      "to look at the stars",
+      "to pray quietly"
+     ],
+     "answer": "to protest loudly",
+     "accept": [],
+     "hint": "Imagine a shout reaching the sky.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh3i0iez1h8o4",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the best formal connector to add a counter-argument: “El turismo crea empleo; ___, perjudica el medio ambiente.”",
+     "options": [
+      "sin embargo",
+      "por eso",
+      "además",
+      "es decir"
+     ],
+     "answer": "sin embargo",
+     "accept": [],
+     "hint": "You need a contrast.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqci0871fv7225",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write 3–4 sentences in Spanish arguing why young people should take part in community projects. Use at least two words from this week's vocabulary and one idiom.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Try “echar una mano” and words such as “voluntariado” or “ciudadanía”.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-sl": {
+   "topic": "Vocabulary bank: social organization and sharing the planet",
+   "questions": [
+    {
+     "id": "r1waftzgdb23oz",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “el voluntariado”.",
+     "options": [
+      "volunteering",
+      "the will",
+      "the government",
+      "the vote"
+     ],
+     "answer": "volunteering",
+     "accept": [],
+     "hint": "Think of unpaid work for a cause.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jyy0sm1ra7e2h",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “la huella de carbono”.",
+     "options": [
+      "carbon footprint",
+      "carbon dioxide",
+      "coal mine",
+      "climate change"
+     ],
+     "answer": "carbon footprint",
+     "accept": [],
+     "hint": "“Huella” is the mark left by a foot.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7m7dhhyyd972",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “la sequía”.",
+     "options": [
+      "drought",
+      "flood",
+      "heatwave",
+      "storm"
+     ],
+     "answer": "drought",
+     "accept": [],
+     "hint": "Think of a long period without rain.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lkxnmxu6sq8x",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the Spanish expression for “endangered species”.",
+     "options": [
+      "especies en peligro de extinción",
+      "especies peligrosas",
+      "especies extintas",
+      "especies salvajes"
+     ],
+     "answer": "especies en peligro de extinción",
+     "accept": [],
+     "hint": "The phrase describes risk, not certainty.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rewhlmfjnt6ju",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does the idiom “echar una mano” mean?",
+     "options": [
+      "to help",
+      "to throw something away",
+      "to wave goodbye",
+      "to steal"
+     ],
+     "answer": "to help",
+     "accept": [],
+     "hint": "Imagine offering your hand to someone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rza2b9mzjbid",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does the idiom “meter la pata” mean?",
+     "options": [
+      "to make a mistake",
+      "to kick a ball",
+      "to go for a walk",
+      "to be very lucky"
+     ],
+     "answer": "to make a mistake",
+     "accept": [],
+     "hint": "Imagine putting your foot in the wrong place.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rporoim1ha6m94",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which word is the opposite of “la igualdad”?",
+     "options": [
+      "la desigualdad",
+      "la igualación",
+      "la libertad",
+      "la solidaridad"
+     ],
+     "answer": "la desigualdad",
+     "accept": [],
+     "hint": "Look for a negative prefix.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f770b7nuj5tz",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: “Para reducir los residuos, debemos ___ el plástico.”",
+     "options": [
+      "reciclar",
+      "contaminar",
+      "desperdiciar",
+      "quemar"
+     ],
+     "answer": "reciclar",
+     "accept": [],
+     "hint": "Choose the environmentally friendly action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jatztc1977l6b",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “el comercio justo”.",
+     "options": [
+      "fair trade",
+      "free trade",
+      "just in time",
+      "fast commerce"
+     ],
+     "answer": "fair trade",
+     "accept": [],
+     "hint": "“Justo” here relates to fairness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryyg9kjbythoz",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: “renewable energy” (two words).",
+     "options": [],
+     "answer": "energía renovable",
+     "accept": [
+      "la energía renovable",
+      "energías renovables",
+      "energia renovable"
+     ],
+     "hint": "The adjective follows the noun in Spanish.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18qms4r1jsrkw4",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “la brecha generacional”.",
+     "options": [
+      "generation gap",
+      "new generation",
+      "family tree",
+      "birth rate"
+     ],
+     "answer": "generation gap",
+     "accept": [],
+     "hint": "“Brecha” is an opening or gap.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19yimzi3qs9c1",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence uses vocabulary about social organisation correctly?",
+     "options": [
+      "La ciudadanía tiene derecho a participar en las decisiones del barrio.",
+      "La ciudadanía tiene sequía en el barrio.",
+      "La ciudadanía recicla la desigualdad.",
+      "La ciudadanía es una especie en peligro."
+     ],
+     "answer": "La ciudadanía tiene derecho a participar en las decisiones del barrio.",
+     "accept": [],
+     "hint": "Check which sentence makes sense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvh6l591gjz01v",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct English meaning of “el calentamiento global”.",
+     "options": [
+      "global warming",
+      "global trade",
+      "world heating system",
+      "greenhouse"
+     ],
+     "answer": "global warming",
+     "accept": [],
+     "hint": "“Caliente” means hot.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsjgn66taahi",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does the idiom “estar en el mismo barco” mean?",
+     "options": [
+      "to be in the same situation",
+      "to go on a cruise",
+      "to work on a ship",
+      "to be seasick"
+     ],
+     "answer": "to be in the same situation",
+     "accept": [],
+     "hint": "Everyone shares the same boat.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqggvzn701wjj",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: “Los jóvenes pueden ___ en proyectos de su comunidad.”",
+     "options": [
+      "participar",
+      "contaminar",
+      "desaparecer",
+      "olvidar"
+     ],
+     "answer": "participar",
+     "accept": [],
+     "hint": "Choose the positive verb about getting involved.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dxeg2q1wps5pf",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write 2–3 sentences in Spanish about one thing your community does to protect the environment. Use at least two words from this week's vocabulary.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Try words such as “reciclar”, “residuos” or “medio ambiente”.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "tok": {
+   "topic": "Knowledge and the knower revisited: how has my knowing changed?",
+   "questions": [
+    {
+     "id": "ru5fhm9hhhgl3",
+     "subject": "tok",
+     "type": "mc",
+     "q": "The TOK core theme in which students reflect on themselves as knowers and thinkers is called:",
+     "options": [
+      "Knowledge and the knower",
+      "Knowledge and technology",
+      "Knowledge and language",
+      "Knowledge and politics"
+     ],
+     "answer": "Knowledge and the knower",
+     "accept": [],
+     "hint": "It is the compulsory theme, not an optional one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r38hur1svw35n",
+     "subject": "tok",
+     "type": "short",
+     "q": "Which of the twelve TOK concepts refers to a particular point of view from which knowledge is seen?",
+     "options": [],
+     "answer": "perspective",
+     "accept": [
+      "perspectives"
+     ],
+     "hint": "It can change as you learn and grow.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkpb5hd2q6vjj",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which statement is a knowledge claim?",
+     "options": [
+      "Regular practice improves memory for vocabulary.",
+      "Do you like learning languages?",
+      "Close the window, please.",
+      "Wow!"
+     ],
+     "answer": "Regular practice improves memory for vocabulary.",
+     "accept": [],
+     "hint": "A knowledge claim asserts that something is the case.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r103bxj3kuxvoe",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which is an example of how a knower's perspective can change over time?",
+     "options": [
+      "Reconsidering a belief after meeting people from a different culture",
+      "Forgetting a phone in a taxi",
+      "Growing taller",
+      "Changing the colour of a notebook"
+     ],
+     "answer": "Reconsidering a belief after meeting people from a different culture",
+     "accept": [],
+     "hint": "Look for a change in how someone understands the world.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcrbfyd19k3qhh",
+     "subject": "tok",
+     "type": "mc",
+     "q": "What are the four elements of the TOK knowledge framework?",
+     "options": [
+      "Scope, perspectives, methods and tools, ethics",
+      "Truth, belief, evidence, proof",
+      "Reason, emotion, faith, memory",
+      "Past, present, future, change"
+     ],
+     "answer": "Scope, perspectives, methods and tools, ethics",
+     "accept": [],
+     "hint": "Each theme and area of knowledge is explored through the same four lenses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8gxsewxa2f2",
+     "subject": "tok",
+     "type": "mc",
+     "q": "The tendency to notice and remember information that agrees with what we already believe is called:",
+     "options": [
+      "confirmation bias",
+      "peer review",
+      "falsification",
+      "objectivity"
+     ],
+     "answer": "confirmation bias",
+     "accept": [],
+     "hint": "It “confirms” existing beliefs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ontyvs5bzs2p",
+     "subject": "tok",
+     "type": "mc",
+     "q": "How many objects does a student include in the TOK exhibition?",
+     "options": [
+      "3",
+      "1",
+      "5",
+      "10"
+     ],
+     "answer": "3",
+     "accept": [],
+     "hint": "Each object links to the same prompt.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hzhabvao7h5x",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which TOK concept describes the reasons or evidence given to support a knowledge claim?",
+     "options": [
+      "Justification",
+      "Power",
+      "Culture",
+      "Responsibility"
+     ],
+     "answer": "Justification",
+     "accept": [],
+     "hint": "It answers the question “why should I believe this?”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgt0a6o8tuyok",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Why might two knowers interpret the same event differently?",
+     "options": [
+      "Their values, culture and experiences shape their interpretations",
+      "One of them must be lying",
+      "Events have only one possible meaning",
+      "Interpretation is the same as memory"
+     ],
+     "answer": "Their values, culture and experiences shape their interpretations",
+     "accept": [],
+     "hint": "Think about the role of perspective.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lgbuqhd3169y",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which question is a good TOK knowledge question?",
+     "options": [
+      "To what extent do our experiences shape what we accept as evidence?",
+      "What year did the French Revolution begin?",
+      "How many bones are in the human hand?",
+      "What is my favourite subject?"
+     ],
+     "answer": "To what extent do our experiences shape what we accept as evidence?",
+     "accept": [],
+     "hint": "Knowledge questions are open, contestable and about knowledge itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q84aii8zpf7b",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which concept is most connected to the idea that knowers should consider the impact of their knowledge on others?",
+     "options": [
+      "Responsibility",
+      "Certainty",
+      "Explanation",
+      "Evidence"
+     ],
+     "answer": "Responsibility",
+     "accept": [],
+     "hint": "Think of ethics in the knowledge framework.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2e2ykj1j6nxjc",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Being aware of the limits of one's own knowledge is often called:",
+     "options": [
+      "intellectual humility",
+      "overconfidence",
+      "relativism",
+      "dogmatism"
+     ],
+     "answer": "intellectual humility",
+     "accept": [],
+     "hint": "It is the opposite of thinking you know everything.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hq45xnu9q0yn",
+     "subject": "tok",
+     "type": "open",
+     "q": "Describe one way your perspective on a topic has changed since you started the IB, and explain what caused the change.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name the topic, your earlier view, your current view and the reason.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rffxif72d5pj",
+     "subject": "tok",
+     "type": "open",
+     "q": "To what extent should personal experience count as evidence when making an important decision? Give one argument and one counter-argument.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about reliability, bias and the value of first-hand knowledge.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18jn0zx16eiy7v",
+     "subject": "tok",
+     "type": "open",
+     "q": "Choose one TOK insight that you think will remain useful after school, and explain how it could guide a personal decision.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Connect a TOK concept, such as evidence or perspective, to a real choice.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nsxy7q1k442mz",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which of the following is NOT one of the five TOK areas of knowledge?",
+     "options": [
+      "Geography",
+      "History",
+      "The arts",
+      "Mathematics"
+     ],
+     "answer": "Geography",
+     "accept": [],
+     "hint": "Recall the list of areas of knowledge in the TOK guide.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
