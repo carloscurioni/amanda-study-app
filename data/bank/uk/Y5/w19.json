@@ -2348,5 +2348,908 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Caderno das Expressões Esquisitas",
+   "premise": "Lia, de nove anos, entende tudo ao pé da letra. A cada confusão com uma expressão do dia a dia — chover canivete, pagar o pato, engolir sapo —, ela descobre o sentido verdadeiro e anota num caderno verde, até inventar a sua própria expressão.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Chuva de canivetes",
+     "synopsis": "Lia ouve a avó dizer que está chovendo canivete e corre para a janela procurar facas caindo do céu. A avó explica o que é uma expressão.",
+     "text": "Lia tinha nove anos, um par de óculos vermelhos e um problema engraçado: ela entendia tudo ao pé da letra. Se alguém dizia uma coisa, ela acreditava exatamente naquilo, palavra por palavra.\nNuma tarde de sábado, o céu ficou escuro de repente. Vó Dirce olhou pela janela da cozinha, balançou a cabeça e disse:\n— Nossa, está chovendo canivete lá fora!\nLia largou o desenho no meio e correu para a sala. Colou o nariz no vidro, apertou os olhos e procurou com todo o cuidado. Viu gotas grossas, viu poças crescendo, viu o gato do vizinho correndo para baixo de um carro. Mas canivete, nenhum.\n— Vó, eles já caíram todos? — perguntou, decepcionada. — Eu queria ver pelo menos um!\nTito, o irmão de seis anos, já estava pegando o capacete da bicicleta para proteger a cabeça.\nA avó riu tanto que precisou se sentar.\n— Ai, meus netinhos! Ninguém está jogando canivete lá de cima. \"Chover canivete\" é uma expressão. Quer dizer que está chovendo muito, muito forte.\n— Então por que a gente não diz só \"está chovendo muito\"? — quis saber Lia.\n— Porque fica mais divertido, ora! As expressões são como pequenos desenhos feitos com palavras. A gente imagina a cena e entende a força da ideia.\nLia ficou pensando. Depois foi até a estante, pegou um caderno de capa verde que ainda estava vazio e escreveu na primeira página, com letra caprichada: \"Caderno das Expressões Esquisitas\".\nEmbaixo, anotou: \"Chover canivete = chover muito forte. Não precisa de capacete.\"\nTito guardou o capacete, meio desapontado. A chuva continuou forte a tarde inteira, e Lia ficou na janela, agora sorrindo, imaginando quantas outras frases estranhas ainda iria descobrir.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema engraçado de Lia?",
+       "options": [
+        "Ela entendia tudo ao pé da letra",
+        "Ela tinha medo de chuva",
+        "Ela não sabia ler",
+        "Ela esquecia tudo"
+       ],
+       "answer": "Ela entendia tudo ao pé da letra",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem disse que estava chovendo canivete?",
+       "options": [],
+       "answer": "Vó Dirce",
+       "accept": [
+        "vó dirce",
+        "a avó",
+        "avó",
+        "a vó",
+        "vó"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia viu pela janela?",
+       "options": [
+        "Gotas grossas, poças e um gato correndo",
+        "Canivetes caindo do céu",
+        "Um arco-íris",
+        "Neve no quintal"
+       ],
+       "answer": "Gotas grossas, poças e um gato correndo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Tito pegou para se proteger?",
+       "options": [
+        "O capacete da bicicleta",
+        "Um guarda-chuva",
+        "Uma panela",
+        "Um travesseiro"
+       ],
+       "answer": "O capacete da bicicleta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa a expressão \"chover canivete\"?",
+       "options": [
+        "Chover muito forte",
+        "Chover pouco",
+        "Cair granizo",
+        "Fazer sol e chuva ao mesmo tempo"
+       ],
+       "answer": "Chover muito forte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o nome do caderno que Lia começou?",
+       "options": [],
+       "answer": "Caderno das Expressões Esquisitas",
+       "accept": [
+        "caderno das expressões esquisitas",
+        "Caderno das Expressoes Esquisitas"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a cena de Tito com o capacete é engraçada?",
+       "options": [
+        "Porque ele também entendeu a expressão ao pé da letra",
+        "Porque o capacete era da avó",
+        "Porque ele não tinha bicicleta",
+        "Porque estava fazendo sol"
+       ],
+       "answer": "Porque ele também entendeu a expressão ao pé da letra",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que as pessoas usam expressões como \"chover canivete\" em vez de falar de um jeito simples?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Quem vai pagar o pato?",
+     "synopsis": "Depois que um vaso se quebra, Lia ouve que vai \"pagar o pato\" e decide procurar um pato de verdade na feira.",
+     "text": "Na segunda-feira, Tito chutou uma bola dentro de casa. A bola bateu na estante, a estante tremeu e o vaso azul da mãe caiu no chão em mil pedacinhos.\nQuando a mãe chegou, Tito já estava escondido atrás do sofá. Lia, que estava ali perto lendo, ficou parada no meio da sala, cercada de cacos.\n— Lia! O que aconteceu aqui?\nAntes que ela pudesse explicar, o pai apareceu na porta e falou, meio rindo:\n— Coitada, ela não fez nada e vai acabar pagando o pato.\nLia arregalou os olhos. Pagar o pato? Ela nem sabia quanto custava um pato! Pegou o cofrinho em forma de porco, contou as moedas e fez as contas: tinha doze reais e cinquenta centavos.\nNo dia seguinte, de manhã, foi com a vó Dirce à feira. Passou pela barraca de frutas, pela barraca de pastel e parou na frente do seu Bené, que vendia ovos.\n— Moço, o senhor tem pato? Eu preciso pagar um.\nSeu Bené coçou a cabeça.\n— Pato eu não tenho, menina. Mas por que você precisa pagar um pato?\nA avó, que já tinha entendido tudo, explicou com paciência:\n— \"Pagar o pato\" quer dizer levar a culpa ou sofrer o castigo por uma coisa que outra pessoa fez.\nLia ficou vermelha. Então era isso! Ela tinha levado a culpa pelo vaso.\nEm casa, Tito saiu de trás do sofá e contou a verdade para a mãe. Pediu desculpas e prometeu juntar os cacos com cuidado. A mãe abraçou os dois.\nÀ noite, Lia abriu o caderno verde e escreveu: \"Pagar o pato = levar a culpa pelo que outro fez. Pato não incluso.\" E guardou as moedas de volta no cofrinho, aliviada.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que quebrou o vaso azul?",
+       "options": [
+        "Uma bola chutada por Tito",
+        "O gato do vizinho",
+        "O vento da janela",
+        "A vassoura da avó"
+       ],
+       "answer": "Uma bola chutada por Tito",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, onde Tito se escondeu?",
+       "options": [],
+       "answer": "Atrás do sofá",
+       "accept": [
+        "atras do sofa",
+        "atrás do sofá",
+        "no sofá"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos reais inteiros Lia tinha no cofrinho? Escreva só o número.",
+       "options": [],
+       "answer": "12",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que seu Bené vendia na feira?",
+       "options": [
+        "Ovos",
+        "Patos",
+        "Pastel",
+        "Frutas"
+       ],
+       "answer": "Ovos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa \"pagar o pato\"?",
+       "options": [
+        "Levar a culpa pelo que outra pessoa fez",
+        "Comprar comida na feira",
+        "Ganhar um presente",
+        "Dar dinheiro a um amigo"
+       ],
+       "answer": "Levar a culpa pelo que outra pessoa fez",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia se sentiu ao entender a expressão?",
+       "options": [
+        "Envergonhada e depois aliviada",
+        "Brava com a avó",
+        "Triste por não ter um pato",
+        "Com medo do seu Bené"
+       ],
+       "answer": "Envergonhada e depois aliviada",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Tito resolveu contar a verdade?",
+       "options": [
+        "Porque viu que a irmã estava levando a culpa por ele",
+        "Porque a avó mandou",
+        "Porque queria um pato",
+        "Porque o pai brigou com ele"
+       ],
+       "answer": "Porque viu que a irmã estava levando a culpa por ele",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que é importante dizer a verdade quando outra pessoa está \"pagando o pato\" por nós?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O professor que engoliu um sapo",
+     "synopsis": "O professor Otávio conta que precisou engolir um sapo, e Lia leva chá para ele melhorar. A turma aprende o sentido da expressão.",
+     "text": "Na escola, o professor Otávio entrou na sala com cara cansada. Pôs a mochila na mesa, suspirou e comentou com a professora da sala ao lado:\n— Ontem tive que engolir um sapo na reunião.\nLia ouviu tudo da primeira carteira e quase caiu da cadeira. Um sapo! Inteiro? Será que era verde ou marrom? Será que ainda estava pulando lá dentro?\nNa hora do recreio, ela não foi brincar. Correu até a cantina e pediu um chá de camomila, que a avó sempre dizia que era bom para a barriga. Voltou para a sala segurando o copinho com as duas mãos.\n— Professor, trouxe isto para o senhor. Espero que o sapo não esteja doendo muito.\nA turma inteira parou. O professor Otávio olhou para o chá, olhou para Lia e começou a rir, um riso gostoso que fez todo mundo rir junto.\n— Obrigado, Lia, você é muito gentil! Mas eu não comi sapo nenhum. \"Engolir um sapo\" quer dizer aceitar uma coisa chata sem reclamar, ficar quieto mesmo quando não se concorda.\nEle explicou que, na reunião, alguém tinha decidido mudar a data do passeio da turma, e ele não gostou, mas aceitou para não brigar.\nEntão o professor teve uma ideia. Escreveu no quadro: \"Expressões que parecem esquisitas\". E pediu que cada aluno dissesse uma.\nCaio falou \"estar com a pulga atrás da orelha\". Bia falou \"custar os olhos da cara\". Todo mundo ria imaginando pulgas e olhos voando.\nLia abriu o caderno verde e anotou, contente: \"Engolir sapo = aceitar algo chato sem reclamar. Sapo continua no lago.\" E o professor, por via das dúvidas, bebeu o chá até o fim.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do professor?",
+       "options": [],
+       "answer": "Otávio",
+       "accept": [
+        "otavio",
+        "professor Otávio",
+        "Otavio"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o professor disse que engoliu o sapo?",
+       "options": [
+        "Na reunião",
+        "No recreio",
+        "Na cantina",
+        "Em casa"
+       ],
+       "answer": "Na reunião",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia levou para o professor?",
+       "options": [
+        "Um chá de camomila",
+        "Um sanduíche",
+        "Um copo de água",
+        "Um remédio"
+       ],
+       "answer": "Um chá de camomila",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa \"engolir um sapo\"?",
+       "options": [
+        "Aceitar algo chato sem reclamar",
+        "Comer algo estranho",
+        "Ficar com dor de barriga",
+        "Falar muito alto"
+       ],
+       "answer": "Aceitar algo chato sem reclamar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual decisão da reunião o professor não gostou?",
+       "options": [
+        "A mudança da data do passeio",
+        "O fim do recreio",
+        "A troca de sala",
+        "O novo uniforme"
+       ],
+       "answer": "A mudança da data do passeio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual expressão Bia falou?",
+       "options": [
+        "Custar os olhos da cara",
+        "Estar com a pulga atrás da orelha",
+        "Chover canivete",
+        "Pagar o pato"
+       ],
+       "answer": "Custar os olhos da cara",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a atitude de Lia ao levar o chá mostra sobre ela?",
+       "options": [
+        "Que ela se preocupa com os outros",
+        "Que ela queria faltar ao recreio",
+        "Que ela não gostava do professor",
+        "Que ela estava com fome"
+       ],
+       "answer": "Que ela se preocupa com os outros",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o professor transformou o engano de Lia em uma atividade para a turma?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O pé esquerdo",
+     "synopsis": "O pai diz que Lia acordou com o pé esquerdo, e ela tenta consertar o dia trocando de pé. No fim, descobre o que realmente melhora o humor.",
+     "text": "Era quarta-feira, e nada dava certo para Lia. O leite derramou na mesa, a meia furou no dedão e o elástico do cabelo arrebentou bem na hora de sair.\n— Hoje você acordou com o pé esquerdo, hein, filha? — disse o pai, pegando um pano para limpar o leite.\nLia parou e pensou. Ela não lembrava com que pé tinha saído da cama. Mas, se o problema era o pé esquerdo, a solução parecia fácil.\nVoltou para o quarto, deitou de novo na cama, cobriu-se até o queixo, contou até dez e se levantou devagar, colocando primeiro o pé direito no chão.\n— Pronto! Agora acordei com o pé certo!\nMas, quando chegou à cozinha, tropeçou no tênis de Tito e quase caiu. Lia cruzou os braços, emburrada.\n— Pai, não funcionou! Eu troquei de pé e continuo com azar!\nO pai sentou ao lado dela e explicou que \"acordar com o pé esquerdo\" é só um jeito de dizer que o dia começou mal e que a pessoa está de mau humor. Não tem nada a ver com o pé de verdade.\n— E como faz para o dia melhorar, então? — perguntou ela.\n— Às vezes ajuda respirar fundo, rir um pouco da confusão e começar de novo — respondeu ele, e fez uma careta tão engraçada que Lia não aguentou e riu.\nTito apareceu, ainda de pijama, com um pé de chinelo azul e outro amarelo.\n— Eu acordei com os dois pés diferentes! — anunciou.\nOs três gargalharam. Lia percebeu que o mau humor tinha ido embora.\nNa escola, abriu o caderno verde e escreveu: \"Acordar com o pé esquerdo = começar o dia de mau humor. Remédio: uma boa risada, com qualquer pé.\"",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia da semana a história acontece?",
+       "options": [
+        "Quarta-feira",
+        "Segunda-feira",
+        "Sexta-feira",
+        "Domingo"
+       ],
+       "answer": "Quarta-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas coisas deu errado para Lia logo cedo?",
+       "options": [
+        "O leite derramou na mesa",
+        "Ela perdeu o ônibus",
+        "Ela esqueceu a mochila",
+        "O cachorro fugiu"
+       ],
+       "answer": "O leite derramou na mesa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia fez para tentar resolver o problema?",
+       "options": [
+        "Deitou de novo e levantou com o pé direito",
+        "Trocou de sapato",
+        "Pediu para faltar à aula",
+        "Tomou outro café"
+       ],
+       "answer": "Deitou de novo e levantou com o pé direito",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que Lia tropeçou na cozinha?",
+       "options": [
+        "No tênis de Tito",
+        "Na mochila",
+        "No gato",
+        "No tapete"
+       ],
+       "answer": "No tênis de Tito",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa \"acordar com o pé esquerdo\"?",
+       "options": [
+        "Começar o dia de mau humor",
+        "Machucar o pé",
+        "Acordar muito cedo",
+        "Dormir do lado esquerdo da cama"
+       ],
+       "answer": "Começar o dia de mau humor",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de que cores eram os chinelos de Tito?",
+       "options": [],
+       "answer": "Azul e amarelo",
+       "accept": [
+        "azul e amarelo",
+        "amarelo e azul"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que realmente fez o mau humor de Lia ir embora?",
+       "options": [
+        "Rir com o pai e o irmão",
+        "Trocar de pé",
+        "Arrumar o cabelo",
+        "Limpar o leite"
+       ],
+       "answer": "Rir com o pai e o irmão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que rir de uma confusão pode ajudar a melhorar o dia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Mão na massa",
+     "synopsis": "Na preparação do bolo de aniversário da avó, Lia leva a sério o pedido de pôr a mão na massa e de dar uma mãozinha.",
+     "text": "Sábado era aniversário da vó Dirce, e a mãe resolveu fazer um bolo de chocolate surpresa. A avó tinha ido ao cabeleireiro, então era a hora perfeita.\n— Crianças, hoje todo mundo vai pôr a mão na massa! — anunciou a mãe, amarrando o avental.\nLia nem esperou. Assim que a mãe misturou farinha, ovos, leite e chocolate na tigela, ela enfiou as duas mãos lá dentro até o pulso.\n— Assim, mãe?\nA mãe soltou um grito, e Tito começou a rir tanto que soluçou.\n— Não, filha! \"Pôr a mão na massa\" quer dizer trabalhar, ajudar a fazer as coisas. Não precisa entrar na massa de verdade!\nLia olhou para as mãos marrons e grudentas e riu também. Lavou as mãos com sabão, bem lavadas, e a mãe preparou outra massa, desta vez com uma colher.\nUm pouco depois, a mãe pediu:\n— Tito, me dá uma mãozinha aqui?\nTito estendeu a mão aberta, esperando que a mãe pegasse. Lia, que agora já estava ficando esperta, explicou para o irmão:\n— \"Dar uma mãozinha\" é ajudar, Tito. Pega a forma!\nOs dois untaram a forma, mediram o açúcar da cobertura e enfeitaram o bolo com granulado colorido. Quando a avó chegou, a casa inteira cheirava a chocolate.\n— Que surpresa maravilhosa! Quem fez este bolo?\n— Todo mundo pôs a mão na massa — disse Lia, piscando para a mãe. — Mas, desta vez, só do jeito certo.\nAntes de dormir, ela anotou no caderno verde duas expressões novas: \"Pôr a mão na massa = trabalhar, fazer junto\" e \"Dar uma mãozinha = ajudar\". Ao lado, desenhou uma tigela com duas mãos sujas de chocolate.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a família fez um bolo?",
+       "options": [
+        "Para o aniversário da vó Dirce",
+        "Para vender na feira",
+        "Para a festa da escola",
+        "Para o aniversário de Tito"
+       ],
+       "answer": "Para o aniversário da vó Dirce",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estava a avó enquanto o bolo era feito?",
+       "options": [
+        "No cabeleireiro",
+        "Na feira",
+        "Na escola",
+        "No médico"
+       ],
+       "answer": "No cabeleireiro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o sabor do bolo?",
+       "options": [],
+       "answer": "Chocolate",
+       "accept": [
+        "chocolate",
+        "de chocolate"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia fez quando ouviu \"pôr a mão na massa\"?",
+       "options": [
+        "Enfiou as mãos na tigela de massa",
+        "Pegou uma colher",
+        "Foi lavar a louça",
+        "Ligou o forno"
+       ],
+       "answer": "Enfiou as mãos na tigela de massa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa \"dar uma mãozinha\"?",
+       "options": [
+        "Ajudar",
+        "Cumprimentar alguém",
+        "Bater palmas",
+        "Pedir dinheiro"
+       ],
+       "answer": "Ajudar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem explicou a expressão \"dar uma mãozinha\" para Tito?",
+       "options": [
+        "Lia",
+        "A mãe",
+        "A avó",
+        "O pai"
+       ],
+       "answer": "Lia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que Lia está aprendendo com os enganos?",
+       "options": [
+        "Ela explicou uma expressão para o irmão",
+        "Ela fez o bolo sozinha",
+        "Ela não quis mais ajudar",
+        "Ela esqueceu o caderno"
+       ],
+       "answer": "Ela explicou uma expressão para o irmão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia piscou para a mãe ao responder à avó?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: O concerto da bicicleta",
+     "synopsis": "Um bilhete com uma palavra trocada faz os amigos de Tito aparecerem esperando música. Lia descobre que palavras parecidas podem ter sentidos bem diferentes.",
+     "text": "A bicicleta de Tito estava com a corrente solta, e o pai prometeu arrumá-la no domingo à tarde, na garagem. Tito, todo animado, quis contar para os amigos da rua. Pediu ajuda a Lia para escrever um bilhete e colar no portão.\nLia escreveu, caprichando na letra: \"Domingo, às quatro horas: concerto da bicicleta na garagem. Todos convidados!\"\nNo domingo, às quatro em ponto, chegaram cinco crianças. Uma trouxe uma flauta, outra trouxe um pandeiro e o menino da casa amarela trouxe até uma cadeirinha para sentar na plateia.\n— Cadê a banda? — perguntou ele. — A bicicleta vai tocar música?\nO pai saiu da garagem com as mãos sujas de graxa, segurando uma chave de boca, e ficou sem entender nada.\nLia leu o bilhete de novo e sentiu o rosto esquentar. Correu para buscar o dicionário. Lá estava: \"concerto\", com C, é uma apresentação musical. \"Conserto\", com S, é o ato de consertar, de arrumar o que está quebrado.\n— Eu troquei uma letra e mudei tudo! — disse ela.\nO pai riu e teve uma ideia.\n— Já que todo mundo veio, vamos fazer as duas coisas!\nE assim foi. Enquanto o pai consertava a corrente, as crianças tocavam flauta e pandeiro, e Tito batia o ritmo na buzina da bicicleta. Os vizinhos saíram nas janelas para ver aquele show diferente.\nNo fim, a bicicleta estava arrumada e todo mundo aplaudiu.\nÀ noite, Lia escreveu no caderno verde uma seção nova: \"Palavras gêmeas que não são iguais: concerto (música) e conserto (arrumar)\". E prometeu a si mesma sempre conferir as palavras parecidas antes de escrever um bilhete.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema da bicicleta de Tito?",
+       "options": [
+        "A corrente estava solta",
+        "O pneu estava furado",
+        "O freio estava quebrado",
+        "A buzina não tocava"
+       ],
+       "answer": "A corrente estava solta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, a que horas era o encontro na garagem?",
+       "options": [],
+       "answer": "Às quatro horas",
+       "accept": [
+        "quatro horas",
+        "4 horas",
+        "às 4",
+        "16 horas",
+        "as quatro horas",
+        "às quatro"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantas crianças chegaram para o encontro? Escreva só o número.",
+       "options": [],
+       "answer": "5",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as crianças trouxeram instrumentos?",
+       "options": [
+        "Porque o bilhete falava em concerto, uma apresentação musical",
+        "Porque era aniversário de Tito",
+        "Porque havia aula de música",
+        "Porque o pai pediu"
+       ],
+       "answer": "Porque o bilhete falava em concerto, uma apresentação musical",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual palavra Lia deveria ter escrito no bilhete?",
+       "options": [
+        "conserto",
+        "concerto",
+        "concertar",
+        "concerteza"
+       ],
+       "answer": "conserto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia descobriu a diferença entre as duas palavras?",
+       "options": [
+        "No dicionário",
+        "Na internet",
+        "Com a professora",
+        "No caderno verde"
+       ],
+       "answer": "No dicionário",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como o pai resolveu a confusão?",
+       "options": [
+        "Juntou o conserto da bicicleta com a música das crianças",
+        "Mandou as crianças para casa",
+        "Cancelou o conserto",
+        "Escreveu outro bilhete"
+       ],
+       "answer": "Juntou o conserto da bicicleta com a música das crianças",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que uma única letra pode mudar tanto o sentido de uma palavra?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A expressão inventada",
+     "synopsis": "Lia apresenta o Caderno das Expressões Esquisitas na feira da escola e cria uma expressão nova, que logo todos começam a usar.",
+     "text": "Chegou o dia da Feira de Língua Portuguesa da escola. Cada aluno devia apresentar um trabalho sobre palavras, e Lia já sabia o que mostrar: o Caderno das Expressões Esquisitas, agora cheio de desenhos e anotações.\nNa mesa dela, havia um guarda-chuva com canivetes de papel pendurados, um pato de pelúcia com uma etiqueta de preço, um sapo de massinha e um chinelo azul ao lado de um amarelo.\nOs visitantes passavam e riam. Lia explicava cada expressão: o que as palavras pareciam dizer e o que elas queriam dizer de verdade.\n— E qual é a sua expressão preferida? — perguntou a diretora, folheando o caderno.\nLia pensou um pouco e respondeu:\n— A que eu inventei! \"Ler com óculos vermelhos.\"\n— E o que ela quer dizer?\n— Quer dizer prestar atenção nas palavras com cuidado, para não entender tudo ao pé da letra. Como eu aprendi a fazer!\nA diretora achou a ideia ótima. O professor Otávio também, e até contou para a turma, rindo, a história do chá de camomila.\nNa semana seguinte, algo engraçado aconteceu: quando alguém confundia uma palavra, os colegas diziam \"ei, lê com óculos vermelhos!\". Até Tito usava a frase em casa.\nA vó Dirce, orgulhosa, comentou:\n— Viu só? É assim que nascem as expressões. Alguém inventa, os outros gostam, e a frase sai andando de boca em boca.\n— Sai andando? — perguntou Tito, olhando para o chão, procurando a frase com pernas.\nLia riu, ajeitou os óculos vermelhos e abriu o caderno verde mais uma vez. Tinha uma página nova para começar: \"Sair andando de boca em boca = passar de pessoa para pessoa.\" E desenhou, só por brincadeira, uma frase de tênis correndo pela rua.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o evento da escola?",
+       "options": [
+        "A Feira de Língua Portuguesa",
+        "A Feira de Ciências",
+        "A festa junina",
+        "O campeonato de futebol"
+       ],
+       "answer": "A Feira de Língua Portuguesa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que havia no guarda-chuva da mesa de Lia?",
+       "options": [
+        "Canivetes de papel",
+        "Patos de pelúcia",
+        "Sapos de massinha",
+        "Gotas de plástico"
+       ],
+       "answer": "Canivetes de papel",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual foi a expressão inventada por Lia?",
+       "options": [],
+       "answer": "Ler com óculos vermelhos",
+       "accept": [
+        "ler com óculos vermelhos",
+        "ler com oculos vermelhos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa a expressão inventada por Lia?",
+       "options": [
+        "Prestar atenção nas palavras para não entender tudo ao pé da letra",
+        "Usar óculos para ler",
+        "Ler muito rápido",
+        "Gostar da cor vermelha"
+       ],
+       "answer": "Prestar atenção nas palavras para não entender tudo ao pé da letra",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a vó Dirce, como nascem as expressões?",
+       "options": [
+        "Alguém inventa, os outros gostam e a frase passa de pessoa para pessoa",
+        "Elas são criadas só por professores",
+        "Elas vêm de outros países",
+        "Elas aparecem nos dicionários primeiro"
+       ],
+       "answer": "Alguém inventa, os outros gostam e a frase passa de pessoa para pessoa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Tito entendeu \"sair andando de boca em boca\"?",
+       "options": [
+        "Ao pé da letra, procurando uma frase com pernas",
+        "Como uma ordem para sair de casa",
+        "Como uma música",
+        "Como um jogo"
+       ],
+       "answer": "Ao pé da letra, procurando uma frase com pernas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que Lia mudou desde o começo da história?",
+       "options": [
+        "Ela agora entende e até inventa expressões",
+        "Ela parou de usar óculos",
+        "Ela não gosta mais de palavras",
+        "Ela jogou o caderno fora"
+       ],
+       "answer": "Ela agora entende e até inventa expressões",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Se você inventasse uma expressão, qual seria e o que ela significaria? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
