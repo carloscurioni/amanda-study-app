@@ -1011,6 +1011,1038 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Sensors and their applications",
+   "questions": [
+    {
+     "id": "r28i7gg1ipv555",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of a sensor in a computer system?",
+     "options": [
+      "To measure a physical quantity and send data",
+      "To store large amounts of data",
+      "To display output to the user",
+      "To process instructions"
+     ],
+     "answer": "To measure a physical quantity and send data",
+     "accept": [],
+     "hint": "Think input, not output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l7r19xxfo8xv",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which sensor would be most suitable for detecting a person entering a dark room?",
+     "options": [
+      "Infrared sensor",
+      "Humidity sensor",
+      "pH sensor",
+      "Pressure sensor in a pipe"
+     ],
+     "answer": "Infrared sensor",
+     "accept": [],
+     "hint": "Body heat gives off a type of radiation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1txl682d5g7qb",
+     "subject": "comp",
+     "type": "short",
+     "q": "Name the type of sensor used in a greenhouse to measure how warm the air is.",
+     "options": [],
+     "answer": "temperature sensor",
+     "accept": [
+      "temperature",
+      "thermistor",
+      "temperature sensors"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ratpknvpvhuwr",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which sensor would a weather station use to measure atmospheric pressure?",
+     "options": [
+      "Pressure sensor",
+      "Light sensor",
+      "Sound sensor",
+      "Gas sensor"
+     ],
+     "answer": "Pressure sensor",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn04cjfxx7a6x",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A car park counts cars at the entrance barrier. Which sensor is most suitable?",
+     "options": [
+      "Magnetic field sensor",
+      "pH sensor",
+      "Humidity sensor",
+      "Temperature sensor"
+     ],
+     "answer": "Magnetic field sensor",
+     "accept": [],
+     "hint": "A car has a large metal body.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5xovwq17rhibi",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Most sensors produce analogue data. What must happen before a computer can process it?",
+     "options": [
+      "It must be converted by an ADC",
+      "It must be compressed",
+      "It must be encrypted",
+      "It must be printed"
+     ],
+     "answer": "It must be converted by an ADC",
+     "accept": [],
+     "hint": "Computers only work with digital values.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12uc9ilypsoo",
+     "subject": "comp",
+     "type": "short",
+     "q": "What does the abbreviation ADC stand for?",
+     "options": [],
+     "answer": "analogue-to-digital converter",
+     "accept": [
+      "analogue to digital converter",
+      "analog to digital converter",
+      "analog-to-digital converter"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfhv1ca15mki3n",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the difference between a monitoring system and a control system?",
+     "options": [
+      "A control system can change the conditions; monitoring only records and warns",
+      "Monitoring uses actuators; control does not",
+      "Control systems have no sensors",
+      "There is no difference"
+     ],
+     "answer": "A control system can change the conditions; monitoring only records and warns",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mveke0vct5px",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is an example of a monitoring system?",
+     "options": [
+      "Hospital equipment checking a patient's heart rate",
+      "Automatic greenhouse window opener",
+      "Central heating that switches the boiler on",
+      "Traffic lights changing on a timer with sensors"
+     ],
+     "answer": "Hospital equipment checking a patient's heart rate",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4lthj2bkqs2j",
+     "subject": "comp",
+     "type": "short",
+     "q": "In a control system, which device produces movement, such as opening a window, after the microprocessor sends a signal?",
+     "options": [],
+     "answer": "actuator",
+     "accept": [
+      "an actuator",
+      "actuators",
+      "motor"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqjw6hg1wazyjn",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A microprocessor in a heating system reads 17 °C. The pre-set value is 20 °C. What should it do?",
+     "options": [
+      "Send a signal to switch the heater on",
+      "Switch the heater off",
+      "Do nothing",
+      "Lower the pre-set value"
+     ],
+     "answer": "Send a signal to switch the heater on",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nurd09p96mhl",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which sensor would best help a smartphone dim its screen in a dark room?",
+     "options": [
+      "Light sensor",
+      "Pressure sensor",
+      "Moisture sensor",
+      "Gas sensor"
+     ],
+     "answer": "Light sensor",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lp3kt4veec0b",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A river pollution project needs to measure how acidic the water is. Which sensor should be used?",
+     "options": [
+      "pH sensor",
+      "Infrared sensor",
+      "Acoustic sensor",
+      "Proximity sensor"
+     ],
+     "answer": "pH sensor",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ifk3zc9173jy",
+     "subject": "comp",
+     "type": "num",
+     "q": "A temperature sensor takes a reading every 15 seconds. How many readings does it take in 1 hour?",
+     "options": [],
+     "answer": "240",
+     "accept": [],
+     "hint": "How many 15-second intervals fit into one minute?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v4thj21nqgnni",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why a control system continuously repeats its process of reading the sensor and comparing with the pre-set value.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Conditions can change at any moment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r103lgqu17o3fyt",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe how sensors and a microprocessor could be used to keep the soil in a greenhouse moist. Refer to the pre-set value and the actuator.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Start with the sensor reading, then the comparison, then the action.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Workers: factors affecting choice of occupation and wage determination",
+   "questions": [
+    {
+     "id": "r19xo9bbzm600w",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is a non-wage factor that affects a person's choice of occupation?",
+     "options": [
+      "Job security",
+      "Hourly pay",
+      "Overtime pay",
+      "Bonus payments"
+     ],
+     "answer": "Job security",
+     "accept": [],
+     "hint": "Non-wage means anything apart from money earned.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3eps7mdmdlew",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is a wage factor?",
+     "options": [
+      "Commission on sales",
+      "Holiday entitlement",
+      "Working conditions",
+      "Location of the job"
+     ],
+     "answer": "Commission on sales",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v2xwce1m347y5",
+     "subject": "econ",
+     "type": "short",
+     "q": "What term describes the minimum hourly wage that employers are legally required to pay?",
+     "options": [],
+     "answer": "minimum wage",
+     "accept": [
+      "national minimum wage",
+      "a minimum wage"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q1m26s1nhjae3",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the labour market, who demands labour?",
+     "options": [
+      "Firms",
+      "Workers",
+      "Trade unions",
+      "Households"
+     ],
+     "answer": "Firms",
+     "accept": [],
+     "hint": "Who wants to hire people?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2p1bq8tl23jn",
+     "subject": "econ",
+     "type": "mc",
+     "q": "The demand for labour is called a 'derived demand'. What does this mean?",
+     "options": [
+      "It depends on demand for the product the workers make",
+      "It is set by the government",
+      "It never changes",
+      "It depends on the number of schools"
+     ],
+     "answer": "It depends on demand for the product the workers make",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18b9b51hziq56",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If the supply of nurses falls while demand stays the same, what is likely to happen to nurses' wages?",
+     "options": [
+      "They rise",
+      "They fall",
+      "They stay the same",
+      "They become zero"
+     ],
+     "answer": "They rise",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14sygyy1x9a8v8",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why are surgeons usually paid more than cleaners?",
+     "options": [
+      "Surgeons' skills are scarce and need long training",
+      "Cleaners work fewer hours",
+      "Surgeons work outdoors",
+      "There are fewer hospitals than offices"
+     ],
+     "answer": "Surgeons' skills are scarce and need long training",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1z80asvbebo3",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these would most likely increase the supply of labour to a job?",
+     "options": [
+      "Better working conditions",
+      "Longer training required",
+      "More dangerous tasks",
+      "Lower status of the job"
+     ],
+     "answer": "Better working conditions",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16ggd12h1rjg",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A national minimum wage is set above the equilibrium wage. What might happen?",
+     "options": [
+      "Some unemployment as firms hire fewer workers",
+      "A shortage of workers",
+      "Wages fall",
+      "Demand for labour rises sharply"
+     ],
+     "answer": "Some unemployment as firms hire fewer workers",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1engblmah2ryl",
+     "subject": "econ",
+     "type": "short",
+     "q": "What is the name for an organisation of workers that bargains with employers for better pay and conditions?",
+     "options": [],
+     "answer": "trade union",
+     "accept": [
+      "union",
+      "a trade union",
+      "labour union"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7h6zjcys8751",
+     "subject": "econ",
+     "type": "num",
+     "q": "A worker earns $12 per hour and works 35 hours per week. Calculate their weekly gross pay in dollars.",
+     "options": [],
+     "answer": "420",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruv44tn1h8d4kd",
+     "subject": "econ",
+     "type": "num",
+     "q": "A worker's wage rises from $400 to $440 per week. Calculate the percentage increase.",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Change divided by the original, times 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q2csh03f19ti",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why might someone choose a lower-paid job close to home over a higher-paid job far away?",
+     "options": [
+      "Non-wage factors such as travel time matter to them",
+      "They do not understand wages",
+      "Higher pay is always worse",
+      "The law requires it"
+     ],
+     "answer": "Non-wage factors such as travel time matter to them",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rljgkrd1jm31r4",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is the best example of a 'fringe benefit'?",
+     "options": [
+      "A company car",
+      "A basic salary",
+      "Overtime pay",
+      "Piece-rate pay"
+     ],
+     "answer": "A company car",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ono2c916x11nh",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain two reasons why a professional footballer may earn more than a nurse.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider supply of the skill and demand for the service.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nvxs66ptlzdi",
+     "subject": "econ",
+     "type": "open",
+     "q": "Analyse how an increase in the demand for a product, such as electric cars, might affect the wages of workers who make it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Remember labour is a derived demand.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Directed writing: formal and informal letters",
+   "questions": [
+    {
+     "id": "r5gzlpn1ctpsow",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which greeting is most appropriate for a formal letter to someone whose name you do not know?",
+     "options": [
+      "Dear Sir or Madam,",
+      "Hi there,",
+      "Hey!",
+      "Dear mate,"
+     ],
+     "answer": "Dear Sir or Madam,",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhsjr581v3292f",
+     "subject": "en",
+     "type": "mc",
+     "q": "If a formal letter begins 'Dear Sir or Madam', which sign-off should it use?",
+     "options": [
+      "Yours faithfully",
+      "Yours sincerely",
+      "Love",
+      "Cheers"
+     ],
+     "answer": "Yours faithfully",
+     "accept": [],
+     "hint": "The rule changes when you know the person's name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlxzs4m1du1awa",
+     "subject": "en",
+     "type": "mc",
+     "q": "If a formal letter begins 'Dear Mrs Patel', which sign-off is correct?",
+     "options": [
+      "Yours sincerely",
+      "Yours faithfully",
+      "Best wishes, mate",
+      "See you soon"
+     ],
+     "answer": "Yours sincerely",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hmdk2s1v0psad",
+     "subject": "en",
+     "type": "short",
+     "q": "What term describes the level of formality in language, chosen to suit the audience and purpose?",
+     "options": [],
+     "answer": "register",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1400pfd8tc9zm",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence is written in the most formal register?",
+     "options": [
+      "I would be grateful if you could consider my request.",
+      "Can you sort this out for me?",
+      "Please, please help me out!",
+      "Just let me know, yeah?"
+     ],
+     "answer": "I would be grateful if you could consider my request.",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vf0chf1gtpfkd",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which feature is typical of an informal letter to a friend?",
+     "options": [
+      "Contractions such as 'I'm' and 'can't'",
+      "Formal sign-off 'Yours faithfully'",
+      "Impersonal passive voice throughout",
+      "Recipient's job title in the address"
+     ],
+     "answer": "Contractions such as 'I'm' and 'can't'",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dhu95rimfb86",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which word best describes the tone of this sentence: 'I am deeply disappointed by the poor service I received.'?",
+     "options": [
+      "Formal and critical",
+      "Informal and cheerful",
+      "Neutral and uncertain",
+      "Humorous and sarcastic"
+     ],
+     "answer": "Formal and critical",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j5jvoabgis0b",
+     "subject": "en",
+     "type": "short",
+     "q": "Rewrite the contraction 'won't' in its full, formal form.",
+     "options": [],
+     "answer": "will not",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r3uluv82n1yh",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which opening sentence is best for a formal letter of complaint?",
+     "options": [
+      "I am writing to express my concern about the closure of the local library.",
+      "So, the library is closing and I'm really annoyed.",
+      "Guess what? They're shutting the library!",
+      "Hello, it's me again about the library."
+     ],
+     "answer": "I am writing to express my concern about the closure of the local library.",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ffuntszqogz",
+     "subject": "en",
+     "type": "mc",
+     "q": "In a directed writing task, what does 'develop ideas from the source material' mean?",
+     "options": [
+      "Use and extend points from the text, adding your own reasoning",
+      "Copy whole sentences from the text",
+      "Ignore the text and write your own story",
+      "Summarise the text word for word"
+     ],
+     "answer": "Use and extend points from the text, adding your own reasoning",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tpz48x1vzoncb",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase is the most suitable formal connective to introduce a further point?",
+     "options": [
+      "Furthermore,",
+      "Plus,",
+      "Anyway,",
+      "And another thing,"
+     ],
+     "answer": "Furthermore,",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19uqotnwtf4x0",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the best way to end the main body of a formal letter requesting action?",
+     "options": [
+      "I look forward to hearing from you.",
+      "Write back soon!",
+      "That's all for now.",
+      "Bye for now!"
+     ],
+     "answer": "I look forward to hearing from you.",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rizlwov163017e",
+     "subject": "en",
+     "type": "mc",
+     "q": "A student writes to a local newspaper editor to persuade readers to support a park clean-up. Which technique is most appropriate?",
+     "options": [
+      "A rhetorical question addressing the community",
+      "Text-speak abbreviations",
+      "Insults about people who litter",
+      "A list of private jokes"
+     ],
+     "answer": "A rhetorical question addressing the community",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvxt2av1f87uda",
+     "subject": "en",
+     "type": "short",
+     "q": "Which person (first, second or third) is mainly used when the writer refers to themselves in a letter, e.g. 'I believe'?",
+     "options": [],
+     "answer": "first person",
+     "accept": [
+      "first",
+      "1st person",
+      "1st"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17fpus3p1idnu",
+     "subject": "en",
+     "type": "open",
+     "q": "Rewrite this informal sentence in a formal register: 'The new bus times are rubbish and loads of us are late for school.'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Replace slang and vague words with precise, polite vocabulary.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r640di3xdgm2r",
+     "subject": "en",
+     "type": "open",
+     "q": "A friend has written to say they are nervous about moving to a new school. Write the opening paragraph of your informal reply, using a warm and reassuring tone.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how you would comfort a friend, while still writing clearly.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "An Inspector Calls: the Birlings and social responsibility",
+   "questions": [
+    {
+     "id": "r1rh5waeloji7w",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In An Inspector Calls, what is Arthur Birling's main concern at the start of the play?",
+     "options": [
+      "Business, profit and his social position",
+      "Helping the poor",
+      "Becoming a police inspector",
+      "Travelling abroad"
+     ],
+     "answer": "Business, profit and his social position",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg2hvssdt27mf",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which event is the Birling family celebrating at the beginning of the play?",
+     "options": [
+      "Sheila's engagement to Gerald",
+      "Eric's birthday",
+      "Mr Birling's retirement",
+      "A new factory opening"
+     ],
+     "answer": "Sheila's engagement to Gerald",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bdyje0fa77k9",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the name of the young woman whose death the Inspector investigates?",
+     "options": [],
+     "answer": "Eva Smith",
+     "accept": [
+      "eva",
+      "daisy renton",
+      "eva smith / daisy renton"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpp180f1bbg7ek",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why did Mr Birling sack Eva Smith from his factory?",
+     "options": [
+      "She helped lead a strike for higher wages",
+      "She stole money",
+      "She was always late",
+      "She insulted a customer"
+     ],
+     "answer": "She helped lead a strike for higher wages",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rth68ay1m30bku",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Mr Birling confidently predicts that the Titanic is 'unsinkable'. What is the effect of this on the audience?",
+     "options": [
+      "Dramatic irony makes him seem foolish and unreliable",
+      "It makes him seem wise",
+      "It creates suspense about the Inspector",
+      "It shows he is an engineer"
+     ],
+     "answer": "Dramatic irony makes him seem foolish and unreliable",
+     "accept": [],
+     "hint": "The audience knows what happened to the ship.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lhuacz1dnw01",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What literary term describes the audience knowing something a character does not?",
+     "options": [],
+     "answer": "dramatic irony",
+     "accept": [
+      "irony"
+     ],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgbhomt1cvdouo",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is Sybil Birling's role in the story of Eva Smith?",
+     "options": [
+      "She persuaded a charity committee to refuse Eva help",
+      "She employed Eva as a maid",
+      "She sacked Eva from a shop",
+      "She gave Eva money"
+     ],
+     "answer": "She persuaded a charity committee to refuse Eva help",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u2ckgz1vj4kx3",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which word best describes Mrs Birling's attitude towards people of a lower social class?",
+     "options": [
+      "Prejudiced",
+      "Sympathetic",
+      "Generous",
+      "Curious"
+     ],
+     "answer": "Prejudiced",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcbsklcc2vnef",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Mr Birling describes the idea that everyone should look after each other in an insulting way. Which political view does he hold?",
+     "options": [
+      "Capitalism and individualism",
+      "Socialism",
+      "Communism",
+      "Anarchism"
+     ],
+     "answer": "Capitalism and individualism",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r152jb3wh3n64w",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which characters change and accept some responsibility by the end of the play?",
+     "options": [
+      "Sheila and Eric",
+      "Mr and Mrs Birling",
+      "Gerald and Mr Birling",
+      "Mrs Birling and Gerald"
+     ],
+     "answer": "Sheila and Eric",
+     "accept": [],
+     "hint": "Think about the younger generation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xgysik1lej77m",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How do Mr and Mrs Birling react when they suspect the Inspector was not a real police officer?",
+     "options": [
+      "They are relieved and return to their old attitudes",
+      "They feel even more guilty",
+      "They go to the police station",
+      "They apologise to Eva's family"
+     ],
+     "answer": "They are relieved and return to their old attitudes",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cywjpf151if3k",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does the Inspector mainly represent in the play?",
+     "options": [
+      "The voice of social responsibility",
+      "Mr Birling's business partner",
+      "A comic character",
+      "The upper class"
+     ],
+     "answer": "The voice of social responsibility",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2vox5d1cmc6rl",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "The play is set in 1912 but was first performed after the Second World War. Why is this important?",
+     "options": [
+      "The audience can see how wrong Mr Birling's predictions were",
+      "It made the costumes cheaper",
+      "It shows the play is about war",
+      "It means the play has no message"
+     ],
+     "answer": "The audience can see how wrong Mr Birling's predictions were",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r198awekj3co4a",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which theme is most closely linked to Mrs Birling's refusal to accept blame?",
+     "options": [
+      "Responsibility",
+      "Love",
+      "Friendship",
+      "Nature"
+     ],
+     "answer": "Responsibility",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17ufk1ceusb7b",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "How does the writer present Mr Birling as a character the audience should not trust? Refer to his attitudes and the use of dramatic irony.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider his speeches about the future and his treatment of workers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hf163i126mrcy",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explore how Mrs Birling's attitudes towards responsibility differ from those of her children by the end of the play.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare her reaction to the Inspector's message with Sheila's and Eric's.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
