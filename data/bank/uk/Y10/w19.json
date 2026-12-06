@@ -2043,6 +2043,2532 @@
      "errors": []
     }
    ]
+  },
+  "fmath": {
+   "topic": "Graphs of exponential and logarithmic functions",
+   "questions": [
+    {
+     "id": "rdb850n5h3wvc",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "State the y-intercept of the graph y = eˣ.",
+     "options": [
+      "(0, 1)",
+      "(1, 0)",
+      "(0, e)",
+      "(0, 0)"
+     ],
+     "answer": "(0, 1)",
+     "accept": [],
+     "hint": "Substitute x = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry9904c1xu3d7u",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "State the x-intercept of the graph y = ln x.",
+     "options": [
+      "(1, 0)",
+      "(0, 1)",
+      "(e, 0)",
+      "(0, 0)"
+     ],
+     "answer": "(1, 0)",
+     "accept": [],
+     "hint": "Solve ln x = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1knasvw8hzlq4",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Write down the equation of the asymptote of y = eˣ.",
+     "options": [],
+     "answer": "y = 0",
+     "accept": [
+      "y=0",
+      "the x-axis",
+      "x-axis"
+     ],
+     "hint": "What value does eˣ approach as x becomes very negative?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14k5bv91l0dp68",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Write down the equation of the asymptote of y = ln x.",
+     "options": [],
+     "answer": "x = 0",
+     "accept": [
+      "x=0",
+      "the y-axis",
+      "y-axis"
+     ],
+     "hint": "For which values of x is ln x undefined?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3qe8q5sj8h1o",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Which describes the domain of y = ln x?",
+     "options": [
+      "x > 0",
+      "x ≥ 0",
+      "all real x",
+      "x > 1"
+     ],
+     "answer": "x > 0",
+     "accept": [],
+     "hint": "You can only take the logarithm of a positive number.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17inp7b2jfh7o",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Which describes the range of y = eˣ?",
+     "options": [
+      "y > 0",
+      "y ≥ 0",
+      "all real y",
+      "y > 1"
+     ],
+     "answer": "y > 0",
+     "accept": [],
+     "hint": "Can eˣ ever be zero or negative?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwddwpws0iyy9",
+     "subject": "fmath",
+     "type": "short",
+     "q": "The graph of y = eˣ + 3 has a horizontal asymptote. Write down its equation.",
+     "options": [],
+     "answer": "y = 3",
+     "accept": [
+      "y=3"
+     ],
+     "hint": "Adding a constant moves the whole graph vertically.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqnf3f7106e8a1",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the y-intercept of y = 2eˣ − 5. Give the y-coordinate only.",
+     "options": [],
+     "answer": "-3",
+     "accept": [],
+     "hint": "Put x = 0 and remember e⁰ = 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpx9lqlhivhfi",
+     "subject": "fmath",
+     "type": "short",
+     "q": "The graph of y = ln(x − 2) has a vertical asymptote. Write down its equation.",
+     "options": [],
+     "answer": "x = 2",
+     "accept": [
+      "x=2"
+     ],
+     "hint": "The argument of the logarithm must be greater than zero.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qzlhfdm61a2t",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Describe the transformation that maps y = eˣ onto y = e⁻ˣ.",
+     "options": [
+      "Reflection in the y-axis",
+      "Reflection in the x-axis",
+      "Translation 1 unit left",
+      "Stretch parallel to the y-axis"
+     ],
+     "answer": "Reflection in the y-axis",
+     "accept": [],
+     "hint": "x has been replaced by −x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r859m1u16cl0wl",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Describe the transformation that maps y = ln x onto y = ln x − 4.",
+     "options": [
+      "Translation 4 units down",
+      "Translation 4 units right",
+      "Translation 4 units left",
+      "Stretch, scale factor 4"
+     ],
+     "answer": "Translation 4 units down",
+     "accept": [],
+     "hint": "The change is outside the function.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlkdsj21o11kri",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact x-coordinate where y = ln(x − 2) crosses the x-axis.",
+     "options": [],
+     "answer": "x = 3",
+     "accept": [
+      "3",
+      "x=3"
+     ],
+     "hint": "Set ln(x − 2) = 0, so x − 2 = 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri7h047k8y1co",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact x-intercept of y = eˣ − 4.",
+     "options": [],
+     "answer": "x = ln 4",
+     "accept": [
+      "ln 4",
+      "x=ln4",
+      "2 ln 2",
+      "x = 2ln2",
+      "ln4"
+     ],
+     "hint": "Set eˣ = 4 and take natural logs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dv62lqboobjh",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact x-intercept of y = 3 + ln x.",
+     "options": [],
+     "answer": "x = e⁻³",
+     "accept": [
+      "e^-3",
+      "x=e^-3",
+      "1/e³",
+      "e⁻³",
+      "x = 1/e^3"
+     ],
+     "hint": "Rearrange to ln x = −3.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1exyrpd1k8ykwb",
+     "subject": "fmath",
+     "type": "open",
+     "q": "Sketch, on the same axes, y = eˣ and y = ln x. Describe the relationship between the two graphs and state the intercepts and asymptotes of each.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about inverse functions and the line y = x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rodi2wkytl9a6",
+     "subject": "fmath",
+     "type": "open",
+     "q": "Explain why the equation eˣ = −2 has no real solutions, referring to the graph of y = eˣ.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the range of the exponential function.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "Describing past experiences: the imperfect tense",
+   "questions": [
+    {
+     "id": "rlyl51ih9ci8o",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct imperfect form: Quand j'étais petit, je ___ au parc tous les jours. (aller)",
+     "options": [
+      "allais",
+      "suis allé",
+      "vais",
+      "irai"
+     ],
+     "answer": "allais",
+     "accept": [],
+     "hint": "A repeated habit in the past uses the imperfect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19v5knxl6kih7",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct imperfect form: Il ___ chaud pendant les vacances. (faire)",
+     "options": [
+      "faisait",
+      "a fait",
+      "fait",
+      "fera"
+     ],
+     "answer": "faisait",
+     "accept": [],
+     "hint": "Weather descriptions in the past usually use the imperfect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yo9mep1mhpqj3",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does « il y avait » mean?",
+     "options": [
+      "there was / there were",
+      "there will be",
+      "there is",
+      "there has been"
+     ],
+     "answer": "there was / there were",
+     "accept": [],
+     "hint": "It is the past of « il y a ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3jcrt01v2rn0u",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: it was beautiful (use c'était).",
+     "options": [],
+     "answer": "c'était beau",
+     "accept": [
+      "c'était joli",
+      "c'etait beau",
+      "c'était beau."
+     ],
+     "hint": "Start with « c'était ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6drmntklp2nm",
+     "subject": "fre",
+     "type": "short",
+     "q": "Write the « je » form of « avoir » in the imperfect.",
+     "options": [],
+     "answer": "j'avais",
+     "accept": [
+      "avais",
+      "j avais"
+     ],
+     "hint": "The imperfect stem comes from the « nous » form of the present.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1otkt2d1b1bz8g",
+     "subject": "fre",
+     "type": "short",
+     "q": "Write the « ils » form of « être » in the imperfect.",
+     "options": [],
+     "answer": "ils étaient",
+     "accept": [
+      "étaient",
+      "etaient",
+      "ils etaient"
+     ],
+     "hint": "Être has an irregular stem: ét-.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c5f7qi11rty7o",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which ending goes with « vous » in the imperfect?",
+     "options": [
+      "-iez",
+      "-ions",
+      "-aient",
+      "-ais"
+     ],
+     "answer": "-iez",
+     "accept": [],
+     "hint": "Compare with « nous » which takes -ions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruffthp1m3pytd",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct verb: Ma grand-mère ___ très gentille. (être)",
+     "options": [
+      "était",
+      "a été",
+      "est été",
+      "étais"
+     ],
+     "answer": "était",
+     "accept": [],
+     "hint": "This describes what a person was like.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15rqkhkrzw9i",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct tense: Je regardais la télé quand mon frère ___. (arriver)",
+     "options": [
+      "est arrivé",
+      "arrivait",
+      "arrive",
+      "arrivera"
+     ],
+     "answer": "est arrivé",
+     "accept": [],
+     "hint": "A single, sudden action interrupts the background action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s5qtma1tu6era",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which sentence describes a completed, one-off action?",
+     "options": [
+      "Hier, j'ai visité le musée.",
+      "Je visitais souvent le musée.",
+      "Le musée était grand.",
+      "Il y avait beaucoup de monde."
+     ],
+     "answer": "Hier, j'ai visité le musée.",
+     "accept": [],
+     "hint": "Look for the passé composé with a specific time marker.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlkv0fxyls1wt",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct form: Quand nous ___ en Bretagne, nous mangions des crêpes. (habiter)",
+     "options": [
+      "habitions",
+      "habitons",
+      "avons habité",
+      "habiterons"
+     ],
+     "answer": "habitions",
+     "accept": [],
+     "hint": "The « nous » ending in the imperfect is -ions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lgppvpl9cma",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: when I was little (masculine speaker).",
+     "options": [],
+     "answer": "quand j'étais petit",
+     "accept": [
+      "quand j etais petit",
+      "quand j'etais petit"
+     ],
+     "hint": "Use « quand » + imperfect of être.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n4ncl7mtyr8s",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which time expression most often goes with the imperfect?",
+     "options": [
+      "d'habitude",
+      "soudain",
+      "un jour",
+      "tout à coup"
+     ],
+     "answer": "d'habitude",
+     "accept": [],
+     "hint": "Which one describes something regular?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1axsi6f1igk6eq",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two sentences in French describing your old primary school, using the imperfect (e.g. c'était, il y avait).",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Describe what it was like and what there was.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nwoejof32v4s",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two or three sentences in French about a holiday: describe the setting with the imperfect and say one thing that happened with the passé composé.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Background = imperfect; events = passé composé.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r138isb41lne5l5",
+     "subject": "fre",
+     "type": "open",
+     "q": "Explain in English the difference between « je mangeais » and « j'ai mangé », with an example of when you would use each.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about habit or background versus a single finished action.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "geog": {
+   "topic": "The tropical rainforest ecosystem: structure, climate and nutrient cycle",
+   "questions": [
+    {
+     "id": "r1b3mz9t1a40gvd",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Between which latitudes are most tropical rainforests found?",
+     "options": [
+      "Between the Tropics of Cancer and Capricorn",
+      "Between the Arctic and Antarctic Circles",
+      "North of the Tropic of Cancer",
+      "Only on the Equator itself"
+     ],
+     "answer": "Between the Tropics of Cancer and Capricorn",
+     "accept": [],
+     "hint": "They are close to the Equator.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqbjmuw130t9ys",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is the typical average temperature in a tropical rainforest?",
+     "options": [
+      "About 26–28 °C all year",
+      "About 10 °C all year",
+      "Below 0 °C in winter",
+      "Above 40 °C all year"
+     ],
+     "answer": "About 26–28 °C all year",
+     "accept": [],
+     "hint": "The temperature hardly changes from month to month.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx0bbfp1prkjwz",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Roughly how much rain does a tropical rainforest receive each year?",
+     "options": [
+      "Over 2,000 mm",
+      "Under 250 mm",
+      "About 500 mm",
+      "About 100 mm"
+     ],
+     "answer": "Over 2,000 mm",
+     "accept": [],
+     "hint": "It is one of the wettest biomes on Earth.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mlnh421g4a5jn",
+     "subject": "geog",
+     "type": "short",
+     "q": "Name the tallest layer of the rainforest, where isolated trees break through the canopy.",
+     "options": [],
+     "answer": "emergent layer",
+     "accept": [
+      "emergent",
+      "emergents",
+      "the emergent layer"
+     ],
+     "hint": "These trees 'emerge' above the rest.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlfki721plhkqy",
+     "subject": "geog",
+     "type": "short",
+     "q": "Name the dense layer of tree crowns that forms a continuous 'roof' over the forest.",
+     "options": [],
+     "answer": "canopy",
+     "accept": [
+      "the canopy",
+      "canopy layer"
+     ],
+     "hint": "Most rainforest animals live in this layer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16xaywj8njb7",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why does little light reach the forest floor?",
+     "options": [
+      "The canopy absorbs and blocks most sunlight",
+      "The rainforest is always cloudy at night",
+      "The soil reflects light upwards",
+      "The trees lose their leaves in winter"
+     ],
+     "answer": "The canopy absorbs and blocks most sunlight",
+     "accept": [],
+     "hint": "Think about the layers above the floor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riam6kx118vone",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why does convectional rain fall most afternoons in the rainforest?",
+     "options": [
+      "Intense heating causes moist air to rise, cool and condense",
+      "Cold air sinks from mountains",
+      "Warm fronts meet cold fronts every day",
+      "Sea breezes bring snow"
+     ],
+     "answer": "Intense heating causes moist air to rise, cool and condense",
+     "accept": [],
+     "hint": "Start with the strong morning sun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roools0f81u5f",
+     "subject": "geog",
+     "type": "short",
+     "q": "What word describes the variety of living species in an ecosystem?",
+     "options": [],
+     "answer": "biodiversity",
+     "accept": [
+      "biological diversity"
+     ],
+     "hint": "Rainforests have more of this than any other land biome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtfurft42q9w",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Where is most of the nutrient store found in a tropical rainforest?",
+     "options": [
+      "In the biomass (living plants and animals)",
+      "In the soil",
+      "In the litter",
+      "In the rivers"
+     ],
+     "answer": "In the biomass (living plants and animals)",
+     "accept": [],
+     "hint": "Nutrients are taken up very quickly after decomposition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rflxyz812emqvv",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why is the litter layer thin in a tropical rainforest?",
+     "options": [
+      "Hot, wet conditions make decomposition very fast",
+      "Few leaves ever fall",
+      "Animals take the leaves underground",
+      "It is washed away by floods every day"
+     ],
+     "answer": "Hot, wet conditions make decomposition very fast",
+     "accept": [],
+     "hint": "Think about how fungi and bacteria work in heat and moisture.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sb58rthtwpf2",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why are rainforest soils often infertile?",
+     "options": [
+      "Heavy rain leaches nutrients away",
+      "The soil is always frozen",
+      "There is no rain to bring nutrients",
+      "Volcanoes remove the nutrients"
+     ],
+     "answer": "Heavy rain leaches nutrients away",
+     "accept": [],
+     "hint": "Water moving through the soil carries minerals with it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r100w8xe1t2b4bi",
+     "subject": "geog",
+     "type": "short",
+     "q": "What name is given to large roots that grow out from the base of tall rainforest trees to support them?",
+     "options": [],
+     "answer": "buttress roots",
+     "accept": [
+      "buttresses",
+      "buttress"
+     ],
+     "hint": "They are named after supports on the walls of large buildings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13st0ap81eg0e",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which adaptation helps rainforest leaves shed heavy rain?",
+     "options": [
+      "Drip tips",
+      "Thick bark",
+      "Spines",
+      "Needle-shaped leaves"
+     ],
+     "answer": "Drip tips",
+     "accept": [],
+     "hint": "The water runs off a pointed end.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rspj9u81x2n8el",
+     "subject": "geog",
+     "type": "open",
+     "q": "Explain why the tropical rainforest has such high biodiversity.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about climate, light, layers and the length of the growing season.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt42jx51bm4b8w",
+     "subject": "geog",
+     "type": "open",
+     "q": "Describe the nutrient cycle in a tropical rainforest. Refer to the biomass, litter and soil stores.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Follow a nutrient from a fallen leaf back into a tree.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz718sv1fka05j",
+     "subject": "geog",
+     "type": "open",
+     "q": "Explain how removing trees can break the nutrient cycle and reduce soil fertility.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "What happens to the biomass store and to the bare soil in heavy rain?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "hist": {
+   "topic": "Depth study Germany: the birth of the Weimar Republic and its constitution",
+   "questions": [
+    {
+     "id": "r1pc7bkm1czmw4l",
+     "subject": "hist",
+     "type": "mc",
+     "q": "In which year was the Kaiser, Wilhelm II, forced to abdicate?",
+     "options": [
+      "1918",
+      "1914",
+      "1923",
+      "1933"
+     ],
+     "answer": "1918",
+     "accept": [],
+     "hint": "It happened just before the armistice ended the First World War.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsw8o4z2pa5sp",
+     "subject": "hist",
+     "type": "mc",
+     "q": "In which town did the new German National Assembly meet in 1919 to write the constitution?",
+     "options": [
+      "Weimar",
+      "Berlin",
+      "Munich",
+      "Hamburg"
+     ],
+     "answer": "Weimar",
+     "accept": [],
+     "hint": "The Republic was named after this town.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wqm2vb9avr6",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Why did the National Assembly meet outside Berlin in 1919?",
+     "options": [
+      "Berlin was dangerous because of unrest and uprisings",
+      "Berlin had been destroyed by bombing",
+      "The Allies occupied Berlin",
+      "Berlin was too far from the border"
+     ],
+     "answer": "Berlin was dangerous because of unrest and uprisings",
+     "accept": [],
+     "hint": "Think about the situation on the streets of the capital.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yuh53j12374ka",
+     "subject": "hist",
+     "type": "short",
+     "q": "Who became the first President of the Weimar Republic?",
+     "options": [],
+     "answer": "Ebert",
+     "accept": [
+      "Friedrich Ebert",
+      "Ebert"
+     ],
+     "hint": "He was leader of the SPD.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rztjvrw1hs6tj1",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What was the November Revolution of 1918?",
+     "options": [
+      "Unrest, mutinies and strikes that led to the end of the monarchy",
+      "A Nazi attempt to seize power",
+      "An uprising in Munich in 1923",
+      "A French invasion of the Ruhr"
+     ],
+     "answer": "Unrest, mutinies and strikes that led to the end of the monarchy",
+     "accept": [],
+     "hint": "Sailors at Kiel played a key role.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm99jm7122w04",
+     "subject": "hist",
+     "type": "short",
+     "q": "What was the name of the German parliament under the Weimar constitution?",
+     "options": [],
+     "answer": "Reichstag",
+     "accept": [
+      "the Reichstag"
+     ],
+     "hint": "It was elected by the people.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsd3wcbejmyh5",
+     "subject": "hist",
+     "type": "mc",
+     "q": "How often were Reichstag elections held under the constitution?",
+     "options": [
+      "At least every four years",
+      "Every seven years",
+      "Every year",
+      "Every ten years"
+     ],
+     "answer": "At least every four years",
+     "accept": [],
+     "hint": "It was a shorter term than the President's.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxkwdrk1jprzb1",
+     "subject": "hist",
+     "type": "num",
+     "q": "For how many years was the President elected under the Weimar constitution?",
+     "options": [],
+     "answer": "7",
+     "accept": [],
+     "hint": "It was a much longer term than the Reichstag's.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vu44gologvjg",
+     "subject": "hist",
+     "type": "short",
+     "q": "Which article of the constitution allowed the President to rule by decree in an emergency?",
+     "options": [],
+     "answer": "Article 48",
+     "accept": [
+      "48",
+      "article 48"
+     ],
+     "hint": "Its number is between 47 and 49.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb66ndwe38ija",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What was a consequence of proportional representation in the Reichstag?",
+     "options": [
+      "Many small parties won seats, making coalition governments common",
+      "Only one party could ever win",
+      "Women could not vote",
+      "The President chose all the deputies"
+     ],
+     "answer": "Many small parties won seats, making coalition governments common",
+     "accept": [],
+     "hint": "Seats matched the percentage of votes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r20yet61smif5f",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which of these was a strength of the Weimar constitution?",
+     "options": [
+      "Men and women over 20 could vote",
+      "The army answered only to the Kaiser",
+      "The President could not be removed",
+      "Elections were held every ten years"
+     ],
+     "answer": "Men and women over 20 could vote",
+     "accept": [],
+     "hint": "Look for the most democratic feature.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsd3f351bz569u",
+     "subject": "hist",
+     "type": "short",
+     "q": "What name was given to the upper house, which represented the German states (Länder)?",
+     "options": [],
+     "answer": "Reichsrat",
+     "accept": [
+      "the Reichsrat"
+     ],
+     "hint": "Its name is similar to the Reichstag.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s42db111sp1yj",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which statement describes a weakness of the constitution?",
+     "options": [
+      "Article 48 could let the President bypass the Reichstag",
+      "Everyone had freedom of speech",
+      "There was a Bill of Rights",
+      "Power was shared between national and state governments"
+     ],
+     "answer": "Article 48 could let the President bypass the Reichstag",
+     "accept": [],
+     "hint": "Which feature could be used against democracy?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y2z4fn1k7x2i5",
+     "subject": "hist",
+     "type": "open",
+     "q": "Describe two features of the Weimar constitution.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the President, the Reichstag and voting.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzii7pr1c0xykm",
+     "subject": "hist",
+     "type": "open",
+     "q": "Explain why the Weimar Republic was unpopular with many Germans when it was created.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the circumstances of the end of the war and who signed the peace.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qm38jd6wjno3",
+     "subject": "hist",
+     "type": "open",
+     "q": "'Proportional representation was the main weakness of the Weimar constitution.' How far do you agree? Explain your answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare proportional representation with Article 48 and reach a judgement.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math": {
+   "topic": "Pythagoras' theorem and right-angled trigonometry",
+   "questions": [
+    {
+     "id": "r1edqq1l16p9wq8",
+     "subject": "math",
+     "type": "num",
+     "q": "A right-angled triangle has shorter sides 6 cm and 8 cm. Calculate the length of the hypotenuse in cm.",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Square both sides, add, then square root.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mbtgha1g5vgn4",
+     "subject": "math",
+     "type": "num",
+     "q": "A right-angled triangle has shorter sides 5 cm and 12 cm. Calculate the hypotenuse in cm.",
+     "options": [],
+     "answer": "13",
+     "accept": [],
+     "hint": "a² + b² = c².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19uhajo1pt0mdo",
+     "subject": "math",
+     "type": "num",
+     "q": "The hypotenuse of a right-angled triangle is 17 cm and one shorter side is 8 cm. Calculate the other side in cm.",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Subtract the squares when finding a shorter side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlsgk285h8ybu",
+     "subject": "math",
+     "type": "short",
+     "q": "In a right-angled triangle, what is the name of the side opposite the right angle?",
+     "options": [],
+     "answer": "hypotenuse",
+     "accept": [
+      "the hypotenuse"
+     ],
+     "hint": "It is always the longest side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1aucnyr1xrgw9p",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which ratio equals opposite ÷ hypotenuse?",
+     "options": [
+      "sin",
+      "cos",
+      "tan",
+      "hyp"
+     ],
+     "answer": "sin",
+     "accept": [],
+     "hint": "Remember SOH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg5ga0xnxy3gj",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which ratio equals adjacent ÷ hypotenuse?",
+     "options": [
+      "cos",
+      "sin",
+      "tan",
+      "opp"
+     ],
+     "answer": "cos",
+     "accept": [],
+     "hint": "Remember CAH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc0oko012zy2vv",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which ratio equals opposite ÷ adjacent?",
+     "options": [
+      "tan",
+      "sin",
+      "cos",
+      "hyp"
+     ],
+     "answer": "tan",
+     "accept": [],
+     "hint": "Remember TOA.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n1l4to19yyqm7",
+     "subject": "math",
+     "type": "num",
+     "q": "Is 7, 24, 25 a right-angled triangle? Calculate 7² + 24².",
+     "options": [],
+     "answer": "625",
+     "accept": [],
+     "hint": "Compare your answer with 25².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri1szxf1okr7c1",
+     "subject": "math",
+     "type": "num",
+     "q": "A ladder 5 m long leans against a wall with its foot 3 m from the wall. How high up the wall does it reach, in metres?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "The ladder is the hypotenuse.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xg27wi1o5rxao",
+     "subject": "math",
+     "type": "num",
+     "q": "In a right-angled triangle, the hypotenuse is 10 cm and an angle is 30°. Find the side opposite the 30° angle, in cm.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Use sin 30° = 0.5.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yzovijfpejds",
+     "subject": "math",
+     "type": "num",
+     "q": "In a right-angled triangle, the side adjacent to an angle of 45° is 9 cm. Find the opposite side, in cm.",
+     "options": [],
+     "answer": "9",
+     "accept": [],
+     "hint": "tan 45° = 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r137wj5g1wgc08u",
+     "subject": "math",
+     "type": "num",
+     "q": "In a right-angled triangle, the opposite side is 4 cm and the hypotenuse is 8 cm. Find the angle, in degrees.",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "Use sin⁻¹(opposite ÷ hypotenuse).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r146jwbcteley0",
+     "subject": "math",
+     "type": "num",
+     "q": "In a right-angled triangle, the adjacent side is 7 cm and the hypotenuse is 12 cm. Find the angle, in degrees, correct to 1 decimal place.",
+     "options": [],
+     "answer": "54.3",
+     "accept": [],
+     "hint": "Use cos⁻¹(7 ÷ 12).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1go7bf1sfxqd6",
+     "subject": "math",
+     "type": "num",
+     "q": "A rectangle measures 9 cm by 4 cm. Calculate the length of its diagonal in cm, correct to 1 decimal place.",
+     "options": [],
+     "answer": "9.8",
+     "accept": [],
+     "hint": "The diagonal splits the rectangle into two right-angled triangles.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17cpmxb59k1f8",
+     "subject": "math",
+     "type": "num",
+     "q": "Find the distance between the points (1, 2) and (4, 6).",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Find the horizontal and vertical differences, then use Pythagoras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtxh7qs2qcgox",
+     "subject": "math",
+     "type": "open",
+     "q": "A ramp rises 1.2 m over a horizontal distance of 5 m. Calculate the angle the ramp makes with the ground and explain which trigonometric ratio you used and why.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "You know the opposite and adjacent sides.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys": {
+   "topic": "Thermal expansion of solids, liquids and gases",
+   "questions": [
+    {
+     "id": "r1u0as8n1nej0tg",
+     "subject": "phys",
+     "type": "short",
+     "q": "What is the name for the increase in size of a material when it is heated?",
+     "options": [],
+     "answer": "thermal expansion",
+     "accept": [
+      "expansion"
+     ],
+     "hint": "The particles vibrate more and move further apart.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ep1hvm1pom6ct",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which state of matter generally expands the most for the same temperature rise?",
+     "options": [
+      "Gas",
+      "Liquid",
+      "Solid",
+      "They all expand equally"
+     ],
+     "answer": "Gas",
+     "accept": [],
+     "hint": "Think about the forces between particles.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcs92nc1glqjvb",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which state of matter generally expands the least for the same temperature rise?",
+     "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "They all expand equally"
+     ],
+     "answer": "Solid",
+     "accept": [],
+     "hint": "Its particles are held most strongly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryv7v9s115qt2",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What happens to the particles of a solid when it is heated?",
+     "options": [
+      "They vibrate more and their average separation increases",
+      "They get bigger",
+      "They stop moving",
+      "They lose mass"
+     ],
+     "answer": "They vibrate more and their average separation increases",
+     "accept": [],
+     "hint": "The particles themselves do not change size.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12twl19btoaj1",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why do gases expand much more than solids when heated?",
+     "options": [
+      "The forces between gas particles are very weak",
+      "Gas particles are larger",
+      "Gas particles are heavier",
+      "Gases contain no particles"
+     ],
+     "answer": "The forces between gas particles are very weak",
+     "accept": [],
+     "hint": "Compare how strongly the particles are held together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10r2p0j1jyvluf",
+     "subject": "phys",
+     "type": "short",
+     "q": "What name is given to the small gaps left between sections of railway track or bridges?",
+     "options": [],
+     "answer": "expansion gaps",
+     "accept": [
+      "expansion gap",
+      "expansion joints",
+      "expansion joint"
+     ],
+     "hint": "They give the metal room to grow on hot days.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsfuq801wc5b35",
+     "subject": "phys",
+     "type": "short",
+     "q": "What device is made of two different metals joined together and bends when heated?",
+     "options": [],
+     "answer": "bimetallic strip",
+     "accept": [
+      "a bimetallic strip",
+      "bimetal strip"
+     ],
+     "hint": "'Bi' means two.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgbqlma1ql4fsq",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why does a bimetallic strip bend when heated?",
+     "options": [
+      "The two metals expand by different amounts",
+      "One metal melts",
+      "Both metals contract",
+      "The metals become magnetic"
+     ],
+     "answer": "The two metals expand by different amounts",
+     "accept": [],
+     "hint": "One side becomes longer than the other.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wubo6t1vpk1hi",
+     "subject": "phys",
+     "type": "mc",
+     "q": "When a bimetallic strip made of brass and iron is heated, it bends so that the brass is on the outside of the curve. What does this tell you?",
+     "options": [
+      "Brass expands more than iron",
+      "Iron expands more than brass",
+      "Both expand equally",
+      "Brass contracts when heated"
+     ],
+     "answer": "Brass expands more than iron",
+     "accept": [],
+     "hint": "The outside of a curve is longer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpn4oso1ltl338",
+     "subject": "phys",
+     "type": "short",
+     "q": "Name one everyday device that uses a bimetallic strip.",
+     "options": [],
+     "answer": "thermostat",
+     "accept": [
+      "a thermostat",
+      "fire alarm",
+      "kettle",
+      "toaster",
+      "circuit breaker"
+     ],
+     "hint": "It switches a heater on or off automatically.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj7fot41hnb7eq",
+     "subject": "phys",
+     "type": "mc",
+     "q": "How does a liquid-in-glass thermometer work?",
+     "options": [
+      "The liquid expands and moves up the narrow tube as temperature rises",
+      "The glass shrinks when heated",
+      "Gas bubbles form in the liquid",
+      "The liquid changes colour"
+     ],
+     "answer": "The liquid expands and moves up the narrow tube as temperature rises",
+     "accept": [],
+     "hint": "The liquid expands more than the glass.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j1doynrr8ayl",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why is the tube in a liquid-in-glass thermometer made very narrow?",
+     "options": [
+      "A small expansion produces a large movement of the liquid",
+      "To stop the glass breaking",
+      "So that less heat is needed",
+      "To keep the liquid cold"
+     ],
+     "answer": "A small expansion produces a large movement of the liquid",
+     "accept": [],
+     "hint": "Think about sensitivity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rha22pcmye79o",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A metal lid is stuck on a glass jar. Why does running hot water over the lid help?",
+     "options": [
+      "The metal lid expands more than the glass",
+      "The glass expands more than the metal",
+      "The water lubricates the lid",
+      "The heat melts the glue"
+     ],
+     "answer": "The metal lid expands more than the glass",
+     "accept": [],
+     "hint": "Different materials expand by different amounts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8kq7i11gm6abi",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why do overhead power cables sag more in summer than in winter?",
+     "options": [
+      "The cables expand and become longer",
+      "The cables gain weight",
+      "The poles shrink",
+      "The cables contract"
+     ],
+     "answer": "The cables expand and become longer",
+     "accept": [],
+     "hint": "What happens to a metal's length when it is heated?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdnejd017dkj3r",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain, in terms of particles, why liquids expand more than solids but less than gases when heated.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare the forces between particles in each state.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp5i47w1e74sm4",
+     "subject": "phys",
+     "type": "open",
+     "q": "Describe one problem caused by thermal expansion and explain how engineers prevent it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about bridges, railways or pipes.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych": {
+   "topic": "Hobson and McCarley's activation-synthesis theory of dreaming",
+   "questions": [
+    {
+     "id": "r1vk30yb1222496",
+     "subject": "psych",
+     "type": "short",
+     "q": "In which stage of sleep do most vivid dreams occur?",
+     "options": [],
+     "answer": "REM",
+     "accept": [
+      "REM sleep",
+      "rapid eye movement",
+      "rapid eye movement sleep"
+     ],
+     "hint": "It is named after what the eyes do.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwkxx5s1vq86lt",
+     "subject": "psych",
+     "type": "mc",
+     "q": "According to activation-synthesis theory, where does random neural activity during REM sleep begin?",
+     "options": [
+      "The brainstem",
+      "The cerebellum",
+      "The spinal cord",
+      "The heart"
+     ],
+     "answer": "The brainstem",
+     "accept": [],
+     "hint": "It is the part of the brain that controls basic functions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17mce531tc7yqa",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does 'activation' refer to in activation-synthesis theory?",
+     "options": [
+      "Random firing of neurons during REM sleep",
+      "Waking up suddenly",
+      "Remembering a dream",
+      "Hidden wishes becoming active"
+     ],
+     "answer": "Random firing of neurons during REM sleep",
+     "accept": [],
+     "hint": "It is a biological process with no meaning of its own.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uhw6vl1oao9hd",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does 'synthesis' refer to in activation-synthesis theory?",
+     "options": [
+      "The cortex trying to make sense of random signals",
+      "The body producing hormones",
+      "The brain switching off",
+      "Dreams being forgotten"
+     ],
+     "answer": "The cortex trying to make sense of random signals",
+     "accept": [],
+     "hint": "Synthesis means putting things together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r73fudb1ogdeor",
+     "subject": "psych",
+     "type": "short",
+     "q": "Which part of the brain interprets the random signals to create a dream story?",
+     "options": [],
+     "answer": "cortex",
+     "accept": [
+      "cerebral cortex",
+      "the cortex",
+      "forebrain"
+     ],
+     "hint": "It is the outer, wrinkled layer of the brain.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r67pmp0imazhc",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What type of explanation of dreaming is activation-synthesis theory?",
+     "options": [
+      "Biological",
+      "Psychodynamic",
+      "Behaviourist",
+      "Social"
+     ],
+     "answer": "Biological",
+     "accept": [],
+     "hint": "It focuses on brain activity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14xxasjt0b798",
+     "subject": "psych",
+     "type": "mc",
+     "q": "According to the theory, do dreams have a hidden meaning?",
+     "options": [
+      "No, they are a by-product of random activity",
+      "Yes, they reveal unconscious wishes",
+      "Yes, they predict the future",
+      "Only nightmares do"
+     ],
+     "answer": "No, they are a by-product of random activity",
+     "accept": [],
+     "hint": "Compare it with Freud's theory.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tvoeif1jxlio5",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why might dreams often feel strange or illogical, according to this theory?",
+     "options": [
+      "The brain is combining random signals that are not connected",
+      "We remember them incorrectly on purpose",
+      "Dreams are always about the future",
+      "The eyes send false images"
+     ],
+     "answer": "The brain is combining random signals that are not connected",
+     "accept": [],
+     "hint": "The source of the signals is random.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kzlk9kgvdyuv",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why do people often dream of being unable to move, according to the theory?",
+     "options": [
+      "Motor signals are blocked during REM sleep",
+      "The body is too cold",
+      "They are hungry",
+      "They are remembering an injury"
+     ],
+     "answer": "Motor signals are blocked during REM sleep",
+     "accept": [],
+     "hint": "The body is temporarily paralysed in REM.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ppe4dc3nknoj",
+     "subject": "psych",
+     "type": "short",
+     "q": "Which theorist's dream theory does activation-synthesis most directly challenge?",
+     "options": [],
+     "answer": "Freud",
+     "accept": [
+      "Sigmund Freud",
+      "freud's"
+     ],
+     "hint": "He believed dreams were 'the royal road to the unconscious'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12iy9y1w7422l",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a strength of activation-synthesis theory?",
+     "options": [
+      "It is supported by scientific evidence about brain activity in REM sleep",
+      "It explains every dream perfectly",
+      "It proves dreams predict the future",
+      "It is based only on case studies"
+     ],
+     "answer": "It is supported by scientific evidence about brain activity in REM sleep",
+     "accept": [],
+     "hint": "Think about how the evidence was gathered.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkhs3151y0d6lq",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a weakness of activation-synthesis theory?",
+     "options": [
+      "It struggles to explain why some dreams are coherent stories or recurring",
+      "It is not scientific",
+      "It ignores the brain completely",
+      "It was never tested"
+     ],
+     "answer": "It struggles to explain why some dreams are coherent stories or recurring",
+     "accept": [],
+     "hint": "Would truly random activity produce the same dream again and again?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vloabx1fpijyp",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Some people dream without being in REM sleep. Why is this a problem for the theory?",
+     "options": [
+      "The theory links dreaming specifically to REM sleep",
+      "It proves dreams are random",
+      "It shows the brainstem is not needed for anything",
+      "It supports Freud"
+     ],
+     "answer": "The theory links dreaming specifically to REM sleep",
+     "accept": [],
+     "hint": "Check what stage of sleep the theory focuses on.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cj8bny1j6pnkv",
+     "subject": "psych",
+     "type": "open",
+     "q": "Outline Hobson and McCarley's activation-synthesis theory of dreaming.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Describe both the activation stage and the synthesis stage.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1irn3051bd66m2",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate activation-synthesis theory as an explanation of dreaming.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Include at least one strength and one weakness, with reasons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xqrbmqnwjfym",
+     "subject": "psych",
+     "type": "open",
+     "q": "Compare activation-synthesis theory with Freud's theory of dreaming.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the type of explanation and whether dreams have meaning.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Regência nominal (9º ano)",
+   "questions": [
+    {
+     "id": "r1nrm4yd1c3arod",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é regência nominal?",
+     "options": [
+      "A relação entre um nome e o termo que o completa",
+      "A relação entre um verbo e seus complementos",
+      "A concordância entre sujeito e verbo",
+      "A colocação dos pronomes"
+     ],
+     "answer": "A relação entre um nome e o termo que o completa",
+     "accept": [],
+     "hint": "Pense na ligação entre um substantivo, adjetivo ou advérbio e o termo que o completa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruw5kpq1lpz33l",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Que classe de palavra costuma ligar o nome ao seu complemento na regência nominal?",
+     "options": [
+      "Preposição",
+      "Conjunção",
+      "Artigo",
+      "Interjeição"
+     ],
+     "answer": "Preposição",
+     "accept": [],
+     "hint": "Exemplo: 'útil a', 'medo de'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r64vufs1impe01",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: Ele tem medo ___ escuro.",
+     "options": [
+      "do",
+      "no",
+      "pelo",
+      "ao"
+     ],
+     "answer": "do",
+     "accept": [],
+     "hint": "Quem tem medo tem medo 'de' algo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw1j5dp17ucmyu",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: Este remédio é prejudicial ___ saúde.",
+     "options": [
+      "à",
+      "na",
+      "da",
+      "com"
+     ],
+     "answer": "à",
+     "accept": [],
+     "hint": "Algo é prejudicial 'a' alguma coisa; observe o artigo feminino.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17dqgpr1bdewgi",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: Os alunos estavam ansiosos ___ resultado da prova.",
+     "options": [
+      "pelo",
+      "no",
+      "ao",
+      "com o"
+     ],
+     "answer": "pelo",
+     "accept": [],
+     "hint": "Ansioso 'por' algo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ui6b2o1338d1l",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: A obediência ___ regras é importante na convivência.",
+     "options": [
+      "às",
+      "das",
+      "nas",
+      "com as"
+     ],
+     "answer": "às",
+     "accept": [],
+     "hint": "Obediência 'a' algo; atenção ao artigo plural feminino.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r41ngaoswtu93",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: Ela é muito habilidosa ___ desenho.",
+     "options": [
+      "em",
+      "por",
+      "de",
+      "a"
+     ],
+     "answer": "em",
+     "accept": [],
+     "hint": "Ser hábil 'em' alguma atividade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdfz3lnju8ibm",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: O time estava confiante ___ vitória.",
+     "options": [
+      "na",
+      "à",
+      "pela",
+      "da"
+     ],
+     "answer": "na",
+     "accept": [],
+     "hint": "Confiante 'em' algo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt4pbwx1kne4t8",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: Ele mora próximo ___ escola.",
+     "options": [
+      "à",
+      "na",
+      "pela",
+      "com a"
+     ],
+     "answer": "à",
+     "accept": [],
+     "hint": "Próximo 'a' ou 'de'; aqui só uma opção está certa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj4l556n1vm2n",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase está de acordo com a norma-padrão?",
+     "options": [
+      "Ela tem aversão a mentiras.",
+      "Ela tem aversão com mentiras.",
+      "Ela tem aversão em mentiras.",
+      "Ela tem aversão sobre mentiras."
+     ],
+     "answer": "Ela tem aversão a mentiras.",
+     "accept": [],
+     "hint": "Aversão pede uma preposição que indica direção.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6ip4u43rgvwv",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase apresenta erro de regência nominal?",
+     "options": [
+      "Sou favorável com a proposta.",
+      "Sou favorável à proposta.",
+      "Tenho respeito aos mais velhos.",
+      "Estou apto para o cargo."
+     ],
+     "answer": "Sou favorável com a proposta.",
+     "accept": [],
+     "hint": "Favorável pede a preposição 'a'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bfp82d8gbjtv",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na frase 'A leitura é útil a todos', qual é o complemento nominal?",
+     "options": [
+      "a todos",
+      "A leitura",
+      "é útil",
+      "útil"
+     ],
+     "answer": "a todos",
+     "accept": [],
+     "hint": "Procure o termo que completa o sentido do adjetivo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u5fp8g1nhdwv5",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique a diferença entre regência nominal e regência verbal e dê um exemplo de cada.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Uma envolve o verbo; a outra, um nome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1klul3l12faa62",
+     "subject": "pt",
+     "type": "open",
+     "q": "Escreva duas frases usando corretamente os nomes 'contrário' e 'acessível', cada um com seu complemento e preposição.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense: contrário a…, acessível a…",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxrh9r61ylo4pn",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: Estava curiosa ___ saber o final do livro.",
+     "options": [
+      "para",
+      "com",
+      "em",
+      "a"
+     ],
+     "answer": "para",
+     "accept": [],
+     "hint": "Antes de um verbo no infinitivo, qual preposição indica finalidade?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r76tybyzlh8lo",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Complete: O projeto é compatível ___ o orçamento da escola.",
+     "options": [
+      "com",
+      "de",
+      "a",
+      "por"
+     ],
+     "answer": "com",
+     "accept": [],
+     "hint": "Pense na ideia de acordo e harmonia entre duas coisas.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit": {
+   "topic": "Romance: Capitães da Areia (Jorge Amado) — contexto e narrativa",
+   "questions": [
+    {
+     "id": "r1vhc3n52omla4",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em que ano Capitães da Areia foi publicado?",
+     "options": [
+      "1937",
+      "1922",
+      "1956",
+      "1888"
+     ],
+     "answer": "1937",
+     "accept": [],
+     "hint": "Foi lançado no mesmo ano em que começou o Estado Novo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b8iiws1o9q1i3",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Em que cidade se passa Capitães da Areia?",
+     "options": [],
+     "answer": "Salvador",
+     "accept": [
+      "Salvador, Bahia",
+      "Salvador (BA)"
+     ],
+     "hint": "É a capital da Bahia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uq0wrwc8my7h",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A que fase do Modernismo brasileiro a obra pertence?",
+     "options": [
+      "Segunda fase (romance de 30)",
+      "Primeira fase (1922)",
+      "Terceira fase (geração de 45)",
+      "Romantismo"
+     ],
+     "answer": "Segunda fase (romance de 30)",
+     "accept": [],
+     "hint": "É a fase do romance regionalista e de denúncia social.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w5g24c4yi5tj",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a principal preocupação dos romances de 30, como Capitães da Areia?",
+     "options": [
+      "Denúncia social e problemas regionais",
+      "Idealização do índio",
+      "Culto à forma e à rima",
+      "Temas medievais"
+     ],
+     "answer": "Denúncia social e problemas regionais",
+     "accept": [],
+     "hint": "Pense em pobreza, desigualdade e injustiça.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vfkvoo1gttkog",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Quem são os 'Capitães da Areia'?",
+     "options": [],
+     "answer": "meninos de rua",
+     "accept": [
+      "um grupo de meninos de rua",
+      "crianças abandonadas",
+      "menores abandonados",
+      "um bando de meninos"
+     ],
+     "hint": "São crianças sem família que vivem pelas ruas da cidade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r257ul2cvwq6m",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Onde vive o grupo dos Capitães da Areia?",
+     "options": [],
+     "answer": "trapiche abandonado",
+     "accept": [
+      "num trapiche abandonado",
+      "um trapiche",
+      "trapiche",
+      "armazém abandonado"
+     ],
+     "hint": "É um velho armazém perto do mar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h97kwf19eu2x5",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual é o nome do líder do grupo?",
+     "options": [],
+     "answer": "Pedro Bala",
+     "accept": [
+      "Pedro"
+     ],
+     "hint": "Ele tem uma cicatriz no rosto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2sr5fn1co9dyb",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Como o livro começa, antes da narrativa principal?",
+     "options": [
+      "Com cartas e reportagens de jornal sobre o grupo",
+      "Com um poema",
+      "Com o fim da história",
+      "Com um diário do líder"
+     ],
+     "answer": "Com cartas e reportagens de jornal sobre o grupo",
+     "accept": [],
+     "hint": "Pense em diferentes vozes da sociedade falando sobre os meninos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3snvxp1o0ttt7",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o foco narrativo predominante do romance?",
+     "options": [
+      "Narrador em 3ª pessoa",
+      "Narrador-personagem em 1ª pessoa",
+      "Narração em forma de cartas o tempo todo",
+      "Diálogo teatral"
+     ],
+     "answer": "Narrador em 3ª pessoa",
+     "accept": [],
+     "hint": "O narrador conta a vida de vários meninos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2wr2pcdk90cj",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual personagem é conhecido por gostar de ler e contar histórias ao grupo?",
+     "options": [
+      "Professor",
+      "Volta Seca",
+      "Sem-Pernas",
+      "Gato"
+     ],
+     "answer": "Professor",
+     "accept": [],
+     "hint": "O apelido combina com o que ele faz.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1et06jx18z0yid",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual personagem feminina passa a viver com o grupo e muda a vida dos meninos?",
+     "options": [
+      "Dora",
+      "Capitu",
+      "Iracema",
+      "Gabriela"
+     ],
+     "answer": "Dora",
+     "accept": [],
+     "hint": "Ela chega ao trapiche depois de perder a família.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iiub2g1fn6gmx",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que aconteceu com exemplares do livro em 1937, em Salvador?",
+     "options": [
+      "Foram queimados em praça pública pelas autoridades",
+      "Foram premiados pelo governo",
+      "Foram distribuídos nas escolas",
+      "Foram traduzidos para o latim"
+     ],
+     "answer": "Foram queimados em praça pública pelas autoridades",
+     "accept": [],
+     "hint": "Lembre-se da censura do Estado Novo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ly2v3l1fvvrui",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o efeito de iniciar o livro com cartas à redação de um jornal?",
+     "options": [
+      "Mostrar como a sociedade vê os meninos antes de conhecermos suas vidas",
+      "Esconder o nome dos personagens",
+      "Tornar a obra uma poesia",
+      "Contar o final da história"
+     ],
+     "answer": "Mostrar como a sociedade vê os meninos antes de conhecermos suas vidas",
+     "accept": [],
+     "hint": "Compare a visão do jornal com a do narrador.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yjymaun2dutw",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique por que Capitães da Areia é considerado um romance de denúncia social.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como a obra mostra a infância abandonada e a reação da sociedade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n969f21ed1pw0",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Como o narrador apresenta os meninos: como criminosos ou como vítimas? Justifique com elementos da obra.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Considere a infância, a pobreza e a falta de cuidado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14kjdvh38bd39",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Relacione o contexto histórico de 1937 com a recepção de Capitães da Areia.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Lembre-se do Estado Novo e da censura.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Editorial: a opinião do veículo",
+   "questions": [
+    {
+     "id": "r1rlqh0b1ld7msq",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Que gênero textual expressa a opinião do próprio jornal ou revista?",
+     "options": [],
+     "answer": "editorial",
+     "accept": [
+      "o editorial"
+     ],
+     "hint": "Ele não é assinado por um autor individual.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc1rjlya61po2",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual característica é típica do editorial?",
+     "options": [
+      "Não costuma ser assinado",
+      "É escrito em 1ª pessoa do singular",
+      "Conta uma história ficcional",
+      "Tem rimas"
+     ],
+     "answer": "Não costuma ser assinado",
+     "accept": [],
+     "hint": "Ele representa a instituição, não uma pessoa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ac5xky12v7tbz",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a diferença principal entre editorial e artigo de opinião?",
+     "options": [
+      "O editorial expressa a opinião do veículo; o artigo, a de um autor",
+      "O artigo não tem argumentos",
+      "O editorial é sempre ficcional",
+      "Não há diferença"
+     ],
+     "answer": "O editorial expressa a opinião do veículo; o artigo, a de um autor",
+     "accept": [],
+     "hint": "Pense em quem assina cada texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf9q2qimyzb5c",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual pessoa verbal é mais adequada a um editorial impessoal?",
+     "options": [
+      "3ª pessoa",
+      "1ª pessoa do singular",
+      "2ª pessoa do singular",
+      "Só imperativo"
+     ],
+     "answer": "3ª pessoa",
+     "accept": [],
+     "hint": "Evita-se o 'eu'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgdei9glbrzl9",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a estrutura mais comum de um editorial?",
+     "options": [
+      "Apresentação do tema, argumentação e conclusão",
+      "Introdução, clímax e desfecho",
+      "Saudação, corpo e assinatura",
+      "Título, lista e rodapé"
+     ],
+     "answer": "Apresentação do tema, argumentação e conclusão",
+     "accept": [],
+     "hint": "É a estrutura de um texto dissertativo-argumentativo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs78mjmhovk41",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase é mais adequada a um editorial?",
+     "options": [
+      "É urgente que o município amplie as ciclovias.",
+      "Eu acho que as ciclovias são legais.",
+      "Gente, bora pedalar!",
+      "Querido leitor, me ajude."
+     ],
+     "answer": "É urgente que o município amplie as ciclovias.",
+     "accept": [],
+     "hint": "Procure impessoalidade e linguagem formal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxm84pu16jon8l",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Como se chama a ideia principal que o editorial defende?",
+     "options": [],
+     "answer": "tese",
+     "accept": [
+      "a tese",
+      "ponto de vista"
+     ],
+     "hint": "É a posição que os argumentos sustentam.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1il47ch1qglt9",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Onde costuma aparecer o editorial em um jornal?",
+     "options": [
+      "Em seção própria de opinião",
+      "Na capa de esportes",
+      "Nos classificados",
+      "Na seção de quadrinhos"
+     ],
+     "answer": "Em seção própria de opinião",
+     "accept": [],
+     "hint": "É uma seção dedicada a pontos de vista.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18a4yj5hx2hnz",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Sobre que tipo de tema o editorial costuma tratar?",
+     "options": [
+      "Assunto atual e de interesse público",
+      "Lembranças pessoais do editor",
+      "Contos de fadas",
+      "Receitas de família"
+     ],
+     "answer": "Assunto atual e de interesse público",
+     "accept": [],
+     "hint": "Ele comenta fatos em destaque no noticiário.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rosd4fs1e6mqk7",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual recurso fortalece a argumentação de um editorial?",
+     "options": [
+      "Dados e exemplos verificáveis",
+      "Gírias",
+      "Opiniões sem justificativa",
+      "Repetição da mesma frase"
+     ],
+     "answer": "Dados e exemplos verificáveis",
+     "accept": [],
+     "hint": "O leitor precisa de provas para ser convencido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4eyp8j2exstb",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual conectivo introduz uma conclusão?",
+     "options": [
+      "Portanto",
+      "Embora",
+      "Porque",
+      "Além disso"
+     ],
+     "answer": "Portanto",
+     "accept": [],
+     "hint": "Indica consequência final do raciocínio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h36noep6h6oe",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual conectivo introduz uma ideia contrária?",
+     "options": [
+      "No entanto",
+      "Portanto",
+      "Assim",
+      "Além disso"
+     ],
+     "answer": "No entanto",
+     "accept": [],
+     "hint": "Expressa oposição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qbsdtnbt5yms",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual reescrita torna a frase 'Nós achamos que a praça precisa de reforma' mais impessoal?",
+     "options": [
+      "A praça precisa de reforma.",
+      "Eu acho que a praça precisa de reforma.",
+      "Tu achas que a praça precisa de reforma?",
+      "A gente acha que precisa de reforma."
+     ],
+     "answer": "A praça precisa de reforma.",
+     "accept": [],
+     "hint": "Retire as marcas de pessoa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2skfp7h1dv9h",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva o parágrafo de introdução de um editorial sobre o uso de celulares nas escolas, apresentando o tema e a tese de forma impessoal.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Contextualize o tema e deixe clara a posição do veículo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtml78k17pzpqg",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva um parágrafo de argumentação para um editorial que defenda mais áreas verdes nas cidades, usando um dado ou exemplo.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use 3ª pessoa e um conectivo para ligar as ideias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jwz607e0p4uf",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Explique por que a impessoalidade é importante no editorial.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em quem fala no texto e na credibilidade do veículo.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
