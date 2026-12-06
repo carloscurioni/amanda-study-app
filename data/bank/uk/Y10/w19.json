@@ -5978,6 +5978,905 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_lit",
+   "level": "",
+   "read_level": "at",
+   "title": "The Hartwell Bell",
+   "premise": "In 1913, in the mill town of Calderbridge, an accident at the family mill forces the wealthy Hartwells to decide how far their responsibility to other people really reaches. Seven linked stories explore privilege, attitudes and social responsibility.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Toast",
+     "synopsis": "In 1913, mill owner Edmund Hartwell gives a confident dinner speech about every man looking after himself, just as news arrives of an accident at his mill.",
+     "text": "The dining room at Calder House glowed like the inside of a jewel box. Silver candlesticks threw gold across the white cloth, and the port in the decanter shone the colour of a bruise. It was the spring of 1913, and the Hartwells were celebrating. Edmund Hartwell, owner of the largest cotton mill in Calderbridge, had just signed a contract that would double his orders by Christmas.\nHe rose, tapped his glass, and smiled at his family as though they were shareholders. 'I am a practical man,' he began, 'and I will give you some practical advice. There are people in this town who talk about everybody looking after everybody else, as if we were all bees in one great hive. Nonsense. A man must look after himself and his own. If he does that, the world looks after itself.'\nHis wife, Clarissa, nodded at each sentence like a metronome. Their son, Felix, nineteen and already bored, reached for another slice of cake. Only Lydia, who was seventeen, kept her eyes on the window, where the chimneys of the mill stood black against the evening sky.\n'Times are changing, Father,' she said quietly. 'People say that the workers want better wages.'\n'People say a great many things,' Edmund replied, laughing. 'Mark my words, in twenty years nobody will remember these troublemakers. Machines will run themselves, and there will be no more strikes.'\nAt that moment the door opened and Agnes, the housemaid, stepped in with a folded note on a silver tray. Her hands were red and cracked, and the tray trembled slightly as she held it out.\nEdmund read the note, frowned, and put it beside his plate. 'An accident at the mill,' he said. 'One of the loom boys has hurt his arm. The foreman will deal with it.'\n'Is he badly hurt?' asked Lydia.\n'I really could not say. It is a matter for the foreman, not for the dinner table.' He raised his glass again. 'To Hartwell's, and to the future!'\nEveryone drank except Lydia. She noticed that Agnes had stopped by the door, very still, as if the word 'accident' had hooked her by the sleeve. Then the maid curtsied and was gone.\nLater, when the candles had burned low and her parents had gone to the drawing room, Lydia picked up the note her father had left behind. In the foreman's careful handwriting it said: Tom Pike, aged fifteen, left arm caught in number six loom. Guard was off. Doctor sent for.\nLydia folded the paper and slipped it into her pocket. Outside, the mill whistle blew for the night shift, long and low, like something calling across the dark. For the first time that evening, the room felt cold.",
+     "questions": [
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what are the Hartwells celebrating?",
+       "options": [
+        "A new contract for the mill",
+        "Lydia's birthday",
+        "Felix's engagement",
+        "A new house"
+       ],
+       "answer": "A new contract for the mill",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Edmund say a man must do?",
+       "options": [
+        "Look after himself and his own",
+        "Help everyone in the town",
+        "Give money to charity",
+        "Listen to his workers"
+       ],
+       "answer": "Look after himself and his own",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, what is the name of the boy hurt at the mill?",
+       "options": [],
+       "answer": "Tom Pike",
+       "accept": [
+        "Tom"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, which part of the boy is injured?",
+       "options": [
+        "His left arm",
+        "His right leg",
+        "His head",
+        "His hand"
+       ],
+       "answer": "His left arm",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what detail in the foreman's note suggests the accident could have been prevented?",
+       "options": [
+        "The guard was off the loom",
+        "The boy was asleep",
+        "It was the night shift",
+        "The doctor was late"
+       ],
+       "answer": "The guard was off the loom",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how is Edmund's prediction that 'machines will run themselves' best described?",
+       "options": [
+        "Overconfident and short-sighted",
+        "Careful and modest",
+        "Kind and generous",
+        "Sad and fearful"
+       ],
+       "answer": "Overconfident and short-sighted",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Agnes's stillness at the door most strongly suggest?",
+       "options": [
+        "The accident matters to her personally",
+        "She wants to leave her job",
+        "She is waiting for a tip",
+        "She did not hear the news"
+       ],
+       "answer": "The accident matters to her personally",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "open",
+       "q": "Why do you think the writer ends the chapter with the mill whistle and the room feeling cold?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: The Committee",
+     "synopsis": "Clarissa Hartwell chairs the Ladies' Improvement Committee and steers the money towards a grand bandstand instead of a soup kitchen.",
+     "text": "Every Tuesday afternoon, the Ladies' Improvement Committee of Calderbridge met in the Hartwells' morning room, and every Tuesday Clarissa Hartwell sat in the tallest chair. She did not believe this was vanity. Somebody, after all, had to lead, and it seemed only natural that it should be the wife of the town's most important man.\nThis week there was a hundred pounds to spend, a gift from a wealthy widow who had recently died. Two proposals lay on the table. The first, from the vicar's sister, was for a soup kitchen near the canal, where the mill families lived in narrow terraces. The second, from Clarissa herself, was for a new bandstand in the park, with a copper roof and a little brass plaque.\n'A soup kitchen,' said Clarissa, as though the words tasted unpleasant, 'only encourages people to depend on others. If they are hungry, they should work harder. A bandstand, on the other hand, lifts the spirits of the whole town. Music is good for everybody.'\n'But the families by the canal cannot eat music,' said the vicar's sister, a thin, brave woman whose voice shook a little.\nThere was an awkward silence. Lydia, who had been allowed to sit in for the first time, watched the other ladies look at their teacups. Nobody wanted to disagree with Mrs Hartwell. Her husband owned the mill where their own husbands bought cloth, borrowed money, or sat on the same council.\n'I think,' said Lydia carefully, 'that we could build a smaller bandstand and still have money for soup.'\nHer mother gave her a smile that did not reach her eyes. 'My daughter is young and has a soft heart,' she told the committee. 'That is charming, but it is not the same as good sense. We must be careful not to reward idleness.'\nThe vote was taken. Seven hands went up for the bandstand. One went up for the soup kitchen. Lydia kept her hands in her lap, though she wished she had been brave enough to raise one.\nWhen the ladies had gone, Clarissa rang for tea and began to write a letter to the newspaper announcing the plans. 'The Hartwell Bandstand,' she murmured, testing the sound of it. 'It has a pleasant ring.'\n'Mother,' said Lydia, 'a boy was hurt at the mill last night. Tom Pike. Do you know if his family has enough to eat while he cannot work?'\nClarissa did not look up from her pen. 'That is hardly my concern, dear. The mill is your father's business. I have the committee to think about.'\nLydia looked at the plaque drawing on the table, at her mother's name in elegant capitals, and then out at the grey canal beyond the park. She realised that her mother was not cruel; she simply could not imagine that her duties stretched beyond the edge of her own carpet. Somehow, that seemed worse.",
+     "questions": [
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how much money does the committee have to spend?",
+       "options": [
+        "A hundred pounds",
+        "Ten pounds",
+        "A thousand pounds",
+        "Fifty pounds"
+       ],
+       "answer": "A hundred pounds",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, who proposes the soup kitchen?",
+       "options": [
+        "The vicar's sister",
+        "Lydia",
+        "Agnes",
+        "Clarissa"
+       ],
+       "answer": "The vicar's sister",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, what does Clarissa want to build in the park?",
+       "options": [],
+       "answer": "A bandstand",
+       "accept": [
+        "bandstand",
+        "the bandstand",
+        "a new bandstand"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how many people vote for the soup kitchen?",
+       "options": [
+        "One",
+        "Seven",
+        "None",
+        "Two"
+       ],
+       "answer": "One",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, why do the other ladies avoid disagreeing with Clarissa?",
+       "options": [
+        "Her husband has power over their families",
+        "They agree with her completely",
+        "They are afraid of the vicar",
+        "They want to leave early"
+       ],
+       "answer": "Her husband has power over their families",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Clarissa's interest in the brass plaque suggest about her?",
+       "options": [
+        "She cares about her own reputation",
+        "She loves music more than anything",
+        "She wants to help the poor",
+        "She dislikes the park"
+       ],
+       "answer": "She cares about her own reputation",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does the phrase 'beyond the edge of her own carpet' suggest about Clarissa?",
+       "options": [
+        "Her sense of duty is very narrow",
+        "She never leaves the house",
+        "She wants a new carpet",
+        "She is afraid of the canal"
+       ],
+       "answer": "Her sense of duty is very narrow",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "open",
+       "q": "Why do you think Lydia feels it is 'worse' that her mother is not cruel but simply cannot imagine wider duties?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: Number Six Loom",
+     "synopsis": "Felix is sent to the mill on an errand and learns from the foreman why the safety guard on Tom Pike's loom had been removed.",
+     "text": "Felix Hartwell had not been inside the mill since he was a small boy, when his father had carried him on his shoulders and pointed at the spinning frames as if they were exotic animals. Now, at nineteen, he was sent there with a parcel of papers for the office, and he went grudgingly, his collar turned up against the drizzle.\nThe noise hit him before the heat did. It was not one sound but a thousand: shuttles cracking like whips, belts slapping, iron teeth chattering. The air was thick with white fluff that floated like snow which never landed. Women and children moved between the machines with quick, careful steps, their eyes never leaving the threads. None of them looked up at him.\nIn the office, the foreman, a broad, tired man called Mr Grimley, took the papers and signed for them. Felix was about to leave when he noticed a loom standing silent at the end of the row, a dark stain on the wooden floor beside it.\n'Is that where the boy was hurt?' he asked.\nGrimley hesitated. 'Number six. Yes, sir.'\n'The note said the guard was off. Why?'\nThe foreman glanced towards the door, as though the walls might be listening. 'With respect, sir, your father's orders. The new contract means we need more cloth, faster. The guards slow the shuttles down, so they were taken off on the fast looms. I said at the time it was risky. I was told the boys would just have to be careful.'\nFelix felt something shift in his stomach. He thought of the dinner, the candles, the toast to the future. 'Did my father know someone might be hurt?'\n'Every mill owner knows that, sir,' said Grimley, not unkindly. 'It's just that most of them don't have to see it.'\nOn his way out, Felix passed a girl of about twelve who was crouching to tie a broken thread. Her fingers moved with frightening speed beneath the moving shuttle. He wanted to tell her to stop, to stand back, but the noise swallowed his voice and she did not hear him.\nOutside, the rain had grown heavier. Felix stood under the arch of the mill gate for a long time. He had always thought of the mill as a kind of money box: something that quietly produced the allowance he spent on cards and new waistcoats. He had never thought of it as a place where people's hands and arms were put into danger to fill that box.\nWhen he finally walked home, he did not go straight in. He went round to the kitchen door, where Agnes was scrubbing pans, and asked, awkwardly, whether she knew the Pike family.\nAgnes put down the brush. 'Tom is my brother, sir,' she said. 'Didn't anyone tell you?'\nNobody had. Felix realised that nobody in the house had even thought to ask.",
+     "questions": [
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, why is Felix sent to the mill?",
+       "options": [
+        "To deliver a parcel of papers",
+        "To start a new job",
+        "To visit Tom Pike",
+        "To fix a loom"
+       ],
+       "answer": "To deliver a parcel of papers",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, what is the foreman's name?",
+       "options": [],
+       "answer": "Mr Grimley",
+       "accept": [
+        "Grimley"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what is the white fluff in the air compared to?",
+       "options": [
+        "Snow",
+        "Clouds",
+        "Feathers",
+        "Smoke"
+       ],
+       "answer": "Snow",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, why were the guards taken off the fast looms?",
+       "options": [
+        "To make more cloth faster",
+        "Because they were broken",
+        "To save money on repairs",
+        "Because the workers asked"
+       ],
+       "answer": "To make more cloth faster",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, what relation is Tom Pike to Agnes?",
+       "options": [],
+       "answer": "Her brother",
+       "accept": [
+        "brother"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Grimley's comment that most owners 'don't have to see it' imply?",
+       "options": [
+        "Distance makes it easier to ignore suffering",
+        "Owners have poor eyesight",
+        "The mill is too dark",
+        "Owners never visit other towns"
+       ],
+       "answer": "Distance makes it easier to ignore suffering",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how does Felix's view of the mill change?",
+       "options": [
+        "From a money box to a place of real danger",
+        "From a dangerous place to a safe one",
+        "From a hobby to a career",
+        "It does not change at all"
+       ],
+       "answer": "From a money box to a place of real danger",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "open",
+       "q": "Why do you think the writer makes Agnes ask, 'Didn't anyone tell you?'",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: Agnes's Hands",
+     "synopsis": "Lydia talks to Agnes properly for the first time and learns what Tom's injury will mean for the whole Pike family.",
+     "text": "Lydia found Agnes in the linen cupboard at the top of the house, folding sheets that smelled of starch and lavender. It was the only room in Calder House where the servants could not be seen from the stairs, and Agnes jumped when the door opened.\n'I'm sorry, miss. I'll be done in a minute.'\n'Please don't hurry,' said Lydia. 'I came to talk to you. About Tom.'\nFor a moment Agnes's face closed like a shutter. Servants did not discuss their families with the daughters of the house. But Lydia sat down on a laundry basket, which no young lady was supposed to do, and waited. Slowly, Agnes began to speak.\nTom was fifteen. He had worked at the mill since he was twelve, first sweeping fluff, then minding the looms. Their father had died of a cough the winter before last, and their mother took in washing. Between Tom's wages and Agnes's, the family paid the rent on two rooms in Mill Lane and fed the three youngest children.\n'The doctor says his arm might mend,' Agnes said, 'but not for months, and maybe never straight. If he can't work, there's no wage. If there's no wage, there's no rent.' She smoothed a sheet that was already perfectly smooth. 'The foreman sent five shillings. That's what they give.'\nLydia thought of the hundred pounds for the bandstand, of the port in the decanter, of the cake Felix had eaten without noticing. She looked at Agnes's hands: red, swollen at the knuckles, the skin split in thin lines from hot water and soda. Lydia's own hands lay pale and soft on her lap, like two gloves no one had worn.\n'Why didn't you say something the other night,' Lydia asked, 'when the note came?'\nAgnes almost laughed. 'Say what, miss? To the master, at his dinner? I'd have been out of the door by morning, and then we'd have two wages gone instead of one.'\nThe answer was so simple, and so reasonable, that Lydia felt ashamed of the question. She had always believed that if something was wrong, people would speak up. Now she understood that speaking up was a luxury, like silk or sugar, and some people could not afford it.\n'I want to help,' she said.\nAgnes looked at her for a long time. It was not an unkind look, but it was a careful one, the look of someone who had heard fine words before. 'That's good of you, miss,' she said at last. 'But helping isn't a feeling. It's a thing you do, and then keep doing.'\nWhen Lydia left the cupboard, she took with her the smell of lavender and the weight of that sentence. On the landing she passed a portrait of her grandfather, who had built the first mill. He looked down at her with painted, satisfied eyes, as if he had never once wondered what his fortune had cost.",
+     "questions": [
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, where does Lydia find Agnes?",
+       "options": [
+        "In the linen cupboard",
+        "In the kitchen",
+        "In the garden",
+        "In the dining room"
+       ],
+       "answer": "In the linen cupboard",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "num",
+       "q": "In the chapter, how old was Tom when he started working at the mill?",
+       "options": [],
+       "answer": "12",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how does Agnes's mother earn money?",
+       "options": [
+        "She takes in washing",
+        "She works at the mill",
+        "She sells bread",
+        "She teaches children"
+       ],
+       "answer": "She takes in washing",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, how many shillings did the foreman send?",
+       "options": [],
+       "answer": "Five",
+       "accept": [
+        "5",
+        "five shillings",
+        "5 shillings"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, why did Agnes stay silent when the note arrived?",
+       "options": [
+        "She feared losing her job",
+        "She did not care about Tom",
+        "She did not understand the note",
+        "She was told not to speak by Tom"
+       ],
+       "answer": "She feared losing her job",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does the simile 'like two gloves no one had worn' suggest about Lydia's hands?",
+       "options": [
+        "They have never done hard work",
+        "They are cold and hurt",
+        "They are dirty",
+        "They are very strong"
+       ],
+       "answer": "They have never done hard work",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Agnes mean by 'helping isn't a feeling'?",
+       "options": [
+        "Real help means continuing action",
+        "Feelings are not important",
+        "Lydia should stop feeling sad",
+        "Help should only come from the church"
+       ],
+       "answer": "Real help means continuing action",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "open",
+       "q": "Why do you think the writer ends the chapter with the portrait of Lydia's grandfather?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: Rain on Mill Lane",
+     "synopsis": "Lydia walks through the rain to the Pike family's rooms in Mill Lane and sees for herself how the mill workers live.",
+     "text": "It was raining when Lydia set out, a cold, slanting rain that seemed to have been thrown at the town on purpose. She wore her oldest coat and told the cook she was going to the library. It was the first lie she had told in months, and it sat in her chest like a pebble.\nCalder House stood on the hill, where the air was cleaner and the gardens were wide. As Lydia walked downhill, the houses grew closer together, as if they were huddling for warmth. The pavements gave way to cobbles, the cobbles to mud. By the time she reached Mill Lane, the gutters were running like small black rivers, and the smoke from the mill chimneys pressed down on the roofs like a lid.\nNumber fourteen had a door that did not shut properly. A small girl opened it, stared at Lydia's hat, and ran inside shouting, 'Ma! There's a lady!'\nMrs Pike came to the door drying her hands on her apron. She was younger than Lydia had expected, though her face was lined with tiredness. When Lydia explained who she was, Mrs Pike's expression became polite and guarded, the same shutter Lydia had seen on Agnes's face.\nInside, the two rooms were clean but bare. Washing hung from a line across the ceiling, dripping onto the floor. Three children sat on a single bed, sharing one blanket. In the corner, on a straw mattress, lay Tom, his left arm bound in a splint of wood and rag. He tried to sit up when he saw her.\n'Please, stay there,' said Lydia.\n'I'll be back at work soon, miss,' Tom said quickly. 'Tell the master I'll be back soon.'\nIt struck Lydia like a blow that the boy's first thought was not his pain but his job. She sat on an upturned crate and asked about the accident. Tom described it plainly: a thread had snapped, he had reached in to tie it as he always did, and without the guard the shuttle had caught his sleeve. 'It was quick,' he said. 'I didn't feel it at first.'\nLydia stayed for an hour. She learned the names of the three youngest children, and that they had eaten bread and dripping for two days. She learned that the landlord came on Fridays and did not accept excuses. She left behind the coins in her purse, which suddenly seemed a pitiful amount, and promised to come back.\nAs she climbed the hill again, the rain eased. Halfway up, she turned and looked down at Mill Lane, a grey smudge beneath the smoke. From up here, she realised, the whole street could be hidden behind her thumb. Perhaps that was the trouble. From the top of the hill, it was very easy not to see.\nWhen she reached home, her mother was arranging flowers in the hall. 'Did you enjoy the library, dear?' she asked.\n'I learned a great deal,' said Lydia, and this, at least, was true.",
+     "questions": [
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, where does Lydia tell the cook she is going?",
+       "options": [
+        "To the library",
+        "To church",
+        "To the park",
+        "To the mill"
+       ],
+       "answer": "To the library",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, what is the house number of the Pikes' home in Mill Lane?",
+       "options": [],
+       "answer": "Fourteen",
+       "accept": [
+        "14",
+        "number fourteen",
+        "number 14"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what is hanging across the ceiling in the Pikes' rooms?",
+       "options": [
+        "Washing",
+        "Flowers",
+        "Lamps",
+        "Pictures"
+       ],
+       "answer": "Washing",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how did Tom's accident happen?",
+       "options": [
+        "He reached in to tie a snapped thread",
+        "He fell down the stairs",
+        "He was pushed by another worker",
+        "A wall collapsed on him"
+       ],
+       "answer": "He reached in to tie a snapped thread",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what is Tom's first concern when he sees Lydia?",
+       "options": [
+        "Going back to work",
+        "Getting more medicine",
+        "Asking for money",
+        "Complaining about the foreman"
+       ],
+       "answer": "Going back to work",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does the description of houses 'huddling for warmth' suggest?",
+       "options": [
+        "The poor live crowded together in hardship",
+        "The houses are very modern",
+        "The weather is warm",
+        "The streets are empty"
+       ],
+       "answer": "The poor live crowded together in hardship",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Lydia's realisation that the street could be hidden behind her thumb show?",
+       "options": [
+        "The rich can easily ignore the poor from a distance",
+        "Mill Lane is very small",
+        "Lydia has poor eyesight",
+        "The rain has stopped"
+       ],
+       "answer": "The rich can easily ignore the poor from a distance",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "open",
+       "q": "Why do you think the writer uses rain and smoke so much in this chapter?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Breakfast",
+     "synopsis": "At breakfast, Lydia and Felix confront their parents about Tom Pike, and the family splits along the line between old and young.",
+     "text": "Breakfast at Calder House was usually a quiet affair, punctuated only by the rustle of Edmund's newspaper and the clink of Clarissa's spoon against her cup. On Saturday morning, the silence was broken.\n'Father,' said Felix, laying down his knife, 'I went to the mill on Thursday. Mr Grimley told me the guards were taken off the fast looms on your orders.'\nThe newspaper lowered an inch. 'Grimley talks too much.'\n'Is it true?'\n'It is a business decision. The contract demanded speed. Every mill in Lancashire runs its looms as fast as it can. If I did not, someone else would take the orders, and then four hundred people would have no work at all. Is that what you want?'\n'I want a fifteen-year-old boy to keep the use of his arm,' said Lydia.\nHer mother set down her cup with a sharp little click. 'Lydia. We do not discuss such things at the table.'\n'Then where should we discuss them, Mother? Tom Pike's family are eating bread and dripping. They will be thrown out on Friday if they cannot pay the rent. I have been there. I have seen it.'\nThere was a terrible pause. Clarissa's face went white and then pink. 'You went to Mill Lane? Alone? What will people say?'\nLydia stared at her. Of everything she had said, her mother had heard only that.\nEdmund folded the newspaper with great care, as if it were a weapon he was choosing not to use. 'Listen to me, both of you. I am sorry the boy was hurt. Truly. But I am not responsible for every accident in this town. I provide work. I pay wages, fair wages, the same as any other mill. If a man, or a boy, is careless, that is not my fault.'\n'He wasn't careless,' said Felix. 'He did exactly what he does every day. The only thing that changed was the guard.'\n'You are young,' said Edmund, 'and you have been listening to cranks and agitators.'\n'No,' Lydia said, 'we have been listening to Tom. And Agnes. And Mr Grimley. You have only been listening to yourself.'\nFor a moment it seemed that her father might shout. Instead he laughed, a short, dry sound. 'In a year's time,' he said, 'you will both have forgotten all this, and you will be very glad of the money that pays for your dresses and your cards.'\nHe picked up his paper again. Clarissa poured more tea, though nobody had asked for it. To anyone looking in through the window, it would have seemed an ordinary family breakfast: the silver pot, the toast rack, the sunlight on the marmalade.\nBut Felix and Lydia looked at each other across the table, and both of them understood that something had cracked, and that it could not be glued back together. Their parents had closed a door. They would have to find another way through.",
+     "questions": [
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, on which day does the argument take place?",
+       "options": [
+        "Saturday",
+        "Monday",
+        "Sunday",
+        "Friday"
+       ],
+       "answer": "Saturday",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how many people does Edmund say would lose work if he lost the orders?",
+       "options": [
+        "Four hundred",
+        "Forty",
+        "Four thousand",
+        "One hundred"
+       ],
+       "answer": "Four hundred",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, what does Edmund call the people Felix has supposedly been listening to?",
+       "options": [],
+       "answer": "Cranks and agitators",
+       "accept": [
+        "agitators",
+        "cranks"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what part of Lydia's speech does Clarissa react to most?",
+       "options": [
+        "That Lydia went to Mill Lane alone",
+        "That the Pikes are hungry",
+        "That the rent is due",
+        "That Tom is hurt"
+       ],
+       "answer": "That Lydia went to Mill Lane alone",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how does Edmund try to excuse himself?",
+       "options": [
+        "He says other mills do the same and blames carelessness",
+        "He says the guards were never removed",
+        "He promises to pay Tom's rent",
+        "He blames Clarissa"
+       ],
+       "answer": "He says other mills do the same and blames carelessness",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Clarissa pouring tea 'though nobody had asked for it' suggest?",
+       "options": [
+        "She is trying to pretend everything is normal",
+        "She is very thirsty",
+        "She wants the servants to leave",
+        "She agrees with Lydia"
+       ],
+       "answer": "She is trying to pretend everything is normal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what is the main conflict at the breakfast table?",
+       "options": [
+        "The younger generation against the older generation",
+        "Felix against Lydia",
+        "The servants against the family",
+        "Edmund against Mr Grimley"
+       ],
+       "answer": "The younger generation against the older generation",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "open",
+       "q": "Why do you think the writer describes the breakfast as looking 'ordinary' from the window?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: The Bell",
+     "synopsis": "Lydia and Felix act on their own to help the Pike family and push for change, while their parents choose very different paths.",
+     "text": "On Friday morning, the landlord of Mill Lane arrived at number fourteen to find the rent already paid, and for the next three months besides. The money had come from Felix, who had sold his gold cufflinks and his best saddle and, for the first time in his life, had not gone to the card table on Thursday night.\nLydia had done something harder. She had written a letter. It was not to the newspaper, where her mother's announcement about the Hartwell Bandstand had appeared that week, but to the Calderbridge Workers' Committee, offering to help them raise money for a fund for injured mill hands. She signed it with her own name. When she posted it, her hand shook, but she did not take it back.\nNews travels quickly in a small town, and by Sunday everyone knew that the Hartwell children had been seen in Mill Lane. At church, ladies whispered behind their hymn books. Clarissa held her head high and sang louder than usual.\nAt home that afternoon, however, Clarissa came to Lydia's room. She stood in the doorway for a long time, twisting her rings. 'The vicar's sister spoke to me after the service,' she said finally. 'She says the committee might reconsider. A smaller bandstand. And something for the canal families.' She paused. 'I said I would think about it.'\nIt was not an apology. It was not even a promise. But Lydia, remembering Agnes's words, understood that it was a beginning, and that beginnings mattered only if someone kept doing the next thing.\nEdmund did not change. He ordered the guards put back on number six loom, because the factory inspector was rumoured to be visiting, but he left the other fast looms as they were. At dinner he spoke about the contract, the price of cotton, and the foolishness of young people with soft hearts. Nobody argued with him any more. Lydia had learned that some people cannot hear an argument; they can only hear an echo of themselves.\nWeeks later, on a bright evening in early summer, Lydia stood at the gate of Calder House with Agnes, who now had a half-day off each week, an arrangement Lydia had fought for. Below them, the mill bell began to ring for the end of the shift. For years Lydia had heard that sound as simply part of the town, like birdsong or the church clock. Now she heard what it really was: hundreds of people, each with a name, walking home tired.\n'Tom's arm is getting stronger,' said Agnes. 'The doctor says he might write with it again, by Christmas.'\n'And then?' asked Lydia.\nAgnes smiled, a real smile this time. 'Then he wants to go to night school. He says he'd like to be the one who checks the guards.'\nThe bell stopped. In the quiet that followed, Lydia felt the town below her, not as a view, but as a place full of people she was connected to, whether her father liked it or not.",
+     "questions": [
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how many months of rent are paid in advance as well as the current rent?",
+       "options": [
+        "Three",
+        "One",
+        "Six",
+        "Twelve"
+       ],
+       "answer": "Three",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Felix sell to pay the rent?",
+       "options": [
+        "His cufflinks and saddle",
+        "His horse and carriage",
+        "His books",
+        "His father's watch"
+       ],
+       "answer": "His cufflinks and saddle",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "short",
+       "q": "In the chapter, to which group does Lydia write her letter?",
+       "options": [],
+       "answer": "The Workers' Committee",
+       "accept": [
+        "Workers' Committee",
+        "Calderbridge Workers' Committee",
+        "the Calderbridge Workers' Committee"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, why does Edmund put the guard back on number six loom?",
+       "options": [
+        "The factory inspector may visit",
+        "Lydia convinced him",
+        "Tom asked him to",
+        "The loom was broken"
+       ],
+       "answer": "The factory inspector may visit",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Tom hope to do in the future?",
+       "options": [
+        "Check the guards on the looms",
+        "Own a mill",
+        "Become a doctor",
+        "Leave Calderbridge"
+       ],
+       "answer": "Check the guards on the looms",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, what does Clarissa's behaviour suggest about her?",
+       "options": [
+        "She may be starting to change, but slowly",
+        "She has completely changed her mind",
+        "She is angrier than ever",
+        "She plans to leave the family"
+       ],
+       "answer": "She may be starting to change, but slowly",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "mc",
+       "q": "In the chapter, how has the meaning of the mill bell changed for Lydia?",
+       "options": [
+        "It now reminds her of real people",
+        "It now sounds like music",
+        "It now means danger only",
+        "It no longer means anything"
+       ],
+       "answer": "It now reminds her of real people",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_lit",
+       "type": "open",
+       "q": "Why do you think the writer makes Edmund the only character who does not change?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }
