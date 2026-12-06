@@ -3187,6 +3187,816 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "Leo, Rosa and the Body Book",
+   "premise": "Twins Leo and Rosa spend a rainy holiday with Gran, using the contents page of a fact book to find out amazing things about the human body.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Big Blue Book",
+     "synopsis": "Leo and Rosa get a book about the body and learn what a contents page is.",
+     "text": "It was raining, so Leo and Rosa stayed inside with Gran.\nGran gave them a big blue book. On the cover it said My Amazing Body.\n\"Is it a story?\" asked Leo.\n\"No,\" said Gran. \"It is a fact book. It tells us true things.\"\nRosa opened the book. The first page had a list of words and numbers.\n\"This is the contents page,\" said Gran. \"It shows what is inside the book. The words tell you the topic. The numbers tell you the page.\"\nLeo read the list slowly. Bones, page 4. Heart, page 8. Lungs, page 12. Teeth, page 16.\n\"I want to read about bones!\" said Leo.\n\"Then look at the number next to it,\" said Gran.\n\"Page 4!\" said Rosa.\nThey turned the pages, one, two, three, four. There was a big picture of a skeleton.\n\"We found it!\" they cheered.\nGran smiled. \"Tomorrow we can find another page.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Leo and Rosa stay inside?",
+       "options": [
+        "It was raining",
+        "It was night",
+        "They were ill"
+       ],
+       "answer": "It was raining",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what colour was the book?",
+       "options": [],
+       "answer": "blue",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what was the name of the book?",
+       "options": [
+        "My Amazing Body",
+        "Big Bones",
+        "The Rainy Day"
+       ],
+       "answer": "My Amazing Body",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what kind of book was it?",
+       "options": [
+        "a fact book",
+        "a story book",
+        "a joke book"
+       ],
+       "answer": "a fact book",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the contents page show?",
+       "options": [
+        "what is inside the book",
+        "the end of the story",
+        "who drew the pictures"
+       ],
+       "answer": "what is inside the book",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, on which page did the twins find bones?",
+       "options": [],
+       "answer": "4",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how did the twins know which page to turn to?",
+       "options": [
+        "They read the number next to the word",
+        "They guessed",
+        "They asked a friend"
+       ],
+       "answer": "They read the number next to the word",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think a contents page is useful in a big book?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: Bones Hold You Up",
+     "synopsis": "The twins read about bones and learn how the skeleton helps the body.",
+     "text": "Leo and Rosa looked at the skeleton picture on page 4.\n\"Bones are hard and strong,\" read Rosa. \"All your bones together are called a skeleton.\"\n\"What do bones do?\" asked Leo.\nGran pointed to the words under the picture. \"Bones hold you up. Without bones, you would be floppy like a jelly!\"\nLeo wobbled his arms and laughed.\nRosa found a small label next to the head. \"The skull is the bone around your head. It keeps your brain safe.\"\n\"And the ribs keep your heart and lungs safe,\" said Gran, pointing to the curved bones in the picture.\nLeo tapped his chest. He could feel his ribs under his jumper.\n\"A grown-up has 206 bones,\" read Rosa.\n\"That is a lot of bones!\" said Leo.\nThat night, Leo looked at the contents page again. \"Heart is on page 8,\" he said. \"Let's read that next!\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what are all your bones together called?",
+       "options": [
+        "a skeleton",
+        "a skull",
+        "a muscle"
+       ],
+       "answer": "a skeleton",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Gran say you would be like without bones?",
+       "options": [
+        "floppy like a jelly",
+        "hard like a rock",
+        "tall like a tree"
+       ],
+       "answer": "floppy like a jelly",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, which bone keeps your brain safe?",
+       "options": [],
+       "answer": "skull",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do the ribs keep safe?",
+       "options": [
+        "the heart and lungs",
+        "the feet",
+        "the teeth"
+       ],
+       "answer": "the heart and lungs",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, how many bones does a grown-up have?",
+       "options": [],
+       "answer": "206",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how did Rosa learn about the skull?",
+       "options": [
+        "She read a label next to the picture",
+        "She asked a doctor",
+        "She watched a film"
+       ],
+       "answer": "She read a label next to the picture",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Leo look at the contents page again?",
+       "options": [
+        "to find the page about the heart",
+        "to find the end of the book",
+        "to count the pages"
+       ],
+       "answer": "to find the page about the heart",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Leo wobbled his arms and laughed?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: Thump, Thump!",
+     "synopsis": "The twins read about the heart and feel their own heartbeats.",
+     "text": "Rosa turned to page 8. At the top it said Your Heart.\n\"Your heart is a muscle,\" read Leo. \"It pumps blood all around your body.\"\n\"How big is it?\" asked Rosa.\nLeo read the next line. \"Your heart is about the size of your fist.\"\nThe twins made fists and looked at them. \"That is small!\" said Rosa.\nGran showed them how to feel their heartbeat. They put a hand on their chest and kept very still. Thump, thump, thump.\n\"Now let's run!\" said Gran.\nLeo and Rosa ran up and down the hall ten times. Then they put their hands on their chests again. Thump-thump-thump-thump!\n\"It is faster now!\" said Leo.\n\"Yes,\" said Gran. \"When you run, your heart beats faster.\"\nRosa looked at the picture of a red heart in the book. \"My heart is working all the time, even when I sleep,\" she said. \"What a busy muscle!\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, on which page was the heart?",
+       "options": [],
+       "answer": "8",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the heart pump around the body?",
+       "options": [
+        "blood",
+        "water",
+        "air"
+       ],
+       "answer": "blood",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how big is your heart?",
+       "options": [
+        "about the size of your fist",
+        "about the size of your head",
+        "about the size of a pea"
+       ],
+       "answer": "about the size of your fist",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where did the twins put their hands to feel their heartbeat?",
+       "options": [
+        "on their chest",
+        "on their knees",
+        "on their nose"
+       ],
+       "answer": "on their chest",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, how many times did the twins run up and down the hall?",
+       "options": [],
+       "answer": "10",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what happened to their heartbeat after running?",
+       "options": [
+        "It got faster",
+        "It got slower",
+        "It stopped"
+       ],
+       "answer": "It got faster",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Rosa call the heart a busy muscle?",
+       "options": [
+        "It works all the time, even in sleep",
+        "It is very big",
+        "It is red"
+       ],
+       "answer": "It works all the time, even in sleep",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the twins had to keep very still to feel their heartbeat?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: Big Breaths",
+     "synopsis": "The twins use the contents page to find the lungs and do a breathing test.",
+     "text": "The next day, Rosa had a question. \"Why do we breathe?\"\n\"Let's look it up,\" said Gran.\nLeo opened the contents page. He ran his finger down the list. \"Lungs, page 12!\"\nThey turned to page 12. There was a picture of two pink lungs inside a chest.\n\"You have two lungs,\" read Rosa. \"When you breathe in, your lungs fill with air. Your body needs air to live.\"\nLeo took a big breath. His chest went up. He let it out. His chest went down.\n\"The lungs are behind the ribs,\" said Gran. \"Remember? The ribs keep them safe.\"\n\"Like a cage!\" said Rosa.\nGran gave them each a balloon. \"Take a deep breath and blow,\" she said.\nThe balloons grew bigger and bigger.\n\"The air from our lungs is in the balloons!\" laughed Leo.\nRosa wrote a new fact on a card: I have two lungs. They help me breathe.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what was Rosa's question?",
+       "options": [
+        "Why do we breathe?",
+        "Why do we sleep?",
+        "Why do we eat?"
+       ],
+       "answer": "Why do we breathe?",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how did Leo find the lungs page?",
+       "options": [
+        "He used the contents page",
+        "He opened the book at the end",
+        "He asked Rosa"
+       ],
+       "answer": "He used the contents page",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, on which page were the lungs?",
+       "options": [],
+       "answer": "12",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, how many lungs do you have?",
+       "options": [],
+       "answer": "2",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what fills your lungs when you breathe in?",
+       "options": [
+        "air",
+        "water",
+        "blood"
+       ],
+       "answer": "air",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Gran give the twins?",
+       "options": [
+        "balloons",
+        "sweets",
+        "pencils"
+       ],
+       "answer": "balloons",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did the balloons grow bigger?",
+       "options": [
+        "Air from the lungs went into them",
+        "Gran used a pump",
+        "The wind blew into them"
+       ],
+       "answer": "Air from the lungs went into them",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Rosa wrote the new fact on a card?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: Wobbly Tooth",
+     "synopsis": "Leo has a wobbly tooth, so the twins find the page about teeth.",
+     "text": "At breakfast, Leo shouted, \"My tooth is wobbly!\"\nRosa grabbed the big blue book. \"Teeth are on page 16,\" she said, looking at the contents page.\nOn page 16 there was a picture of a big smile.\n\"Your first teeth are called milk teeth,\" read Rosa. \"Most children have 20 milk teeth. They fall out, and new teeth grow in their place.\"\n\"So my tooth will come out?\" asked Leo.\n\"Yes,\" said Gran. \"And a bigger tooth will grow.\"\nRosa read some more. \"Front teeth are sharp. They bite food. Back teeth are flat. They chew and crush food.\"\nLeo bit into his toast with his front teeth. Crunch!\n\"Look at this tip,\" said Rosa. \"Brush your teeth two times a day.\"\nThat evening, Leo brushed very gently around his wobbly tooth.\nThe next morning, there was a little gap in his smile. The tooth was out!",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what was wrong with Leo's tooth?",
+       "options": [
+        "It was wobbly",
+        "It was broken",
+        "It was black"
+       ],
+       "answer": "It was wobbly",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, on which page were teeth?",
+       "options": [],
+       "answer": "16",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what are your first teeth called?",
+       "options": [],
+       "answer": "milk teeth",
+       "accept": [
+        "baby teeth"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, how many milk teeth do most children have?",
+       "options": [],
+       "answer": "20",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do front teeth do?",
+       "options": [
+        "bite food",
+        "crush food",
+        "taste food"
+       ],
+       "answer": "bite food",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how many times a day should you brush your teeth?",
+       "options": [
+        "two times",
+        "one time",
+        "five times"
+       ],
+       "answer": "two times",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what was in Leo's smile the next morning?",
+       "options": [
+        "a little gap",
+        "a new big tooth",
+        "a sweet"
+       ],
+       "answer": "a little gap",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "How do you think Leo felt when his tooth came out? Why?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Five Super Senses",
+     "synopsis": "The twins use the contents page to find the senses and play a guessing game.",
+     "text": "Rosa looked at the contents page. \"Senses, page 20. What are senses?\"\nThey turned to page 20. There was a picture of a face and a hand.\n\"You have five senses,\" read Leo. \"You see with your eyes. You hear with your ears. You smell with your nose. You taste with your tongue. You feel with your skin.\"\n\"Let's play a game!\" said Gran.\nShe tied a soft scarf over Rosa's eyes. Then she held a lemon near Rosa's nose.\n\"It smells sour and fresh,\" said Rosa. \"It is a lemon!\"\nNext, Gran put a fluffy toy in Leo's hands. His eyes were shut tight.\n\"It is soft and furry,\" said Leo. \"It is my teddy!\"\nThen Gran rang a little bell behind them. Ting-a-ling!\n\"A bell!\" they both shouted.\n\"Well done,\" said Gran. \"You used your senses like detectives.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, on which page were the senses?",
+       "options": [],
+       "answer": "20",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, how many senses do you have?",
+       "options": [],
+       "answer": "5",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do you taste with?",
+       "options": [
+        "your tongue",
+        "your ears",
+        "your skin"
+       ],
+       "answer": "your tongue",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Gran tie over Rosa's eyes?",
+       "options": [
+        "a soft scarf",
+        "a hat",
+        "a towel"
+       ],
+       "answer": "a soft scarf",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what fruit did Rosa smell?",
+       "options": [],
+       "answer": "lemon",
+       "accept": [
+        "a lemon"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which sense did Leo use to guess his teddy?",
+       "options": [
+        "touch",
+        "taste",
+        "smell"
+       ],
+       "answer": "touch",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did the twins have to cover or shut their eyes?",
+       "options": [
+        "so they could not see and had to use other senses",
+        "because the light was too bright",
+        "because they were sleepy"
+       ],
+       "answer": "so they could not see and had to use other senses",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Which of your five senses do you think you use the most? Why?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: Our Own Fact Book",
+     "synopsis": "The twins make their own fact book about the body, with a contents page.",
+     "text": "On the last day of the holiday, Rosa had an idea. \"Let's make our own fact book!\"\nGran gave them paper, crayons and a stapler.\nLeo drew a skeleton. Rosa drew a heart and two lungs. Leo drew a big smile with a gap in it. Rosa drew a face with eyes, ears, a nose and a tongue.\n\"Now we need a contents page,\" said Gran.\nRosa wrote the numbers on the pages. Then Leo wrote the list at the front. Bones, page 2. Heart, page 3. Lungs, page 4. Teeth, page 5. Senses, page 6.\nThey stapled the pages together. On the cover, they wrote Our Body Book.\nThat evening, Mum came to pick them up.\n\"What is on page 5?\" she asked, looking at the contents page.\nLeo grinned. \"Teeth! And there is a picture of my wobbly tooth gap!\"\nMum laughed. \"You are real fact finders now.\"",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what was Rosa's idea?",
+       "options": [
+        "to make their own fact book",
+        "to go to the park",
+        "to bake a cake"
+       ],
+       "answer": "to make their own fact book",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Gran give them?",
+       "options": [
+        "paper, crayons and a stapler",
+        "paint and glue",
+        "a new book"
+       ],
+       "answer": "paper, crayons and a stapler",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Leo draw?",
+       "options": [
+        "a skeleton",
+        "a lemon",
+        "a balloon"
+       ],
+       "answer": "a skeleton",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what did they call their book?",
+       "options": [],
+       "answer": "Our Body Book",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, on which page of their book were the teeth?",
+       "options": [],
+       "answer": "5",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how did Mum find out what was on page 5?",
+       "options": [
+        "She looked at the contents page",
+        "She read every page",
+        "She asked Gran"
+       ],
+       "answer": "She looked at the contents page",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Mum call the twins fact finders?",
+       "options": [
+        "They had learned to find and share facts",
+        "They found a lost toy",
+        "They read a story"
+       ],
+       "answer": "They had learned to find and share facts",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "If you made a fact book, what would you put in it? Why?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }
