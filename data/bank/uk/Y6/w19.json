@@ -2286,9 +2286,903 @@
        "right": "faixa"
       }
      ]
+    },
+    {
+     "id": "rm3j8l1qliqpk",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado no texto sobre a casa nova.",
+     "options": [],
+     "answer": "enchoval → enxoval; froucho → frouxo; deichar → deixar; baicho → baixo; enxer → encher",
+     "accept": [],
+     "hint": "Pense no X depois de ditongo e de EN-, e lembre da palavra 'cheio'.",
+     "text": "No sábado, ajudei a vovó a arrumar o enchoval da casa nova. O nó da caixa estava froucho e quase caiu tudo no chão. Ela pediu para eu deichar as toalhas no armário mais baicho e foi enxer o regador para molhar as plantas da varanda.",
+     "errors": [
+      {
+       "wrong": "enchoval",
+       "right": "enxoval"
+      },
+      {
+       "wrong": "froucho",
+       "right": "frouxo"
+      },
+      {
+       "wrong": "deichar",
+       "right": "deixar"
+      },
+      {
+       "wrong": "baicho",
+       "right": "baixo"
+      },
+      {
+       "wrong": "enxer",
+       "right": "encher"
+      }
+     ]
     }
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "Agência Pipoca",
+   "premise": "Lívia, Caio e Rafa transformam o 6º ano numa agência de propaganda e aprendem a descobrir, em cada anúncio, para quem ele foi feito, para que serve e se fala a verdade.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A agência do 6º ano",
+     "synopsis": "A professora Marta propõe que a turma vire uma agência de propaganda. No mercado, Lívia, Caio e Rafa analisam o cartaz de um iogurte.",
+     "text": "Na segunda-feira, a professora Marta entrou na sala com uma caixa cheia de revistas, folhetos e embalagens. — Durante as próximas semanas, esta turma vai funcionar como uma agência de propaganda — anunciou. — Mas, antes de criar anúncios, vocês vão aprender a ler anúncios.\nLívia, Caio e Rafa formaram um grupo e escolheram um nome divertido: Agência Pipoca. A primeira tarefa era fotografar uma propaganda de verdade e descobrir duas coisas: para quem ela foi feita e o que ela queria que as pessoas fizessem.\nÀ tarde, os três foram ao mercado do bairro com a mãe de Caio. Perto da geladeira de laticínios, um cartaz enorme mostrava um iogurte com olhos, boca e um sorriso gigante. Ao lado dele, um dinossauro verde dizia: “Tome o Iogurte Dino e fique forte para brincar!”. O cartaz estava colado bem baixinho, quase na altura dos joelhos da mãe de Caio.\n— Por que colaram tão baixo? — estranhou Rafa.\n— Para ficar na altura dos olhos das crianças! — respondeu Lívia, animada com a descoberta. — As cores fortes, o dinossauro e a palavra “brincar” também são para crianças.\nCaio coçou a cabeça. — Mas quem paga o iogurte são os adultos.\n— Exatamente — disse Lívia. — A propaganda quer que a criança peça. O público-alvo são as crianças, e a intenção é vender o iogurte.\nNo dia seguinte, eles mostraram a foto para a turma e explicaram tudo. A professora Marta sorriu e escreveu no quadro duas perguntas que acompanhariam a agência até o fim do projeto: “Para quem?” e “Para quê?”. Rafa copiou as perguntas na capa do caderno, com letras bem grandes.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora Marta trouxe para a sala?",
+       "options": [
+        "Uma caixa com revistas, folhetos e embalagens",
+        "Um computador novo",
+        "Um cartaz de iogurte"
+       ],
+       "answer": "Uma caixa com revistas, folhetos e embalagens",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual nome o grupo escolheu para a agência?",
+       "options": [],
+       "answer": "Agência Pipoca",
+       "accept": [
+        "Pipoca"
+       ],
+       "hint": "É um nome divertido, ligado a um lanche.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual animal aparecia no cartaz do iogurte?",
+       "options": [
+        "Um dinossauro",
+        "Um leão",
+        "Um cachorro"
+       ],
+       "answer": "Um dinossauro",
+       "accept": [],
+       "hint": "Pense no nome do iogurte.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o cartaz estava colado?",
+       "options": [
+        "Bem baixo, quase na altura dos joelhos",
+        "No teto do mercado",
+        "Na porta de entrada"
+       ],
+       "answer": "Bem baixo, quase na altura dos joelhos",
+       "accept": [],
+       "hint": "Rafa estranhou a posição.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o público-alvo do cartaz, segundo Lívia?",
+       "options": [
+        "As crianças",
+        "Os avós",
+        "Os funcionários do mercado"
+       ],
+       "answer": "As crianças",
+       "accept": [],
+       "hint": "Pense em quem enxerga melhor algo colado baixinho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a intenção da propaganda?",
+       "options": [
+        "Vender o iogurte",
+        "Ensinar a cuidar dos dentes",
+        "Convidar para uma festa"
+       ],
+       "answer": "Vender o iogurte",
+       "accept": [],
+       "hint": "O que o mercado ganha com o cartaz?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a propaganda queria que a criança pedisse o iogurte?",
+       "options": [
+        "Porque são os adultos que pagam a compra",
+        "Porque as crianças trabalham no mercado",
+        "Porque o iogurte era grátis"
+       ],
+       "answer": "Porque são os adultos que pagam a compra",
+       "accept": [],
+       "hint": "Lembre o que Caio comentou.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a professora escolheu as perguntas “Para quem?” e “Para quê?” para acompanhar o projeto?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que essas perguntas ajudam a descobrir em qualquer anúncio.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Um slogan para a cantina",
+     "synopsis": "Dona Celeste, da cantina, pede ajuda para vender mais suco natural. A agência cria um slogan com rima e verbo no imperativo.",
+     "text": "Na hora do recreio, Dona Celeste, que cuidava da cantina da escola, chamou a Agência Pipoca. — Ouvi dizer que vocês agora entendem de propaganda — disse, apontando para uma jarra de suco de laranja. — Faço suco natural todo dia, mas quase todo mundo prefere refrigerante. Podem me ajudar?\nOs três aceitaram na hora. Na sala, Rafa lembrou as perguntas da professora. — Para quem? Para os alunos. Para quê? Para que comprem o suco.\n— Precisamos de um slogan — disse Lívia. — Uma frase curta, fácil de lembrar.\nCaio sugeriu: “O suco da cantina é muito saudável e tem vitaminas”. Todos concordaram que a frase era verdadeira, mas comprida e sem graça. Ninguém ia repetir aquilo no corredor.\nEntão Lívia lembrou do cartaz do mercado: “Tome o Iogurte Dino...”. — Viram? Começa com um verbo que dá uma ordem, um convite. A professora chamou isso de imperativo.\nRafa começou a brincar com as palavras: — Laranja... franja... canja... Não! Que tal algo com “refresca” e “fresca”?\nDepois de muitas tentativas riscadas no caderno, chegaram a: “Pegue o suco da Celeste: fruta fresca que refresca!”.\n— Tem verbo no imperativo, tem rima e é curta — conferiu Lívia, contando nos dedos.\nEles escreveram o slogan num cartaz amarelo e laranja, as cores da fruta, e colaram ao lado do balcão. Na sexta-feira, Dona Celeste veio correndo encontrá-los. — Acabou a jarra antes do fim do recreio! E as crianças ficam repetindo a frase!\nCaio riu. — Acho que a rima grudou na cabeça de todo mundo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema de Dona Celeste?",
+       "options": [
+        "Quase ninguém comprava o suco natural",
+        "A cantina estava fechada",
+        "Faltavam laranjas"
+       ],
+       "answer": "Quase ninguém comprava o suco natural",
+       "accept": [],
+       "hint": "O que os alunos preferiam?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chama a frase curta e fácil de lembrar que a agência precisava criar?",
+       "options": [],
+       "answer": "slogan",
+       "accept": [
+        "um slogan",
+        "o slogan"
+       ],
+       "hint": "É uma palavra usada em propaganda.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a primeira frase de Caio não foi escolhida?",
+       "options": [
+        "Era comprida e sem graça",
+        "Era mentirosa",
+        "Estava em inglês"
+       ],
+       "answer": "Era comprida e sem graça",
+       "accept": [],
+       "hint": "Os amigos acharam a frase verdadeira, mas...",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual palavra do slogan final está no imperativo?",
+       "options": [
+        "Pegue",
+        "fruta",
+        "fresca"
+       ],
+       "answer": "Pegue",
+       "accept": [],
+       "hint": "Procure o verbo que faz um convite.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais palavras rimam no slogan?",
+       "options": [
+        "fresca e refresca",
+        "suco e Celeste",
+        "pegue e fruta"
+       ],
+       "answer": "fresca e refresca",
+       "accept": [],
+       "hint": "Leia o final do slogan em voz alta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o cartaz foi feito em amarelo e laranja?",
+       "options": [
+        "Porque são as cores da fruta",
+        "Porque eram as cores da escola",
+        "Porque era o que sobrou de tinta"
+       ],
+       "answer": "Porque são as cores da fruta",
+       "accept": [],
+       "hint": "Releia a parte em que eles fazem o cartaz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que o slogan funcionou?",
+       "options": [
+        "O suco acabou antes do fim do recreio",
+        "A professora deu nota dez",
+        "O refrigerante ficou mais caro"
+       ],
+       "answer": "O suco acabou antes do fim do recreio",
+       "accept": [],
+       "hint": "O que Dona Celeste contou na sexta-feira?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que frases com rima são fáceis de lembrar?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em músicas e brincadeiras que você sabe de cor.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: A imagem que fala",
+     "synopsis": "A agência analisa um anúncio de tênis quase sem palavras e descobre como a imagem também convence.",
+     "text": "Na aula seguinte, a professora Marta entregou a cada grupo uma página de revista. A da Agência Pipoca mostrava um anúncio de tênis de corrida. Quase não havia palavras: só a marca inventada, Voar, e a frase “Vá mais longe”.\n— Com tão pouco texto, como esse anúncio convence alguém? — provocou a professora.\nOs três observaram a página em silêncio. A foto ocupava quase tudo: uma jovem atleta no meio de um salto, com os pés bem acima de uma poça d'água. O céu atrás dela era azul e limpo, e os tênis estavam no centro da imagem, brilhando, como se fossem iluminados por uma lanterna.\n— O tênis está bem no meio — percebeu Rafa. — É a primeira coisa que a gente vê.\n— E ela está pulando, não andando — completou Caio. — Parece que o tênis faz a pessoa voar. Igual ao nome da marca!\nLívia apontou a frase. — “Vá mais longe” tem dois sentidos. Pode ser correr mais quilômetros, mas também pode ser vencer na vida.\nA professora pediu que pensassem no público-alvo. Eles notaram que a revista era de esportes e que a atleta parecia ter uns vinte anos. — Acho que é para jovens e adultos que gostam de correr — concluiu Caio.\nNo fim da aula, a turma montou uma lista no quadro chamada “Recursos visuais”: posição do produto, cores, expressão das pessoas, movimento e luz. Ao lado, outra lista: “Recursos verbais”: slogan, imperativo, rima e palavras com dois sentidos.\nRafa olhou de novo para a foto. — Engraçado. Ninguém disse que o tênis faz voar. Mas a imagem disse.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual produto aparecia no anúncio?",
+       "options": [
+        "Um tênis de corrida",
+        "Uma bicicleta",
+        "Um relógio"
+       ],
+       "answer": "Um tênis de corrida",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o nome da marca inventada?",
+       "options": [],
+       "answer": "Voar",
+       "accept": [],
+       "hint": "É um verbo ligado a pássaros e aviões.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a atleta estava fazendo na foto?",
+       "options": [
+        "Saltando sobre uma poça",
+        "Amarrando o tênis",
+        "Sentada descansando"
+       ],
+       "answer": "Saltando sobre uma poça",
+       "accept": [],
+       "hint": "Observe a descrição da foto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o tênis aparecia na imagem?",
+       "options": [
+        "No centro",
+        "Num cantinho escuro",
+        "Fora da foto"
+       ],
+       "answer": "No centro",
+       "accept": [],
+       "hint": "Rafa disse que era a primeira coisa que se via.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais dois sentidos Lívia viu na frase “Vá mais longe”?",
+       "options": [
+        "Correr mais e vencer na vida",
+        "Viajar e mudar de casa",
+        "Pular e cair"
+       ],
+       "answer": "Correr mais e vencer na vida",
+       "accept": [],
+       "hint": "Releia a fala de Lívia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o público-alvo provável do anúncio?",
+       "options": [
+        "Jovens e adultos que gostam de correr",
+        "Bebês",
+        "Donos de animais"
+       ],
+       "answer": "Jovens e adultos que gostam de correr",
+       "accept": [],
+       "hint": "Pense no tipo de revista e na idade da atleta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Rafa quis dizer com “a imagem disse”?",
+       "options": [
+        "A foto passou uma mensagem sem usar palavras",
+        "Havia um balão de fala na foto",
+        "A revista tinha som"
+       ],
+       "answer": "A foto passou uma mensagem sem usar palavras",
+       "accept": [],
+       "hint": "Ninguém escreveu que o tênis faz voar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que alguns anúncios usam poucas palavras e uma imagem grande?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em quanto tempo as pessoas olham para uma página de revista.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: Não é para vender",
+     "synopsis": "Um cartaz sobre água parada faz a agência perceber a diferença entre propaganda e campanha educativa.",
+     "text": "A caminho da escola, Caio parou diante de um cartaz preso no portão do posto de saúde. Ele mostrava um mosquito desenhado bem grande e a frase: “Dez minutos por semana: vire, tampe, limpe. Não deixe água parada!”.\nEle tirou uma foto e, na aula, mostrou para os amigos. — Fiz as perguntas da professora — explicou. — Para quem? Para todos os moradores. Para quê? Aí que está: ele não quer vender nada.\nLívia leu de novo. — Tem verbos no imperativo: vire, tampe, limpe. Igual às propagandas.\n— Mas ninguém ganha dinheiro com isso — disse Rafa. — Não tem preço, não tem loja, não tem marca de produto.\nA professora Marta ouviu a conversa e se aproximou. — Vocês encontraram uma campanha educativa — explicou. — Ela usa muitos recursos da propaganda, como imagens chamativas e frases curtas. Mas a intenção é diferente: quer mudar um comportamento para o bem de todos, e não vender um produto.\nCaio ficou pensando. — Então o “Para quê?” é a pergunta mais importante para separar uma coisa da outra.\n— Exatamente — concordou a professora. — Quem assina o cartaz também ajuda a descobrir.\nEles olharam o rodapé da foto: lá estava escrito, em letras pequenas, “Secretaria de Saúde”. Não havia nenhuma empresa.\nNaquela tarde, a Agência Pipoca fez uma tabela com duas colunas no caderno. Na primeira, “Propaganda”: iogurte, suco da cantina, tênis Voar. Na segunda, “Campanha educativa”: água parada.\n— A segunda coluna está muito vazia — reclamou Rafa.\n— Então vamos procurar mais — respondeu Lívia, já pegando a mochila.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estava o cartaz que Caio encontrou?",
+       "options": [
+        "No portão do posto de saúde",
+        "Dentro do mercado",
+        "Na cantina"
+       ],
+       "answer": "No portão do posto de saúde",
+       "accept": [],
+       "hint": "Releia o começo do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual animal estava desenhado no cartaz?",
+       "options": [
+        "Um mosquito",
+        "Uma abelha",
+        "Uma borboleta"
+       ],
+       "answer": "Um mosquito",
+       "accept": [],
+       "hint": "Pense no assunto: água parada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos minutos por semana o cartaz pedia?",
+       "options": [],
+       "answer": "dez",
+       "accept": [
+        "10",
+        "dez minutos",
+        "10 minutos"
+       ],
+       "hint": "O número aparece no começo da frase do cartaz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual recurso o cartaz tinha em comum com as propagandas?",
+       "options": [
+        "Verbos no imperativo",
+        "Um preço",
+        "O nome de uma loja"
+       ],
+       "answer": "Verbos no imperativo",
+       "accept": [],
+       "hint": "Lívia percebeu isso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a intenção do cartaz?",
+       "options": [
+        "Mudar um comportamento para o bem de todos",
+        "Vender um remédio",
+        "Anunciar uma loja nova"
+       ],
+       "answer": "Mudar um comportamento para o bem de todos",
+       "accept": [],
+       "hint": "Lembre a explicação da professora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem assinava o cartaz?",
+       "options": [
+        "A Secretaria de Saúde",
+        "Uma fábrica de inseticida",
+        "A escola"
+       ],
+       "answer": "A Secretaria de Saúde",
+       "accept": [],
+       "hint": "Olhe o rodapé da foto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Rafa reclamou da tabela?",
+       "options": [
+        "A coluna de campanha educativa tinha só um exemplo",
+        "A tabela estava rasgada",
+        "Ele não gostava de tabelas"
+       ],
+       "answer": "A coluna de campanha educativa tinha só um exemplo",
+       "accept": [],
+       "hint": "Compare o tamanho das duas colunas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que campanhas educativas usam recursos parecidos com os das propagandas?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que as duas precisam conseguir das pessoas.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O cartaz para o público errado",
+     "synopsis": "O grupo de teatro do 8º ano pede um cartaz, mas a primeira versão da agência não combina com o público.",
+     "text": "O grupo de teatro do 8º ano ia apresentar uma peça de suspense e pediu um cartaz para a Agência Pipoca. Animados, os três trabalharam a tarde inteira.\nO resultado tinha um fantasma sorridente cor-de-rosa, estrelinhas, balões e letras redondas. Embaixo, a frase: “Venha se divertir com o fantasminha camarada!”.\nQuando mostraram para Júlio, o aluno que dirigia a peça, ele fez uma careta educada. — Está bonito... mas parece convite de aniversário de criança pequena. Nossa peça é de suspense, e queremos que os alunos do 7º ao 9º ano venham assistir.\nOs três voltaram para a sala meio desanimados. Lívia pegou o caderno e leu em voz alta: — “Para quem?” A gente esqueceu de pensar nisso.\nRafa concordou. — Fizemos o cartaz para o público que achamos fofo, não para o público da peça.\nComeçaram de novo. Dessa vez, conversaram com alguns alunos mais velhos no recreio e perguntaram o que chamaria a atenção deles. As respostas foram parecidas: mistério, cores escuras, algo que deixasse curiosidade.\nO novo cartaz tinha fundo preto, uma porta entreaberta com uma luz amarela escapando pela fresta e letras finas e compridas. A frase dizia apenas: “Alguém deixou a porta aberta. Você tem coragem de entrar?”.\nJúlio sorriu de verdade dessa vez. — É isso! Deu até arrepio.\nNo dia da peça, o auditório lotou. Na saída, Caio ouviu dois alunos do 9º ano comentando que tinham ido por causa do cartaz misterioso.\n— Aprendi uma coisa — disse Caio aos amigos. — Um anúncio pode ser lindo e mesmo assim não funcionar, se falar com as pessoas erradas.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que tipo de peça o grupo de teatro ia apresentar?",
+       "options": [
+        "Uma peça de suspense",
+        "Uma comédia infantil",
+        "Um musical"
+       ],
+       "answer": "Uma peça de suspense",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que havia no primeiro cartaz?",
+       "options": [
+        "Um fantasma cor-de-rosa sorridente",
+        "Uma porta entreaberta",
+        "Um mosquito"
+       ],
+       "answer": "Um fantasma cor-de-rosa sorridente",
+       "accept": [],
+       "hint": "Pense na primeira versão.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o nome do aluno que dirigia a peça?",
+       "options": [],
+       "answer": "Júlio",
+       "accept": [
+        "Julio"
+       ],
+       "hint": "Ele fez uma careta educada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o público-alvo da peça?",
+       "options": [
+        "Alunos do 7º ao 9º ano",
+        "Crianças pequenas",
+        "Professores aposentados"
+       ],
+       "answer": "Alunos do 7º ao 9º ano",
+       "accept": [],
+       "hint": "Releia a fala de Júlio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o grupo fez antes de criar o segundo cartaz?",
+       "options": [
+        "Conversou com alunos mais velhos",
+        "Copiou um cartaz da internet",
+        "Desistiu do trabalho"
+       ],
+       "answer": "Conversou com alunos mais velhos",
+       "accept": [],
+       "hint": "O que eles fizeram no recreio?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual recurso visual aparece no segundo cartaz?",
+       "options": [
+        "Fundo preto e uma luz saindo pela porta",
+        "Balões e estrelinhas",
+        "Cores pastel e letras redondas"
+       ],
+       "answer": "Fundo preto e uma luz saindo pela porta",
+       "accept": [],
+       "hint": "Releia a descrição do novo cartaz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o erro da agência no primeiro cartaz?",
+       "options": [
+        "Esqueceu de pensar no público-alvo",
+        "Escreveu o nome da peça errado",
+        "Usou papel pequeno demais"
+       ],
+       "answer": "Esqueceu de pensar no público-alvo",
+       "accept": [],
+       "hint": "Qual das perguntas da professora eles esqueceram?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o segundo cartaz deixou os alunos mais velhos curiosos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense na frase e na porta entreaberta.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Promessa demais",
+     "synopsis": "Um anúncio de bala promete deixar as pessoas mais inteligentes, e a agência aprende a desconfiar de exageros.",
+     "text": "Rafa chegou à escola segurando um folheto colorido. — Olhem isto! Bala Gênio: “Coma uma por dia e tire dez em todas as provas!”.\nNa figura, um menino de óculos segurava uma prova com a nota dez e uma coroa dourada na cabeça. Ao redor, estrelas e a palavra “GARANTIDO” em letras enormes.\nCaio arregalou os olhos. — Será que funciona?\nLívia cruzou os braços. — Uma bala? Duvido muito. Para tirar nota boa, a gente precisa estudar.\nEles levaram o folheto para a aula. A professora Marta aproveitou para fazer uma pergunta diferente. — Além de “Para quem?” e “Para quê?”, existe uma terceira pergunta importante: “Isso é verdade?”.\nA turma analisou o folheto com cuidado. O público-alvo eram estudantes, talvez também os pais preocupados com as notas. A intenção era vender a bala. Os recursos eram fortes: imagem de sucesso, a coroa, a palavra “garantido” e o verbo no imperativo “coma”.\n— A propaganda pode exagerar um pouco para chamar a atenção — explicou a professora. — Mas, quando promete algo impossível ou que pode enganar, o leitor precisa ser crítico.\nCaio virou o folheto e encontrou, num cantinho, em letras minúsculas: “Imagens meramente ilustrativas”.\n— Escondido aqui atrás — disse ele. — Se fosse garantido mesmo, não precisava disso.\nRafa amassou o folheto, depois desamassou e guardou no caderno. — Vou deixar como exemplo do que a nossa agência nunca vai fazer.\nNaquele dia, a Agência Pipoca acrescentou uma regra na capa do caderno: “Nada de prometer o impossível”.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o nome da bala do folheto?",
+       "options": [],
+       "answer": "Bala Gênio",
+       "accept": [
+        "Gênio",
+        "Genio"
+       ],
+       "hint": "O nome tem a ver com inteligência.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o folheto prometia?",
+       "options": [
+        "Tirar dez em todas as provas",
+        "Ficar mais alto",
+        "Correr mais rápido"
+       ],
+       "answer": "Tirar dez em todas as provas",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual palavra aparecia em letras enormes?",
+       "options": [
+        "GARANTIDO",
+        "GRÁTIS",
+        "NOVIDADE"
+       ],
+       "answer": "GARANTIDO",
+       "accept": [],
+       "hint": "Releia a descrição da figura.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual terceira pergunta a professora ensinou?",
+       "options": [
+        "Isso é verdade?",
+        "Quanto custa?",
+        "Quem desenhou?"
+       ],
+       "answer": "Isso é verdade?",
+       "accept": [],
+       "hint": "Ela se somou a “Para quem?” e “Para quê?”.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual verbo no imperativo aparecia no folheto?",
+       "options": [
+        "Coma",
+        "Estude",
+        "Leia"
+       ],
+       "answer": "Coma",
+       "accept": [],
+       "hint": "Releia o slogan da bala.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Caio encontrou escrito em letras minúsculas?",
+       "options": [
+        "Imagens meramente ilustrativas",
+        "Proibido para menores",
+        "Feito com frutas"
+       ],
+       "answer": "Imagens meramente ilustrativas",
+       "accept": [],
+       "hint": "Ele virou o folheto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Rafa guardou o folheto?",
+       "options": [
+        "Como exemplo do que a agência nunca vai fazer",
+        "Para comprar a bala depois",
+        "Para dar à professora de presente"
+       ],
+       "answer": "Como exemplo do que a agência nunca vai fazer",
+       "accept": [],
+       "hint": "Releia o final do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o aviso estava escrito em letras tão pequenas?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que a empresa queria que o leitor visse primeiro.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: Dois cartazes na feira",
+     "synopsis": "Na feira da escola, a agência cria uma propaganda e uma campanha educativa e explica a diferença para os visitantes.",
+     "text": "Chegou o dia da feira cultural, e cada agência da turma precisava apresentar dois trabalhos: uma propaganda e uma campanha educativa.\nA Agência Pipoca tinha passado a semana inteira se preparando. O primeiro cartaz anunciava a venda de bolos caseiros para ajudar a pagar a excursão do 6º ano. Era colorido, tinha a foto de um bolo de chocolate cortado e a frase: “Prove uma fatia e ajude a turma a viajar!”. Embaixo, o preço e o local da barraca.\nO segundo cartaz era bem diferente. Mostrava uma lâmpada acesa numa sala vazia, com fundo azul-escuro, e a frase: “Saiu da sala? Apague a luz. O planeta agradece.”. No rodapé, estava escrito “Grêmio estudantil”.\nUma visitante, avó de um aluno do 3º ano, parou diante dos dois. — Os dois têm frase curta e imagem bonita. Qual é a diferença?\nLívia deu um passo à frente, um pouco nervosa. — A gente sempre faz três perguntas. Para quem? O dos bolos é para as famílias que vieram à feira. O da luz é para todos na escola.\nCaio continuou: — Para quê? O dos bolos quer vender, por isso tem preço. O da luz quer que as pessoas mudem um hábito, e ninguém ganha dinheiro com isso.\n— E a terceira? — perguntou a senhora, curiosa.\n— Isso é verdade? — respondeu Rafa. — Nossos bolos são gostosos de verdade, e apagar a luz economiza energia de verdade. Nada de prometer o impossível.\nA visitante riu e comprou duas fatias. No fim do dia, a barraca tinha vendido todos os bolos, e o zelador contou que várias salas estavam com a luz apagada.\nA professora Marta reuniu a turma. — Vocês aprenderam a ler anúncios antes de criá-los. Agora, nenhum cartaz vai convencer vocês sem passar pelas três perguntas.\nLívia, Caio e Rafa se olharam e sorriram. A Agência Pipoca estava oficialmente aprovada.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos trabalhos cada agência precisava apresentar?",
+       "options": [
+        "Dois",
+        "Um",
+        "Cinco"
+       ],
+       "answer": "Dois",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o primeiro cartaz anunciava?",
+       "options": [
+        "A venda de bolos para ajudar na excursão",
+        "Uma peça de teatro",
+        "Uma bala nova"
+       ],
+       "answer": "A venda de bolos para ajudar na excursão",
+       "accept": [],
+       "hint": "Pense na foto de chocolate.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aparecia no segundo cartaz?",
+       "options": [
+        "Uma lâmpada acesa numa sala vazia",
+        "Um bolo cortado",
+        "Um mosquito"
+       ],
+       "answer": "Uma lâmpada acesa numa sala vazia",
+       "accept": [],
+       "hint": "Releia a descrição do segundo cartaz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem assinava o cartaz sobre a luz?",
+       "options": [],
+       "answer": "Grêmio estudantil",
+       "accept": [
+        "o Grêmio estudantil",
+        "Grêmio",
+        "Gremio estudantil"
+       ],
+       "hint": "Olhe o rodapé do cartaz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o cartaz dos bolos tinha preço?",
+       "options": [
+        "Porque a intenção era vender",
+        "Porque era obrigatório na feira",
+        "Porque a avó pediu"
+       ],
+       "answer": "Porque a intenção era vender",
+       "accept": [],
+       "hint": "Lembre a explicação de Caio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lívia se sentiu ao começar a explicar?",
+       "options": [
+        "Um pouco nervosa",
+        "Muito brava",
+        "Entediada"
+       ],
+       "answer": "Um pouco nervosa",
+       "accept": [],
+       "hint": "Releia como ela deu um passo à frente.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que a campanha educativa teve efeito?",
+       "options": [
+        "Várias salas estavam com a luz apagada",
+        "Os bolos acabaram",
+        "A avó comprou duas fatias"
+       ],
+       "answer": "Várias salas estavam com a luz apagada",
+       "accept": [],
+       "hint": "O que o zelador contou?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a professora disse que os alunos aprenderam a ler anúncios antes de criá-los?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em tudo o que a agência analisou nos outros capítulos.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

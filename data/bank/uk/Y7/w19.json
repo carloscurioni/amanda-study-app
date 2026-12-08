@@ -266,6 +266,755 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Representing text: ASCII",
+   "questions": [
+    {
+     "id": "r1eo0cr91qjui29",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What does ASCII stand for?",
+     "options": [
+      "American Standard Code for Information Interchange",
+      "Advanced System Code for Internet Information",
+      "Automatic Standard Character for Input and Output",
+      "American System of Computer Instruction Interchange"
+     ],
+     "answer": "American Standard Code for Information Interchange",
+     "accept": [],
+     "hint": "It is a standard code used to exchange information.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tg1mwn9we10h",
+     "subject": "comp",
+     "type": "mc",
+     "q": "How does a computer store a letter such as 'A'?",
+     "options": [
+      "As a binary number",
+      "As a tiny picture of the letter",
+      "As a sound wave",
+      "As ink on the hard drive"
+     ],
+     "answer": "As a binary number",
+     "accept": [],
+     "hint": "Computers can only store 0s and 1s.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gvkwk9x4dpz",
+     "subject": "comp",
+     "type": "short",
+     "q": "What is the name for the complete list of characters a computer can use, each with its own code?",
+     "options": [],
+     "answer": "character set",
+     "accept": [
+      "a character set",
+      "the character set"
+     ],
+     "hint": "Two words: one is 'character'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rycijxq1ndoz9n",
+     "subject": "comp",
+     "type": "num",
+     "q": "In ASCII, 'A' has the code 65. What is the code for 'C'?",
+     "options": [],
+     "answer": "67",
+     "accept": [],
+     "hint": "The capital letters are numbered in alphabetical order.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5vc5ae1p98h32",
+     "subject": "comp",
+     "type": "num",
+     "q": "In ASCII, 'a' has the code 97. What is the code for 'e'?",
+     "options": [],
+     "answer": "101",
+     "accept": [],
+     "hint": "Count along the alphabet from 'a'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru8ewxv1giqb82",
+     "subject": "comp",
+     "type": "short",
+     "q": "Decode these ASCII codes into text: 72 73 (A = 65)",
+     "options": [],
+     "answer": "HI",
+     "accept": [
+      "H I"
+     ],
+     "hint": "Work out which capital letters are 7 and 8 places after 'A'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k6gqyh1dw6ucf",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many different characters can standard 7-bit ASCII represent?",
+     "options": [],
+     "answer": "128",
+     "accept": [],
+     "hint": "Work out 2 to the power of 7.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpifpwg6zyfhj",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many bits does standard ASCII use for each character?",
+     "options": [],
+     "answer": "7",
+     "accept": [],
+     "hint": "Standard ASCII has 128 characters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwo7sju1vnk3ii",
+     "subject": "comp",
+     "type": "num",
+     "q": "'A' is 65 and 'a' is 97 in ASCII. What is the difference between the codes for a capital letter and its lower-case letter?",
+     "options": [],
+     "answer": "32",
+     "accept": [],
+     "hint": "Subtract the smaller code from the bigger one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cfpmi166uhae",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which character has the ASCII code 32?",
+     "options": [
+      "A space",
+      "The digit 0",
+      "The letter A",
+      "A full stop"
+     ],
+     "answer": "A space",
+     "accept": [],
+     "hint": "It is a character you cannot see but use between every word.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1er5q4f1eubtjy",
+     "subject": "comp",
+     "type": "num",
+     "q": "In ASCII, the digit '0' has the code 48. What is the code for the digit '7'?",
+     "options": [],
+     "answer": "55",
+     "accept": [],
+     "hint": "The digits are numbered in order, starting from 48.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15qf8ap1a4e48m",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which statement is true?",
+     "options": [
+      "The character '5' has the ASCII code 53, not 5",
+      "The character '5' is stored as the number 5",
+      "Digits cannot be stored in ASCII",
+      "Every digit has the code 48"
+     ],
+     "answer": "The character '5' has the ASCII code 53, not 5",
+     "accept": [],
+     "hint": "The digit '0' starts at code 48.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vuheuq19wu7tq",
+     "subject": "comp",
+     "type": "short",
+     "q": "Encode the word 'Cat' in ASCII, given C = 67, a = 97, t = 116. Write the three codes separated by spaces.",
+     "options": [],
+     "answer": "67 97 116",
+     "accept": [
+      "67, 97, 116",
+      "67,97,116"
+     ],
+     "hint": "Write one code for each letter, in order.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12ffc4yys5h73",
+     "subject": "comp",
+     "type": "short",
+     "q": "'M' has the ASCII code 77. Write this code as a 7-bit binary number.",
+     "options": [],
+     "answer": "1001101",
+     "accept": [],
+     "hint": "Break 77 into 64 + 8 + 4 + 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pp6iyrs6zzyd",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why was Unicode developed after ASCII?",
+     "options": [
+      "To represent characters from many languages and symbols",
+      "To make computers use fewer bits",
+      "To remove lower-case letters",
+      "To store only numbers"
+     ],
+     "answer": "To represent characters from many languages and symbols",
+     "accept": [],
+     "hint": "Think about how many characters 128 codes can cover.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlk7xqm1284m2c",
+     "subject": "comp",
+     "type": "open",
+     "q": "A computer sorts words using their ASCII codes. Explain why it puts 'Zebra' before 'apple'.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare the codes for capital letters (65–90) with lower-case letters (97–122).",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Recounts and diary entries",
+   "questions": [
+    {
+     "id": "r1691tb74hx9em",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which person is a diary entry usually written in?",
+     "options": [
+      "First person",
+      "Second person",
+      "Third person"
+     ],
+     "answer": "First person",
+     "accept": [],
+     "hint": "Think about who is telling the story in a diary.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ojiqhaljszbe",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence is written in the first person?",
+     "options": [
+      "I felt nervous as I walked into the hall.",
+      "She felt nervous as she walked into the hall.",
+      "They felt nervous in the hall.",
+      "You feel nervous in the hall."
+     ],
+     "answer": "I felt nervous as I walked into the hall.",
+     "accept": [],
+     "hint": "Look for the pronoun 'I'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r3p6cq5bdwhb",
+     "subject": "en",
+     "type": "short",
+     "q": "What word describes events told in the order in which they happened?",
+     "options": [],
+     "answer": "chronological",
+     "accept": [
+      "chronological order"
+     ],
+     "hint": "It comes from a Greek word for time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdss731tjcw4d",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which of these is a time connective?",
+     "options": [
+      "Afterwards",
+      "Because",
+      "However",
+      "Although"
+     ],
+     "answer": "Afterwards",
+     "accept": [],
+     "hint": "Which word tells you when something happened?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfq0h1uywas44",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which tense are most recounts written in?",
+     "options": [
+      "Past tense",
+      "Future tense",
+      "Present tense"
+     ],
+     "answer": "Past tense",
+     "accept": [],
+     "hint": "A recount tells events that have already happened.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkovfenckfz48",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main purpose of a recount?",
+     "options": [
+      "To retell events that happened",
+      "To persuade the reader to buy something",
+      "To give instructions",
+      "To describe how a machine works"
+     ],
+     "answer": "To retell events that happened",
+     "accept": [],
+     "hint": "Think about the word 're-count'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhnd5pr11pjh5h",
+     "subject": "en",
+     "type": "short",
+     "q": "What is the name of the opening part of a recount that tells the reader who, where and when?",
+     "options": [],
+     "answer": "orientation",
+     "accept": [
+      "the orientation",
+      "introduction"
+     ],
+     "hint": "It helps the reader find their bearings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jz6ym119o1q6v",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the usual order of a recount?",
+     "options": [
+      "Opening, events in order, closing reflection",
+      "Closing reflection, opening, events",
+      "Events in random order, then the opening",
+      "Instructions, materials, method"
+     ],
+     "answer": "Opening, events in order, closing reflection",
+     "accept": [],
+     "hint": "Start by setting the scene, end by looking back.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cjaxp61lvcfx4",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which opening best suits a diary entry?",
+     "options": [
+      "Dear Diary, today was the strangest day of my life.",
+      "To make a sandwich, you will need bread.",
+      "Buy the new trainers today!",
+      "The tiger is the largest member of the cat family."
+     ],
+     "answer": "Dear Diary, today was the strangest day of my life.",
+     "accept": [],
+     "hint": "Which one sounds personal?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1maixl58wbhpl",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence shows feelings rather than just events?",
+     "options": [
+      "My stomach twisted with worry when I saw the test paper.",
+      "The test started at nine o'clock.",
+      "There were twenty questions on the paper.",
+      "We sat in rows of five."
+     ],
+     "answer": "My stomach twisted with worry when I saw the test paper.",
+     "accept": [],
+     "hint": "Look for a sentence about what is happening inside the writer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6mkamgacknmc",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence is the first-person version of 'She ran to the bus stop'?",
+     "options": [
+      "I ran to the bus stop.",
+      "You ran to the bus stop.",
+      "They ran to the bus stop.",
+      "He ran to the bus stop."
+     ],
+     "answer": "I ran to the bus stop.",
+     "accept": [],
+     "hint": "Replace 'she' with the writer's own pronoun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gj5weyqs8an5",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which ending gives the best reflection at the end of a recount?",
+     "options": [
+      "Looking back, I realise that being brave was worth it.",
+      "Then we went home.",
+      "The end.",
+      "The bus was blue."
+     ],
+     "answer": "Looking back, I realise that being brave was worth it.",
+     "accept": [],
+     "hint": "A reflection shows what the writer thinks about the events now.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lent09llrbrk",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which detail is LEAST suitable for a diary entry about a school trip to a museum?",
+     "options": [
+      "The museum's lift was installed by an engineering company long ago.",
+      "I laughed when the dinosaur skeleton seemed to grin at me.",
+      "After lunch, we explored the space gallery.",
+      "I was tired but happy on the coach home."
+     ],
+     "answer": "The museum's lift was installed by an engineering company long ago.",
+     "accept": [],
+     "hint": "Which detail has nothing to do with the writer's experience?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roy81mz1sozxvc",
+     "subject": "en",
+     "type": "mc",
+     "q": "In the diary line 'I couldn't believe my eyes!', what does the exclamation mark show?",
+     "options": [
+      "Strong emotion such as surprise",
+      "A question",
+      "A list",
+      "That the sentence is a command"
+     ],
+     "answer": "Strong emotion such as surprise",
+     "accept": [],
+     "hint": "Think about how the writer feels at that moment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lsh1st6qrjrt",
+     "subject": "en",
+     "type": "open",
+     "q": "Write two sentences of a diary entry about your first day at a new club. Use the first person and show how you felt.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use 'I' and include at least one feeling word or image.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ethfw11yzh42q",
+     "subject": "en",
+     "type": "open",
+     "q": "Why do you think diary writers often include their private thoughts, not just a list of events?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about who a diary is written for.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_read": {
+   "topic": "A Midsummer Night's Dream: performance",
+   "questions": [
+    {
+     "id": "r11hsgbb1kipaab",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "In 'A Midsummer Night's Dream', who is Oberon's mischievous fairy servant?",
+     "options": [
+      "Puck",
+      "Bottom",
+      "Lysander",
+      "Theseus"
+     ],
+     "answer": "Puck",
+     "accept": [],
+     "hint": "He is also called Robin Goodfellow.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mr64gi1yrbvql",
+     "subject": "en_read",
+     "type": "short",
+     "q": "In a script, what are the instructions that tell actors how to move or behave called?",
+     "options": [],
+     "answer": "stage directions",
+     "accept": [
+      "stage direction"
+     ],
+     "hint": "They are often written in italics or brackets.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kaj01mwwxr11",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What does 'staging' mean?",
+     "options": [
+      "How a play is presented on stage, including movement, set and lighting",
+      "The number of acts in a play",
+      "The list of characters at the start of a script",
+      "Learning lines by heart"
+     ],
+     "answer": "How a play is presented on stage, including movement, set and lighting",
+     "accept": [],
+     "hint": "Think about the word 'stage'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15ncscq1qhfbxe",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What is 'blocking' in a performance?",
+     "options": [
+      "Planning where actors stand and move on stage",
+      "Stopping the audience from entering",
+      "Building the set",
+      "Forgetting your lines"
+     ],
+     "answer": "Planning where actors stand and move on stage",
+     "accept": [],
+     "hint": "Directors do this during rehearsals.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16yg220eijtti",
+     "subject": "en_read",
+     "type": "short",
+     "q": "Small objects used by actors on stage, such as a flower or a letter, are called what?",
+     "options": [],
+     "answer": "props",
+     "accept": [
+      "prop",
+      "properties"
+     ],
+     "hint": "It is short for 'properties'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ybj3ql7e10rd",
+     "subject": "en_read",
+     "type": "short",
+     "q": "When a character speaks to the audience and the other characters on stage cannot hear, what is it called?",
+     "options": [],
+     "answer": "aside",
+     "accept": [
+      "an aside"
+     ],
+     "hint": "It is spoken 'to one side'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8d37i71ngsltd",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Which group of workmen rehearses a play in the forest?",
+     "options": [
+      "The Mechanicals",
+      "The fairies",
+      "The lovers",
+      "The soldiers"
+     ],
+     "answer": "The Mechanicals",
+     "accept": [],
+     "hint": "They are craftsmen from Athens.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r23bs4v1hih1bo",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What is the name of the play the workmen perform at the wedding celebrations?",
+     "options": [
+      "Pyramus and Thisbe",
+      "The Fairy Queen",
+      "The Lost Forest",
+      "Romeo and the Moon"
+     ],
+     "answer": "Pyramus and Thisbe",
+     "accept": [],
+     "hint": "It is a tragic love story that they perform very badly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fv9fnj1bgrxp1",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What happens to Bottom's head in the forest?",
+     "options": [
+      "Puck turns it into a donkey's head",
+      "It is crowned by Theseus",
+      "It is hidden under a mask by Quince",
+      "It is covered in flowers by Helena"
+     ],
+     "answer": "Puck turns it into a donkey's head",
+     "accept": [],
+     "hint": "Think about the animal that makes Bottom look foolish.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bwtg32yfsuoa",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Why does Titania fall in love with Bottom?",
+     "options": [
+      "Oberon puts magic flower juice on her eyes while she sleeps",
+      "Bottom sings her a love song first",
+      "Puck tells her he is a prince",
+      "She mistakes him for Oberon"
+     ],
+     "answer": "Oberon puts magic flower juice on her eyes while she sleeps",
+     "accept": [],
+     "hint": "Think about the love potion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r699sts19oell",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "A director wants the forest scenes to feel magical and confusing. Which staging choice fits best?",
+     "options": [
+      "Dim blue lighting, mist and actors appearing from different directions",
+      "Bright white lights and no scenery",
+      "Actors standing still in a straight line",
+      "A modern office set"
+     ],
+     "answer": "Dim blue lighting, mist and actors appearing from different directions",
+     "accept": [],
+     "hint": "Which choice creates mystery?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e1j89q1j74rlx",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "How might an actor show Bottom's overconfidence when he wants to play every part?",
+     "options": [
+      "Speak loudly and use big, dramatic gestures",
+      "Whisper and look at the floor",
+      "Hide behind the other actors",
+      "Leave the stage"
+     ],
+     "answer": "Speak loudly and use big, dramatic gestures",
+     "accept": [],
+     "hint": "Bottom thinks he is the best actor in the group.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3mdmf21x34rkd",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "The two young men both suddenly chase Helena. Which staging choice would make this scene most comic?",
+     "options": [
+      "Exaggerated chasing and physical comedy around the stage",
+      "Total silence and stillness",
+      "A single spotlight on an empty stage",
+      "Sad music and slow movement"
+     ],
+     "answer": "Exaggerated chasing and physical comedy around the stage",
+     "accept": [],
+     "hint": "Think about what makes an audience laugh.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfv4x8c662j1h",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Puck speaks the final speech standing at the edge of the stage, looking at the audience. What is the main effect?",
+     "options": [
+      "The audience feels spoken to directly and included",
+      "The other characters can hear his secrets",
+      "The scene becomes more frightening",
+      "It shows the play is starting"
+     ],
+     "answer": "The audience feels spoken to directly and included",
+     "accept": [],
+     "hint": "Who is he talking to?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1haxft11pgookh",
+     "subject": "en_read",
+     "type": "open",
+     "q": "Explain how Puck's line 'Lord, what fools these mortals be!' could change meaning if it is spoken angrily rather than playfully.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about Puck's attitude towards the humans in each version.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryufmlg1ntp9s",
+     "subject": "en_read",
+     "type": "open",
+     "q": "Why do you think some directors set this play in a modern setting instead of ancient Athens?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how the audience might connect with the characters.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
