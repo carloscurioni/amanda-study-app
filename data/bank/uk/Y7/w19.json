@@ -3974,6 +3974,901 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "Nine Lines",
+   "premise": "Ines, a Year 7 student, is cast as a grumpy bridge-keeper with only nine lines in her drama club's play, and discovers how voice, blocking, props, lighting and timing can change what a scene means.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Smallest Part",
+     "synopsis": "Ines auditions for the drama club's spring play hoping to be the mischievous sprite, but is cast as the grumpy bridge-keeper instead.",
+     "text": "The notice went up on a wet Monday: the Year 7 drama club would perform a short comedy called The Moonlit Wood at the end of term. Auditions were on Wednesday after lunch, in the old hall with the squeaky stage.\nInes read the notice three times. She had wanted to be in a play since she was six, when she had watched her cousin dance as a snowflake and decided that a stage was the most exciting place in the world. In The Moonlit Wood, the best part was obviously Pip, the sprite who flew around the forest causing trouble with a pouch of sleeping dust. Pip had jokes, songs and a cape.\nOn Wednesday, the hall smelled of floor polish and nervous people. Mr Adeyemi, the drama teacher, sat at a folding table with a clipboard and a flask of tea. One by one, students climbed the steps and read a speech.\nWhen it was her turn, Ines read Pip's opening lines as brightly as she could. She skipped across the stage, flapped her arms like wings and finished with a twirl. A few people clapped. Mr Adeyemi smiled and wrote something down.\nThen he said, \"Thank you, Ines. Could you read one more for me? Page twelve. Old Grumble, the bridge-keeper.\"\nInes turned to page twelve. Old Grumble guarded a bridge over a stream and refused to let anyone cross without answering a riddle. He had only nine lines. She read them quickly, in a cross voice, and sat down.\nOn Friday, the cast list appeared. Next to Pip was the name of a boy called Leo, who could do cartwheels. Next to Old Grumble was Ines.\nShe stared at the list until the words went blurry. Her friend Dani, who had been cast as the Queen of the Moths, squeezed her arm. \"Nine lines is still nine lines,\" Dani said kindly.\nAt the first rehearsal, Ines asked Mr Adeyemi why she had not been chosen as Pip.\n\"Leo has the energy for Pip,\" he said. \"But when you read Grumble, everybody in the room went quiet. You made him sound like he meant it. A bridge-keeper who means it is the reason the audience worries about the travellers.\" He tapped the script. \"There are no small parts, Ines. There are only parts we haven't thought about properly yet.\"\nInes was not sure she believed him. But that evening, she read Grumble's nine lines out loud to her bedroom mirror, slowly this time, and for the first time she wondered who he really was and why he never left his bridge.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the name of the play the drama club will perform?",
+       "options": [
+        "The Moonlit Wood",
+        "The Sleeping Forest",
+        "The Bridge of Riddles",
+        "The Queen of the Moths"
+       ],
+       "answer": "The Moonlit Wood",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, which character does Ines want to play?",
+       "options": [],
+       "answer": "Pip",
+       "accept": [
+        "Pip the sprite",
+        "the sprite"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Old Grumble guard?",
+       "options": [
+        "A bridge",
+        "A gate",
+        "A tower",
+        "A cave"
+       ],
+       "answer": "A bridge",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many lines does Old Grumble have?",
+       "options": [],
+       "answer": "nine",
+       "accept": [
+        "9",
+        "nine lines",
+        "9 lines"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Leo get the part of Pip?",
+       "options": [
+        "He has the energy for the role",
+        "He is the oldest student",
+        "He asked first",
+        "He already knew the lines"
+       ],
+       "answer": "He has the energy for the role",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what happened in the room when Ines read Grumble's lines?",
+       "options": [
+        "Everybody went quiet",
+        "Everybody laughed",
+        "Leo interrupted her",
+        "The teacher stopped her"
+       ],
+       "answer": "Everybody went quiet",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Adeyemi mean when he says 'There are no small parts'?",
+       "options": [
+        "Every role matters if the actor thinks about it carefully",
+        "All the parts in the play have the same number of lines",
+        "Short parts are easier to learn",
+        "The stage is too small for the cast"
+       ],
+       "answer": "Every role matters if the actor thinks about it carefully",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Ines reads Grumble's lines slowly at the end of the chapter?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: Three Ways to Say No",
+     "synopsis": "At the read-through, Mr Adeyemi shows the cast how the same line can mean completely different things depending on how it is spoken.",
+     "text": "The first read-through took place around a long table in the music room. Everyone had a script, a pencil and a cup of squash. Mr Adeyemi asked them to read the whole play from beginning to end without standing up.\nIt went badly. Leo galloped through Pip's lines so fast that nobody could hear the jokes. Dani read the Queen of the Moths in a whisper. When Ines reached Grumble's big moment, she said his most important line, \"No one crosses my bridge,\" in the same flat voice she used for reading out the register.\nMr Adeyemi put down his pencil. \"Let's try an experiment,\" he said. \"Ines, say that line again. This time, say it as if Grumble is furious.\"\nInes frowned, took a breath and barked, \"No one crosses my bridge!\" A few people jumped.\n\"Good. Now say it as if he is frightened. As if something terrible happened the last time someone crossed.\"\nThis was harder. Ines lowered her voice. She let the words wobble a little. \"No one... crosses my bridge.\"\nThe room went very still. Dani's eyes widened.\n\"Now,\" said Mr Adeyemi, \"say it as if he is lonely, and secretly hoping somebody will stay and talk to him.\"\nInes thought about it for a long moment. Then she said the line softly, almost like a question, with a small pause before the last word. \"No one crosses my... bridge?\"\nSomeone at the end of the table said, \"Oh, that's sad.\"\nMr Adeyemi grinned. \"Exactly. Same five words. Three completely different characters. The writer gives us the words, but the actor decides what they mean. That's called interpretation. Your voice, your pauses and the words you stress all change the meaning.\"\nHe made everyone try it. Leo discovered that if he slowed down and stressed one word in each joke, people actually laughed. Dani found that if she spoke from her stomach instead of her throat, the Queen sounded powerful instead of shy.\nOn the bus home, Ines wrote three words in the margin of her script next to Grumble's line: angry, scared, lonely. She crossed out angry. Then she sat looking out of the window, trying to decide between the other two.\nBy the time she reached her stop, she had decided. Grumble was not a villain. He was someone who had been left alone for too long, and he had forgotten how to ask for company. That changed everything about how she would say his nine lines.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where does the read-through take place?",
+       "options": [
+        "In the music room",
+        "In the old hall",
+        "In the library",
+        "In the playground"
+       ],
+       "answer": "In the music room",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the problem with how Leo first reads Pip's lines?",
+       "options": [
+        "He reads too fast for the jokes to be heard",
+        "He reads in a whisper",
+        "He forgets his lines",
+        "He reads the wrong character"
+       ],
+       "answer": "He reads too fast for the jokes to be heard",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is Grumble's most important line?",
+       "options": [],
+       "answer": "No one crosses my bridge",
+       "accept": [
+        "No one crosses my bridge."
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which is the first emotion Mr Adeyemi asks Ines to use?",
+       "options": [
+        "Furious",
+        "Frightened",
+        "Lonely",
+        "Bored"
+       ],
+       "answer": "Furious",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what word does Mr Adeyemi use for the actor deciding what the words mean?",
+       "options": [],
+       "answer": "interpretation",
+       "accept": [
+        "Interpretation"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which emotion does Ines cross out in the margin of her script?",
+       "options": [
+        "Angry",
+        "Scared",
+        "Lonely",
+        "Happy"
+       ],
+       "answer": "Angry",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the reaction 'Oh, that's sad' suggest about the third reading?",
+       "options": [
+        "The way Ines spoke changed how the audience felt about Grumble",
+        "The other students did not like the play",
+        "Ines had read the wrong line",
+        "The line was too long"
+       ],
+       "answer": "The way Ines spoke changed how the audience felt about Grumble",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Ines decides that Grumble is lonely rather than a villain?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: Where to Stand",
+     "synopsis": "The cast begin blocking the play and learn that where actors stand and move on stage tells the audience who has power.",
+     "text": "The following week, the cast moved from the music room to the stage. Mr Adeyemi called this part of rehearsals blocking. \"Blocking,\" he explained, \"is deciding where everyone stands and moves. The audience reads the stage like a picture. Where you put people tells a story before anyone speaks.\"\nHe had marked the floor with coloured tape. A long strip of blue tape was the stream. Two chairs pushed together made Grumble's bridge.\nFor the first run of the bridge scene, Ines sat on one of the chairs, centre stage, facing the audience. The two travellers, played by twins called Omar and Yusuf, stood in front of her and asked to cross.\n\"Stop,\" said Mr Adeyemi, after a minute. \"Everyone in the audience, what did you notice?\"\nDani, who was watching from the front row, put up her hand. \"Grumble looks like a king. She's sitting in the middle and the travellers are standing in front of her like servants.\"\n\"Right. Is that what we want?\"\nInes shook her head. \"I want him to seem lonely. Not powerful.\"\n\"Then let's move him,\" said Mr Adeyemi.\nThey tried Grumble sitting at the far edge of the stage, half hidden behind a cardboard tree. They tried him lying on the bridge, staring at the sky. Finally, they tried him crouched on the floor at the end of the bridge, lower than everyone else, hugging his knees.\nWhen the twins walked on, they now had to look down at him. The whole scene shifted. Grumble seemed smaller and more fragile, and when he growled \"No one crosses my bridge,\" it sounded less like a threat and more like a defence.\n\"Levels,\" said Mr Adeyemi, scribbling notes. \"Who is high and who is low changes who looks strong. And notice the distance. If the travellers stand far away, Grumble seems isolated. If they step closer, the moment feels warmer.\"\nThey added one more change. Halfway through the scene, when one of the travellers finally sat down next to Grumble to answer his riddle, Ines slowly lifted her head and turned towards him for the first time. It was a tiny movement, but the people watching in the front row leaned forward.\nAfter rehearsal, Leo came over. \"That turning thing,\" he said. \"That was good. It's like he finally lets someone in.\"\nInes felt her face go warm. She wrote in her script, in small capitals: LOW. FAR AWAY. TURN WHEN HE SITS. She had nine lines, but now she also had a story that the audience could see.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the word for deciding where actors stand and move?",
+       "options": [],
+       "answer": "blocking",
+       "accept": [
+        "Blocking"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the blue tape on the floor represent?",
+       "options": [
+        "The stream",
+        "The bridge",
+        "The forest path",
+        "The edge of the stage"
+       ],
+       "answer": "The stream",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the bridge made from?",
+       "options": [
+        "Two chairs pushed together",
+        "A wooden plank",
+        "A cardboard box",
+        "A table"
+       ],
+       "answer": "Two chairs pushed together",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Grumble look when Ines first sits centre stage?",
+       "options": [
+        "Like a king",
+        "Like a servant",
+        "Like a ghost",
+        "Like a child"
+       ],
+       "answer": "Like a king",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where does Grumble end up in the final version of the blocking?",
+       "options": [
+        "Crouched on the floor at the end of the bridge",
+        "Standing on the chairs",
+        "Behind the audience",
+        "Lying across the stream"
+       ],
+       "answer": "Crouched on the floor at the end of the bridge",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Adeyemi say levels change?",
+       "options": [
+        "Who looks strong",
+        "How loud the actors are",
+        "How long the scene lasts",
+        "What the costumes look like"
+       ],
+       "answer": "Who looks strong",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do the people in the front row lean forward when Grumble turns his head?",
+       "options": [
+        "The small movement shows an important change in the character",
+        "They cannot hear the actors",
+        "They want to leave",
+        "The lights have gone out"
+       ],
+       "answer": "The small movement shows an important change in the character",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think placing Grumble lower than the travellers makes him seem lonely?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: The Lantern",
+     "synopsis": "The cast experiment with props, costume and lighting, and discover how a single lantern changes the mood of a scene.",
+     "text": "Two weeks before the performance, a large cardboard box arrived in the drama studio. It was full of props: plastic goblets, a crown made of tinfoil, a pair of fairy wings with one bent tip, and an old metal lantern with a candle-shaped bulb inside.\n\"Pick anything you think your character would carry,\" said Mr Adeyemi. \"But you must be able to tell me why.\"\nLeo grabbed the wings immediately. Dani chose a long silver scarf for the Queen of the Moths and practised sweeping it across the stage. Ines dug through the box for a long time before she found the lantern. When she switched it on, it gave off a soft, warm, yellow glow.\n\"Why the lantern?\" asked Mr Adeyemi.\nInes thought. \"Because Grumble is waiting for someone. You leave a light on when you're waiting for someone to come home.\"\nMr Adeyemi was quiet for a second. Then he nodded slowly and said, \"Keep it.\"\nThat afternoon, the club's lighting helper, a Year 9 student called Tamsin, came to run the lighting board for the first time. For the bridge scene, she tried a bright white wash across the whole stage. Everything looked flat, like a classroom. Then she tried a cold blue light. The bridge suddenly felt eerie, like a place where something bad might happen.\n\"Try turning everything down,\" said Ines, \"except my lantern.\"\nTamsin dimmed the stage lights until only a faint blue glow remained. In the middle of the darkness, Grumble's little lantern shone yellow, lighting up Ines's face from below.\nNobody said anything for a moment. The stage looked like a lonely corner of a huge, dark forest, and the lantern was the only warm thing in it.\n\"That's the scene,\" said Dani from the wings. \"That's exactly what it's about.\"\nThen they ran into a problem. Ines's costume was a long brown coat that dragged on the floor. In the dim light, nobody could see where it ended, and when Omar walked on as a traveller, he stepped on the hem and nearly fell into the blue-tape stream. Everyone laughed, including Omar.\nMr Adeyemi pinned the coat up with safety pins. \"Costumes help the audience understand who you are,\" he said, \"but they also have to let you move. A costume you trip over is telling the wrong story.\"\nOn the way out, Ines carried the lantern carefully in both hands, as if it really were holding a flame.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which prop does Leo choose?",
+       "options": [
+        "The wings",
+        "The crown",
+        "The lantern",
+        "The goblets"
+       ],
+       "answer": "The wings",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Dani choose for the Queen of the Moths?",
+       "options": [
+        "A long silver scarf",
+        "A tinfoil crown",
+        "A plastic goblet",
+        "A cape"
+       ],
+       "answer": "A long silver scarf",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what colour light does the lantern give off?",
+       "options": [
+        "Yellow",
+        "Blue",
+        "White",
+        "Green"
+       ],
+       "answer": "Yellow",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Ines choose the lantern?",
+       "options": [
+        "Grumble is waiting for someone",
+        "It is the biggest prop",
+        "Leo told her to",
+        "It is the only prop left"
+       ],
+       "answer": "Grumble is waiting for someone",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the student who runs the lighting board?",
+       "options": [],
+       "answer": "Tamsin",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does the bridge feel under the cold blue light?",
+       "options": [
+        "Eerie",
+        "Cheerful",
+        "Flat",
+        "Busy"
+       ],
+       "answer": "Eerie",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Adeyemi mean when he says a costume you trip over 'is telling the wrong story'?",
+       "options": [
+        "The audience will notice the accident instead of the character",
+        "The costume has words written on it",
+        "The costume belongs to another play",
+        "The actor will forget the lines"
+       ],
+       "answer": "The audience will notice the accident instead of the character",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the scene works best when only the lantern is bright?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: The Missing Line",
+     "synopsis": "During a full run-through, Leo forgets a line, and the cast learn how to keep a scene going and how timing makes comedy work.",
+     "text": "The first full run-through, with no scripts allowed, happened on a Thursday afternoon. Mr Adeyemi sat in the middle of the hall with his clipboard on his knees and said only one thing before they started: \"Whatever happens, keep going.\"\nThe first scene went well. The second scene went well. Then, in the third scene, Leo flew on as Pip, landed beside Dani's Queen of the Moths, opened his mouth to deliver his funniest joke and said nothing at all.\nThe silence went on. One second. Two seconds. Three. Leo's face turned pink. Ines, waiting in the wings with her lantern, could see his hands shaking.\nDani did not panic. She swept her silver scarf across the stage, looked down at Pip and said, in her powerful Queen voice, \"Well, sprite? Has the cat got your tongue, or have you lost your sleeping dust again?\"\nThe line was not in the script. But it was exactly the sort of thing the Queen would say, and it gave Leo a clue. He suddenly remembered. \"Lost it?\" he cried, patting his pockets. \"Your Majesty, I never lose anything. I simply put it somewhere surprising!\" The scene carried on as if nothing had happened.\nAfterwards, Mr Adeyemi gathered everyone on the edge of the stage. \"Dani, that was brilliant. That's called improvising. You stayed in character, and you helped your partner find his way back. That's what a cast does for each other.\"\nThen he turned to Leo. \"And actually, something interesting happened. When you finally said the joke after that long pause, it got a bigger laugh than ever before.\"\nLeo looked confused. \"Because I forgot it?\"\n\"Because of the pause. The audience was waiting. A pause before a punchline builds up expectation. Comedy is often about timing, not just words. Let's keep a small pause there, on purpose.\"\nInes thought about this. If a pause could make a joke funnier, perhaps a pause could make a sad moment sadder. In Grumble's scene, there was a moment where the traveller answers his riddle correctly and Grumble has to let him cross. In rehearsals, Ines had always said the next line straight away. Now she tried waiting, counting silently to three while she looked at the lantern, before she said, very quietly, \"Then... you may go.\"\nMr Adeyemi did not say anything. He just wrote something down and underlined it twice.\nThat night, Leo sent a message to the cast group chat: Thanks Dani. I owe you a whole bag of sleeping dust.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the one instruction Mr Adeyemi gives before the run-through?",
+       "options": [
+        "Keep going",
+        "Speak slowly",
+        "Do not laugh",
+        "Use your scripts"
+       ],
+       "answer": "Keep going",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, in which scene does Leo forget his line?",
+       "options": [
+        "The third scene",
+        "The first scene",
+        "The second scene",
+        "The last scene"
+       ],
+       "answer": "The third scene",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who helps Leo when he forgets his line?",
+       "options": [
+        "Dani",
+        "Ines",
+        "Omar",
+        "Tamsin"
+       ],
+       "answer": "Dani",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what word does Mr Adeyemi use for making up lines in character?",
+       "options": [],
+       "answer": "improvising",
+       "accept": [
+        "improvisation",
+        "Improvising"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Leo's joke get a bigger laugh than before?",
+       "options": [
+        "The pause before it built up expectation",
+        "He shouted it louder",
+        "He changed the words",
+        "The lights changed"
+       ],
+       "answer": "The pause before it built up expectation",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, to what number does Ines count silently before her line?",
+       "options": [],
+       "answer": "three",
+       "accept": [
+        "3"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Adeyemi underlining his note twice suggest?",
+       "options": [
+        "He thinks Ines's pause is important",
+        "He is angry with Ines",
+        "He has run out of paper",
+        "He wants to cut the line"
+       ],
+       "answer": "He thinks Ines's pause is important",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Dani's made-up line helped Leo remember his joke?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Up the Ladder",
+     "synopsis": "At the dress rehearsal, a new piece of staging for Pip makes the cast rethink who really controls the forest.",
+     "text": "The dress rehearsal was the last chance to fix anything. Everyone was in full costume. Tamsin sat at the lighting board, and two parents had volunteered to work backstage, moving scenery between scenes.\nMr Adeyemi had one surprise. He wheeled a tall wooden stepladder onto the side of the stage and covered it with green cloth and paper leaves until it looked like part of a tree.\n\"Leo,\" he said, \"for the final scene, Pip watches everything from up here.\"\nIn the script, the final scene was where all the characters met in the clearing and Pip decided whether to wake them from the enchanted sleep. Until now, Leo had stood among the others, at the same level, joking with everyone.\nLeo climbed carefully to the platform at the top of the ladder. Tamsin put a single narrow spotlight on him. Below, the rest of the cast lay on the stage floor, pretending to be asleep in the dim blue light.\nThey ran the scene. Leo said exactly the same lines as before. But something felt completely different.\n\"That's strange,\" said Dani afterwards, sitting up and pulling a paper leaf out of her hair. \"Pip's lines are funny, but up there he seemed a bit scary. Like he was playing with us.\"\n\"Like we were all just toys in his game,\" said Omar.\nMr Adeyemi looked pleased. \"That's the power of staging. The words haven't changed. But now Pip is above everyone, in his own light, separate from the people whose lives he's messing about with. The audience starts to wonder whether he's really as harmless as he seems.\"\nLeo frowned. \"Is that what the play means, then? That Pip's actually the villain?\"\n\"It's one interpretation,\" said Mr Adeyemi. \"If we keep him down on the floor, laughing with everyone, the play is a light comedy about a silly sprite. Put him up the ladder, and it becomes a play about how easy it is for someone with power to treat other people as a joke. Both are possible. We get to choose.\"\nThey talked about it for twenty minutes. In the end, the cast voted: Pip would stay up the ladder for most of the scene, but at the very end, he would climb down, kneel beside the sleeping travellers and gently wake them himself.\n\"So he learns something,\" said Ines. \"Like Grumble does.\"\n\"Exactly,\" said Mr Adeyemi. \"Now go home and sleep. Tomorrow the audience is real.\"\nInes went home and placed the lantern on her bedside table. She switched it on and lay watching its yellow glow, practising her pause in the dark.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Adeyemi bring onto the stage?",
+       "options": [
+        "A tall wooden stepladder",
+        "A new lantern",
+        "A painted backdrop",
+        "A cardboard boat"
+       ],
+       "answer": "A tall wooden stepladder",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the ladder covered with?",
+       "options": [
+        "Green cloth and paper leaves",
+        "Silver scarves",
+        "Blue tape",
+        "Tinfoil"
+       ],
+       "answer": "Green cloth and paper leaves",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where is the rest of the cast during the final scene?",
+       "options": [
+        "Lying on the stage floor",
+        "Standing in the wings",
+        "Sitting in the audience",
+        "Climbing the ladder"
+       ],
+       "answer": "Lying on the stage floor",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Pip seem to Dani when he is up the ladder?",
+       "options": [
+        "A bit scary",
+        "Very shy",
+        "Bored",
+        "Confused"
+       ],
+       "answer": "A bit scary",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many minutes does the cast spend talking about the scene?",
+       "options": [],
+       "answer": "twenty",
+       "accept": [
+        "20",
+        "twenty minutes",
+        "20 minutes"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the cast vote for Pip to do at the very end?",
+       "options": [
+        "Climb down and wake the travellers gently",
+        "Stay at the top of the ladder",
+        "Leave the stage",
+        "Fall asleep himself"
+       ],
+       "answer": "Climb down and wake the travellers gently",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the main idea Mr Adeyemi wants the cast to understand?",
+       "options": [
+        "Staging can change the meaning of the same words",
+        "Ladders are dangerous on stage",
+        "Comedy should always be light",
+        "Actors should learn more lines"
+       ],
+       "answer": "Staging can change the meaning of the same words",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Which version of Pip would you prefer to watch, the one on the floor or the one on the ladder? Why?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: Nine Lines",
+     "synopsis": "On the night of the performance, Ines plays Grumble in front of a real audience and discovers what a small part can do.",
+     "text": "On the night of the performance, the old hall was full. Parents squeezed onto plastic chairs, younger brothers and sisters sat cross-legged at the front, and the smell of popcorn drifted in from the corridor.\nBackstage, everyone was nervous. Leo was doing star jumps to calm down. Dani was murmuring her lines to the mirror. Ines held the lantern and checked, for the fifth time, that its switch worked.\nMr Adeyemi gathered them in a circle. \"You know this play,\" he said. \"Trust each other. And remember, every person out there has come to see a story. Tell it to them.\"\nThe lights went down. The play began.\nThe first scenes flew by. Pip's jokes got huge laughs, especially the one with the pause, which made a small child in the front row giggle so hard she fell off her cushion. Dani's Queen of the Moths swept across the stage, and her voice reached the back row without a microphone.\nThen it was time for the bridge.\nTamsin dimmed the lights until only the faint blue glow remained. Ines crouched at the end of the bridge, hugging her knees, and switched on the lantern. A small warm circle of light appeared in the darkness.\nOmar and Yusuf walked on. Ines kept her head low. When they asked to cross, she said, in a voice that wobbled just slightly, \"No one crosses my... bridge?\"\nShe heard it then: the hall going completely silent. Not a cough. Not a rustle of a sweet wrapper.\nThe travellers answered the riddle. Yusuf sat down beside her. Ines turned her head slowly towards him, the way she had practised. She looked at the lantern. She counted to three in her head. Then she said, very quietly, \"Then... you may go.\"\nSomewhere in the audience, someone sighed. Ines did not look out, but she felt it, like a breeze moving through the hall.\nAfter the final scene, when Pip had climbed down from his ladder and woken everyone, the whole cast stood in a line and bowed. The applause was loud and long. Ines's cheeks ached from smiling.\nIn the corridor afterwards, a woman she did not know stopped her. \"You were the bridge-keeper, weren't you?\" the woman said. \"I didn't expect to feel sorry for him. I keep thinking about that little light.\"\nLater, Ines found Mr Adeyemi stacking chairs. \"Nine lines,\" she said.\nHe smiled. \"Nine lines, a lantern and a pause. That's a whole person.\"\nInes carried the lantern home again, and she did not switch it off until she fell asleep.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what smell drifts into the hall from the corridor?",
+       "options": [
+        "Popcorn",
+        "Floor polish",
+        "Tea",
+        "Paint"
+       ],
+       "answer": "Popcorn",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is Leo doing backstage to calm down?",
+       "options": [
+        "Star jumps",
+        "Reading his script",
+        "Singing",
+        "Sitting quietly"
+       ],
+       "answer": "Star jumps",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many times has Ines checked that the lantern's switch works?",
+       "options": [],
+       "answer": "five",
+       "accept": [
+        "5",
+        "five times",
+        "5 times"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what happens to a small child when Pip tells the joke with the pause?",
+       "options": [
+        "She falls off her cushion laughing",
+        "She starts crying",
+        "She leaves the hall",
+        "She shouts the punchline"
+       ],
+       "answer": "She falls off her cushion laughing",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which traveller sits down beside Grumble?",
+       "options": [
+        "Yusuf",
+        "Omar",
+        "Leo",
+        "Dani"
+       ],
+       "answer": "Yusuf",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the woman in the corridor say she keeps thinking about?",
+       "options": [
+        "The little light",
+        "The ladder",
+        "The silver scarf",
+        "The jokes"
+       ],
+       "answer": "The little light",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Adeyemi mean by 'Nine lines, a lantern and a pause. That's a whole person'?",
+       "options": [
+        "Small choices in performance can create a complete character",
+        "Ines should have had more lines",
+        "The lantern was the most important actor",
+        "The play was too short"
+       ],
+       "answer": "Small choices in performance can create a complete character",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the audience felt sorry for Grumble even though he had very few lines?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }
