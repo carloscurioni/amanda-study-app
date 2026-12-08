@@ -3071,5 +3071,909 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "Lia e o Barbante de Versos",
+   "premise": "Nas férias, Lia vai passar um mês com o avô, um poeta de cordel do agreste, e aprende a contar sílabas, rimar, gravar na madeira e vender folhetos na feira, até escrever o seu próprio cordel.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O varal de papel",
+     "synopsis": "Lia chega à casa do avô Tião e descobre um varal cheio de folhetos. Ela entende por que essa literatura se chama cordel.",
+     "text": "Lia tinha doze anos e nunca tinha ficado tanto tempo longe de São Paulo. Quando o ônibus parou na pequena cidade do agreste, o calor parecia sair do chão. O avô Tião esperava na rodoviária, de chapéu de palha e com um sorriso que ocupava o rosto inteiro.\n— Chegou a poeta da família! — disse ele, pegando a mala.\n— Eu não sou poeta, vô. Eu só gosto de ler.\n— Quem gosta de ler já está no meio do caminho.\nA casa do avô era azul, com janelas verdes e um quintal cheio de pés de acerola. Mas o que chamou a atenção de Lia foi a sala. De uma parede à outra, havia barbantes esticados, e em cada barbante estavam pendurados dezenas de livrinhos finos, de papel simples, como roupa secando no varal.\n— Que coisa é essa? — perguntou ela.\n— São folhetos de cordel — explicou o avô. — Antigamente, e ainda hoje em muitas feiras, os poetas penduravam os folhetos num cordão para o povo ver e escolher. Cordão, cordel... foi daí que veio o nome.\nLia pegou um folheto. A capa tinha um desenho em preto e branco, com traços grossos, de um homem montado num cavalo. Dentro, as páginas estavam cheias de estrofes, todas do mesmo tamanho.\n— Parece música — disse ela.\n— E é quase música. Cordel foi feito para ser lido em voz alta, cantado na feira. Muita gente que não sabia ler decorava as histórias só de ouvir. Escute:\nO avô fechou os olhos e recitou, batendo o pé no ritmo:\nQuem comprar este folheto\nvai ouvir uma bela história\nde um menino do sertão\nque guardava na memória\ncada verso que escutava\naté ganhar sua glória.\nLia percebeu uma coisa curiosa: algumas palavras soavam iguais no fim, como um eco. História, memória, glória.\n— As palavras rimam, mas não todas — disse ela.\n— Olho bom! — riu o avô. — Isso tem regra, e eu vou te ensinar. Mas hoje é dia de chegar.\nÀ noite, deitada na rede, Lia não conseguia dormir. O vento balançava o barbante da sala, e os folhetos faziam um barulhinho de papel, como se estivessem conversando. Ela pensou no menino da estrofe, que guardava cada verso na memória, e tentou repetir os seis versos baixinho. Errou o quarto, depois o quinto, mas no fim conseguiu.\nDe manhã, encontrou o avô tomando café.\n— Vô, eu decorei a estrofe inteira.\nEle largou a xícara, surpreso, e ouviu os seis versos sem piscar.\n— Pois então está decidido — disse. — Até o fim das férias, você vai escrever o seu próprio folheto.\nLia riu, achando que era brincadeira. Mas o avô já estava tirando um caderno novo da gaveta.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com quem Lia vai passar as férias?",
+       "options": [
+        "Com o avô Tião",
+        "Com a tia Ciça",
+        "Com o primo Davi",
+        "Com a avó Rosa"
+       ],
+       "answer": "Com o avô Tião",
+       "accept": [],
+       "hint": "Veja quem esperava na rodoviária.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estavam pendurados os folhetos na sala?",
+       "options": [
+        "Em barbantes esticados",
+        "Em prateleiras de madeira",
+        "Dentro de caixas",
+        "Em pregos na porta"
+       ],
+       "answer": "Em barbantes esticados",
+       "accept": [],
+       "hint": "Lia compara a sala a um varal.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de onde vem o nome “cordel”, segundo o avô?",
+       "options": [
+        "Do cordão onde os folhetos eram pendurados",
+        "Do nome de um poeta antigo",
+        "Da cor do papel dos folhetos",
+        "De uma cidade do sertão"
+       ],
+       "answer": "Do cordão onde os folhetos eram pendurados",
+       "accept": [],
+       "hint": "Releia a explicação sobre cordão e cordel.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como era o desenho da capa do folheto que Lia pegou?",
+       "options": [
+        "Preto e branco, com traços grossos",
+        "Colorido, com tinta guache",
+        "Uma fotografia antiga",
+        "Só letras, sem desenho"
+       ],
+       "answer": "Preto e branco, com traços grossos",
+       "accept": [],
+       "hint": "Releia a descrição da capa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos versos tem a estrofe que o avô recita?",
+       "options": [],
+       "answer": "seis",
+       "accept": [
+        "6",
+        "seis versos",
+        "6 versos"
+       ],
+       "hint": "Conte as linhas da estrofe.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais palavras da estrofe rimam entre si?",
+       "options": [
+        "história, memória, glória",
+        "folheto, sertão, escutava",
+        "menino, verso, bela",
+        "comprar, ouvir, guardava"
+       ],
+       "answer": "história, memória, glória",
+       "accept": [],
+       "hint": "Lia diz que essas palavras soam como um eco.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que muitas pessoas que não sabiam ler conheciam as histórias de cordel?",
+       "options": [
+        "Porque ouviam os poetas lendo em voz alta e decoravam",
+        "Porque viam os filmes das histórias",
+        "Porque os folhetos só tinham desenhos",
+        "Porque aprendiam na escola"
+       ],
+       "answer": "Porque ouviam os poetas lendo em voz alta e decoravam",
+       "accept": [],
+       "hint": "Pense em como o cordel era apresentado na feira.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô decidiu que Lia deveria escrever o próprio folheto?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que ela fez durante a noite.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Contando nos dedos",
+     "synopsis": "O avô ensina Lia a contar sílabas poéticas e a montar uma sextilha. A primeira estrofe dela sai torta, mas ela descobre como consertá-la.",
+     "text": "Depois do café, o avô levou Lia para a varanda e abriu o caderno novo.\n— A estrofe mais comum do cordel é a sextilha — explicou. — Seis versos. Cada verso tem sete sílabas poéticas. E rimam o segundo, o quarto e o sexto.\n— Sete sílabas? Como eu sei?\n— Contando nos dedos. Mas atenção: sílaba poética não é igual à sílaba da gramática. A gente conta só até a última sílaba forte do verso. E quando uma palavra termina em vogal e a outra começa com vogal, as duas costumam se juntar numa sílaba só.\nEle escreveu no caderno: “dorme em cima do baú”.\n— Vamos ler devagar: dor-mem-ci-ma-do-ba-ú. O “me” de “dorme” se juntou com o “em”. E paramos no “ú”, que é a sílaba forte. Sete!\nLia contou nos dedos três vezes, até acertar. Depois, quis tentar sozinha. Escolheu como tema o gato do avô, um bichano preguiçoso chamado Rapadura, que vivia dormindo em cima de um baú velho. Ela escreveu, apagou, escreveu de novo e mostrou:\nO gato do meu avô\ndorme em cima de um baú grande\ncome peixe e come pão\ne tem medo de cachorro\nde noite canta na lua\ne vai brigar com o tatu.\nO avô leu em voz alta, batendo o pé. No segundo verso, o pé dele tropeçou.\n— Sentiu? Esse verso ficou comprido demais. Passou de sete. E o quarto verso não rima com nada.\nLia ficou vermelha. Achou que o avô ia rir, mas ele só apontou para o caderno.\n— Todo poeta erra. A diferença é que o poeta conserta. Tire o que está sobrando no segundo verso.\nEla cortou “de um” e “grande” e ficou com “dorme em cima do baú”. Contou: sete. Agora faltava o quarto verso. Precisava terminar com um som parecido com “baú” e “tatu”.\n— Urubu! — gritou ela de repente. — O Rapadura tem medo de urubu!\n— E tem mesmo — riu o avô. — Outro dia saiu correndo de um que pousou no muro.\nLia reescreveu a estrofe:\nO gato do meu avô\ndorme em cima do baú\ncome peixe e come pão\ne tem medo de urubu\nde noite canta na lua\ne vai brigar com o tatu.\nDessa vez, o pé do avô não tropeçou nenhuma vez. Baú, urubu, tatu: o eco aparecia nos lugares certos, como os degraus de uma escada.\n— Agora é sextilha de verdade — disse ele, orgulhoso.\nNesse momento, Rapadura acordou, se espreguiçou em cima do baú e olhou para os dois com cara de quem sabia que estava sendo comentado. Lia caiu na gargalhada.\nÀ tarde, ela escreveu mais três estrofes sobre o gato. Contou cada verso nos dedos até eles doerem. Uma delas ainda saiu com oito sílabas, mas Lia mesma percebeu e trocou “pequenino” por “miúdo”. No fim do dia, já sabia uma coisa importante: o ritmo do cordel não era enfeite. Era o que fazia o verso caber na boca e na memória.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos versos tem uma sextilha?",
+       "options": [
+        "Seis",
+        "Quatro",
+        "Sete",
+        "Dez"
+       ],
+       "answer": "Seis",
+       "accept": [],
+       "hint": "O próprio nome da estrofe ajuda.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantas sílabas poéticas tem cada verso da sextilha?",
+       "options": [
+        "Sete",
+        "Seis",
+        "Oito",
+        "Cinco"
+       ],
+       "answer": "Sete",
+       "accept": [],
+       "hint": "Releia a primeira explicação do avô.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais versos da sextilha rimam?",
+       "options": [
+        "O segundo, o quarto e o sexto",
+        "O primeiro, o terceiro e o quinto",
+        "Todos os versos",
+        "Só o primeiro e o último"
+       ],
+       "answer": "O segundo, o quarto e o sexto",
+       "accept": [],
+       "hint": "Pense em baú, urubu e tatu.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, até onde se contam as sílabas poéticas de um verso?",
+       "options": [
+        "Até a última sílaba forte",
+        "Até a última letra",
+        "Até a primeira vírgula",
+        "Até a palavra mais longa"
+       ],
+       "answer": "Até a última sílaba forte",
+       "accept": [],
+       "hint": "Releia o exemplo com “baú”.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do gato do avô?",
+       "options": [],
+       "answer": "Rapadura",
+       "accept": [],
+       "hint": "É o nome de um doce.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que palavra Lia encontrou para consertar a rima do quarto verso?",
+       "options": [
+        "Urubu",
+        "Cachorro",
+        "Tatu",
+        "Caju"
+       ],
+       "answer": "Urubu",
+       "accept": [],
+       "hint": "O gato tem medo desse bicho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como o avô percebeu que o segundo verso de Lia estava errado?",
+       "options": [
+        "O pé dele tropeçou no ritmo ao ler em voz alta",
+        "Ele contou as letras do verso",
+        "Lia avisou que tinha errado",
+        "O gato miou na hora"
+       ],
+       "answer": "O pé dele tropeçou no ritmo ao ler em voz alta",
+       "accept": [],
+       "hint": "Ele lia batendo o pé.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô disse que “a diferença é que o poeta conserta”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como Lia se sentiu quando errou.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O desenho ao contrário",
+     "synopsis": "Lia conhece Dona Ciça, vizinha que faz xilogravuras para as capas dos folhetos, e aprende que a imagem gravada na madeira sai espelhada no papel.",
+     "text": "— Um folheto sem capa é como uma casa sem porta — disse o avô no sábado de manhã. — Vamos visitar a Dona Ciça.\nDona Ciça morava três casas adiante. Era uma senhora pequena, de mãos firmes e unhas sempre pretas de tinta. Na mesa da cozinha, havia pedaços de madeira, goivas de várias pontas e um rolo de borracha.\n— Isto aqui é xilogravura — explicou ela, mostrando um bloco de madeira com um pássaro desenhado em relevo. — “Xilo” quer dizer madeira. Eu desenho na madeira, depois escavo com a goiva tudo o que eu quero que fique branco. O que sobra em cima é o que vai ficar preto.\nEla passou o rolo numa placa com tinta preta, depois rolou sobre a madeira. Colocou uma folha de papel por cima e esfregou com uma colher de pau. Quando levantou a folha, lá estava o pássaro, preto e forte, com os traços grossos que Lia tinha visto nas capas.\n— Que lindo! — disse Lia. — Posso fazer uma?\n— Pode. Mas primeiro, um desafio. Escreva seu nome na madeira para aparecer no papel.\nLia escreveu LIA na madeira, com letras grandes, e começou a cavar em volta das letras. Demorou quase uma hora. Os dedos ficaram doloridos, e uma vez a goiva escorregou e arrancou um pedacinho do L. Dona Ciça mostrou como segurar a ferramenta sempre empurrando para longe do corpo, com a outra mão atrás da lâmina. Finalmente, Lia passou a tinta e imprimiu.\nNo papel apareceu: AIL. E as letras estavam viradas, como num espelho.\n— Ué! Está tudo ao contrário!\nDona Ciça e o avô riram juntos.\n— Todo mundo cai nessa — disse ela. — A madeira funciona como um carimbo. O que está na madeira sai espelhado no papel. Por isso, quem grava letras tem que escrever de trás para a frente, e virado.\nLia olhou para o bloco com cara de derrota. Uma hora de trabalho para nada.\n— Para nada, não — disse o avô. — Agora você nunca mais esquece.\nDona Ciça deu a ela um bloco novo. Dessa vez, Lia segurou um papel com seu nome diante de um espelhinho e copiou o reflexo na madeira. Cavou com mais cuidado, porque já conhecia o caminho da goiva. Também desenhou, embaixo do nome, o gato Rapadura dormindo em cima do baú.\nQuando imprimiu, o nome apareceu certinho. O gato saiu um pouco torto, com uma orelha maior que a outra, mas tinha jeito de gato preguiçoso, e isso era o que importava.\n— Tem traço de xilogravurista — disse Dona Ciça, segurando a folha contra a luz. — Desenho de cordel não precisa ser perfeito. Precisa ter força.\nAntes de irem embora, ela contou que muitos gravadores aprenderam o ofício fazendo justamente as capas dos folhetos, e que hoje essas gravuras são expostas até em museus.\nNa volta, Lia levava a folha com cuidado, segurando pelas pontas para não borrar a tinta ainda fresca. Ao chegar em casa, pendurou a gravura no barbante da sala, ao lado dos folhetos do avô. Rapadura passou por baixo, olhou para cima e foi dormir no baú, como se não tivesse reconhecido o próprio retrato.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que quer dizer “xilo”, segundo Dona Ciça?",
+       "options": [
+        "Madeira",
+        "Desenho",
+        "Tinta",
+        "Papel"
+       ],
+       "answer": "Madeira",
+       "accept": [],
+       "hint": "Releia a primeira explicação dela.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual ferramenta Dona Ciça usa para escavar a madeira?",
+       "options": [
+        "A goiva",
+        "A tesoura",
+        "O pincel",
+        "A lixa"
+       ],
+       "answer": "A goiva",
+       "accept": [],
+       "hint": "Havia ferramentas de várias pontas na mesa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, na xilogravura, a parte que é escavada fica com que cor no papel?",
+       "options": [
+        "Branca",
+        "Preta",
+        "Vermelha",
+        "Cinza"
+       ],
+       "answer": "Branca",
+       "accept": [],
+       "hint": "O que sobra em cima recebe a tinta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que Dona Ciça esfrega o papel sobre a madeira?",
+       "options": [
+        "Com uma colher de pau",
+        "Com um rolo de borracha",
+        "Com as mãos",
+        "Com um pano molhado"
+       ],
+       "answer": "Com uma colher de pau",
+       "accept": [],
+       "hint": "O rolo foi usado para outra coisa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que apareceu no papel quando Lia imprimiu o nome pela primeira vez?",
+       "options": [],
+       "answer": "AIL",
+       "accept": [
+        "ail",
+        "AIL espelhado"
+       ],
+       "hint": "As letras saíram ao contrário.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia usou para acertar o nome no segundo bloco?",
+       "options": [
+        "Um espelhinho",
+        "Um carimbo pronto",
+        "Uma régua",
+        "Um papel transparente"
+       ],
+       "answer": "Um espelhinho",
+       "accept": [],
+       "hint": "Ela copiou um reflexo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a imagem da xilogravura sai invertida no papel?",
+       "options": [
+        "Porque a madeira funciona como um carimbo",
+        "Porque a tinta escorre para o outro lado",
+        "Porque o papel é dobrado ao meio",
+        "Porque a madeira encolhe quando seca"
+       ],
+       "answer": "Porque a madeira funciona como um carimbo",
+       "accept": [],
+       "hint": "Dona Ciça compara a madeira a um objeto do dia a dia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "O que você acha que Dona Ciça quis dizer com “desenho de cordel não precisa ser perfeito, precisa ter força”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no gato com uma orelha maior que a outra.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A voz da feira",
+     "synopsis": "Lia acompanha o avô na feira e vê como ele atrai o público lendo os folhetos em voz alta. Ela descobre que o cordel conta de tudo, de aventuras a notícias.",
+     "text": "No outro sábado, o avô acordou Lia antes de o sol nascer.\n— Dia de feira. Poeta que não vai à feira não vende verso.\nEles levaram uma mala de couro, uma vara de bambu e um rolo de barbante. Na praça, entre a barraca de queijo e a de rapadura, o avô amarrou o barbante em duas estacas e pendurou os folhetos, um ao lado do outro. Lia ajudou, prendendo cada um com um pregador de roupa.\nA feira foi enchendo. Havia gente comprando feijão, galinha, panela de barro, chinelo. Ninguém parecia prestar atenção nos folhetos.\n— Ninguém vai comprar, vô.\n— Espere.\nO avô subiu num caixote, pegou um folheto e começou a ler em voz alta, quase cantando. Era a história de uma moça valente que enfrentou um coronel para salvar a água do açude da sua vila. A voz dele subia e descia, e as rimas chegavam como ondas. Aos poucos, as pessoas pararam. Uma senhora com uma sacola de laranjas. Dois meninos de bicicleta. Um homem de chapéu de couro.\nQuando a moça da história estava prestes a ser presa, o avô parou de repente.\n— E o que aconteceu com ela? — perguntou um dos meninos.\n— Isso está no folheto — respondeu o avô, sorrindo. — Custa pouco e vale muito.\nEm poucos minutos, vendeu oito folhetos daquela história. Lia arregalou os olhos.\n— Você parou de propósito!\n— Claro. É o gancho. O cordel vive da voz. A gente lê um pedaço, o povo se encanta e leva o resto para casa.\nDurante a manhã, Lia percebeu que os folhetos falavam de tudo. Havia histórias de cangaceiros e de princesas, de bichos que falavam, de espertalhões que enganavam os ricos. Mas havia também folhetos sobre coisas reais: a seca do ano anterior, a chegada da luz elétrica numa vila, a importância de vacinar as crianças.\n— Antigamente, em muitos lugares, o cordel era o jornal do sertão — explicou o avô. — Quando acontecia alguma coisa importante, o poeta escrevia e a notícia corria pelas feiras.\nPerto do meio-dia, uma menina da idade de Lia parou diante do barbante e apontou para um folheto.\n— Esse aí tem gato?\nEra o folheto onde o avô tinha guardado, só por brincadeira, a gravura de Lia com o Rapadura. A menina achou que era um cordel sobre o gato.\n— Ainda não tem — disse Lia, sem pensar. — Mas vai ter.\nA menina prometeu voltar quando ficasse pronto. Na volta para casa, Lia ia calada, fazendo contas nos dedos. O avô olhou para ela de lado.\n— Contando dinheiro ou sílaba?\n— Sílaba — respondeu ela. — Agora eu tenho uma leitora esperando.\nNaquela noite, ela escreveu cinco estrofes seguidas. Pela primeira vez, não pensou se o cordel estava bonito para o avô. Pensou se a menina da feira ia querer saber o que acontecia na próxima página.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia usou para prender os folhetos no barbante?",
+       "options": [
+        "Pregadores de roupa",
+        "Clipes de metal",
+        "Fita adesiva",
+        "Alfinetes"
+       ],
+       "answer": "Pregadores de roupa",
+       "accept": [],
+       "hint": "Releia o momento em que montam o varal na praça.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que era a história que o avô leu em voz alta?",
+       "options": [
+        "Uma moça valente que salvou a água do açude",
+        "Um gato que fugiu de um urubu",
+        "Um menino que decorava versos",
+        "Uma princesa presa numa torre"
+       ],
+       "answer": "Uma moça valente que salvou a água do açude",
+       "accept": [],
+       "hint": "Ela enfrentou um coronel.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos folhetos daquela história o avô vendeu em poucos minutos?",
+       "options": [],
+       "answer": "oito",
+       "accept": [
+        "8",
+        "oito folhetos",
+        "8 folhetos"
+       ],
+       "hint": "Procure o número logo depois da pergunta do menino.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o avô parou de ler numa parte emocionante?",
+       "options": [
+        "Para criar curiosidade e fazer as pessoas comprarem",
+        "Porque ficou sem voz",
+        "Porque tinha esquecido o resto",
+        "Porque a feira ia fechar"
+       ],
+       "answer": "Para criar curiosidade e fazer as pessoas comprarem",
+       "accept": [],
+       "hint": "Ele chama isso de gancho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o avô diz que o cordel era “o jornal do sertão”?",
+       "options": [
+        "Porque também contava notícias e fatos reais",
+        "Porque era impresso todos os dias",
+        "Porque era vendido em bancas de jornal",
+        "Porque só falava de política"
+       ],
+       "answer": "Porque também contava notícias e fatos reais",
+       "accept": [],
+       "hint": "Pense nos folhetos sobre a seca e a luz elétrica.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a menina achou que havia um cordel sobre um gato?",
+       "options": [
+        "Viu a gravura de Lia com o Rapadura",
+        "Ouviu o avô ler sobre um gato",
+        "Lia contou a ela",
+        "O título falava de um gato"
+       ],
+       "answer": "Viu a gravura de Lia com o Rapadura",
+       "accept": [],
+       "hint": "O avô tinha guardado algo de Lia num folheto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mudou na forma como Lia escrevia naquela noite?",
+       "options": [
+        "Ela passou a pensar na leitora que estava esperando",
+        "Ela parou de contar as sílabas",
+        "Ela começou a escrever em prosa",
+        "Ela pediu ao avô para escrever por ela"
+       ],
+       "answer": "Ela passou a pensar na leitora que estava esperando",
+       "accept": [],
+       "hint": "Releia o último parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o cordel “vive da voz”, como diz o avô?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que aconteceu na feira quando ele começou a ler.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A peleja na calçada",
+     "synopsis": "Dois violeiros improvisam versos num desafio diante da casa do avô. Lia aprende o que é um mote e tenta improvisar pela primeira vez.",
+     "text": "Numa noite de quinta-feira, a rua inteira foi para a calçada da casa do avô. Dois violeiros, Zé Bento e Neném do Riacho, tinham marcado uma cantoria ali. Puseram duas cadeiras debaixo do poste, afinaram as violas e se olharam como dois jogadores antes de uma partida.\n— Hoje é peleja — cochichou o avô para Lia. — Um desafia o outro, em verso, de improviso. Ninguém escreve nada antes.\n— Nada? Nem um rascunho?\n— Nada. É tudo na hora.\nOs dois começaram cantando sextilhas, um de cada vez. Zé Bento brincava que Neném era tão magro que o vento levava. Neném respondia que Zé cantava tão devagar que as galinhas dormiam. O povo ria e aplaudia. Lia reparou que cada um tinha de começar a estrofe rimando com a última palavra do outro, como se pegasse o fio de onde o outro tinha largado.\nDepois de um tempo, um senhor da plateia gritou:\n— Quero um mote!\nO avô explicou que mote era um verso, ou dois, que o público dava para os cantadores. Eles tinham de criar estrofes que terminassem sempre com aquele mote. O senhor pediu: “Quem tem água no sertão / tem tesouro e não tem medo”.\nOs violeiros pensaram alguns segundos, só dedilhando a viola. Então Neném cantou uma estrofe sobre a chuva que enche o açude, e terminou exatamente com o mote. Zé Bento respondeu com outra sobre o sertanejo que guarda água em cisterna, e também terminou com os dois versos pedidos. A calçada veio abaixo de tanto aplauso.\nLia estava de boca aberta.\n— Como eles conseguem?\n— Muitos anos de treino — disse o avô. — Eles conhecem tantas rimas que elas vêm sozinhas, como quem conhece o caminho de casa no escuro.\nNo intervalo, Neném do Riacho veio tomar um copo d’água na cozinha. Soube que Lia estava escrevendo um cordel e resolveu provocar:\n— Então canta um verso para mim, poetinha. Só um. Rima com “café”.\nLia sentiu o rosto esquentar. Todo mundo olhou para ela. Ela respirou fundo, contou nos dedos escondidos atrás das costas e disse:\n— O senhor canta bonito, / mas não faz um bom café.\nPor um segundo, ninguém disse nada. Depois, Neném soltou uma gargalhada tão alta que Rapadura pulou do baú.\n— Sete sílabas e uma provocação! Essa menina tem futuro!\nMais tarde, deitada na rede, Lia percebeu que tinha tremido por dentro, mas tinha conseguido. Entendeu também que existiam duas maneiras de fazer poesia popular: a do avô, que escrevia com calma, riscava e consertava antes de imprimir, e a dos violeiros, que inventavam tudo na hora, diante do público. As duas usavam as mesmas estrofes, as mesmas rimas e o mesmo ritmo de sete sílabas.\n— Vô — chamou ela no escuro —, qual é mais difícil? Escrever ou improvisar?\n— Cada uma tem seu jeito de ser difícil — respondeu ele da outra rede. — Mas as duas começam igual: ouvindo muito.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que é uma peleja?",
+       "options": [
+        "Um desafio em versos improvisados entre dois cantadores",
+        "Uma festa de São João",
+        "Um tipo de xilogravura",
+        "Uma feira de folhetos"
+       ],
+       "answer": "Um desafio em versos improvisados entre dois cantadores",
+       "accept": [],
+       "hint": "O avô explica no começo do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que instrumento os cantadores tocavam?",
+       "options": [
+        "Viola",
+        "Sanfona",
+        "Pandeiro",
+        "Rabeca"
+       ],
+       "answer": "Viola",
+       "accept": [],
+       "hint": "Eles afinaram o instrumento antes de começar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que é um mote?",
+       "options": [
+        "Um ou dois versos dados pelo público para terminar as estrofes",
+        "O nome da estrofe de dez versos",
+        "A primeira página do folheto",
+        "Uma rima que não pode ser usada"
+       ],
+       "answer": "Um ou dois versos dados pelo público para terminar as estrofes",
+       "accept": [],
+       "hint": "Releia a explicação do avô depois do pedido do senhor.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que era o mote pedido pelo senhor da plateia?",
+       "options": [
+        "Ter água no sertão",
+        "A magreza de um cantador",
+        "Um gato preguiçoso",
+        "O preço do café"
+       ],
+       "answer": "Ter água no sertão",
+       "accept": [],
+       "hint": "Releia os dois versos entre aspas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como cada cantador começava sua estrofe durante a peleja?",
+       "options": [
+        "Rimando com a última palavra do outro",
+        "Repetindo o primeiro verso do outro",
+        "Dizendo o próprio nome",
+        "Tocando uma música sem letra"
+       ],
+       "answer": "Rimando com a última palavra do outro",
+       "accept": [],
+       "hint": "Lia compara isso a pegar um fio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, com que palavra o verso de Lia tinha de rimar?",
+       "options": [],
+       "answer": "café",
+       "accept": [
+        "cafe"
+       ],
+       "hint": "Neném escolheu uma bebida.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a diferença entre o jeito do avô e o jeito dos violeiros de fazer poesia?",
+       "options": [
+        "O avô escreve e corrige antes; os violeiros inventam na hora",
+        "O avô usa rimas; os violeiros não usam",
+        "O avô só desenha; os violeiros só escrevem",
+        "O avô canta; os violeiros leem"
+       ],
+       "answer": "O avô escreve e corrige antes; os violeiros inventam na hora",
+       "accept": [],
+       "hint": "Releia o que Lia percebe deitada na rede.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô disse que escrever e improvisar começam “ouvindo muito”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como os violeiros conhecem tantas rimas.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A chuva de sábado",
+     "synopsis": "Uma chuva forte molha os folhetos na feira. Lia descobre que as matrizes de madeira e a memória do avô permitem recomeçar.",
+     "text": "Fazia meses que não chovia, e todo mundo na cidade olhava para o céu com esperança. Mas ninguém imaginou que a chuva ia escolher justo aquele sábado.\nO barbante estava cheio na praça. Lia tinha acabado de pendurar os últimos folhetos quando o céu escureceu de repente. Um trovão fez as galinhas da barraca vizinha se agitarem. Em menos de um minuto, caiu um chuvarão.\n— Os folhetos! — gritou Lia.\nEla e o avô correram para tirar tudo do barbante, mas o vento era mais rápido. Folhetos voaram, caíram em poças, grudaram uns nos outros. Quando conseguiram se abrigar debaixo da lona da barraca de queijo, a mala estava encharcada. Quase cem folhetos tinham virado papel mole, com a tinta borrada.\nLia sentiu vontade de chorar. Olhou para o avô, esperando vê-lo triste. Mas ele estava olhando para a chuva com um sorriso enorme.\n— Vô! A gente perdeu tudo!\n— Perdemos papel, minha filha. Olhe para essa água. O açude vai encher. A plantação vai brotar. Isso aqui é festa.\nEm volta deles, os feirantes também riam, molhados, estendendo as mãos para fora da lona. Uma senhora dançava com o guarda-chuva fechado.\nQuando a chuva passou, voltaram para casa com a mala pingando. Lia ainda estava preocupada.\n— E agora? Como vamos ter folhetos para o próximo sábado?\nO avô a levou até o quartinho dos fundos. Ali, numa prateleira, havia dezenas de blocos de madeira, cada um com uma capa gravada. Numa gaveta, estavam os textos originais, escritos à mão, de todos os cordéis dele.\n— As capas estão aqui, nas matrizes. A madeira aguenta muitos anos e pode imprimir de novo quantas vezes for preciso. E os versos estão aqui — disse, mostrando a gaveta. — E aqui — completou, batendo com o dedo na própria testa.\nDurante a semana inteira, a casa virou uma pequena gráfica. O avô levava os textos até a gráfica da cidade, que imprimia as páginas. Lia e Dona Ciça imprimiam as capas com as matrizes de madeira, uma por uma, e penduravam no varal da sala para secar. Depois, Lia dobrava as folhas ao meio, montava os folhetos e grampeava.\nNa quarta-feira, ela percebeu que não precisava mais ler os folhetos para saber quais eram. Reconhecia cada capa pelo desenho e lembrava as primeiras estrofes de quase todos.\n— Agora você também é um arquivo — brincou o avô.\nNa sexta à noite, a mala estava cheia de novo. Lia olhou para as mãos manchadas de tinta e pensou que aquela semana daria um ótimo assunto. Pegou o caderno e começou a escrever:\nFoi num sábado de feira\nque caiu um chuvarão\nmolhou papel e barbante\nfoi folheto pelo chão\nmas a madeira guardada\nimprimiu nova edição.\nContou nos dedos. Sete, sete, sete. Chuvarão, chão, edição. Mostrou ao avô, que leu duas vezes sem dizer nada. Depois, tirou o chapéu, como fazia quando ouvia um verso de que gostava muito.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com os folhetos na feira?",
+       "options": [
+        "Ficaram molhados e estragados pela chuva",
+        "Foram todos vendidos",
+        "Foram roubados",
+        "Foram esquecidos em casa"
+       ],
+       "answer": "Ficaram molhados e estragados pela chuva",
+       "accept": [],
+       "hint": "Releia o começo do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia e o avô se abrigaram da chuva?",
+       "options": [
+        "Debaixo da lona da barraca de queijo",
+        "Dentro da igreja",
+        "Debaixo de uma árvore",
+        "No ônibus"
+       ],
+       "answer": "Debaixo da lona da barraca de queijo",
+       "accept": [],
+       "hint": "Era uma barraca vizinha.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o avô sorria enquanto chovia?",
+       "options": [
+        "Porque a chuva ia encher o açude e ajudar a plantação",
+        "Porque não gostava daqueles folhetos",
+        "Porque tinha seguro dos folhetos",
+        "Porque queria ir embora cedo"
+       ],
+       "answer": "Porque a chuva ia encher o açude e ajudar a plantação",
+       "accept": [],
+       "hint": "Fazia meses que não chovia na cidade.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chamam os blocos de madeira gravados que servem para imprimir as capas de novo?",
+       "options": [],
+       "answer": "matrizes",
+       "accept": [
+        "matriz",
+        "as matrizes"
+       ],
+       "hint": "O avô usa essa palavra no quartinho dos fundos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde mais, além da gaveta, o avô disse que os versos estavam guardados?",
+       "options": [
+        "Na memória dele",
+        "No computador",
+        "Na gráfica da cidade",
+        "Na casa de Dona Ciça"
+       ],
+       "answer": "Na memória dele",
+       "accept": [],
+       "hint": "Ele bateu o dedo na testa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais palavras rimam na estrofe que Lia escreveu?",
+       "options": [
+        "chuvarão, chão, edição",
+        "feira, barbante, guardada",
+        "sábado, papel, madeira",
+        "caiu, molhou, imprimiu"
+       ],
+       "answer": "chuvarão, chão, edição",
+       "accept": [],
+       "hint": "Olhe o fim do segundo, do quarto e do sexto verso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o gesto de tirar o chapéu mostra sobre o avô?",
+       "options": [
+        "Que ele gostou muito do verso de Lia",
+        "Que ele estava com calor",
+        "Que ele ia sair de casa",
+        "Que ele não entendeu o verso"
+       ],
+       "answer": "Que ele gostou muito do verso de Lia",
+       "accept": [],
+       "hint": "Releia a última frase.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia escolheu a chuva como assunto da sua estrofe?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que ela viveu durante aquela semana.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O folheto da Lia",
+     "synopsis": "No último sábado das férias, Lia vende o seu próprio cordel na feira e lê em voz alta para o público, como o avô. A menina do gato volta para buscar o folheto prometido.",
+     "text": "Faltava uma semana para Lia voltar a São Paulo, e o caderno dela já tinha vinte e quatro estrofes. Contava a história do gato Rapadura, que tinha medo de urubu, e de como ele salvou os folhetos do avô num dia de chuva, puxando a mala para debaixo da mesa. Não era exatamente o que tinha acontecido, mas o avô disse que cordel tem direito a um pouco de exagero.\n— Agora falta o título — disse ele.\nLia pensou muito. Queria um título que fizesse as pessoas pararem diante do barbante. No fim, escolheu: “A valentia do gato que tinha medo de urubu”.\nDona Ciça ajudou a gravar a capa. Lia desenhou Rapadura em pé, de peito estufado, com a mala do avô ao lado e um urubu pequenininho fugindo no canto. Dessa vez, ela não precisou do espelho para o título: já sabia escrever as letras ao contrário. A gráfica imprimiu as páginas, e Lia montou trinta folhetos, um por um, dobrando, grampeando e conferindo se nenhuma página estava de ponta-cabeça.\nNo sábado, o avô pendurou o folheto de Lia bem no meio do barbante.\n— Hoje quem sobe no caixote é você.\n— Eu? Na frente de todo mundo?\n— Na frente de todo mundo. Cordel vive da voz, lembra?\nLia subiu. As pernas tremiam. Começou baixinho, e uma senhora pediu: “Mais alto, menina!”. Ela respirou fundo, bateu o pé como o avô fazia e deixou o ritmo levar a voz. As rimas chegaram uma depois da outra: baú, urubu, tatu; chuvarão, chão, edição. As pessoas foram parando. Uns meninos riram na parte em que o gato espirra no urubu. Quando chegou à parte da chuva, Lia parou de repente, igualzinho ao avô.\n— E o que o gato fez? — perguntou alguém.\n— Isso está no folheto — respondeu ela, e o avô quase caiu do banquinho de tanto rir.\nFoi então que uma voz conhecida chamou do meio do povo:\n— Agora tem gato?\nEra a menina da outra feira. Tinha voltado, como prometera. Lia desceu do caixote, pegou um folheto e entregou a ela.\n— Esse é por minha conta. Você foi minha primeira leitora.\nAté o meio-dia, Lia vendeu vinte e dois folhetos. Guardou o dinheiro numa latinha e decidiu que ia usá-lo para comprar madeira e goivas novas para Dona Ciça.\nNo último dia, na rodoviária, o avô entregou a ela um pacote embrulhado em papel pardo. Dentro estava a matriz de madeira com o gato Rapadura.\n— É sua. Assim você pode imprimir mais lá em São Paulo.\n— Mas lá não tem feira de cordel, vô.\n— Tem gente, não tem? — perguntou ele. — Onde tem gente para ouvir, tem lugar para cordel.\nNo ônibus, Lia abriu o caderno numa página em branco e escreveu o primeiro verso de um cordel novo. Contou nos dedos: sete sílabas. Pela janela, a cidade foi ficando pequena, e ela teve certeza de que o avô estava certo desde o primeiro dia: quem gosta de ler já está no meio do caminho.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas estrofes o caderno de Lia já tinha?",
+       "options": [],
+       "answer": "vinte e quatro",
+       "accept": [
+        "24",
+        "24 estrofes",
+        "vinte e quatro estrofes"
+       ],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o título escolhido por Lia?",
+       "options": [
+        "A valentia do gato que tinha medo de urubu",
+        "O gato e a chuva de sábado",
+        "Rapadura, o gato do sertão",
+        "O varal de papel"
+       ],
+       "answer": "A valentia do gato que tinha medo de urubu",
+       "accept": [],
+       "hint": "Ela queria que as pessoas parassem diante do barbante.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia não precisou do espelho para gravar o título?",
+       "options": [
+        "Porque já sabia escrever as letras ao contrário",
+        "Porque Dona Ciça gravou o título",
+        "Porque a capa não tinha título",
+        "Porque usou letras de carimbo"
+       ],
+       "answer": "Porque já sabia escrever as letras ao contrário",
+       "accept": [],
+       "hint": "Pense no que ela aprendeu no capítulo da xilogravura.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia fez quando chegou à parte da chuva na leitura?",
+       "options": [
+        "Parou de ler para criar curiosidade",
+        "Esqueceu o texto",
+        "Leu tudo até o fim",
+        "Começou a chorar"
+       ],
+       "answer": "Parou de ler para criar curiosidade",
+       "accept": [],
+       "hint": "Ela fez igualzinho ao avô.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos folhetos Lia vendeu até o meio-dia?",
+       "options": [],
+       "answer": "vinte e dois",
+       "accept": [
+        "22",
+        "22 folhetos",
+        "vinte e dois folhetos"
+       ],
+       "hint": "Procure o número depois que ela dá um folheto de presente.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia decidiu fazer com o dinheiro das vendas?",
+       "options": [
+        "Comprar madeira e goivas novas para Dona Ciça",
+        "Comprar uma passagem de ônibus",
+        "Guardar para comprar um celular",
+        "Dar tudo ao avô"
+       ],
+       "answer": "Comprar madeira e goivas novas para Dona Ciça",
+       "accept": [],
+       "hint": "Releia o que ela pensou ao guardar a latinha.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o avô quis dizer com “onde tem gente para ouvir, tem lugar para cordel”?",
+       "options": [
+        "Que o cordel pode existir em qualquer lugar com público",
+        "Que só no sertão existe cordel",
+        "Que Lia deveria voltar para a feira",
+        "Que cordel só pode ser lido em silêncio"
+       ],
+       "answer": "Que o cordel pode existir em qualquer lugar com público",
+       "accept": [],
+       "hint": "Lia achava que em São Paulo não haveria feira de cordel.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia deu o primeiro folheto de presente para a menina?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no capítulo 4 e no que a menina representou para Lia.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
