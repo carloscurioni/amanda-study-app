@@ -3088,5 +3088,914 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "A Cidade que Ninguém Estranhava",
+   "premise": "Em Vila Serena, coisas impossíveis acontecem todos os dias, mas os moradores tratam tudo como rotina. Só Teodora, de treze anos, ainda se espanta — e começa a anotar cada acontecimento num caderno.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O décimo terceiro andar",
+     "synopsis": "O elevador do prédio de Teodora para num andar que não existe, onde há um mar inteiro. Ninguém da família acha isso estranho.",
+     "text": "O prédio onde Teodora morava tinha doze andares. Ela sabia disso porque contava os botões do elevador desde pequena: doze botões redondos, um ao lado do outro, e mais um vermelho para emergências. Por isso, naquela segunda-feira de manhã, quando o elevador passou do doze e continuou subindo, ela segurou a mochila com força.\nO painel mostrou um número que nunca tinha estado ali: 13. A porta se abriu com o mesmo rangido de sempre, e um cheiro de sal invadiu a cabine. Diante dela havia um corredor de areia branca e, no fim do corredor, o mar. Ondas pequenas quebravam devagar, gaivotas cruzavam o teto, que era um céu sem nuvens.\nUm senhor de bermuda e chinelo entrou no elevador, carregando uma prancha de isopor. Cumprimentou Teodora com um aceno, apertou o térreo e comentou:\n— Hoje a maré está boa. Ontem estava baixa, nem deu para molhar o pé.\nTeodora olhou para ele, depois para o mar, depois de novo para ele. O senhor bocejou. A porta se fechou e o elevador desceu como se nada tivesse acontecido.\nNo café da manhã, ela contou tudo à avó Celeste, que passava manteiga no pão.\n— Vó, o prédio tem um décimo terceiro andar. Com praia.\n— Tem, sim — respondeu a avó, sem levantar os olhos. — Aparece às segundas. Leva protetor solar se for lá, que o sol do décimo terceiro queima mais.\nTeodora esperou que ela risse, mas a avó só pediu que passasse o açúcar. O pai, lendo o jornal, acrescentou que o condomínio ia cobrar uma taxa extra pela limpeza da areia nas escadas. A mãe reclamou do preço. E foi isso. Ninguém perguntou como um prédio podia guardar um oceano lá em cima.\nNa escola, Teodora tentou contar a novidade ao amigo Caíque.\n— Ah, o décimo terceiro do seu prédio? — ele disse, abrindo o estojo. — O do meu tem uma floresta. Mas só funciona quando chove.\nNaquela noite, Teodora pegou um caderno de capa azul que nunca tinha usado. Na primeira página, escreveu com letra caprichada: Coisas que acontecem em Vila Serena e que ninguém estranha. Embaixo, anotou a data e o primeiro item: o mar do décimo terceiro andar.\nAntes de dormir, olhou pela janela. Lá no alto do prédio, onde deveria haver apenas a caixa-d'água, uma luz de farol girava devagar, varrendo o bairro adormecido. Teodora puxou o cobertor até o queixo e pensou que, talvez, fosse a única pessoa acordada para aquilo — no sentido mais completo da palavra.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos andares o prédio de Teodora tinha, segundo o que ela sabia?",
+       "options": [
+        "Dez",
+        "Doze",
+        "Treze",
+        "Quinze"
+       ],
+       "answer": "Doze",
+       "accept": [],
+       "hint": "Ela contava os botões do elevador desde pequena.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que Teodora encontrou no fim do corredor de areia do décimo terceiro andar?",
+       "options": [],
+       "answer": "o mar",
+       "accept": [
+        "mar",
+        "um mar",
+        "o oceano"
+       ],
+       "hint": "Havia ondas e gaivotas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o senhor que entrou no elevador carregava?",
+       "options": [
+        "Uma prancha de isopor",
+        "Um guarda-sol",
+        "Uma vara de pescar",
+        "Uma cadeira de praia"
+       ],
+       "answer": "Uma prancha de isopor",
+       "accept": [],
+       "hint": "Era algo para brincar nas ondas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que conselho a avó Celeste dá a Teodora sobre o décimo terceiro andar?",
+       "options": [
+        "Levar protetor solar",
+        "Não contar a ninguém",
+        "Ir só acompanhada",
+        "Nunca apertar o botão"
+       ],
+       "answer": "Levar protetor solar",
+       "accept": [],
+       "hint": "A avó fala do sol daquele andar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo Caíque, quando funciona a floresta do prédio dele?",
+       "options": [
+        "Quando chove",
+        "Aos domingos",
+        "À noite",
+        "No verão"
+       ],
+       "answer": "Quando chove",
+       "accept": [],
+       "hint": "Depende do tempo lá fora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual atitude dos adultos mais mostra que o insólito virou rotina em Vila Serena?",
+       "options": [
+        "Discutem a taxa de limpeza da areia sem se espantar com o mar",
+        "Chamam os bombeiros para investigar",
+        "Proíbem Teodora de usar o elevador",
+        "Mudam-se do prédio às pressas"
+       ],
+       "answer": "Discutem a taxa de limpeza da areia sem se espantar com o mar",
+       "accept": [],
+       "hint": "Repare em que assunto a família presta atenção no café da manhã.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a frase final sugere quando diz que Teodora era a única acordada 'no sentido mais completo da palavra'?",
+       "options": [
+        "Que só ela percebia que aquilo era estranho",
+        "Que ela sofria de insônia",
+        "Que os vizinhos dormiam cedo demais",
+        "Que o farol a impedia de dormir"
+       ],
+       "answer": "Que só ela percebia que aquilo era estranho",
+       "accept": [],
+       "hint": "Pense em 'acordado' como estar atento, não só sem sono.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Teodora decidiu começar um caderno para anotar os acontecimentos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como ela se sentiu quando ninguém se espantou.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O relógio da padaria",
+     "synopsis": "O relógio da padaria do bairro anda para trás, e os pães voltam a ser massa. Teodora descobre que os clientes já se organizam em torno disso.",
+     "text": "A padaria Grão de Ouro ficava na esquina, e todo mundo em Vila Serena comprava pão lá. Na parede, acima do balcão, havia um relógio antigo de ponteiros dourados. Naquela terça-feira, quando Teodora entrou para buscar o pão do lanche, percebeu que os ponteiros giravam ao contrário.\nNão era só isso. Na vitrine, os pães franceses estavam encolhendo. A casca dourada ficava pálida, depois mole, e em poucos minutos cada pão virava uma bolinha de massa crua. Um bolo de fubá, inteiro sobre o balcão, foi se desmanchando em farinha, ovos e leite, que voltaram a se separar em tigelas.\n— Bom dia, Teodora — disse dona Lurdinha, a padeira, enxugando as mãos no avental. — Chegou cedo. Os pães de hoje ainda não aconteceram.\n— Como assim, não aconteceram?\n— O relógio resolveu andar para trás desde as seis. Quando ele andar para a frente de novo, o pão volta. É só esperar.\nAtrás de Teodora formou-se uma fila. Ninguém reclamava. Um rapaz de uniforme pediu meio quilo de massa crua, porque gostava de assar em casa. Uma senhora comprou o bolo desmanchado, ainda nas tigelas, dizendo que assim era mais barato. Um menino pequeno pediu um sonho e recebeu um saquinho de açúcar, um ovo e uma colher de doce de leite. Saiu feliz.\nTeodora abriu o caderno azul ali mesmo, apoiado no balcão, e anotou: o relógio da padaria anda para trás e desfaz os pães. Depois, por curiosidade, escreveu a pergunta que ninguém fazia: e se ele nunca mais voltar a andar para a frente?\nResolveu esperar. Sentou-se num banquinho perto da porta e ficou observando. As pessoas entravam, compravam a parte do pão que lhes interessava e iam embora conversando sobre o tempo, sobre futebol, sobre o preço da manteiga. Às nove e pouco, o relógio parou, como quem toma fôlego. Então, com um estalo, começou a girar para a frente.\nNa vitrine, as bolinhas de massa cresceram, douraram, estalaram. O cheiro de pão quente encheu a rua. Dona Lurdinha sorriu, satisfeita, e pôs seis pães num saquinho de papel para Teodora.\n— Viu? Tudo tem sua hora — disse ela. — Até a hora.\nNo caminho para casa, Teodora mordeu a ponta de um pão. Estava perfeito, macio por dentro, crocante por fora. Sentiu um pouco de vergonha por ter ficado tão nervosa. Talvez a padeira tivesse razão: em Vila Serena, o tempo era só mais um ingrediente.\nMas, ao chegar em casa, viu que o relógio da cozinha também começava a tremer. E a avó Celeste, ao lado do fogão, olhava para ele com uma expressão que Teodora nunca tinha visto: um leve franzir de testa.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da padaria da esquina?",
+       "options": [],
+       "answer": "Grão de Ouro",
+       "accept": [
+        "Grão de Ouro",
+        "padaria Grão de Ouro"
+       ],
+       "hint": "O nome lembra um cereal precioso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que acontece com os pães enquanto o relógio anda para trás?",
+       "options": [
+        "Voltam a ser massa crua",
+        "Ficam queimados",
+        "Desaparecem da vitrine",
+        "Multiplicam-se"
+       ],
+       "answer": "Voltam a ser massa crua",
+       "accept": [],
+       "hint": "Pense no processo de fazer pão ao contrário.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o menino pequeno recebe quando pede um sonho?",
+       "options": [
+        "Açúcar, um ovo e doce de leite",
+        "Um sonho quentinho",
+        "Uma bolinha de massa",
+        "Um pão francês"
+       ],
+       "answer": "Açúcar, um ovo e doce de leite",
+       "accept": [],
+       "hint": "Ele recebe os ingredientes separados.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que pergunta Teodora escreve no caderno?",
+       "options": [
+        "E se o relógio nunca mais andar para a frente?",
+        "Quem consertou o relógio?",
+        "Por que a padaria abre tão cedo?",
+        "Quanto custa um quilo de massa?"
+       ],
+       "answer": "E se o relógio nunca mais andar para a frente?",
+       "accept": [],
+       "hint": "É uma dúvida que ninguém mais fazia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por volta de que horas o relógio volta a andar para a frente?",
+       "options": [
+        "Às nove e pouco",
+        "Ao meio-dia",
+        "Às seis da manhã",
+        "Às sete em ponto"
+       ],
+       "answer": "Às nove e pouco",
+       "accept": [],
+       "hint": "Teodora esperou sentada num banquinho por um tempo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a fala 'Tudo tem sua hora. Até a hora' revela sobre dona Lurdinha?",
+       "options": [
+        "Que ela aceita o tempo estranho com calma e humor",
+        "Que ela tem medo do relógio",
+        "Que ela quer vender o relógio",
+        "Que ela não entende de horários"
+       ],
+       "answer": "Que ela aceita o tempo estranho com calma e humor",
+       "accept": [],
+       "hint": "Repare no tom tranquilo e no jogo com a palavra 'hora'.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o franzir de testa da avó Celeste no final sugere?",
+       "options": [
+        "Que algo fora do comum até para Vila Serena pode estar começando",
+        "Que ela está com dor de cabeça",
+        "Que o almoço queimou",
+        "Que ela está brava com Teodora"
+       ],
+       "answer": "Que algo fora do comum até para Vila Serena pode estar começando",
+       "accept": [],
+       "hint": "A avó nunca se espantava com nada até então.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Teodora sentiu vergonha por ter ficado nervosa na padaria?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Compare a reação dela com a das outras pessoas da fila.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O guarda-chuva que chovia",
+     "synopsis": "Teodora ganha da avó um guarda-chuva que chove por dentro. Ela descobre que ele só funciona ao contrário: protege quem está do lado de fora.",
+     "text": "Na quarta-feira o céu amanheceu limpo, mas a avó Celeste entregou a Teodora um guarda-chuva verde antes de ela sair.\n— Leve. Hoje vai precisar.\nTeodora olhou para o céu azul e achou graça, mas obedeceu. No meio do caminho para a escola, curiosa, abriu o guarda-chuva. No mesmo instante, começou a chover — só embaixo dele. Gotas grossas caíam do tecido verde direto na cabeça dela, enquanto a calçada em volta continuava seca e ensolarada.\nFechou o guarda-chuva depressa. A chuva parou. Abriu de novo. Choveu de novo. Um homem que passeava com um cachorro passou ao lado e comentou, simpático:\n— Guarda-chuva de dentro, é? O meu também era assim. Dura uns dez anos, se cuidar bem.\nTeodora chegou à escola com o cabelo pingando. Caíque emprestou-lhe uma toalha que, por algum motivo, sempre carregava na mochila.\n— Você abriu ao contrário — explicou ele. — Guarda-chuva de dentro não é para você. É para os outros.\nNo intervalo, a professora de Ciências organizou uma horta no pátio. Fazia semanas que não chovia, e as mudas de alface estavam murchas. Teodora teve uma ideia. Abriu o guarda-chuva e o segurou bem alto, com o cabo virado para cima, sobre os canteiros. Do tecido verde caiu uma chuva fina e constante. As folhas se levantaram, brilhando. Os colegas aplaudiram como se ela tivesse feito um gol.\nDepois disso, Teodora entendeu o jeito certo de usar o presente. Na volta para casa, regou as plantas da dona Lurdinha, que ficavam na porta da padaria, e o vaso de samambaia do porteiro. Viu um passarinho bebendo das gotas que escorriam do tecido e parou para esperar que ele terminasse.\nÀ noite, abriu o caderno azul e escreveu: guarda-chuva que chove por dentro. Depois, embaixo, acrescentou outra frase, mais devagar: algumas coisas estranhas servem para ajudar os outros.\nQuando foi agradecer à avó, encontrou-a na varanda, olhando para o céu. Havia uma nuvem pequena e escura parada exatamente sobre o prédio, imóvel, como um chapéu esquecido.\n— Essa nuvem está aí desde a semana passada — disse a avó, baixinho. — Nuvem parada não é bom sinal.\nTeodora quis perguntar o que aquilo significava, mas a avó já tinha entrado para pôr a mesa do jantar. Pela primeira vez, Teodora percebeu que até em Vila Serena havia coisas que os moradores não sabiam explicar — e que preferiam não comentar. Ela guardou o guarda-chuva verde perto da porta, ainda pingando, e ficou um bom tempo olhando a nuvem da janela.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor é o guarda-chuva que a avó dá a Teodora?",
+       "options": [
+        "Verde",
+        "Azul",
+        "Vermelho",
+        "Amarelo"
+       ],
+       "answer": "Verde",
+       "accept": [],
+       "hint": "A cor combina com as folhas da horta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que acontece quando Teodora abre o guarda-chuva no caminho?",
+       "options": [
+        "Chove só embaixo dele",
+        "Ele sai voando",
+        "Começa a ventar forte",
+        "Ele muda de cor"
+       ],
+       "answer": "Chove só embaixo dele",
+       "accept": [],
+       "hint": "A calçada em volta continuava seca.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que objeto Caíque empresta a Teodora na escola?",
+       "options": [],
+       "answer": "uma toalha",
+       "accept": [
+        "toalha",
+        "a toalha"
+       ],
+       "hint": "Serve para secar o cabelo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Teodora usa o guarda-chuva pela primeira vez do jeito certo?",
+       "options": [
+        "Na horta da escola",
+        "Na padaria",
+        "No elevador",
+        "Na praia do décimo terceiro andar"
+       ],
+       "answer": "Na horta da escola",
+       "accept": [],
+       "hint": "As mudas de alface estavam murchas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo Caíque, para quem serve o guarda-chuva de dentro?",
+       "options": [
+        "Para os outros",
+        "Para quem o abre",
+        "Só para dias de sol",
+        "Só para adultos"
+       ],
+       "answer": "Para os outros",
+       "accept": [],
+       "hint": "Ele diz que Teodora abriu ao contrário.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que nova frase Teodora acrescenta no caderno?",
+       "options": [
+        "Algumas coisas estranhas servem para ajudar os outros",
+        "Nunca confie em guarda-chuvas",
+        "A avó sabe de tudo",
+        "Nuvens paradas são perigosas"
+       ],
+       "answer": "Algumas coisas estranhas servem para ajudar os outros",
+       "accept": [],
+       "hint": "Ela escreve depois de regar plantas e ver o passarinho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o comportamento da avó diante da nuvem parada indica?",
+       "options": [
+        "Que ela está preocupada, mas evita falar sobre isso",
+        "Que ela adora nuvens",
+        "Que ela vai sair para passear",
+        "Que ela não viu a nuvem"
+       ],
+       "answer": "Que ela está preocupada, mas evita falar sobre isso",
+       "accept": [],
+       "hint": "Ela fala baixinho e logo entra em casa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Você acha que a avó já sabia como o guarda-chuva funcionava quando o deu a Teodora? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Releia o que a avó disse ao entregar o presente.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A rua que mudava de lugar",
+     "synopsis": "A rua de Caíque amanhece em outro bairro, e ele se atrasa. Teodora ajuda o amigo a encontrar o caminho usando seu caderno.",
+     "text": "Na quinta-feira, Caíque não apareceu na escola. Teodora mandou mensagem, e a resposta chegou logo: minha rua mudou de lugar de novo, não sei onde estou.\nEla sabia que a Rua das Acácias, onde Caíque morava, às vezes passava a noite em outro ponto da cidade. Os moradores chamavam isso de passeio da rua e, em geral, não se incomodavam. Havia até um mapa na prefeitura, atualizado toda manhã por um funcionário que ia de bicicleta procurar as ruas soltas.\nMas naquele dia o funcionário estava de folga, e o mapa estava errado.\nNa saída, Teodora pegou o caderno azul e foi para casa do amigo — ou, pelo menos, para onde a casa deveria estar. No lugar da Rua das Acácias havia um terreno vazio, com uma placa que dizia: volto logo. Teodora sentou-se no meio-fio e releu suas anotações. Desde a segunda-feira, ela vinha registrando tudo o que via: horários, lugares, o que acontecia antes e depois de cada coisa estranha.\nFoi então que notou um padrão. A rua de Caíque sempre aparecia perto de algum lugar onde houvesse cheiro de pão. Na semana anterior, tinha surgido atrás de uma confeitaria. No mês passado, ao lado de uma feira de pastéis. Teodora fechou os olhos e farejou o ar. Do lado leste vinha um perfume de bolo de laranja.\nSeguiu o cheiro por seis quarteirões, atravessou uma praça e virou numa ruela estreita. Lá estava a Rua das Acácias, inteirinha, com as árvores floridas, a caixa de correio torta e Caíque sentado na calçada, de uniforme, segurando a mochila.\n— Como você me achou? — perguntou ele, espantado.\nTeodora mostrou o caderno.\n— Anotando. A sua rua é gulosa. Vai sempre para perto de coisas assadas.\nCaíque riu tanto que precisou se segurar no poste. Depois, ficou sério.\n— Ninguém nunca tinha reparado nisso. A gente só esperava a rua voltar.\nOs dois caminharam juntos até a escola para entregar a lição atrasada. No caminho, Caíque pediu para olhar o caderno. Folheou as páginas em silêncio e parou na última anotação, feita na noite anterior: a nuvem parada sobre o prédio cresceu um pouco.\n— Isso aqui não é normal — disse ele, apontando.\n— Nada aqui é normal — respondeu Teodora.\n— Não. Quero dizer que isso não é normal nem para Vila Serena.\nEla olhou para o céu. A nuvem continuava lá, um pouco maior, um pouco mais escura, com um formato que lembrava um ponto de interrogação.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da rua onde Caíque mora?",
+       "options": [],
+       "answer": "Rua das Acácias",
+       "accept": [
+        "das Acácias",
+        "Acácias"
+       ],
+       "hint": "O nome é de uma árvore florida.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como os moradores chamam o fenômeno da rua que muda de lugar?",
+       "options": [
+        "Passeio da rua",
+        "Fuga da rua",
+        "Viagem do bairro",
+        "Mudança noturna"
+       ],
+       "answer": "Passeio da rua",
+       "accept": [],
+       "hint": "Soa como algo leve e comum.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o mapa da prefeitura estava errado naquele dia?",
+       "options": [
+        "O funcionário que o atualizava estava de folga",
+        "A bicicleta do funcionário quebrou",
+        "A prefeitura fechou",
+        "O mapa foi roubado"
+       ],
+       "answer": "O funcionário que o atualizava estava de folga",
+       "accept": [],
+       "hint": "Alguém ia de bicicleta procurar as ruas soltas toda manhã.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que padrão Teodora descobre nas anotações?",
+       "options": [
+        "A rua aparece perto de lugares com cheiro de pão ou coisas assadas",
+        "A rua só se move às quintas",
+        "A rua sempre vai para o norte",
+        "A rua segue o funcionário da prefeitura"
+       ],
+       "answer": "A rua aparece perto de lugares com cheiro de pão ou coisas assadas",
+       "accept": [],
+       "hint": "Confeitaria, feira de pastéis, bolo de laranja.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que estava escrito na placa no terreno vazio?",
+       "options": [
+        "Volto logo",
+        "Rua fechada",
+        "Não estacione",
+        "Em obras"
+       ],
+       "answer": "Volto logo",
+       "accept": [],
+       "hint": "É o que se coloca numa loja quando o dono sai rapidinho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a reação de Caíque ('A gente só esperava a rua voltar') mostra sobre os moradores?",
+       "options": [
+        "Que eles aceitavam o insólito sem tentar entendê-lo",
+        "Que eles tinham medo de sair de casa",
+        "Que eles sabiam controlar a rua",
+        "Que eles não gostavam da rua"
+       ],
+       "answer": "Que eles aceitavam o insólito sem tentar entendê-lo",
+       "accept": [],
+       "hint": "Compare a atitude deles com a de Teodora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o formato da nuvem, parecido com um ponto de interrogação, sugere ao leitor?",
+       "options": [
+        "Um mistério ainda sem resposta",
+        "Que vai chover chocolate",
+        "Que a nuvem vai sumir",
+        "Que a avó fez a nuvem"
+       ],
+       "answer": "Um mistério ainda sem resposta",
+       "accept": [],
+       "hint": "Pense no que um ponto de interrogação representa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o caderno de Teodora foi mais útil do que o mapa da prefeitura?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense na diferença entre registrar padrões e apenas marcar lugares.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O colecionador de sombras",
+     "synopsis": "O vizinho seu Anselmo coleciona sombras em potes de vidro. Teodora percebe que a nuvem está ficando cada vez mais escura.",
+     "text": "Seu Anselmo morava no apartamento em frente ao de Teodora e era conhecido no prédio por sua coleção. Ele guardava sombras. Não sombras desenhadas ou fotografadas, mas sombras de verdade, que soltava das coisas com uma pinça de prata e guardava em potes de vidro, etiquetados com cuidado.\nNa sexta-feira, a avó Celeste mandou Teodora devolver uma travessa emprestada, e seu Anselmo a convidou para entrar. A sala era cheia de prateleiras. Em cada pote, uma mancha escura se mexia devagar: a sombra de um gato, a de um ventilador, a de uma bicicleta de criança, a de uma árvore inteira dobrada como um lençol.\n— Esta é a mais antiga — disse ele, mostrando um pote pequeno. — A sombra do meu primeiro par de sapatos. Ainda anda para lá e para cá quando está nervosa.\nTeodora observou, encantada, a sombrinha de sapato caminhando no fundo do vidro. Depois, lembrou-se do caderno e perguntou se ela podia anotar a coleção. Seu Anselmo ficou lisonjeado e até ajeitou os óculos para posar ao lado das prateleiras. Ninguém nunca tinha pedido para anotar nada.\nEnquanto ela escrevia, ele foi até a janela e ficou um tempo em silêncio.\n— Sabe aquela nuvem em cima do prédio? — perguntou, sem se virar. — Não é nuvem.\nTeodora parou de escrever.\n— Eu reconheço uma sombra quando vejo. Aquilo é uma sombra que se soltou de alguma coisa e não tem para onde voltar. Está crescendo porque está sozinha.\n— Sombra de quê?\nSeu Anselmo deu de ombros. Tinha tentado pegá-la com a pinça, subindo até o telhado, mas ela era grande demais e fugia quando ele se aproximava.\nTeodora voltou para casa pensativa. Releu o caderno inteiro, desde a primeira página. O mar do décimo terceiro andar. O relógio que andava para trás. O guarda-chuva que chovia por dentro. A rua gulosa. Todas eram coisas estranhas, mas todas tinham seu lugar, seu horário, seu jeito. A nuvem, não. A nuvem não pertencia a nada.\nAntes de dormir, foi até a janela. A mancha escura estava mais baixa, quase tocando a antena do prédio. Por um instante, pareceu a Teodora que ela tinha um formato conhecido: alguma coisa comprida, de linhas retas, com uma parte arredondada no meio.\nTeodora franziu a testa, como a avó fazia. Aquele formato lembrava muito alguma coisa — mas ela não conseguia lembrar o quê. Anotou no caderno: perguntar à avó o que perdeu a sombra.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que seu Anselmo coleciona?",
+       "options": [
+        "Sombras",
+        "Relógios",
+        "Guarda-chuvas",
+        "Mapas"
+       ],
+       "answer": "Sombras",
+       "accept": [],
+       "hint": "Ele as guarda em potes de vidro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que instrumento seu Anselmo usa para soltar as sombras das coisas?",
+       "options": [],
+       "answer": "uma pinça de prata",
+       "accept": [
+        "pinça",
+        "pinça de prata",
+        "uma pinça"
+       ],
+       "hint": "É um objeto pequeno e metálico, de pegar coisas delicadas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Teodora foi ao apartamento de seu Anselmo?",
+       "options": [
+        "Para devolver uma travessa",
+        "Para pedir açúcar",
+        "Para entregar uma carta",
+        "Para pegar o caderno"
+       ],
+       "answer": "Para devolver uma travessa",
+       "accept": [],
+       "hint": "A avó tinha pegado algo emprestado.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que é a sombra mais antiga da coleção?",
+       "options": [
+        "Do primeiro par de sapatos dele",
+        "De um gato",
+        "De uma árvore",
+        "De um ventilador"
+       ],
+       "answer": "Do primeiro par de sapatos dele",
+       "accept": [],
+       "hint": "Ela anda para lá e para cá quando está nervosa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo seu Anselmo, por que a 'nuvem' está crescendo?",
+       "options": [
+        "Porque é uma sombra sozinha, sem para onde voltar",
+        "Porque vai chover muito",
+        "Porque ele a alimenta",
+        "Porque o vento a empurra"
+       ],
+       "answer": "Porque é uma sombra sozinha, sem para onde voltar",
+       "accept": [],
+       "hint": "Ele diz que ela se soltou de alguma coisa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que diferença Teodora percebe entre a nuvem e as outras coisas estranhas?",
+       "options": [
+        "As outras têm lugar e horário; a nuvem não pertence a nada",
+        "A nuvem é a única que faz barulho",
+        "As outras são perigosas e a nuvem não",
+        "A nuvem só aparece de dia"
+       ],
+       "answer": "As outras têm lugar e horário; a nuvem não pertence a nada",
+       "accept": [],
+       "hint": "Ela relê o caderno desde a primeira página.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o gesto de Teodora franzir a testa 'como a avó fazia' sugere?",
+       "options": [
+        "Que ela agora sente a mesma preocupação que a avó",
+        "Que ela está imitando a avó para brincar",
+        "Que ela está com sono",
+        "Que ela ficou brava com seu Anselmo"
+       ],
+       "answer": "Que ela agora sente a mesma preocupação que a avó",
+       "accept": [],
+       "hint": "Lembre quando a avó franziu a testa no capítulo da padaria.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que seu Anselmo ficou lisonjeado quando Teodora pediu para anotar a coleção?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como os outros moradores tratavam as coisas incomuns.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A sombra do guarda-chuva",
+     "synopsis": "Teodora descobre que a sombra solta pertence ao guarda-chuva verde. Ela e Caíque sobem ao telhado para devolvê-la.",
+     "text": "No sábado de manhã, Teodora acordou com uma ideia que não a deixava em paz. Correu até o armário da entrada, onde o guarda-chuva verde descansava, e o abriu no corredor, sob a luz da janela. Choveu dentro dele, como sempre. Mas no chão, onde deveria haver uma sombra redonda e escura, não havia nada.\nO guarda-chuva não tinha sombra.\nEla abriu o caderno e encontrou o desenho que fizera na noite anterior: uma coisa comprida, de linhas retas, com uma parte arredondada no meio. Era um guarda-chuva fechado, visto de lado.\nA avó Celeste apareceu na porta da cozinha, com a colher de pau na mão. Olhou para o chão sem sombra, depois para a neta, e suspirou.\n— Eu devia ter percebido — disse. — Esse guarda-chuva ficou anos fechado no armário. Quando você o abriu de novo, a sombra já tinha se acostumado a ficar sozinha. Deve ter escapado pela janela na primeira vez que choveu por dentro.\n— E por que ninguém falou nada?\nA avó pensou um pouco.\n— Porque aqui a gente aprendeu a não estranhar. E quem não estranha também não pergunta.\nTeodora chamou Caíque. À tarde, os dois subiram as escadas até o último andar, passaram pela porta de ferro e chegaram ao telhado. A sombra estava lá, enorme, encolhida em volta da antena como um bicho com frio. Quando eles se aproximaram, ela recuou.\n— Seu Anselmo disse que ela foge de quem tenta pegar — lembrou Caíque.\n— Então a gente não vai pegar — respondeu Teodora.\nEla abriu o guarda-chuva verde e o segurou alto, com cuidado. A chuva fina começou a cair, e as gotas, iluminadas pelo sol da tarde, desenharam no chão do telhado um círculo vazio, exatamente do tamanho que a sombra deveria ter. Teodora não se mexeu. Caíque prendeu a respiração.\nDevagar, a mancha escura desceu da antena. Escorregou pelo ar, encolhendo, encolhendo, até ficar do tamanho de um guarda-chuva. Aproximou-se do círculo, hesitou, e por fim deitou-se nele como quem volta para a própria cama.\nNo mesmo instante, o céu sobre o prédio ficou azul. A chuva dentro do guarda-chuva diminuiu até virar só um chuvisco tranquilo.\nCaíque soltou o ar e deu um grito de alegria que espantou três pombos. Teodora riu. Lá embaixo, na rua, ninguém olhou para cima. Ninguém tinha estranhado a nuvem — e, por isso mesmo, ninguém percebeu que ela tinha ido embora.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Teodora percebe ao abrir o guarda-chuva no corredor?",
+       "options": [
+        "Que ele não tem sombra",
+        "Que ele está furado",
+        "Que ele parou de chover",
+        "Que ele mudou de cor"
+       ],
+       "answer": "Que ele não tem sombra",
+       "accept": [],
+       "hint": "Ela olha para o chão sob a luz da janela.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o desenho que Teodora fez no caderno representava?",
+       "options": [
+        "Um guarda-chuva fechado visto de lado",
+        "Uma antena de televisão",
+        "Um relógio de ponteiros",
+        "Uma prancha de isopor"
+       ],
+       "answer": "Um guarda-chuva fechado visto de lado",
+       "accept": [],
+       "hint": "Linhas retas e uma parte arredondada no meio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, para onde Teodora e Caíque sobem à procura da sombra?",
+       "options": [],
+       "answer": "o telhado",
+       "accept": [
+        "telhado",
+        "ao telhado",
+        "para o telhado"
+       ],
+       "hint": "Fica acima do último andar, depois de uma porta de ferro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a sombra estava encolhida?",
+       "options": [
+        "Em volta da antena",
+        "Dentro da caixa-d'água",
+        "Atrás da porta de ferro",
+        "Sobre a janela da avó"
+       ],
+       "answer": "Em volta da antena",
+       "accept": [],
+       "hint": "É o ponto mais alto do prédio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Teodora consegue trazer a sombra de volta?",
+       "options": [
+        "Abrindo o guarda-chuva e esperando, sem tentar pegá-la",
+        "Usando a pinça de seu Anselmo",
+        "Gritando para assustá-la",
+        "Prendendo-a num pote de vidro"
+       ],
+       "answer": "Abrindo o guarda-chuva e esperando, sem tentar pegá-la",
+       "accept": [],
+       "hint": "Ela diz: então a gente não vai pegar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a avó, por que ninguém comentou a nuvem?",
+       "options": [
+        "Porque quem não estranha também não pergunta",
+        "Porque todos estavam viajando",
+        "Porque era proibido falar dela",
+        "Porque ninguém conseguia vê-la"
+       ],
+       "answer": "Porque quem não estranha também não pergunta",
+       "accept": [],
+       "hint": "A avó fala sobre o costume dos moradores.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a última frase revela sobre a atitude dos moradores de Vila Serena?",
+       "options": [
+        "Que, por não estranharem nada, também não percebem as mudanças",
+        "Que eles ficaram aliviados com a solução",
+        "Que eles aplaudiram Teodora",
+        "Que eles sabiam o tempo todo da sombra"
+       ],
+       "answer": "Que, por não estranharem nada, também não percebem as mudanças",
+       "accept": [],
+       "hint": "Ninguém olhou para cima.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a sombra aceitou voltar quando Teodora parou de tentar pegá-la?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que seu Anselmo disse sobre a sombra estar sozinha.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O caderno de capa azul",
+     "synopsis": "Uma semana depois da aventura, Teodora apresenta seu caderno à turma. Ela descobre que estranhar também pode ser uma forma de cuidar do lugar onde se vive.",
+     "text": "Na segunda-feira seguinte, o elevador subiu de novo até o décimo terceiro andar. Dessa vez, Teodora levou protetor solar, molhou os pés no mar por dez minutos e voltou a tempo do café. A avó Celeste sorriu ao vê-la com areia nos tênis.\n— Já está ficando moradora de verdade — disse.\nTeodora sorriu também, mas sabia que não era bem isso. Ela continuava achando tudo estranho. A diferença era que agora o espanto não a assustava. Era como uma lanterna: ajudava a ver.\nNa escola, a professora de Português pediu que cada aluno apresentasse um texto sobre o bairro onde morava. A maioria falou das coisas de sempre. Uma menina contou que a praça dela ficava de cabeça para baixo às quintas. Um menino explicou que o cachorro da família lia o jornal em voz alta. Todos ouviam com tranquilidade, como quem escuta a previsão do tempo.\nQuando chegou sua vez, Teodora levou o caderno de capa azul. Leu o título em voz alta: Coisas que acontecem em Vila Serena e que ninguém estranha. Depois, contou a história da nuvem que era sombra, desde o primeiro dia até o telhado.\nA sala ficou em silêncio. Então um colega levantou a mão.\n— Mas por que você anotou tudo isso? São só coisas normais.\nTeodora pensou um pouco antes de responder.\n— Porque, se a gente acha tudo normal, para de olhar. E se para de olhar, não percebe quando alguma coisa precisa de ajuda.\nA professora pediu que ela repetisse a frase devagar, e escreveu-a no quadro.\nNos dias seguintes, aconteceu uma coisa curiosa. Caíque comprou um caderno vermelho. A menina da praça de cabeça para baixo apareceu com um amarelo. Seu Anselmo passou a anotar o comportamento de cada sombra da coleção, e dona Lurdinha colou na parede da padaria uma folha com os horários em que o relógio andava para trás, para avisar os clientes.\nNinguém em Vila Serena deixou de achar natural o mar no décimo terceiro andar ou a rua gulosa. Mas, aos poucos, as pessoas começaram a reparar. A fazer perguntas. A dizer, de vez em quando, que curioso.\nNa última página do caderno azul, Teodora escreveu a anotação mais importante de todas. Não era sobre uma coisa estranha, mas sobre ela mesma: hoje eu entendi que estranhar é uma forma de prestar atenção.\nDepois, fechou o caderno e foi até a janela. O céu sobre o prédio estava limpo. Lá longe, uma rua inteira atravessava devagar o bairro, seguindo o cheiro de pão quente da Grão de Ouro.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Teodora leva ao décimo terceiro andar desta vez?",
+       "options": [
+        "Protetor solar",
+        "Uma prancha",
+        "O guarda-chuva verde",
+        "Uma toalha"
+       ],
+       "answer": "Protetor solar",
+       "accept": [],
+       "hint": "A avó tinha dado esse conselho no primeiro capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que Teodora compara o espanto?",
+       "options": [
+        "Com uma lanterna",
+        "Com uma nuvem",
+        "Com um relógio",
+        "Com um mapa"
+       ],
+       "answer": "Com uma lanterna",
+       "accept": [],
+       "hint": "É algo que ajuda a ver.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora de Português pediu aos alunos?",
+       "options": [
+        "Um texto sobre o bairro onde moravam",
+        "Uma poesia sobre o mar",
+        "Um resumo de um livro",
+        "Uma carta para a avó"
+       ],
+       "answer": "Um texto sobre o bairro onde moravam",
+       "accept": [],
+       "hint": "Cada aluno falou de onde mora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de que cor é o caderno que Caíque compra?",
+       "options": [],
+       "answer": "vermelho",
+       "accept": [
+        "vermelha",
+        "é vermelho"
+       ],
+       "hint": "É diferente do azul de Teodora e do amarelo da colega.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que dona Lurdinha coloca na parede da padaria?",
+       "options": [
+        "Os horários em que o relógio anda para trás",
+        "Um retrato de Teodora",
+        "O mapa das ruas soltas",
+        "A receita do bolo de fubá"
+       ],
+       "answer": "Os horários em que o relógio anda para trás",
+       "accept": [],
+       "hint": "Ela quer avisar os clientes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a ideia central da resposta de Teodora ao colega?",
+       "options": [
+        "Quem acha tudo normal para de olhar e não percebe quando algo precisa de ajuda",
+        "Coisas estranhas devem ser proibidas",
+        "Só os adultos devem fazer anotações",
+        "O bairro dela é melhor que os outros"
+       ],
+       "answer": "Quem acha tudo normal para de olhar e não percebe quando algo precisa de ajuda",
+       "accept": [],
+       "hint": "A professora escreveu a frase no quadro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a imagem final da rua seguindo o cheiro de pão mostra sobre Vila Serena?",
+       "options": [
+        "Que o insólito continua fazendo parte do cotidiano",
+        "Que todas as coisas estranhas acabaram",
+        "Que a padaria fechou",
+        "Que Teodora vai se mudar"
+       ],
+       "answer": "Que o insólito continua fazendo parte do cotidiano",
+       "accept": [],
+       "hint": "Lembre da rua gulosa do capítulo 4.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Você concorda com Teodora que estranhar é uma forma de prestar atenção? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense num exemplo da história ou da sua vida.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
