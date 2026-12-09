@@ -1,0 +1,522 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y12",
+ "academic_week": 19,
+ "subjects": {
+  "bio-hl": {
+   "topic": "D2.2 Gene expression (HL)",
+   "questions": [
+    {
+     "id": "r1jvi7chwbsz32",
+     "subject": "bio",
+     "type": "short",
+     "q": "What is the name of a protein that binds to DNA and regulates transcription of a gene?",
+     "options": [],
+     "answer": "transcription factor",
+     "accept": [
+      "transcription factors",
+      "a transcription factor"
+     ],
+     "hint": "Its name describes the process it controls.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cl8osr2fbkbk",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where do transcription factors typically bind to regulate gene expression?",
+     "options": [
+      "Promoter or enhancer regions of DNA",
+      "The ribosome",
+      "The tRNA anticodon",
+      "The cell membrane"
+     ],
+     "answer": "Promoter or enhancer regions of DNA",
+     "accept": [],
+     "hint": "These are regulatory sequences near or within the gene region.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwlklgkur6yjl",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What effect does methylation of cytosine in a promoter usually have?",
+     "options": [
+      "It reduces or silences transcription of the gene",
+      "It increases transcription",
+      "It changes the base sequence of the gene",
+      "It removes the gene from the chromosome"
+     ],
+     "answer": "It reduces or silences transcription of the gene",
+     "accept": [],
+     "hint": "Methyl groups make the DNA less accessible.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qak4z490lm6z",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is epigenetics?",
+     "options": [
+      "Heritable changes in gene expression without changes to the base sequence",
+      "Changes in the DNA base sequence caused by mutation",
+      "The study of protein folding",
+      "The process of translation"
+     ],
+     "answer": "Heritable changes in gene expression without changes to the base sequence",
+     "accept": [],
+     "hint": "'Epi-' means 'on top of'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmh43881cx00cp",
+     "subject": "bio",
+     "type": "mc",
+     "q": "How does acetylation of histones affect gene expression?",
+     "options": [
+      "It loosens chromatin, making genes more accessible for transcription",
+      "It tightens chromatin and silences genes",
+      "It breaks DNA into fragments",
+      "It adds a cap to mRNA"
+     ],
+     "answer": "It loosens chromatin, making genes more accessible for transcription",
+     "accept": [],
+     "hint": "Acetyl groups reduce the positive charge on histones.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gkj3p71wfhfap",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to DNA wound around histones in a tightly packed, transcriptionally inactive form?",
+     "options": [],
+     "answer": "heterochromatin",
+     "accept": [
+      "Heterochromatin"
+     ],
+     "hint": "It is the opposite of euchromatin.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cwhzut1y49nni",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which statement about identical (monozygotic) twins supports the role of epigenetics?",
+     "options": [
+      "Their methylation patterns become more different as they age",
+      "They always have identical phenotypes throughout life",
+      "Their DNA sequences become different as they age",
+      "They never share any diseases"
+     ],
+     "answer": "Their methylation patterns become more different as they age",
+     "accept": [],
+     "hint": "Same genome, different environments.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqje4o0t8x299",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which process can regulate gene expression after transcription?",
+     "options": [
+      "Degradation of mRNA at different rates",
+      "Changing the genetic code",
+      "Replication of DNA",
+      "Crossing over in meiosis"
+     ],
+     "answer": "Degradation of mRNA at different rates",
+     "accept": [],
+     "hint": "Think about how long an mRNA molecule survives in the cytoplasm.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4ewka1ksmr5a",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is genomic imprinting?",
+     "options": [
+      "Expression of a gene depending on which parent it was inherited from",
+      "Copying of DNA during the S phase",
+      "Loss of a chromosome during meiosis",
+      "Insertion of a gene from a virus"
+     ],
+     "answer": "Expression of a gene depending on which parent it was inherited from",
+     "accept": [],
+     "hint": "One parental copy is silenced, often by methylation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yuj8ij6fn585",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which is an example of an environmental factor affecting gene expression?",
+     "options": [
+      "Temperature affecting fur colour in Himalayan rabbits",
+      "Number of chromosomes in a gamete",
+      "The universal genetic code",
+      "The structure of a ribosome"
+     ],
+     "answer": "Temperature affecting fur colour in Himalayan rabbits",
+     "accept": [],
+     "hint": "Colder body parts develop darker fur.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ijuwvplsfu3q",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why do different cell types in the same organism produce different proteins?",
+     "options": [
+      "They express different sets of genes",
+      "They contain different genomes",
+      "Some cells lack DNA",
+      "Each cell uses a different genetic code"
+     ],
+     "answer": "They express different sets of genes",
+     "accept": [],
+     "hint": "Nearly all body cells have the same DNA.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp0udd31ngvrzm",
+     "subject": "bio",
+     "type": "mc",
+     "q": "How can some epigenetic marks be passed to daughter cells?",
+     "options": [
+      "Methylation patterns are copied during DNA replication",
+      "They are coded in the base sequence",
+      "They are carried by tRNA",
+      "They are copied by ribosomes"
+     ],
+     "answer": "Methylation patterns are copied during DNA replication",
+     "accept": [],
+     "hint": "An enzyme maintains the marks on the new strand.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j0c0jm19nnyxd",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is the role of an enhancer?",
+     "options": [
+      "A DNA sequence that increases transcription when activator proteins bind",
+      "A protein that ends translation",
+      "An enzyme that splices introns",
+      "A sequence that codes for the start codon"
+     ],
+     "answer": "A DNA sequence that increases transcription when activator proteins bind",
+     "accept": [],
+     "hint": "It can be some distance from the gene it affects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8hlk4xjjmou4",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which observation suggests that diet during early development can affect gene expression?",
+     "options": [
+      "Genetically identical mice fed different diets during development differ in coat colour",
+      "All mice have the same coat colour",
+      "Diet changes the DNA base sequence",
+      "Mice have no methylation"
+     ],
+     "answer": "Genetically identical mice fed different diets during development differ in coat colour",
+     "accept": [],
+     "hint": "Look for identical genes but different phenotypes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r171k247ug4sga",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain how methylation and histone modification can regulate gene expression.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Discuss chromatin structure and access for RNA polymerase and transcription factors.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpq11s01fxbi1y",
+     "subject": "bio",
+     "type": "open",
+     "q": "Discuss the evidence that the environment can influence gene expression.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use examples such as twin studies or temperature effects, and consider limitations.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bio-sl": {
+   "topic": "Genomics and bioinformatics: using biological databases",
+   "questions": [
+    {
+     "id": "rp4jv2m1canin8",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to the complete set of genetic material of an organism?",
+     "options": [],
+     "answer": "genome",
+     "accept": [
+      "the genome"
+     ],
+     "hint": "It ends in '-ome'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17ih42o1femvoj",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is bioinformatics?",
+     "options": [
+      "The use of computers to store and analyse biological data",
+      "The study of animal behaviour",
+      "Growing bacteria in a laboratory",
+      "Measuring blood pressure"
+     ],
+     "answer": "The use of computers to store and analyse biological data",
+     "accept": [],
+     "hint": "'Informatics' relates to information technology.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d5hwvi1ovb601",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What does a sequence alignment do?",
+     "options": [
+      "Compares two or more DNA or protein sequences to find similarities",
+      "Copies a DNA sequence",
+      "Cuts DNA into pieces",
+      "Translates mRNA into protein"
+     ],
+     "answer": "Compares two or more DNA or protein sequences to find similarities",
+     "accept": [],
+     "hint": "It lines sequences up side by side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvpaa5f1ocnarx",
+     "subject": "bio",
+     "type": "short",
+     "q": "Which online tool, known by its acronym, searches databases for sequences similar to a query sequence?",
+     "options": [],
+     "answer": "BLAST",
+     "accept": [
+      "Blast"
+     ],
+     "hint": "It is a five-letter acronym.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnf5nej1b5dzjg",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Two species have very similar sequences for the same protein. What does this suggest?",
+     "options": [
+      "They share a recent common ancestor",
+      "They are not related",
+      "They live in the same habitat",
+      "They have the same number of chromosomes"
+     ],
+     "answer": "They share a recent common ancestor",
+     "accept": [],
+     "hint": "Fewer differences mean less time since divergence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rynqy431eofx5k",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is the main purpose of gene and protein databases?",
+     "options": [
+      "To store sequences so scientists worldwide can search and compare them",
+      "To hide data from other researchers",
+      "To store photographs of organisms",
+      "To record weather data"
+     ],
+     "answer": "To store sequences so scientists worldwide can search and compare them",
+     "accept": [],
+     "hint": "Think about sharing knowledge.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xz7reh17yf5y1",
+     "subject": "bio",
+     "type": "num",
+     "q": "Sequence A: ATGCTA. Sequence B: ATGGTA. How many bases are different?",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "Compare the sequences one position at a time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hrau6g1285pop",
+     "subject": "bio",
+     "type": "num",
+     "q": "Two sequences of 200 bases differ at 10 positions. What percentage of bases are identical?",
+     "options": [],
+     "answer": "95",
+     "accept": [],
+     "hint": "Find the number identical, then divide by the total.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfcxtzq1bpv01c",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which is a use of genome sequencing in medicine?",
+     "options": [
+      "Identifying genetic variants linked to disease",
+      "Measuring body temperature",
+      "Counting red blood cells by eye",
+      "Setting a broken bone"
+     ],
+     "answer": "Identifying genetic variants linked to disease",
+     "accept": [],
+     "hint": "Think about finding changes in DNA.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbjsz8n1q4xaxr",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is a cladogram constructed from sequence data used to show?",
+     "options": [
+      "Probable evolutionary relationships between species",
+      "The size of each species",
+      "The diet of each species",
+      "The location of each species"
+     ],
+     "answer": "Probable evolutionary relationships between species",
+     "accept": [],
+     "hint": "The branching pattern represents common ancestry.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r135hohg1s2lnpz",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why are protein sequences sometimes compared instead of DNA sequences for distant species?",
+     "options": [
+      "Protein sequences change more slowly because of the redundancy of the genetic code",
+      "Proteins have more letters than DNA",
+      "DNA cannot be sequenced",
+      "Proteins are always identical across species"
+     ],
+     "answer": "Protein sequences change more slowly because of the redundancy of the genetic code",
+     "accept": [],
+     "hint": "Some base changes do not change the amino acid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v3tgkx1tcxw0v",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What ethical issue is raised by genome sequencing of individuals?",
+     "options": [
+      "Privacy of genetic information",
+      "Sequencing is too slow to matter",
+      "Genomes never change",
+      "DNA cannot be stored"
+     ],
+     "answer": "Privacy of genetic information",
+     "accept": [],
+     "hint": "Who should have access to your DNA data?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18qjyjaizwk5v",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which statement about the genome of a species is correct?",
+     "options": [
+      "It includes coding genes and non-coding DNA",
+      "It contains only genes that code for proteins",
+      "It is the same as the proteome",
+      "It is found only in gametes"
+     ],
+     "answer": "It includes coding genes and non-coding DNA",
+     "accept": [],
+     "hint": "Much DNA does not code for proteins.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxcd76d265by",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is the advantage of comparing many species' sequences using bioinformatics rather than by hand?",
+     "options": [
+      "Large amounts of data can be analysed quickly and accurately",
+      "It avoids needing any data",
+      "It makes all species identical",
+      "It removes mutations"
+     ],
+     "answer": "Large amounts of data can be analysed quickly and accurately",
+     "accept": [],
+     "hint": "Think about scale and speed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ratt7y516faqk",
+     "subject": "bio",
+     "type": "open",
+     "q": "Describe how sequence data from a database can be used to infer evolutionary relationships between species.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention alignment, counting differences and building a cladogram.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjqb17pl72ftk",
+     "subject": "bio",
+     "type": "open",
+     "q": "Discuss one benefit and one risk of sequencing the genomes of large numbers of people.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider medicine and research versus privacy and discrimination.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
