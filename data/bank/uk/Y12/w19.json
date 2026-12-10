@@ -7504,6 +7504,785 @@
      "errors": []
     }
    ]
+  },
+  "spa-hl": {
+   "topic": "Human ingenuity: media and fake news",
+   "questions": [
+    {
+     "id": "r1flllnqz82yxz",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the Spanish expression for 'fake news'.",
+     "options": [
+      "noticias falsas",
+      "noticias frescas",
+      "periódicos viejos",
+      "titulares largos"
+     ],
+     "answer": "noticias falsas",
+     "accept": [],
+     "hint": "'Falso' is the opposite of 'verdadero'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s2glk916wor7q",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In a Spanish newspaper, 'el titular' is…",
+     "options": [
+      "the headline",
+      "the author",
+      "the photo caption",
+      "the subscription"
+     ],
+     "answer": "the headline",
+     "accept": [],
+     "hint": "It is the first thing you read, in large letters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rssyx351jvu8p3",
+     "subject": "spa",
+     "type": "short",
+     "q": "Complete with one word: 'Los medios de ___' (the media).",
+     "options": [],
+     "answer": "comunicación",
+     "accept": [
+      "comunicacion"
+     ],
+     "hint": "Think of the verb 'comunicar'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1877r2e1215aze",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish (one word): 'source' (of information).",
+     "options": [],
+     "answer": "fuente",
+     "accept": [
+      "la fuente",
+      "una fuente"
+     ],
+     "hint": "Journalists must always cite this.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhvw70mlbk1pc",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In Spanish, 'un bulo' is…",
+     "options": [
+      "a hoax",
+      "a newspaper column",
+      "a press release",
+      "a TV presenter"
+     ],
+     "answer": "a hoax",
+     "accept": [],
+     "hint": "It is a false story that spreads quickly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hziiopz94qly",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Lucía dice: «Estoy cansada». Choose the correct reported speech: Lucía dice que ___ cansada.",
+     "options": [
+      "está",
+      "estaba",
+      "estuvo",
+      "estará"
+     ],
+     "answer": "está",
+     "accept": [],
+     "hint": "The reporting verb 'dice' is in the present, so the tense does not change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2wuy0ejbi0cb",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Pablo dijo: «Voy al cine». Choose the correct reported speech: Pablo dijo que ___ al cine.",
+     "options": [
+      "iba",
+      "fuera",
+      "haya ido",
+      "iría"
+     ],
+     "answer": "iba",
+     "accept": [],
+     "hint": "After 'dijo', the present tense moves back one step.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rywkk1m188q6p1",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Ana dijo: «Compré el periódico». Choose the correct reported speech: Ana dijo que ___ el periódico.",
+     "options": [
+      "había comprado",
+      "compraría",
+      "compra",
+      "comprará"
+     ],
+     "answer": "había comprado",
+     "accept": [],
+     "hint": "A past action told in the past moves back to a compound past tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rntan4l1jtfv7c",
+     "subject": "spa",
+     "type": "mc",
+     "q": "El periodista dijo: «Publicaré la noticia». Choose the correct reported speech: El periodista dijo que ___ la noticia.",
+     "options": [
+      "publicaría",
+      "publicaba",
+      "había publicado",
+      "publique"
+     ],
+     "answer": "publicaría",
+     "accept": [],
+     "hint": "The future becomes a tense that expresses 'would'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1phw2go9h4vaz",
+     "subject": "spa",
+     "type": "short",
+     "q": "Mi madre me dijo: «Lee el artículo». Complete the reported command with one verb: Mi madre me dijo que ___ el artículo.",
+     "options": [],
+     "answer": "leyera",
+     "accept": [
+      "leyese"
+     ],
+     "hint": "Reported commands in the past need the imperfect subjunctive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15yozqgs8z8ma",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In reported speech in the past, 'hoy' usually becomes…",
+     "options": [
+      "aquel día",
+      "mañana",
+      "ayer",
+      "ahora mismo"
+     ],
+     "answer": "aquel día",
+     "accept": [],
+     "hint": "The original 'today' is no longer today for the listener.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19rmcws5f6nyz",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which Spanish headline is most likely clickbait?",
+     "options": [
+      "¡No creerás lo que pasó después!",
+      "El ayuntamiento aprueba el presupuesto anual",
+      "Sube el precio del transporte público",
+      "Comienza la campaña de vacunación de invierno"
+     ],
+     "answer": "¡No creerás lo que pasó después!",
+     "accept": [],
+     "hint": "Look for one that hides information to make you click.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wouov1jwkn5g",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What is the best first step to check whether a news story is reliable?",
+     "options": [
+      "Comprobar la fuente y buscar la noticia en otros medios",
+      "Compartirla rápidamente con amigos",
+      "Fijarse solo en la foto",
+      "Leer solo el titular"
+     ],
+     "answer": "Comprobar la fuente y buscar la noticia en otros medios",
+     "accept": [],
+     "hint": "Reliable information can be confirmed elsewhere.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3npphm1jvu4eg",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Spanish news headlines often use which tense to make events feel immediate?",
+     "options": [
+      "presente",
+      "pretérito pluscuamperfecto",
+      "futuro perfecto",
+      "condicional compuesto"
+     ],
+     "answer": "presente",
+     "accept": [],
+     "hint": "Think of 'El Gobierno aprueba…'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r94u8ipis6dmz",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write 3–5 sentences in Spanish explaining why fake news spreads quickly on social media. Include at least one example of reported speech (estilo indirecto).",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about emotions, speed of sharing and who checks the facts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kspymi10x9t20",
+     "subject": "spa",
+     "type": "open",
+     "q": "Analyse this headline in Spanish (3–5 sentences): «Un estudio revela que el chocolate cura todas las enfermedades». Is it reliable? Justify your answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider exaggeration, the missing source and how you could verify it.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-sl": {
+   "topic": "Human ingenuity: media and fake news",
+   "questions": [
+    {
+     "id": "r7ahz5c1xcvdws",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In Spanish, 'el periódico' means…",
+     "options": [
+      "the newspaper",
+      "the period",
+      "the journalist",
+      "the magazine"
+     ],
+     "answer": "the newspaper",
+     "accept": [],
+     "hint": "It is a false friend of an English word about time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcy5r49nmsq1",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In Spanish, 'el periodista' is…",
+     "options": [
+      "the journalist",
+      "the newspaper",
+      "the newsagent",
+      "the reader"
+     ],
+     "answer": "the journalist",
+     "accept": [],
+     "hint": "The ending '-ista' often names a profession.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbqz4zc1tvzlef",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish (one word): 'headline'.",
+     "options": [],
+     "answer": "titular",
+     "accept": [
+      "el titular",
+      "un titular"
+     ],
+     "hint": "It is related to the word 'título'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpqwalg14uliim",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: 'fake news'.",
+     "options": [],
+     "answer": "noticias falsas",
+     "accept": [
+      "noticia falsa",
+      "las noticias falsas"
+     ],
+     "hint": "Use the word for 'news' plus the adjective meaning 'false'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12g3usk1dz8r10",
+     "subject": "spa",
+     "type": "short",
+     "q": "Complete with one word: 'las redes ___' (social media).",
+     "options": [],
+     "answer": "sociales",
+     "accept": [],
+     "hint": "The adjective is very similar to English.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1it3lzj1kzrrzf",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Tomás dice: «Tengo hambre». Choose the correct reported speech: Tomás dice que ___ hambre.",
+     "options": [
+      "tiene",
+      "tenía",
+      "tuvo",
+      "tendré"
+     ],
+     "answer": "tiene",
+     "accept": [],
+     "hint": "The reporting verb is in the present tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roe6dn918aa26d",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Sara dijo: «Me gusta el programa». Choose the correct reported speech: Sara dijo que le ___ el programa.",
+     "options": [
+      "gustaba",
+      "gustará",
+      "guste",
+      "gustaría haber"
+     ],
+     "answer": "gustaba",
+     "accept": [],
+     "hint": "After 'dijo', the present moves back to the imperfect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1642m70clj846",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Luis dijo: «Vivo en Madrid». Choose the correct reported speech: Luis dijo que ___ en Madrid.",
+     "options": [
+      "vivía",
+      "viviré",
+      "viviría",
+      "viva"
+     ],
+     "answer": "vivía",
+     "accept": [],
+     "hint": "The present tense moves back one step.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "royjwp41jsw1yh",
+     "subject": "spa",
+     "type": "short",
+     "q": "Elena dijo: «Yo estoy lista». Complete with one pronoun: Elena dijo que ___ estaba lista.",
+     "options": [],
+     "answer": "ella",
+     "accept": [],
+     "hint": "The speaker is no longer 'I' when someone else reports it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryl40fomrkleg",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Me preguntó: «¿Dónde vives?». Choose the correct reported question: Me preguntó dónde ___.",
+     "options": [
+      "vivía",
+      "viviré",
+      "viviera",
+      "vivo"
+     ],
+     "answer": "vivía",
+     "accept": [],
+     "hint": "The question word stays; the verb moves back in time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1js9xiw1d3v8gt",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In reported speech, 'aquí' often becomes…",
+     "options": [
+      "allí",
+      "hoy",
+      "mañana",
+      "entonces"
+     ],
+     "answer": "allí",
+     "accept": [],
+     "hint": "The place is no longer 'here' for the person reporting.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsygwdu1gao4s5",
+     "subject": "spa",
+     "type": "mc",
+     "q": "'Una noticia falsa' is…",
+     "options": [
+      "a false news story",
+      "a short news story",
+      "an old newspaper",
+      "a weather report"
+     ],
+     "answer": "a false news story",
+     "accept": [],
+     "hint": "'Falsa' is a cognate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ricascq5h0u4y",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which source is usually the most reliable?",
+     "options": [
+      "un periódico con autores identificados y fuentes citadas",
+      "un mensaje anónimo en un grupo de chat",
+      "una cuenta sin nombre en redes sociales",
+      "un vídeo sin fecha"
+     ],
+     "answer": "un periódico con autores identificados y fuentes citadas",
+     "accept": [],
+     "hint": "Reliable sources say who wrote them and where facts come from.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1llgfoj1guwmet",
+     "subject": "spa",
+     "type": "mc",
+     "q": "A 'titular sensacionalista' uses…",
+     "options": [
+      "exaggerated words to attract attention",
+      "only numbers and dates",
+      "neutral, precise language",
+      "the name of the author"
+     ],
+     "answer": "exaggerated words to attract attention",
+     "accept": [],
+     "hint": "Think of headlines with many exclamation marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p7aevmrahoj",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What should you do before sharing a piece of news?",
+     "options": [
+      "verificar la información",
+      "compartirla enseguida",
+      "cambiar el titular",
+      "borrar la fuente"
+     ],
+     "answer": "verificar la información",
+     "accept": [],
+     "hint": "The verb means 'to check'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtivzhv12wsnq1",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write 3–5 sentences in Spanish: ¿Cómo sabes si una noticia es falsa?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention the source, the date and other media.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "tok": {
+   "topic": "Human sciences: models, prediction and research ethics",
+   "questions": [
+    {
+     "id": "r8s1bny1es5pf5",
+     "subject": "tok",
+     "type": "mc",
+     "q": "The model 'homo economicus' assumes that people are…",
+     "options": [
+      "rational and self-interested, maximising their own benefit",
+      "mainly driven by emotions and habits",
+      "always altruistic",
+      "unpredictable in every situation"
+     ],
+     "answer": "rational and self-interested, maximising their own benefit",
+     "accept": [],
+     "hint": "Think about how economic models predict choices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv9wu3s113nqfs",
+     "subject": "tok",
+     "type": "mc",
+     "q": "A model in the human sciences is best described as…",
+     "options": [
+      "a simplified representation of reality used to explain or predict",
+      "a perfect copy of human behaviour",
+      "a law that is never wrong",
+      "a personal opinion"
+     ],
+     "answer": "a simplified representation of reality used to explain or predict",
+     "accept": [],
+     "hint": "Models leave things out on purpose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tyk7p11lqthgd",
+     "subject": "tok",
+     "type": "mc",
+     "q": "The 'replication crisis' refers to…",
+     "options": [
+      "many published findings failing to reproduce when studies are repeated",
+      "a shortage of researchers",
+      "copying other people's essays",
+      "computers replacing experiments"
+     ],
+     "answer": "many published findings failing to reproduce when studies are repeated",
+     "accept": [],
+     "hint": "What happens when another team repeats the study?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r75c5rj66a3st",
+     "subject": "tok",
+     "type": "short",
+     "q": "What is the ethical principle that participants agree to take part after being told what a study involves?",
+     "options": [],
+     "answer": "informed consent",
+     "accept": [
+      "consent"
+     ],
+     "hint": "Two words: one about knowledge, one about agreeing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f2ozo61655kvp",
+     "subject": "tok",
+     "type": "short",
+     "q": "What is the term for repeating a study to check whether its results hold?",
+     "options": [],
+     "answer": "replication",
+     "accept": [
+      "replicating",
+      "replication study"
+     ],
+     "hint": "It is linked to the word 'replica'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6ex8gl1wfocdh",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which is a key reason why prediction is harder in the human sciences than in the natural sciences?",
+     "options": [
+      "People can change their behaviour in response to predictions about them",
+      "Humans follow fixed physical laws",
+      "Human scientists never use data",
+      "Natural sciences never make predictions"
+     ],
+     "answer": "People can change their behaviour in response to predictions about them",
+     "accept": [],
+     "hint": "Can a falling rock read a forecast about itself?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16uw8nt1f444ov",
+     "subject": "tok",
+     "type": "mc",
+     "q": "A prediction that causes itself to come true is called…",
+     "options": [
+      "a self-fulfilling prophecy",
+      "a null hypothesis",
+      "a control variable",
+      "a paradigm"
+     ],
+     "answer": "a self-fulfilling prophecy",
+     "accept": [],
+     "hint": "Imagine a forecast of a bank run causing a bank run.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c6t2pr16l3u9v",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Workers improve their performance simply because they know they are being studied. This is often called the…",
+     "options": [
+      "Hawthorne effect",
+      "placebo effect",
+      "halo effect",
+      "bystander effect"
+     ],
+     "answer": "Hawthorne effect",
+     "accept": [],
+     "hint": "It is named after a factory where it was observed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rubyv4k1dj5di4",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which is an example of the 'right to withdraw' in research ethics?",
+     "options": [
+      "A participant may leave a study at any time without penalty",
+      "Researchers can withdraw funding",
+      "Results are withdrawn if they are surprising",
+      "The researcher withdraws from the lab"
+     ],
+     "answer": "A participant may leave a study at any time without penalty",
+     "accept": [],
+     "hint": "Whose right is it?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tskhvwztq2y8",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Debriefing participants means…",
+     "options": [
+      "explaining the true purpose of the study afterwards",
+      "paying them before the study",
+      "hiding the results from them",
+      "giving them a test"
+     ],
+     "answer": "explaining the true purpose of the study afterwards",
+     "accept": [],
+     "hint": "It matters especially when deception was used.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwbol3ipqp5z1",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Behavioural economics challenges homo economicus mainly by showing that people…",
+     "options": [
+      "use mental shortcuts and show predictable biases",
+      "always calculate the best option",
+      "never respond to prices",
+      "make decisions randomly"
+     ],
+     "answer": "use mental shortcuts and show predictable biases",
+     "accept": [],
+     "hint": "Think about heuristics.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rdzrqo8cfvsd",
+     "subject": "tok",
+     "type": "mc",
+     "q": "'Publication bias' means that…",
+     "options": [
+      "studies with significant or positive results are more likely to be published",
+      "only famous researchers get published",
+      "journals publish every study",
+      "negative results are published first"
+     ],
+     "answer": "studies with significant or positive results are more likely to be published",
+     "accept": [],
+     "hint": "What happens to studies that find 'nothing'?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12kxsqt1th74vw",
+     "subject": "tok",
+     "type": "mc",
+     "q": "How can ethical constraints limit knowledge in the human sciences?",
+     "options": [
+      "Some experiments that could show cause and effect cannot be carried out on people",
+      "They make all research impossible",
+      "They force researchers to invent data",
+      "They only apply to natural sciences"
+     ],
+     "answer": "Some experiments that could show cause and effect cannot be carried out on people",
+     "accept": [],
+     "hint": "Think about experiments that would harm participants.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri4evm7cuggld",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which is a well-formed ToK knowledge question?",
+     "options": [
+      "To what extent can models of human behaviour produce reliable predictions?",
+      "What is the inflation rate this year?",
+      "Who invented the first economic model?",
+      "How many people took part in the survey?"
+     ],
+     "answer": "To what extent can models of human behaviour produce reliable predictions?",
+     "accept": [],
+     "hint": "Knowledge questions are open, contestable and about knowledge itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riicr1v18pxaxy",
+     "subject": "tok",
+     "type": "open",
+     "q": "Evaluate the claim that homo economicus is useful even though it is unrealistic. (3–5 sentences)",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh simplicity and predictive power against what the model leaves out.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19v9rzi1xejatx",
+     "subject": "tok",
+     "type": "open",
+     "q": "Discuss whether ethical constraints on research make the human sciences less reliable than the natural sciences. (3–5 sentences)",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider what is lost, what is gained and whether natural sciences also face limits.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
