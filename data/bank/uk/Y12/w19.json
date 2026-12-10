@@ -1506,6 +1506,979 @@
      "errors": []
     }
    ]
+  },
+  "comp-hl": {
+   "topic": "B3.2 Aggregation, composition, abstract classes and design patterns (HL)",
+   "questions": [
+    {
+     "id": "rj198uubjyvqt",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which relationship describes a 'has-a' link where the contained object can exist independently of the container?",
+     "options": [
+      "Aggregation",
+      "Composition",
+      "Inheritance",
+      "Polymorphism"
+     ],
+     "answer": "Aggregation",
+     "accept": [],
+     "hint": "Think about whether the part dies when the whole is destroyed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp69zbjt9gf4a",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A House object creates its own Room objects, and the rooms are destroyed when the house is destroyed. Which relationship is this?",
+     "options": [
+      "Composition",
+      "Aggregation",
+      "Inheritance",
+      "Encapsulation"
+     ],
+     "answer": "Composition",
+     "accept": [],
+     "hint": "The parts' lifetime depends entirely on the whole.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r57pj135uvx9w",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A Team object holds references to Player objects that are created elsewhere and can move to other teams. Which relationship is this?",
+     "options": [
+      "Aggregation",
+      "Composition",
+      "Inheritance",
+      "Overloading"
+     ],
+     "answer": "Aggregation",
+     "accept": [],
+     "hint": "Can a player still exist if the team is disbanded?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r82yg5b1m0w3u8",
+     "subject": "comp",
+     "type": "short",
+     "q": "What single-word term describes a class that cannot be instantiated and is intended only to be extended?",
+     "options": [],
+     "answer": "abstract",
+     "accept": [
+      "abstract class"
+     ],
+     "hint": "Java uses this keyword before 'class'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r167erql1f6jupq",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In Java, which statement about an interface is correct?",
+     "options": [
+      "A class can implement several interfaces",
+      "A class can extend several interfaces with the 'extends' keyword",
+      "An interface can be instantiated with 'new'",
+      "An interface must contain instance variables"
+     ],
+     "answer": "A class can implement several interfaces",
+     "accept": [],
+     "hint": "Java allows only one superclass but more flexibility for interfaces.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rubyqrr37dbpd",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A class Shape declares 'abstract double area();'. What must a concrete subclass Circle do?",
+     "options": [
+      "Provide an implementation of area()",
+      "Declare area() as private",
+      "Delete the area() method",
+      "Call super.area() only"
+     ],
+     "answer": "Provide an implementation of area()",
+     "accept": [],
+     "hint": "An abstract method has no body.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkunyaa187v80u",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which design pattern ensures that a class has only one instance and provides a global access point to it?",
+     "options": [
+      "Singleton",
+      "Observer",
+      "Factory",
+      "Adapter"
+     ],
+     "answer": "Singleton",
+     "accept": [],
+     "hint": "The name suggests 'just one'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl68hglpvee71",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which design pattern lets objects subscribe to be notified automatically when another object's state changes?",
+     "options": [
+      "Observer",
+      "Singleton",
+      "Decorator",
+      "Factory"
+     ],
+     "answer": "Observer",
+     "accept": [],
+     "hint": "Think of followers watching for updates.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r43vigm38gy1d",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which design pattern provides a method that creates objects without the client specifying the exact class to instantiate?",
+     "options": [
+      "Factory",
+      "Observer",
+      "Singleton",
+      "Iterator"
+     ],
+     "answer": "Factory",
+     "accept": [],
+     "hint": "Where are products made?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r97p2dt10gj7s1",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In UML class diagrams, how is composition usually shown?",
+     "options": [
+      "A line with a filled diamond at the whole",
+      "A line with a hollow diamond at the whole",
+      "A dashed line with an open arrow",
+      "A line with a hollow triangle"
+     ],
+     "answer": "A line with a filled diamond at the whole",
+     "accept": [],
+     "hint": "Aggregation uses the hollow version of this symbol.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13w21gt1tpkkme",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which UML symbol represents inheritance (generalisation)?",
+     "options": [
+      "A hollow triangle arrowhead pointing to the superclass",
+      "A filled diamond at the superclass",
+      "A dashed line with no arrow",
+      "A hollow diamond at the subclass"
+     ],
+     "answer": "A hollow triangle arrowhead pointing to the superclass",
+     "accept": [],
+     "hint": "It points 'up' to the more general class.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p55tnf1nvfrfr",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why might a programmer favour composition over inheritance?",
+     "options": [
+      "It reduces tight coupling and allows behaviour to change at runtime",
+      "It makes every method public",
+      "It removes the need for constructors",
+      "It always makes programs run faster"
+     ],
+     "answer": "It reduces tight coupling and allows behaviour to change at runtime",
+     "accept": [],
+     "hint": "Consider flexibility when requirements change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raauq5ya8fshg",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A Singleton is usually implemented with which feature?",
+     "options": [
+      "A private constructor and a static method returning the instance",
+      "A public constructor called many times",
+      "An abstract class with no methods",
+      "Multiple interfaces with the same name"
+     ],
+     "answer": "A private constructor and a static method returning the instance",
+     "accept": [],
+     "hint": "How do you stop other classes using 'new'?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmuey2ctlram3",
+     "subject": "comp",
+     "type": "open",
+     "q": "Distinguish between an abstract class and an interface in Java, giving one situation where each is more suitable.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider shared code, state and multiple implementation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r162slsf1cr62m5",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain one advantage and one disadvantage of using design patterns in a large software project.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about communication between developers and about complexity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12ypgn1p1bzty",
+     "subject": "comp",
+     "type": "open",
+     "q": "A library system has Library, Book and Page classes. Outline which relationships should be aggregation and which composition, justifying your choice.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Ask what happens to each part when its container is deleted.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-sl": {
+   "topic": "Pseudocode and trace tables for exam-style algorithms",
+   "questions": [
+    {
+     "id": "rdpau2o16qn4nm",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In IB pseudocode, what does the statement 'loop K from 1 to 4' do?",
+     "options": [
+      "Repeats the loop body with K = 1, 2, 3 and 4",
+      "Repeats the body with K = 1, 2 and 3",
+      "Repeats the body 5 times",
+      "Repeats until K equals 1"
+     ],
+     "answer": "Repeats the loop body with K = 1, 2, 3 and 4",
+     "accept": [],
+     "hint": "IB loops include both end values.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rptk37b5j1jzs",
+     "subject": "comp",
+     "type": "num",
+     "q": "What is output by this pseudocode?  X = 17   Y = 5   output X div Y",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "div gives the whole-number part of the division.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uj3ebf1y822wo",
+     "subject": "comp",
+     "type": "num",
+     "q": "What is output by this pseudocode?  X = 17   Y = 5   output X mod Y",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "mod gives the remainder.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ifbro1122to9q",
+     "subject": "comp",
+     "type": "short",
+     "q": "What is the name of the table used to record the values of variables step by step as an algorithm is dry-run?",
+     "options": [],
+     "answer": "trace table",
+     "accept": [
+      "a trace table",
+      "trace"
+     ],
+     "hint": "You 'trace' the program by hand.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c7zvyvsevs3o",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of a dry run?",
+     "options": [
+      "To find logic errors by following an algorithm by hand",
+      "To compile the code into machine code",
+      "To measure the program's speed",
+      "To test the hardware"
+     ],
+     "answer": "To find logic errors by following an algorithm by hand",
+     "accept": [],
+     "hint": "No computer is needed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rftnqgl111wjul",
+     "subject": "comp",
+     "type": "num",
+     "q": "Trace this algorithm and give the final value of T.  T = 0   loop I from 1 to 5   T = T + I   end loop",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Add each value of I in turn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhvuoal1mak1af",
+     "subject": "comp",
+     "type": "num",
+     "q": "Trace and give the output.  N = 1   loop while N < 50   N = N * 3   end loop   output N",
+     "options": [],
+     "answer": "81",
+     "accept": [],
+     "hint": "List N after each pass: 3, 9, ...",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g4rcuem0zfmj",
+     "subject": "comp",
+     "type": "num",
+     "q": "Trace and give the output.  C = 0   loop K from 0 to 9   if K mod 3 = 0 then C = C + 1 end if   end loop   output C",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Which numbers from 0 to 9 are multiples of 3?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1guw52d17h5y4h",
+     "subject": "comp",
+     "type": "num",
+     "q": "Array A = [4, 9, 2, 7, 5]. Trace and give the output.  M = A[0]   loop I from 1 to 4   if A[I] > M then M = A[I] end if   end loop   output M",
+     "options": [],
+     "answer": "9",
+     "accept": [],
+     "hint": "M keeps the largest value seen so far.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k1hrwapd7djf",
+     "subject": "comp",
+     "type": "num",
+     "q": "Array A = [3, 8, 1, 6]. What is output?  S = 0   loop I from 0 to 3   if A[I] mod 2 = 0 then S = S + A[I] end if   end loop   output S",
+     "options": [],
+     "answer": "14",
+     "accept": [],
+     "hint": "Only the even elements are added.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e1nll1v8h9kg",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is output by: X = 10   if X > 5 AND X < 8 then output \"A\" else output \"B\" end if",
+     "options": [
+      "B",
+      "A",
+      "AB",
+      "Nothing"
+     ],
+     "answer": "B",
+     "accept": [],
+     "hint": "Both conditions must be true for AND.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcixir7hpv7on",
+     "subject": "comp",
+     "type": "num",
+     "q": "Trace and give the output.  P = 1   loop I from 1 to 4   P = P * 2   end loop   output P",
+     "options": [],
+     "answer": "16",
+     "accept": [],
+     "hint": "The value doubles on each pass.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9uvxb1irvsbh",
+     "subject": "comp",
+     "type": "num",
+     "q": "Trace and give the output.  X = 20   Y = 0   loop while X > 1   X = X div 2   Y = Y + 1   end loop   output Y",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "X goes 20, 10, 5, 2, 1: count the passes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3xgndihbojkx",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which pseudocode correctly swaps the values of A and B?",
+     "options": [
+      "T = A   A = B   B = T",
+      "A = B   B = A",
+      "A = A + B   B = A",
+      "T = A   B = T   A = B"
+     ],
+     "answer": "T = A   A = B   B = T",
+     "accept": [],
+     "hint": "You need somewhere to keep one value safe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvk5lpd19arjg0",
+     "subject": "comp",
+     "type": "open",
+     "q": "Construct a trace table for: N = 5   F = 1   loop while N > 1   F = F * N   N = N - 1   end loop   output F, and state the output.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use columns for N, F and output; the result is a factorial.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqo4zmv1fqo2m1",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why trace tables are useful when checking an algorithm that contains a loop.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about off-by-one errors and the loop's stopping condition.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-hl": {
+   "topic": "Measuring economic activity: GDP, GNI and real values — HL: monopoly",
+   "questions": [
+    {
+     "id": "r1x7p3zsj4t9wt",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which definition best describes gross domestic product (GDP)?",
+     "options": [
+      "The total value of final goods and services produced within a country in a given period",
+      "The total income earned by a country's citizens anywhere in the world",
+      "The total value of all exports minus imports",
+      "The total amount of money in circulation"
+     ],
+     "answer": "The total value of final goods and services produced within a country in a given period",
+     "accept": [],
+     "hint": "Focus on the word 'domestic'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpagdd91hc2y36",
+     "subject": "econ",
+     "type": "mc",
+     "q": "How is gross national income (GNI) calculated from GDP?",
+     "options": [
+      "GDP plus income earned abroad by residents minus income paid to foreign residents",
+      "GDP minus depreciation",
+      "GDP divided by population",
+      "GDP plus government spending"
+     ],
+     "answer": "GDP plus income earned abroad by residents minus income paid to foreign residents",
+     "accept": [],
+     "hint": "Think about net income from abroad.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcu2e74z8mtez",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is the difference between nominal GDP and real GDP?",
+     "options": [
+      "Real GDP is adjusted for changes in the price level",
+      "Nominal GDP is adjusted for inflation",
+      "Real GDP excludes services",
+      "Nominal GDP is measured per person"
+     ],
+     "answer": "Real GDP is adjusted for changes in the price level",
+     "accept": [],
+     "hint": "Which one removes the effect of inflation?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6hgoe6vkwlht",
+     "subject": "econ",
+     "type": "num",
+     "q": "Nominal GDP is $600 billion and the GDP deflator is 120 (base year = 100). Calculate real GDP in $ billion.",
+     "options": [],
+     "answer": "500",
+     "accept": [],
+     "hint": "Real GDP = nominal GDP ÷ deflator × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkg3i3910zxscw",
+     "subject": "econ",
+     "type": "num",
+     "q": "Nominal GDP is $880 billion and the price deflator is 110. Calculate real GDP in $ billion.",
+     "options": [],
+     "answer": "800",
+     "accept": [],
+     "hint": "Divide by the deflator, then multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrmtmlc14diy37",
+     "subject": "econ",
+     "type": "num",
+     "q": "A country's GDP is $300 billion and its population is 15 million. Calculate GDP per capita in dollars.",
+     "options": [],
+     "answer": "20000",
+     "accept": [],
+     "hint": "Divide total GDP by the number of people.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcchg6ovwqq38",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is included in GDP?",
+     "options": [
+      "A new car produced this year",
+      "Unpaid housework",
+      "A second-hand house sold this year",
+      "Steel used to make cars that are also counted"
+     ],
+     "answer": "A new car produced this year",
+     "accept": [],
+     "hint": "GDP counts only final goods and services produced in the period.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg0mf3v1ydj93c",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a limitation of using GDP to compare living standards?",
+     "options": [
+      "It ignores the distribution of income",
+      "It includes all leisure time",
+      "It is adjusted for pollution",
+      "It counts the informal economy fully"
+     ],
+     "answer": "It ignores the distribution of income",
+     "accept": [],
+     "hint": "Two countries with equal GDP per capita can differ greatly in inequality.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19eaw9qkashs7",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why is GDP per capita at purchasing power parity (PPP) used in international comparisons?",
+     "options": [
+      "It adjusts for differences in the cost of living between countries",
+      "It removes the effect of population",
+      "It measures only exports",
+      "It includes environmental damage"
+     ],
+     "answer": "It adjusts for differences in the cost of living between countries",
+     "accept": [],
+     "hint": "A dollar buys different amounts in different countries.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hznz976iunfw",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which phase of the business cycle is characterised by two consecutive quarters of falling real GDP?",
+     "options": [
+      "Recession",
+      "Boom",
+      "Recovery",
+      "Peak"
+     ],
+     "answer": "Recession",
+     "accept": [],
+     "hint": "This is the common technical definition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "revh6avx14o22",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the theory of the firm, a monopoly is best described as:",
+     "options": [
+      "A single firm supplying the whole market with high barriers to entry",
+      "Many firms selling identical products",
+      "A few interdependent large firms",
+      "Many firms selling differentiated products"
+     ],
+     "answer": "A single firm supplying the whole market with high barriers to entry",
+     "accept": [],
+     "hint": "Think 'mono' = one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpc12s8znf056",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A profit-maximising monopolist chooses output where:",
+     "options": [
+      "Marginal revenue equals marginal cost",
+      "Price equals marginal cost",
+      "Average revenue equals average cost",
+      "Total revenue is maximised"
+     ],
+     "answer": "Marginal revenue equals marginal cost",
+     "accept": [],
+     "hint": "This is the profit-maximising rule for all firms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj00rp71a6mvom",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an example of a natural monopoly?",
+     "options": [
+      "A national water distribution network",
+      "A local hairdresser",
+      "A wheat farm",
+      "A clothing shop"
+     ],
+     "answer": "A national water distribution network",
+     "accept": [],
+     "hint": "Very high fixed costs make one supplier most efficient.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rii8njy7tk8g4",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why is a natural monopoly able to produce at lower average cost than several competing firms?",
+     "options": [
+      "Economies of scale continue over the whole range of market demand",
+      "It pays lower wages than other firms",
+      "It is subsidised by consumers",
+      "Its marginal cost is always zero"
+     ],
+     "answer": "Economies of scale continue over the whole range of market demand",
+     "accept": [],
+     "hint": "Look at the long-run average cost curve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nnfp3m1yleccj",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain how barriers to entry allow a monopolist to earn abnormal profit in the long run.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Refer to economies of scale, legal barriers or control of resources.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9obsa21shp4lh",
+     "subject": "econ",
+     "type": "open",
+     "q": "Using the concept of allocative efficiency, explain why monopoly may lead to a welfare loss compared with perfect competition.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare price with marginal cost at the monopolist's output.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-sl": {
+   "topic": "Measuring economic activity: GDP, GNI and real values",
+   "questions": [
+    {
+     "id": "r1mfp69dfi7ep8",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which definition best describes gross domestic product (GDP)?",
+     "options": [
+      "The total value of final goods and services produced within a country in a given period",
+      "The total income earned by a country's citizens anywhere in the world",
+      "The total value of all exports minus imports",
+      "The total amount of money in circulation"
+     ],
+     "answer": "The total value of final goods and services produced within a country in a given period",
+     "accept": [],
+     "hint": "Focus on the word 'domestic'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfnaiowuhj0xv",
+     "subject": "econ",
+     "type": "mc",
+     "q": "How is gross national income (GNI) calculated from GDP?",
+     "options": [
+      "GDP plus income earned abroad by residents minus income paid to foreign residents",
+      "GDP minus depreciation",
+      "GDP divided by population",
+      "GDP plus government spending"
+     ],
+     "answer": "GDP plus income earned abroad by residents minus income paid to foreign residents",
+     "accept": [],
+     "hint": "Think about net income from abroad.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ehlh279nu430",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is the difference between nominal GDP and real GDP?",
+     "options": [
+      "Real GDP is adjusted for changes in the price level",
+      "Nominal GDP is adjusted for inflation",
+      "Real GDP excludes services",
+      "Nominal GDP is measured per person"
+     ],
+     "answer": "Real GDP is adjusted for changes in the price level",
+     "accept": [],
+     "hint": "Which one removes the effect of inflation?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rewuclx1vndyi6",
+     "subject": "econ",
+     "type": "num",
+     "q": "Nominal GDP is $600 billion and the GDP deflator is 120 (base year = 100). Calculate real GDP in $ billion.",
+     "options": [],
+     "answer": "500",
+     "accept": [],
+     "hint": "Real GDP = nominal GDP ÷ deflator × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2l1b861vf8vgr",
+     "subject": "econ",
+     "type": "num",
+     "q": "Nominal GDP is $880 billion and the price deflator is 110. Calculate real GDP in $ billion.",
+     "options": [],
+     "answer": "800",
+     "accept": [],
+     "hint": "Divide by the deflator, then multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s9610ldz4jpy",
+     "subject": "econ",
+     "type": "num",
+     "q": "A country's GDP is $300 billion and its population is 15 million. Calculate GDP per capita in dollars.",
+     "options": [],
+     "answer": "20000",
+     "accept": [],
+     "hint": "Divide total GDP by the number of people.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ilvd9x15gmuy9",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is included in GDP?",
+     "options": [
+      "A new car produced this year",
+      "Unpaid housework",
+      "A second-hand house sold this year",
+      "Steel used to make cars that are also counted"
+     ],
+     "answer": "A new car produced this year",
+     "accept": [],
+     "hint": "GDP counts only final goods and services produced in the period.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s17uviw1ndd9",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a limitation of using GDP to compare living standards?",
+     "options": [
+      "It ignores the distribution of income",
+      "It includes all leisure time",
+      "It is adjusted for pollution",
+      "It counts the informal economy fully"
+     ],
+     "answer": "It ignores the distribution of income",
+     "accept": [],
+     "hint": "Two countries with equal GDP per capita can differ greatly in inequality.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwm4hxh1pht77k",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why is GDP per capita at purchasing power parity (PPP) used in international comparisons?",
+     "options": [
+      "It adjusts for differences in the cost of living between countries",
+      "It removes the effect of population",
+      "It measures only exports",
+      "It includes environmental damage"
+     ],
+     "answer": "It adjusts for differences in the cost of living between countries",
+     "accept": [],
+     "hint": "A dollar buys different amounts in different countries.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14soiy1enuvh",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which phase of the business cycle is characterised by two consecutive quarters of falling real GDP?",
+     "options": [
+      "Recession",
+      "Boom",
+      "Recovery",
+      "Peak"
+     ],
+     "answer": "Recession",
+     "accept": [],
+     "hint": "This is the common technical definition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f7i23q1b1cokf",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Using the expenditure method, GDP equals:",
+     "options": [
+      "C + I + G + (X − M)",
+      "C + S + T",
+      "Wages + rent + interest + profit",
+      "Output minus imports only"
+     ],
+     "answer": "C + I + G + (X − M)",
+     "accept": [],
+     "hint": "Consumption, investment, government spending and net exports.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1icv72k1o3pulz",
+     "subject": "econ",
+     "type": "num",
+     "q": "Real GDP rises from $400 billion to $420 billion. Calculate the economic growth rate as a percentage.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Change ÷ original value × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsgnxet10pg0u5",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If nominal GDP rose by 6% and the price level rose by 4%, approximately how much did real GDP grow?",
+     "options": [
+      "2%",
+      "10%",
+      "4%",
+      "6%"
+     ],
+     "answer": "2%",
+     "accept": [],
+     "hint": "Remove the inflation from the nominal change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12av39b4ri0cl",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain two reasons why GDP may underestimate the true level of economic activity in a country.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the informal economy and non-market production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfzwkhz19ccdkw",
+     "subject": "econ",
+     "type": "open",
+     "q": "Distinguish between GDP and GNI, and suggest why a country with large foreign-owned factories may have GNI lower than GDP.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Where do the profits from those factories go?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bqttpw17lwjgb",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain why real GDP per capita is a better measure of changes in living standards over time than nominal GDP.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about both inflation and population growth.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
