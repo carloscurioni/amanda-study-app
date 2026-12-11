@@ -2352,5 +2352,899 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "Teca e o Varal de Cordel",
+   "premise": "Teca, de dez anos, ajuda o avô Lourival na barraca de cordel da feira e decide escrever o seu próprio folheto. Com o avô aprende a sextilha, a rima e a métrica; com a vizinha Dona Zefa, a xilogravura da capa; até ver a sua história pendurada no barbante.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O varal de histórias",
+     "synopsis": "Teca ajuda o avô Lourival na barraca de cordel da feira e descobre de onde vem o nome dessa literatura. O avô lê uma estrofe em voz alta e conquista um freguês.",
+     "text": "Todo domingo, Teca acordava cedo para ir à feira com o avô Lourival. Ela gostava do cheiro de tapioca, das bancas de frutas coloridas e, principalmente, da barraca do avô, que não vendia fruta nem comida. Vendia histórias.\nEntre duas estacas de madeira, o avô esticava um barbante comprido. Depois, pendurava nele dezenas de livrinhos finos, de papel simples, dobrados ao meio. Os livrinhos balançavam com o vento, como roupas num varal.\n— Vô, por que o senhor pendura os folhetos assim? — perguntou Teca, prendendo mais um com um pregador.\n— Porque é assim há muito tempo, minha neta. Esse barbante também se chama cordão, ou cordel. Os folhetos ficavam pendurados no cordel, e o povo começou a chamar essas histórias de literatura de cordel.\nTeca olhou para o barbante com outros olhos. Nunca tinha pensado que um fio tão simples pudesse dar nome a um tipo de literatura.\nLogo chegou o primeiro freguês, um rapaz de chapéu de palha.\n— Seu Lourival, tem história nova?\n— Tem, sim! Mas história de cordel não se lê calado. Escute só.\nO avô puxou um folheto, abriu na primeira página e começou a ler alto, quase cantando:\n\"Vou contar uma história / de um menino sonhador / que queria ver o mar / e virar navegador. / Atravessou o sertão / com coragem e muito amor.\"\nAs pessoas que passavam pararam para escutar. Uma senhora bateu palmas no ritmo, e um menino repetiu a última linha baixinho. Quando o avô terminou a estrofe, o rapaz já estava com a moeda na mão.\n— Vou levar! Quero saber se ele chega ao mar.\nTeca riu. Ela percebeu que o avô não vendia só papel: vendia a vontade de saber o resto.\nNo fim da feira, enquanto desmontavam a barraca, ela enrolou o barbante com cuidado.\n— Vô, um dia eu quero escrever um cordel também.\nO avô piscou para ela.\n— Então a gente começa amanhã mesmo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a barraca do avô vendia?",
+       "options": [
+        "Folhetos de histórias",
+        "Frutas coloridas",
+        "Tapioca",
+        "Chapéus de palha"
+       ],
+       "answer": "Folhetos de histórias",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que dia da semana Teca ia à feira com o avô?",
+       "options": [],
+       "answer": "domingo",
+       "accept": [
+        "no domingo",
+        "aos domingos",
+        "todo domingo"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o avô pendurava os folhetos?",
+       "options": [
+        "Num barbante esticado entre duas estacas",
+        "Numa prateleira de madeira",
+        "Dentro de uma caixa",
+        "Na parede de uma loja"
+       ],
+       "answer": "Num barbante esticado entre duas estacas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de onde vem o nome \"literatura de cordel\"?",
+       "options": [
+        "Do cordão onde os folhetos ficavam pendurados",
+        "Do nome de um poeta famoso",
+        "De uma cidade do sertão",
+        "Da cor dos folhetos"
+       ],
+       "answer": "Do cordão onde os folhetos ficavam pendurados",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como o avô leu a história para o freguês?",
+       "options": [
+        "Em voz alta, quase cantando",
+        "Em silêncio",
+        "Cochichando no ouvido dele",
+        "Escrevendo num quadro"
+       ],
+       "answer": "Em voz alta, quase cantando",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o menino da história do folheto queria ver o quê?",
+       "options": [],
+       "answer": "o mar",
+       "accept": [
+        "mar"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Teca percebeu sobre o trabalho do avô?",
+       "options": [
+        "Que ele vendia a vontade de saber o resto da história",
+        "Que ele preferia vender frutas",
+        "Que os folhetos eram caros demais",
+        "Que ninguém gostava de cordel"
+       ],
+       "answer": "Que ele vendia a vontade de saber o resto da história",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que as pessoas pararam para escutar o avô ler?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Seis versos e três rimas",
+     "synopsis": "O avô ensina a Teca que a estrofe mais comum do cordel é a sextilha, com rimas no segundo, quarto e sexto versos. Teca escreve sua primeira estrofe sobre uma pipa azul.",
+     "text": "Na segunda-feira, Teca chegou da escola e foi direto para a varanda, onde o avô consertava uma rede.\n— Vô, já tenho a ideia do meu cordel! Vai ser sobre uma pipa que voa até a lua.\n— Ideia boa. Mas, antes de voar, a gente precisa aprender a construir a pipa — disse o avô, rindo. — No cordel, a estrofe mais usada tem seis versos. Ela se chama sextilha.\nEle abriu um folheto e mostrou uma estrofe. Teca contou as linhas com o dedo: uma, duas, três, quatro, cinco, seis.\n— E verso é cada linha? — ela quis confirmar.\n— Isso mesmo. Agora leia só o final do segundo, do quarto e do sexto verso.\nTeca leu: \"sonhador\", \"navegador\", \"amor\".\n— Rimam! — exclamou.\n— Pois é. Na sextilha, o segundo, o quarto e o sexto versos rimam entre si. O primeiro, o terceiro e o quinto ficam livres.\nTeca correu buscar o caderno e escreveu \"pipa\" no alto da página. Depois tentou achar rimas para \"lua\".\n— Rua, sua, nua, flutua... — listou. — Flutua é a mais bonita!\n— É sim. Rima boa é aquela que combina com a história, não só com o som.\nEla passou a tarde inventando versos. Alguns rimavam, outros não. Quando o sol começou a se pôr, mostrou ao avô a sua primeira sextilha:\n\"Eu tenho uma pipa azul / feita de papel e cola / que num dia de verão / passou bem lá por cima do telhado da escola / e o vento, de brincadeira, / levou para longe a bola.\"\nO avô leu em voz alta, contou nos dedos e sorriu.\n— As rimas estão no lugar certo: cola, escola, bola. Parabéns! Mas tem um verso comprido demais aí. Amanhã eu te ensino a medir.\n— Medir verso? Com régua? — perguntou Teca, espantada.\n— Com régua, não. Com os dedos e com o ouvido — respondeu o avô, misterioso.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que Teca queria escrever o seu cordel?",
+       "options": [
+        "Uma pipa que voa até a lua",
+        "Um menino que queria ver o mar",
+        "Um gato perdido",
+        "Uma feira no sertão"
+       ],
+       "answer": "Uma pipa que voa até a lua",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos versos tem uma sextilha?",
+       "options": [],
+       "answer": "seis",
+       "accept": [
+        "6",
+        "seis versos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chama cada linha de uma estrofe?",
+       "options": [],
+       "answer": "verso",
+       "accept": [
+        "um verso",
+        "versos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais versos rimam entre si numa sextilha?",
+       "options": [
+        "O segundo, o quarto e o sexto",
+        "O primeiro, o segundo e o terceiro",
+        "Todos os seis",
+        "Só o primeiro e o último"
+       ],
+       "answer": "O segundo, o quarto e o sexto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual rima para \"lua\" Teca achou mais bonita?",
+       "options": [
+        "Flutua",
+        "Rua",
+        "Sua",
+        "Nua"
+       ],
+       "answer": "Flutua",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais palavras rimam na sextilha de Teca?",
+       "options": [
+        "Cola, escola e bola",
+        "Azul, verão e vento",
+        "Pipa, papel e dia",
+        "Brincadeira, longe e pipa"
+       ],
+       "answer": "Cola, escola e bola",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o avô quis dizer com \"medir\" o verso?",
+       "options": [
+        "Contar os sons do verso com os dedos e o ouvido",
+        "Usar uma régua no papel",
+        "Pesar o caderno",
+        "Ver quantas páginas o cordel tem"
+       ],
+       "answer": "Contar os sons do verso com os dedos e o ouvido",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô disse que rima boa combina com a história, e não só com o som?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: Contando nos dedos",
+     "synopsis": "O avô ensina Teca a contar sílabas poéticas até a última sílaba forte. Ela descobre que o cordel usa versos de sete sílabas e conserta o verso comprido demais.",
+     "text": "Na terça-feira, o avô esperava Teca com o caderno dela aberto na mesa da cozinha.\n— Hoje vamos medir versos. No cordel, a gente não conta letras nem palavras. A gente conta sílabas poéticas, os pedacinhos de som que a voz faz.\n— E como se conta?\n— Fale devagar, batendo um dedo na mesa a cada pedaço. E conte só até a última sílaba forte do verso.\nO avô leu o primeiro verso do folheto do menino sonhador, batendo os dedos: \"Vou / con / tar / u / ma / his / tó...\" e parou.\n— Sete! O pedacinho \"ria\", que vem depois da sílaba forte, não entra na conta. Quase todo cordel usa versos de sete sílabas. É isso que dá o balanço da leitura.\nTeca experimentou com o seu primeiro verso: \"Eu / te / nho u / ma / pi / pa a / zul\".\n— Espere, vô. O \"nho\" e o \"u\" viraram um pedaço só?\n— Viraram. Quando uma palavra termina em vogal e a seguinte começa com vogal, a voz junta as duas. Fale rápido e você vai ouvir.\nTeca repetiu várias vezes e percebeu que era verdade. Seu primeiro verso tinha sete sílabas! Mas, quando chegou ao quarto verso, \"passou bem lá por cima do telhado da escola\", perdeu a conta no meio do caminho.\n— Esse está comprido demais. A leitura tropeça nele — disse o avô. — Tente tirar alguma coisa sem perder a ideia.\nEla riscou, apagou e tentou de novo. Primeiro escreveu \"por cima da escola\". Contou: \"por / ci / ma / da es / co\".\n— Cinco... faltam dois.\n— Então acrescente uma palavrinha.\nTeca pensou, pensou e escreveu: \"por cima da minha escola\". Bateu os dedos: \"por / ci / ma / da / mi / nha es / co\".\n— Sete! — gritou.\nO avô bateu palmas devagar.\n— Agora o verso anda no mesmo passo dos outros. Cordel é como música: se um verso corre e o outro arrasta, a gente perde o ritmo.\nNaquela noite, antes de dormir, Teca ainda contava sílabas no travesseiro, batendo de leve os dedos no lençol.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que se conta para medir um verso de cordel?",
+       "options": [
+        "Sílabas poéticas",
+        "Letras",
+        "Palavras",
+        "Linhas"
+       ],
+       "answer": "Sílabas poéticas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, até onde se contam as sílabas de um verso?",
+       "options": [
+        "Até a última sílaba forte",
+        "Até a última letra",
+        "Até a primeira vírgula",
+        "Até a primeira rima"
+       ],
+       "answer": "Até a última sílaba forte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Teca fazia com os dedos ao contar?",
+       "options": [
+        "Batia na mesa a cada pedaço de som",
+        "Contava as letras escritas",
+        "Apontava para as rimas",
+        "Segurava o lápis"
+       ],
+       "answer": "Batia na mesa a cada pedaço de som",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas sílabas tem o verso usado em quase todo cordel?",
+       "options": [],
+       "answer": "sete",
+       "accept": [
+        "7",
+        "sete sílabas"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que acontece quando uma palavra termina em vogal e a seguinte começa com vogal?",
+       "options": [
+        "A voz junta as duas num só pedaço",
+        "As duas palavras são apagadas",
+        "Conta-se uma sílaba a mais",
+        "O verso precisa de rima"
+       ],
+       "answer": "A voz junta as duas num só pedaço",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantas sílabas tinha a primeira tentativa de Teca, \"por cima da escola\"?",
+       "options": [
+        "Cinco",
+        "Sete",
+        "Nove",
+        "Três"
+       ],
+       "answer": "Cinco",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como ficou o verso consertado?",
+       "options": [
+        "Por cima da minha escola",
+        "Passou por cima da escola",
+        "Bem lá em cima da escola",
+        "Por cima do telhado"
+       ],
+       "answer": "Por cima da minha escola",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô comparou o cordel com a música?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A madeira que vira desenho",
+     "synopsis": "Teca conhece o ateliê de Dona Zefa, que faz xilogravuras para as capas dos folhetos. Ela aprende que a gravura sai espelhada e entalha suas primeiras letras.",
+     "text": "No sábado, o avô levou Teca à casa de Dona Zefa, a vizinha que fazia as capas dos folhetos. A casa cheirava a madeira e a tinta. Em cima da mesa havia pedaços de madeira lisa, goivas de cabo curto e um rolo de borracha.\n— Dona Zefa faz xilogravura — explicou o avô. — \"Xilo\" quer dizer madeira. É uma gravura feita na madeira.\nDona Zefa mostrou um bloco já pronto. Nele havia um vaqueiro montado num jumento, todo entalhado.\n— Primeiro eu desenho na madeira — contou ela. — Depois, com a goiva, tiro a madeira de tudo o que eu quero que fique branco. A parte que sobra alta é a que recebe tinta.\nEla passou o rolo na tinta preta e depois sobre a madeira. Colocou uma folha de papel por cima e esfregou com uma colher de pau. Quando levantou o papel, lá estava o vaqueiro, preto sobre branco, com linhas fortes.\n— Que lindo! — disse Teca. — Mas o vaqueiro está olhando para o outro lado!\nDona Zefa riu.\n— Boa observação. A gravura sai sempre ao contrário, como num espelho. Se eu quiser escrever um nome, tenho que entalhar as letras de trás para a frente.\nTeca quis experimentar. Dona Zefa deu a ela um pedaço pequeno de madeira mole e ensinou a segurar a goiva sempre empurrando para longe do corpo, para não se machucar. Teca entalhou um T bem grande. Quando imprimiu, o T saiu certinho, porque é igual dos dois lados. Depois tentou um E... e ele saiu virado.\n— Ih, saiu ao contrário!\n— Faz parte. Todo gravador já errou assim — consolou Dona Zefa.\nNo caminho de volta, o avô contou que muitas capas de cordel trazem xilogravuras porque era um jeito barato e bonito de ilustrar os folhetos.\n— A capa mostra uma cena da história, para chamar o leitor — disse ele.\nTeca olhou para o seu E virado e já começou a imaginar a pipa azul na capa do seu cordel.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem fazia as capas dos folhetos?",
+       "options": [],
+       "answer": "Dona Zefa",
+       "accept": [
+        "zefa",
+        "a vizinha",
+        "vizinha"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que quer dizer \"xilo\"?",
+       "options": [
+        "Madeira",
+        "Papel",
+        "Tinta",
+        "Desenho"
+       ],
+       "answer": "Madeira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que figura estava no bloco de Dona Zefa?",
+       "options": [
+        "Um vaqueiro montado num jumento",
+        "Uma pipa azul",
+        "Um barco no mar",
+        "Uma feira cheia de gente"
+       ],
+       "answer": "Um vaqueiro montado num jumento",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que parte da madeira recebe tinta?",
+       "options": [
+        "A parte que sobra alta",
+        "A parte que foi cavada",
+        "Só as bordas",
+        "O lado de trás"
+       ],
+       "answer": "A parte que sobra alta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o vaqueiro impresso olhava para o outro lado?",
+       "options": [
+        "Porque a gravura sai ao contrário, como num espelho",
+        "Porque Dona Zefa errou o desenho",
+        "Porque o papel estava de cabeça para baixo",
+        "Porque a tinta escorreu"
+       ],
+       "answer": "Porque a gravura sai ao contrário, como num espelho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual letra Teca imprimiu e saiu certinha?",
+       "options": [],
+       "answer": "T",
+       "accept": [
+        "a letra T"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que muitas capas de cordel têm xilogravura?",
+       "options": [
+        "Era um jeito barato e bonito de ilustrar",
+        "Era uma regra da feira",
+        "Os poetas não sabiam desenhar",
+        "O papel não aceitava outra tinta"
+       ],
+       "answer": "Era um jeito barato e bonito de ilustrar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Dona Zefa disse que todo gravador já errou assim?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Ler com o corpo inteiro",
+     "synopsis": "Teca vai ler seu cordel num sarau da escola. Com o avô, aprende a ler devagar, com pausas e ritmo, e conquista a turma.",
+     "text": "Na escola, a professora Rosana anunciou que a turma faria um sarau de poesia na sexta-feira. Cada aluno poderia ler um poema de que gostasse. Teca levantou a mão na hora.\n— Posso ler um cordel? Meu avô está me ensinando a fazer.\n— Claro! Vai ser ótimo — respondeu a professora.\nNaquela tarde, Teca ensaiou na varanda. Leu a sua estrofe tão depressa que as palavras se embolaram.\n— Calma, menina! — disse o avô. — Cordel não é corrida. Ele nasceu para ser falado e ouvido, muitas vezes na feira, no meio do barulho. A pessoa precisa entender cada palavra.\nEle mostrou como fazer: respirou fundo, olhou para uma plateia imaginária e leu devagar, dando um pouco mais de força às sílabas fortes. No fim de cada verso, fazia uma pausa curta. No fim da estrofe, uma pausa maior.\n— Está ouvindo o balanço? Os versos de sete sílabas têm um jeito de música, e a última sílaba forte de cada verso marca o passo. Deixe o ritmo te levar.\nTeca tentou de novo. Desta vez, bateu o pé de leve marcando o compasso. As rimas apareceram claras no fim dos versos: cola, escola, bola.\n— Agora olhe para quem está ouvindo — continuou o avô. — E use a voz: mais forte na parte animada, mais baixinho na parte de suspense.\nEla ensaiou na frente do espelho, para o gato e até para a vizinha que passava na calçada.\nNa sexta-feira, quando chegou a sua vez, Teca sentiu as mãos frias. Respirou fundo, como o avô tinha ensinado, e começou. No terceiro verso, já não estava mais nervosa. A turma começou a bater palmas no ritmo, sem ninguém pedir.\nQuando ela terminou, Caio, seu colega de mesa, gritou:\n— Lê de novo!\nTeca sorriu. Agora ela entendia por que o avô dizia que cordel se lê com o corpo inteiro.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a turma faria na sexta-feira?",
+       "options": [
+        "Um sarau de poesia",
+        "Uma feira de ciências",
+        "Um passeio à feira",
+        "Uma prova de matemática"
+       ],
+       "answer": "Um sarau de poesia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o problema do primeiro ensaio de Teca?",
+       "options": [
+        "Ela leu depressa demais",
+        "Ela esqueceu o caderno",
+        "Ela leu baixo demais",
+        "Ela perdeu a voz"
+       ],
+       "answer": "Ela leu depressa demais",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo o avô, onde o cordel muitas vezes era falado?",
+       "options": [
+        "Na feira, no meio do barulho",
+        "Em bibliotecas silenciosas",
+        "Só dentro de casa",
+        "Em navios"
+       ],
+       "answer": "Na feira, no meio do barulho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o avô fazia a pausa maior?",
+       "options": [
+        "No fim da estrofe",
+        "No meio de cada palavra",
+        "Antes do primeiro verso",
+        "Depois de cada sílaba"
+       ],
+       "answer": "No fim da estrofe",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que Teca bateu de leve para marcar o compasso?",
+       "options": [],
+       "answer": "o pé",
+       "accept": [
+        "pé",
+        "pe",
+        "o pe"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem gritou \"Lê de novo!\"?",
+       "options": [],
+       "answer": "Caio",
+       "accept": [
+        "o caio"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que a turma gostou da leitura?",
+       "options": [
+        "Bateram palmas no ritmo sem ninguém pedir",
+        "Ficaram em silêncio",
+        "Foram para o recreio",
+        "Pediram outro poema"
+       ],
+       "answer": "Bateram palmas no ritmo sem ninguém pedir",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Teca deixou de ficar nervosa no terceiro verso?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A capa da pipa",
+     "synopsis": "Com o cordel pronto, Teca faz a xilogravura da capa. Um erro ao entalhar transforma a cena, e ela ajusta a história para que palavra e imagem combinem.",
+     "text": "Depois de duas semanas de trabalho, o cordel de Teca estava pronto: oito sextilhas contando a viagem da pipa azul até a lua. Faltava só a capa.\n— Capa de cordel tem que ter xilogravura — decidiu ela, e foi correndo para a casa de Dona Zefa.\n— Qual cena você vai mostrar? — perguntou a vizinha.\nTeca pensou. Podia desenhar a escola, a bola, o vento... mas escolheu o momento mais importante: a pipa chegando perto da lua.\n— Ótima escolha. A capa é um convite. Quem olha precisa ficar curioso para ler.\nTeca desenhou a cena com lápis num bloco de madeira mole. Lembrando que a gravura sai espelhada, desenhou a lua do lado esquerdo, para que ela aparecesse do lado direito no papel.\nEntão começou a entalhar. Trabalhou devagar, sempre empurrando a goiva para longe do corpo. Mas, distraída, cavou a pipa inteira, em vez de cavar o céu em volta dela.\n— Ai, não! Estraguei tudo!\nDona Zefa olhou com calma.\n— Vamos ver primeiro. Lembra? O que a gente cava fica branco.\nEla passou tinta e imprimiu. No papel apareceu um céu todo preto, uma lua branca e uma pipa branca, brilhando no escuro.\n— Parece noite! — disse Teca, de olhos arregalados.\n— E a pipa ficou parecendo uma estrela. Às vezes o erro mostra um caminho melhor.\nTeca adorou. Mas havia um problema: no seu cordel, a pipa voava de dia. Ela pensou um pouco e resolveu mudar a história. Agora a pipa subiria ao anoitecer, para encontrar a lua cheia. Precisou trocar dois versos, recontando as sílabas nos dedos, até tudo caber de novo em sete.\nÀ noite, mostrou a capa ao avô. Ele segurou o papel perto da luz.\n— Agora a capa e a história combinam. É assim que se faz cordel: palavra e imagem conversando.\nTeca escreveu o título embaixo da gravura, com letra caprichada: \"A Pipa que Foi à Lua\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas sextilhas tinha o cordel de Teca?",
+       "options": [],
+       "answer": "oito",
+       "accept": [
+        "8",
+        "oito sextilhas"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que cena Teca escolheu para a capa?",
+       "options": [
+        "A pipa chegando perto da lua",
+        "A escola",
+        "A bola levada pelo vento",
+        "A feira de domingo"
+       ],
+       "answer": "A pipa chegando perto da lua",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Teca desenhou a lua do lado esquerdo da madeira?",
+       "options": [
+        "Para ela aparecer do lado direito no papel",
+        "Porque ali a madeira era mais mole",
+        "Porque o avô mandou",
+        "Porque não cabia do outro lado"
+       ],
+       "answer": "Para ela aparecer do lado direito no papel",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o erro de Teca ao entalhar?",
+       "options": [
+        "Cavou a pipa em vez do céu em volta",
+        "Quebrou a goiva",
+        "Usou tinta azul",
+        "Desenhou a lua quadrada"
+       ],
+       "answer": "Cavou a pipa em vez do céu em volta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como ficou a pipa na gravura impressa?",
+       "options": [
+        "Branca, num céu preto",
+        "Preta, num céu branco",
+        "Azul, num céu cinza",
+        "Ela não apareceu"
+       ],
+       "answer": "Branca, num céu preto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Teca mudou no cordel depois de ver a capa?",
+       "options": [
+        "Fez a pipa subir ao anoitecer",
+        "Trocou a pipa por um balão",
+        "Apagou todas as rimas",
+        "Tirou a lua da história"
+       ],
+       "answer": "Fez a pipa subir ao anoitecer",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é o título do cordel de Teca?",
+       "options": [
+        "A Pipa que Foi à Lua",
+        "A Pipa Azul do Sertão",
+        "O Menino e o Mar",
+        "A Lua de Papel"
+       ],
+       "answer": "A Pipa que Foi à Lua",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Dona Zefa disse que às vezes o erro mostra um caminho melhor?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: No barbante da feira",
+     "synopsis": "O cordel de Teca é impresso e pendurado no barbante da feira. Quando ninguém para, ela declama a primeira estrofe e conquista seus primeiros leitores.",
+     "text": "Na semana seguinte, o avô levou o cordel de Teca a uma pequena gráfica do bairro. O dono, Seu Ivo, imprimiu trinta cópias em papel simples. Teca e o avô passaram a tarde dobrando as folhas ao meio e colando a capa com a pipa branca na frente de cada uma.\n— Trinta folhetos! — Teca contava e recontava. — Será que alguém vai querer comprar?\n— Só tem um jeito de descobrir — respondeu o avô.\nNo domingo, bem cedo, os dois esticaram o barbante entre as estacas. O avô pendurou os folhetos dele de um lado. Do outro, Teca pendurou os dela, um por um, com pregadores coloridos. Os folhetos balançavam ao vento, e as pipas brancas das capas pareciam voar de verdade.\nPor um tempo, ninguém parou. As pessoas passavam com sacolas de verdura, conversando, apressadas. Teca começou a ficar desanimada.\n— Vô, ninguém está olhando.\n— Lembra do que eu te disse no primeiro domingo? Cordel não se vende calado.\nTeca respirou fundo, subiu num caixote e começou a declamar a primeira estrofe, devagar, olhando para as pessoas, com uma pausa no fim de cada verso. Uma mulher que comprava caju parou. Depois, um senhor de bengala. Depois, uma menina da idade dela, puxando a mão da mãe.\nQuando Teca chegou ao verso em que a pipa encontra a lua, a menina perguntou:\n— E depois? Ela volta para casa?\n— Está tudo no folheto! — respondeu Teca, sorrindo.\nA menina comprou o primeiro. No fim da manhã, só restavam nove folhetos pendurados no barbante.\nNa hora de desmontar a barraca, Dona Zefa apareceu e comprou um também.\n— Quero guardar a primeira capa da minha aprendiz — disse ela.\nÀ noite, Teca abriu o caderno numa página nova. O avô espiou por cima do ombro dela.\n— Já começando outro?\n— Já. Este vai ser sobre uma feira onde as histórias ficam penduradas num varal — respondeu ela, contando as sílabas nos dedos.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas cópias do cordel Seu Ivo imprimiu?",
+       "options": [],
+       "answer": "trinta",
+       "accept": [
+        "30",
+        "trinta cópias"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o cordel de Teca foi impresso?",
+       "options": [
+        "Numa pequena gráfica do bairro",
+        "Na casa de Dona Zefa",
+        "Na escola",
+        "Na própria feira"
+       ],
+       "answer": "Numa pequena gráfica do bairro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Teca usou para pendurar os folhetos?",
+       "options": [
+        "Pregadores coloridos",
+        "Fita adesiva",
+        "Pregos",
+        "Clipes de papel"
+       ],
+       "answer": "Pregadores coloridos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Teca fez quando ninguém parava na barraca?",
+       "options": [
+        "Subiu num caixote e declamou a primeira estrofe",
+        "Baixou o preço dos folhetos",
+        "Foi embora mais cedo",
+        "Pediu ao avô para vender por ela"
+       ],
+       "answer": "Subiu num caixote e declamou a primeira estrofe",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem comprou o primeiro folheto de Teca?",
+       "options": [],
+       "answer": "uma menina",
+       "accept": [
+        "a menina",
+        "menina"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos folhetos restavam no barbante no fim da manhã?",
+       "options": [],
+       "answer": "nove",
+       "accept": [
+        "9",
+        "nove folhetos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Dona Zefa comprou um folheto?",
+       "options": [
+        "Para guardar a primeira capa da sua aprendiz",
+        "Para dar de presente ao avô",
+        "Porque queria aprender a rimar",
+        "Porque estava barato"
+       ],
+       "answer": "Para guardar a primeira capa da sua aprendiz",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que as pessoas só pararam depois que Teca começou a declamar?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
