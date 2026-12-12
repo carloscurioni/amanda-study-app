@@ -1718,7 +1718,1394 @@
      "errors": []
     }
    ]
+  },
+  "pt_leit": {
+   "topic": "Notícias para crianças: ler manchetes",
+   "questions": [
+    {
+     "id": "r1qissro1qsi3xu",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que é uma manchete?",
+     "options": [
+      "o título principal de uma notícia",
+      "o nome de quem lê o jornal",
+      "a última frase de um conto"
+     ],
+     "answer": "o título principal de uma notícia",
+     "accept": [],
+     "hint": "Pense no texto grande que aparece no alto da notícia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9d5ya2yxzwpt",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Onde costumamos encontrar notícias?",
+     "options": [
+      "no jornal",
+      "no livro de receitas",
+      "no dicionário"
+     ],
+     "answer": "no jornal",
+     "accept": [],
+     "hint": "Onde as pessoas leem o que aconteceu ontem na cidade?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnk81wku7uoes",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Uma notícia conta…",
+     "options": [
+      "um fato que aconteceu de verdade",
+      "uma história de fadas",
+      "uma lista de compras"
+     ],
+     "answer": "um fato que aconteceu de verdade",
+     "accept": [],
+     "hint": "Notícia informa sobre algo real.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c9z8ws1n1j83o",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia a manchete: \"Gatinho é resgatado de árvore na praça\". Qual é o assunto da notícia?",
+     "options": [
+      "um gatinho salvo de uma árvore",
+      "uma festa na praça",
+      "um cachorro perdido"
+     ],
+     "answer": "um gatinho salvo de uma árvore",
+     "accept": [],
+     "hint": "Quem aparece na manchete e o que aconteceu com ele?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5paj2m1k3x949",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Manchete: \"Biblioteca do bairro abre sala de leitura nova\". Qual lugar ganhou uma sala nova?",
+     "options": [],
+     "answer": "a biblioteca",
+     "accept": [
+      "biblioteca",
+      "a biblioteca do bairro",
+      "biblioteca do bairro"
+     ],
+     "hint": "Procure o lugar logo no começo da manchete.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rinvy371v4mxto",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Manchete: \"Feira de livros acontece no sábado na escola\". Quando é a feira?",
+     "options": [
+      "no sábado",
+      "na segunda",
+      "no domingo"
+     ],
+     "answer": "no sábado",
+     "accept": [],
+     "hint": "Procure uma palavra que diz o dia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri5yjq6af5xfm",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Manchete: \"Feira de livros acontece no sábado na escola\". Onde é a feira?",
+     "options": [
+      "na escola",
+      "no parque",
+      "no mercado"
+     ],
+     "answer": "na escola",
+     "accept": [],
+     "hint": "Procure uma palavra que diz o lugar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12i3ol216gm5td",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual destas frases é uma manchete?",
+     "options": [
+      "Chuva forte deixa ruas molhadas no centro",
+      "Era uma vez uma princesa",
+      "Lave as mãos antes de comer"
+     ],
+     "answer": "Chuva forte deixa ruas molhadas no centro",
+     "accept": [],
+     "hint": "A manchete anuncia um fato de forma curta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16z77tx1q9hx2y",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Notícia: \"Na terça-feira, os alunos plantaram dez árvores no parque da cidade.\" Qual manchete combina com essa notícia?",
+     "options": [
+      "Alunos plantam árvores no parque",
+      "Parque fecha para reforma",
+      "Árvore cai na rua"
+     ],
+     "answer": "Alunos plantam árvores no parque",
+     "accept": [],
+     "hint": "O que os alunos fizeram?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbluew551eay0",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Notícia: \"Na terça-feira, os alunos plantaram dez árvores no parque da cidade.\" Em que dia isso aconteceu?",
+     "options": [],
+     "answer": "terça-feira",
+     "accept": [
+      "terça",
+      "na terça-feira",
+      "na terça"
+     ],
+     "hint": "Procure o nome de um dia da semana.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fwgxydsuk4w0",
+     "subject": "pt_leit",
+     "type": "num",
+     "q": "Notícia: \"Na terça-feira, os alunos plantaram dez árvores no parque da cidade.\" Quantas árvores foram plantadas?",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Procure um número escrito por extenso.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmr37xm5etygw",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Por que a manchete costuma ter letras grandes?",
+     "options": [
+      "para chamar a atenção do leitor",
+      "para ocupar a página toda",
+      "para esconder a notícia"
+     ],
+     "answer": "para chamar a atenção do leitor",
+     "accept": [],
+     "hint": "Pense em quem passa os olhos pelo jornal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5qkdzjaznzlw",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual pergunta a notícia responde quando diz \"na praia\"?",
+     "options": [
+      "Onde?",
+      "Quando?",
+      "Quem?"
+     ],
+     "answer": "Onde?",
+     "accept": [],
+     "hint": "\"Na praia\" é um lugar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4ohqce1xgu2cx",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual pergunta a notícia responde quando diz \"ontem à tarde\"?",
+     "options": [
+      "Quando?",
+      "Onde?",
+      "O quê?"
+     ],
+     "answer": "Quando?",
+     "accept": [],
+     "hint": "\"Ontem à tarde\" fala de tempo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14q1jk514hyunz",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Manchete: \"Zoológico recebe filhote de girafa\". Qual destas notícias combina com a manchete?",
+     "options": [
+      "Um filhote de girafa chegou ao zoológico nesta semana.",
+      "A girafa fugiu do zoológico.",
+      "O zoológico vai vender sorvete."
+     ],
+     "answer": "Um filhote de girafa chegou ao zoológico nesta semana.",
+     "accept": [],
+     "hint": "A notícia precisa contar o mesmo fato da manchete.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1da0g3s6ldg3h",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Invente uma manchete sobre algo que aconteceu na sua escola. Diga onde e quando aconteceu.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em um fato real: uma festa, um passeio, uma apresentação.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_ort": {
+   "topic": "Dígrafo CH",
+   "questions": [
+    {
+     "id": "r11a0s2x1u6gxpq",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra tem CH?",
+     "options": [
+      "chuva",
+      "casa",
+      "sapo"
+     ],
+     "answer": "chuva",
+     "accept": [],
+     "hint": "Procure as letras C e H juntas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6p1jww1st6hxs",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Quantos sons o CH faz na palavra \"chuva\"?",
+     "options": [
+      "um som",
+      "dois sons",
+      "nenhum som"
+     ],
+     "answer": "um som",
+     "accept": [],
+     "hint": "Fale devagar: o C e o H juntos soam como um só.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s2okr51wy6swp",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: mo_ _ila (o que levamos para a escola nas costas).",
+     "options": [],
+     "answer": "mochila",
+     "accept": [],
+     "hint": "Duas letras que fazem o mesmo som do começo de \"chuva\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t312xy1b975rt",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: ca_ _orro (animal que late).",
+     "options": [],
+     "answer": "cachorro",
+     "accept": [],
+     "hint": "Pense no som de \"chá\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryjnkm610u1tr6",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: _ _inelo (calçado de usar em casa).",
+     "options": [],
+     "answer": "chinelo",
+     "accept": [],
+     "hint": "Começa igual a \"chuva\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0y05g13pn545",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: choco_ _ate (doce feito de cacau).",
+     "options": [],
+     "answer": "chocolate",
+     "accept": [],
+     "hint": "Faltam letras do meio da palavra; pense em \"bola\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkiq28ncywmfv",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é a escrita correta?",
+     "options": [
+      "chapéu",
+      "xapéu",
+      "capéu"
+     ],
+     "answer": "chapéu",
+     "accept": [],
+     "hint": "O som de \"x\" aqui é escrito com duas letras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz5zs4v1w940ta",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Onde tomamos banho de água caindo de cima?",
+     "options": [
+      "no chuveiro",
+      "no chinelo",
+      "na ficha"
+     ],
+     "answer": "no chuveiro",
+     "accept": [],
+     "hint": "A palavra parece com \"chuva\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1upiz4o163ur91",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Escreva a palavra com CH que nomeia um animal pequeno, como uma formiga ou uma joaninha.",
+     "options": [],
+     "answer": "bicho",
+     "accept": [
+      "bichinho",
+      "bichos"
+     ],
+     "hint": "Rima com \"capricho\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rwgj91usmqo",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra NÃO tem o dígrafo CH?",
+     "options": [
+      "casaco",
+      "ficha",
+      "bicho"
+     ],
+     "answer": "casaco",
+     "accept": [],
+     "hint": "Procure a palavra em que o C não está junto com o H.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s7c71a1kyky61",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Separe em sílabas: chuva",
+     "options": [],
+     "answer": "chu-va",
+     "accept": [
+      "chu - va",
+      "chu va"
+     ],
+     "hint": "Bata palmas a cada pedacinho.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kbshaezcbxqf",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Na palavra \"mochila\", em que sílaba está o CH?",
+     "options": [
+      "na segunda",
+      "na primeira",
+      "na terceira"
+     ],
+     "answer": "na segunda",
+     "accept": [],
+     "hint": "Separe: mo - chi - la.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5qsao4cxvoem",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Escreva no plural: o chapéu → os ...",
+     "options": [],
+     "answer": "chapéus",
+     "accept": [
+      "os chapéus"
+     ],
+     "hint": "Acrescente uma letra no final.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19ung9mp0tpc9",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado.",
+     "options": [],
+     "answer": "xuva → chuva; xinelo → chinelo; caxorro → cachorro; xocolate → chocolate; xapéu → chapéu",
+     "accept": [],
+     "hint": "Procure palavras em que o som \"x\" deveria ser escrito com duas letras.",
+     "text": "Hoje caiu muita xuva no bairro. Pedro calçou o xinelo e correu para casa com a mochila molhada. O caxorro latiu na porta pedindo comida. Depois do banho no chuveiro, Pedro comeu um pedaço de xocolate e guardou o xapéu no armário. Que tarde divertida!",
+     "errors": [
+      {
+       "wrong": "xuva",
+       "right": "chuva"
+      },
+      {
+       "wrong": "xinelo",
+       "right": "chinelo"
+      },
+      {
+       "wrong": "caxorro",
+       "right": "cachorro"
+      },
+      {
+       "wrong": "xocolate",
+       "right": "chocolate"
+      },
+      {
+       "wrong": "xapéu",
+       "right": "chapéu"
+      }
+     ]
+    },
+    {
+     "id": "r1vvgnu21qtzndn",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é a escrita correta do nome desta comida: pão com …?",
+     "options": [
+      "salsicha",
+      "salsixa",
+      "salcicha"
+     ],
+     "answer": "salsicha",
+     "accept": [],
+     "hint": "Lembre do dígrafo que estamos estudando.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w6p5pfvbygiq",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 4 palavras escritas errado.",
+     "options": [],
+     "answer": "salsixa → salsicha; fixa → ficha; bixo → bicho; moxila → mochila",
+     "accept": [],
+     "hint": "Todas as palavras erradas deveriam ter CH.",
+     "text": "No lanche da escola tinha pão com salsixa. Ana pegou sua fixa e entrou na fila. Um bixo pequeno subiu na mesa e todos riram. Depois, ela abriu a moxila, pegou o caderno e desenhou a chuva que começava a cair lá fora.",
+     "errors": [
+      {
+       "wrong": "salsixa",
+       "right": "salsicha"
+      },
+      {
+       "wrong": "fixa",
+       "right": "ficha"
+      },
+      {
+       "wrong": "bixo",
+       "right": "bicho"
+      },
+      {
+       "wrong": "moxila",
+       "right": "mochila"
+      }
+     ]
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Jornal da Turma",
+   "premise": "Bia e Téo viram repórteres do jornal da sala e, a cada semana, descobrem um fato novo para virar manchete, contando o que aconteceu, onde e quando.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Nasce um jornal",
+     "synopsis": "A professora Dalva propõe um jornal da turma, e Bia e Téo escrevem a primeira notícia sobre um balanço novo.",
+     "text": "Na segunda-feira de manhã, a professora Dalva entrou na sala com um jornal debaixo do braço.\n— Hoje vamos criar o nosso próprio jornal! — disse ela. — Vai se chamar Jornal da Turma.\nBia e Téo ficaram animados. Eles seriam os repórteres. Mas sobre o que iam escrever?\nNa hora do recreio, os dois correram para o pátio. Lá estava uma surpresa: um balanço novo, vermelho e brilhante, perto do escorregador. As crianças faziam fila para brincar.\n— Isso é uma notícia! — gritou Téo.\nBia pegou o caderno e anotou tudo: o que aconteceu, onde e quando. O balanço chegou no pátio da escola, na segunda-feira.\nDe volta à sala, eles pensaram numa manchete curta e chamativa. Escreveram em letras grandes:\n\"PÁTIO DA ESCOLA GANHA BALANÇO NOVO\"\nA professora Dalva sorriu.\n— Muito bem! A manchete conta o mais importante em poucas palavras.\nO Jornal da Turma tinha a sua primeira notícia.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o nome do jornal?",
+       "options": [
+        "Jornal da Turma",
+        "Jornal da Escola",
+        "Notícias do Pátio"
+       ],
+       "answer": "Jornal da Turma",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia a professora teve a ideia do jornal?",
+       "options": [
+        "segunda-feira",
+        "quarta-feira",
+        "sexta-feira"
+       ],
+       "answer": "segunda-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a cor do balanço novo?",
+       "options": [
+        "vermelho",
+        "azul",
+        "amarelo"
+       ],
+       "answer": "vermelho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estava o balanço novo?",
+       "options": [
+        "no pátio da escola",
+        "na praça",
+        "na sala de aula"
+       ],
+       "answer": "no pátio da escola",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, perto de qual brinquedo ficava o balanço?",
+       "options": [
+        "do escorregador",
+        "da gangorra",
+        "do trepa-trepa"
+       ],
+       "answer": "do escorregador",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a manchete que Bia e Téo escreveram?",
+       "options": [
+        "Pátio da escola ganha balanço novo",
+        "Escorregador quebra no recreio",
+        "Professora traz jornal"
+       ],
+       "answer": "Pátio da escola ganha balanço novo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as crianças faziam fila?",
+       "options": [
+        "porque todos queriam brincar no balanço novo",
+        "porque era hora do lanche",
+        "porque iam sair da escola"
+       ],
+       "answer": "porque todos queriam brincar no balanço novo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Téo disse que o balanço novo era uma notícia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O ipê da praça",
+     "synopsis": "No sábado, Bia vê o ipê da praça cheio de flores amarelas e transforma isso em notícia.",
+     "text": "No sábado de manhã, Bia foi à padaria com a avó. No caminho, elas passaram pela Praça das Andorinhas.\nBia parou de repente. O velho ipê da praça estava todo coberto de flores amarelas! O chão parecia um tapete dourado.\n— Vó, ontem ele não tinha nenhuma flor! — disse Bia.\n— O ipê floresce de uma vez só — explicou a avó. — Por isso é tão bonito.\nVárias pessoas tiravam fotos. Um senhor de bicicleta parou para olhar. Uma menina juntava flores para fazer uma coroa.\nBia lembrou do Jornal da Turma. Pediu um papel na padaria e anotou: o que aconteceu, onde e quando.\nNa segunda-feira, ela mostrou para Téo a sua manchete:\n\"IPÊ AMARELO FLORESCE NA PRAÇA DAS ANDORINHAS\"\n— Faltou dizer quando! — lembrou Téo.\nBia sorriu e escreveu logo abaixo, no texto da notícia: \"No sábado de manhã, o ipê da praça amanheceu cheio de flores.\"",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com quem Bia foi à padaria?",
+       "options": [
+        "com a avó",
+        "com Téo",
+        "com a professora"
+       ],
+       "answer": "com a avó",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia Bia viu o ipê florido?",
+       "options": [
+        "no sábado",
+        "no domingo",
+        "na segunda-feira"
+       ],
+       "answer": "no sábado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o nome da praça?",
+       "options": [],
+       "answer": "Praça das Andorinhas",
+       "accept": [
+        "das Andorinhas",
+        "Andorinhas"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor eram as flores do ipê?",
+       "options": [
+        "amarelas",
+        "roxas",
+        "brancas"
+       ],
+       "answer": "amarelas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que o chão parecia?",
+       "options": [
+        "um tapete dourado",
+        "um lago azul",
+        "uma pista de corrida"
+       ],
+       "answer": "um tapete dourado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Bia conseguiu um papel para anotar?",
+       "options": [
+        "na padaria",
+        "na praça",
+        "em casa"
+       ],
+       "answer": "na padaria",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Téo disse que faltava na manchete?",
+       "options": [
+        "quando aconteceu",
+        "onde aconteceu",
+        "o nome da árvore"
+       ],
+       "answer": "quando aconteceu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que tantas pessoas paravam para olhar o ipê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: Cadê o Pipoca?",
+     "synopsis": "O cachorro Pipoca some na quarta-feira, e a turma o encontra no jardim da biblioteca.",
+     "text": "Na quarta-feira à tarde, uma notícia correu pela escola: Pipoca tinha sumido! Pipoca era o cachorro caramelo do seu Jaime, o porteiro. Todos os dias ele ficava deitado no portão, abanando o rabo para as crianças.\nBia e Téo resolveram investigar, como bons repórteres.\n— Onde você viu o Pipoca pela última vez? — perguntou Bia ao porteiro.\n— Perto da cantina, na hora do almoço — respondeu ele, preocupado.\nOs dois seguiram umas marquinhas de patas na terra. As pegadas passavam pela horta e iam até o jardim da biblioteca.\nE lá estava Pipoca, dormindo à sombra de uma árvore, com um osso velho entre as patas!\nTodos comemoraram. Seu Jaime deu um abraço apertado no cachorro.\nNa sala, Téo escreveu a manchete:\n\"CACHORRO DA ESCOLA É ENCONTRADO NO JARDIM DA BIBLIOTECA\"\nE Bia completou a notícia: \"O fato aconteceu na quarta-feira à tarde.\"",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem era Pipoca?",
+       "options": [
+        "o cachorro do porteiro",
+        "o gato da biblioteca",
+        "o peixe da sala"
+       ],
+       "answer": "o cachorro do porteiro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor era Pipoca?",
+       "options": [
+        "caramelo",
+        "preto",
+        "branco"
+       ],
+       "answer": "caramelo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia Pipoca sumiu?",
+       "options": [
+        "na quarta-feira",
+        "na segunda-feira",
+        "no sábado"
+       ],
+       "answer": "na quarta-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o porteiro viu Pipoca pela última vez?",
+       "options": [
+        "perto da cantina",
+        "no portão",
+        "na quadra"
+       ],
+       "answer": "perto da cantina",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Bia e Téo seguiram para achar Pipoca?",
+       "options": [
+        "marquinhas de patas na terra",
+        "um barulho de latido",
+        "um mapa"
+       ],
+       "answer": "marquinhas de patas na terra",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Pipoca foi encontrado?",
+       "options": [
+        "no jardim da biblioteca",
+        "na horta",
+        "na sala de aula"
+       ],
+       "answer": "no jardim da biblioteca",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como seu Jaime se sentiu quando Pipoca sumiu?",
+       "options": [
+        "preocupado",
+        "bravo",
+        "com sono"
+       ],
+       "answer": "preocupado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Pipoca foi dormir no jardim da biblioteca?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: Água na quadra",
+     "synopsis": "Uma chuva forte deixa a quadra cheia de poças, e a aula de educação física muda de lugar.",
+     "text": "Na quinta-feira, o céu ficou cinza logo cedo. Às dez horas, começou uma chuva forte, com trovões e muito vento.\nQuando a chuva parou, as crianças olharam pela janela. A quadra da escola estava cheia de poças enormes! Uma bola esquecida boiava num canto.\n— Hoje não vai ter jogo lá fora — disse o professor Rui, de educação física. — Vamos para o ginásio coberto.\nNo ginásio, a turma brincou de queimada e ninguém se molhou.\nBia e Téo anotaram tudo para o jornal.\n— Qual é a parte mais importante? — perguntou Téo.\n— A chuva e a mudança da aula — respondeu Bia.\nEles escreveram a manchete:\n\"CHUVA FORTE ENCHE A QUADRA DE POÇAS E AULA VAI PARA O GINÁSIO\"\n— Ficou comprida — disse Téo.\nEntão Bia riscou algumas palavras e deixou só:\n\"CHUVA FORTE MUDA AULA DE LUGAR\"\nA professora Dalva gostou. Uma boa manchete é curta e clara.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia caiu a chuva forte?",
+       "options": [
+        "na quinta-feira",
+        "na terça-feira",
+        "no domingo"
+       ],
+       "answer": "na quinta-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, a que horas começou a chuva?",
+       "options": [
+        "às dez horas",
+        "ao meio-dia",
+        "às oito horas"
+       ],
+       "answer": "às dez horas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que boiava num canto da quadra?",
+       "options": [
+        "uma bola",
+        "um chinelo",
+        "uma folha de caderno"
+       ],
+       "answer": "uma bola",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, para onde a aula de educação física foi?",
+       "options": [],
+       "answer": "o ginásio",
+       "accept": [
+        "ginásio",
+        "ginásio coberto",
+        "o ginásio coberto",
+        "para o ginásio"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que a turma brincou no ginásio?",
+       "options": [
+        "queimada",
+        "pega-pega",
+        "amarelinha"
+       ],
+       "answer": "queimada",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a manchete final?",
+       "options": [
+        "Chuva forte muda aula de lugar",
+        "Bola some na quadra",
+        "Ginásio fecha para limpeza"
+       ],
+       "answer": "Chuva forte muda aula de lugar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Bia riscou palavras da primeira manchete?",
+       "options": [
+        "porque estava comprida demais",
+        "porque tinha erros de letra",
+        "porque a chuva não era verdade"
+       ],
+       "answer": "porque estava comprida demais",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Você prefere a manchete comprida ou a curta? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A primeira alface",
+     "synopsis": "A horta da turma dá a primeira alface, e a turma faz uma salada para a notícia.",
+     "text": "Fazia três meses que a turma cuidava de uma horta atrás da cantina. Todos os dias, alguém regava as mudas com um regador verde.\nNa terça-feira, Téo chegou correndo na sala.\n— Venham ver! A alface está pronta!\nA turma inteira foi até a horta. No meio dos canteiros, havia um pé de alface grande, com folhas crespas e verdinhas.\nA professora Dalva ajudou a colher. A cozinheira, dona Cida, lavou as folhas e preparou uma salada com tomate.\nCada criança ganhou um pouquinho. Até quem não gostava de salada quis provar!\n— Tem gosto de trabalho em equipe — disse Bia, rindo.\nPara o jornal, Bia e Téo escreveram:\n\"HORTA DA TURMA COLHE A PRIMEIRA ALFACE\"\nE no texto da notícia contaram: \"Na terça-feira, na horta atrás da cantina, os alunos colheram a primeira alface plantada por eles.\"\nAgora a notícia respondia tudo: o quê, onde e quando.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, há quanto tempo a turma cuidava da horta?",
+       "options": [
+        "três meses",
+        "três dias",
+        "um ano"
+       ],
+       "answer": "três meses",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde ficava a horta?",
+       "options": [
+        "atrás da cantina",
+        "na frente do portão",
+        "dentro da sala"
+       ],
+       "answer": "atrás da cantina",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor era o regador?",
+       "options": [
+        "verde",
+        "azul",
+        "vermelho"
+       ],
+       "answer": "verde",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia a alface ficou pronta?",
+       "options": [
+        "na terça-feira",
+        "na sexta-feira",
+        "no sábado"
+       ],
+       "answer": "na terça-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem preparou a salada?",
+       "options": [
+        "dona Cida",
+        "a professora Dalva",
+        "Téo"
+       ],
+       "answer": "dona Cida",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que foi misturado com a alface na salada?",
+       "options": [
+        "tomate",
+        "cenoura",
+        "milho"
+       ],
+       "answer": "tomate",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Bia quis dizer com \"tem gosto de trabalho em equipe\"?",
+       "options": [
+        "que todos ajudaram a alface crescer",
+        "que a salada estava salgada",
+        "que ela não gostou da salada"
+       ],
+       "answer": "que todos ajudaram a alface crescer",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que até quem não gostava de salada quis provar?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Vizinhos na janela",
+     "synopsis": "Um sabiá faz ninho na janela da sala, e a turma decide escrever uma notícia sem assustar os passarinhos.",
+     "text": "Na sexta-feira, Téo abriu a cortina da sala e levou um susto. Na beirada da janela, do lado de fora, havia um ninho de palhinhas. Dentro dele, três ovinhos azulados!\nLogo apareceu um sabiá com uma minhoca no bico. Ele pousou no ninho e ficou quietinho.\n— Silêncio, pessoal! — pediu a professora Dalva. — Vamos observar sem assustar.\nA turma combinou regras: não abrir a janela, não bater no vidro e falar baixinho perto dali.\nBia desenhou o ninho no caderno. Téo contou os ovos para não errar na notícia.\n— Repórter precisa dizer a verdade, com os números certos — disse ele.\nA manchete ficou assim:\n\"SABIÁ FAZ NINHO NA JANELA DA SALA\"\nE o texto contou: \"Na sexta-feira, os alunos encontraram um ninho com três ovos na janela da sala. A turma criou regras para proteger os passarinhos.\"\nTodos queriam saber: quando os filhotes iam nascer?",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia o ninho foi encontrado?",
+       "options": [
+        "na sexta-feira",
+        "na segunda-feira",
+        "na quarta-feira"
+       ],
+       "answer": "na sexta-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estava o ninho?",
+       "options": [
+        "na beirada da janela da sala",
+        "no telhado da cantina",
+        "no ipê da praça"
+       ],
+       "answer": "na beirada da janela da sala",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos ovos havia no ninho?",
+       "options": [],
+       "answer": "3",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual pássaro apareceu no ninho?",
+       "options": [
+        "um sabiá",
+        "um pardal",
+        "um beija-flor"
+       ],
+       "answer": "um sabiá",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o pássaro trazia no bico?",
+       "options": [
+        "uma minhoca",
+        "uma folha",
+        "uma semente"
+       ],
+       "answer": "uma minhoca",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas era uma das regras da turma?",
+       "options": [
+        "não bater no vidro",
+        "dar comida ao pássaro",
+        "abrir a janela todo dia"
+       ],
+       "answer": "não bater no vidro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Téo contou os ovos com cuidado?",
+       "options": [
+        "para a notícia ter os números certos",
+        "para levar os ovos para casa",
+        "para fazer uma conta de matemática"
+       ],
+       "answer": "para a notícia ter os números certos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a turma criou regras para perto da janela?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O jornal chega às famílias",
+     "synopsis": "No sábado, a turma apresenta o Jornal da Turma às famílias e ainda ganha uma última notícia.",
+     "text": "Chegou o grande dia! No sábado de manhã, a escola fez uma festa para as famílias. No pátio, ao lado do balanço vermelho, a turma montou uma mesa com o Jornal da Turma impresso.\nCada família levou um exemplar. Na primeira página estavam as manchetes: o balanço novo, o ipê florido, o Pipoca encontrado, a chuva forte, a alface da horta e o ninho do sabiá.\n— Que jornal caprichado! — disse a avó de Bia.\nDe repente, Téo veio correndo da sala.\n— Notícia urgente! Os filhotes do sabiá nasceram!\nTodos foram espiar pelo vidro, bem quietinhos. Lá estavam três passarinhos de bico aberto, esperando comida.\nBia pegou o caderno mais uma vez. Ela sorriu e escreveu a manchete para a próxima edição:\n\"FILHOTES DE SABIÁ NASCEM DURANTE A FESTA DA ESCOLA\"\nA professora Dalva bateu palmas.\n— Um jornal nunca acaba. Sempre há uma nova notícia esperando um repórter!",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia foi a festa para as famílias?",
+       "options": [
+        "no sábado",
+        "na sexta-feira",
+        "no domingo"
+       ],
+       "answer": "no sábado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a turma montou a mesa do jornal?",
+       "options": [
+        "no pátio, ao lado do balanço",
+        "na biblioteca",
+        "na praça"
+       ],
+       "answer": "no pátio, ao lado do balanço",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem disse que o jornal estava caprichado?",
+       "options": [
+        "a avó de Bia",
+        "seu Jaime",
+        "dona Cida"
+       ],
+       "answer": "a avó de Bia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a notícia urgente?",
+       "options": [
+        "os filhotes do sabiá nasceram",
+        "o Pipoca sumiu de novo",
+        "começou a chover"
+       ],
+       "answer": "os filhotes do sabiá nasceram",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos filhotes nasceram?",
+       "options": [],
+       "answer": "3",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como as pessoas espiaram os filhotes?",
+       "options": [
+        "pelo vidro, bem quietinhas",
+        "abrindo a janela",
+        "subindo no telhado"
+       ],
+       "answer": "pelo vidro, bem quietinhas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora quis dizer com \"um jornal nunca acaba\"?",
+       "options": [
+        "que sempre acontecem fatos novos para contar",
+        "que o jornal tem muitas páginas",
+        "que ninguém termina de ler"
+       ],
+       "answer": "que sempre acontecem fatos novos para contar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Qual notícia do Jornal da Turma você mais gostou? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
