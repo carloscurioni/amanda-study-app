@@ -2011,7 +2011,1142 @@
      "errors": []
     }
    ]
+  },
+  "pt_ort": {
+   "topic": "Palavras com X (som de CH)",
+   "questions": [
+    {
+     "id": "r849mw81qfqf35",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra começa com a letra X?",
+     "options": [
+      "xícara",
+      "chave",
+      "sapo"
+     ],
+     "answer": "xícara",
+     "accept": [],
+     "hint": "Fale devagar e escute o primeiro som.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rba5uhodioqvb",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: _ícara (onde tomamos chá)",
+     "options": [],
+     "answer": "xícara",
+     "accept": [
+      "xicara"
+     ],
+     "hint": "A letra que falta tem som de CH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzouin7xxf3nr",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: li_o (vai na lixeira)",
+     "options": [],
+     "answer": "lixo",
+     "accept": [],
+     "hint": "Pense na letra que faz o som de CH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1esiahh1myop33",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: cai_a (guardamos brinquedos nela)",
+     "options": [],
+     "answer": "caixa",
+     "accept": [],
+     "hint": "Depois de AI, usamos uma letra especial com som de CH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18tp97p1vitiuf",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: bru_a (usa chapéu pontudo e vassoura)",
+     "options": [],
+     "answer": "bruxa",
+     "accept": [],
+     "hint": "Tem o mesmo som de CH.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m8nzjg1v2geqj",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra está escrita certo?",
+     "options": [
+      "baixo",
+      "baicho",
+      "baisho"
+     ],
+     "answer": "baixo",
+     "accept": [],
+     "hint": "Depois de AI, o som de CH costuma ser escrito com X.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r680z10lrk8fo",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: _ale (um pano para os ombros)",
+     "options": [],
+     "answer": "xale",
+     "accept": [],
+     "hint": "A palavra começa com a mesma letra de xícara.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1no6sk5ucow2a",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete e escreva a palavra inteira: fai_a (está no meio da rua para atravessar)",
+     "options": [],
+     "answer": "faixa",
+     "accept": [],
+     "hint": "Depois de AI vem o X.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r20c0365xyb0o",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Em qual palavra o X tem som de CH?",
+     "options": [
+      "caixa",
+      "táxi",
+      "exame"
+     ],
+     "answer": "caixa",
+     "accept": [],
+     "hint": "Leia em voz alta e escute: chhh.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jwf6z419zb9e9",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Quantas vezes aparece a letra X na palavra xixi?",
+     "options": [
+      "2",
+      "1",
+      "3"
+     ],
+     "answer": "2",
+     "accept": [],
+     "hint": "Aponte cada letra com o dedo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "romkalfpqxns3",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra completa a frase? A ___ caiu no chão e quebrou.",
+     "options": [
+      "xícara",
+      "enxada",
+      "faixa"
+     ],
+     "answer": "xícara",
+     "accept": [],
+     "hint": "Pense em algo que quebra quando cai.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtewp061gizldc",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra tem o som de CH escrito com X?",
+     "options": [
+      "lixo",
+      "chuva",
+      "bicho"
+     ],
+     "answer": "lixo",
+     "accept": [],
+     "hint": "Procure a letra X.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf337qzhi2aeq",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado.",
+     "options": [],
+     "answer": "caicha → caixa; chale → xale; mecherica → mexerica; baicho → baixo; enchada → enxada",
+     "accept": [],
+     "hint": "",
+     "text": "A bruxa Lili tem uma caicha cheia de coisas. Dentro tem uma xícara azul, um chale de lã e uma mecherica. Ela guarda tudo bem baicho na prateleira. Depois, ela pega a enchada e limpa o jardim. Nada de lixo no chão!",
+     "errors": [
+      {
+       "wrong": "caicha",
+       "right": "caixa"
+      },
+      {
+       "wrong": "chale",
+       "right": "xale"
+      },
+      {
+       "wrong": "mecherica",
+       "right": "mexerica"
+      },
+      {
+       "wrong": "baicho",
+       "right": "baixo"
+      },
+      {
+       "wrong": "enchada",
+       "right": "enxada"
+      }
+     ]
+    },
+    {
+     "id": "r13tn1n01b8qlvc",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é a escrita certa do nome da fruta parecida com a laranja?",
+     "options": [
+      "mexerica",
+      "mecherica",
+      "meserica"
+     ],
+     "answer": "mexerica",
+     "accept": [],
+     "hint": "É uma fruta parecida com a laranja.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f7as2c7rsn7r",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual é a escrita certa da ferramenta usada para cavar a terra?",
+     "options": [
+      "enxada",
+      "enchada",
+      "ensada"
+     ],
+     "answer": "enxada",
+     "accept": [],
+     "hint": "Depois de EN, usamos X.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ucgeipi0d26h",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros (texto 2): encontre e corrija as 5 palavras escritas errado.",
+     "options": [],
+     "answer": "chícara → xícara; licho → lixo; faicha → faixa; brucha → bruxa; chichi → xixi",
+     "accept": [],
+     "hint": "",
+     "text": "Hoje a vovó tomou leite numa chícara. Depois, jogou o licho na lixeira e foi passear. Na rua, atravessamos na faicha com cuidado. Vimos uma brucha de fantasia na vitrine e uma caixa de mexericas bem bonitas. Na volta, o cachorro fez chichi no poste.",
+     "errors": [
+      {
+       "wrong": "chícara",
+       "right": "xícara"
+      },
+      {
+       "wrong": "licho",
+       "right": "lixo"
+      },
+      {
+       "wrong": "faicha",
+       "right": "faixa"
+      },
+      {
+       "wrong": "brucha",
+       "right": "bruxa"
+      },
+      {
+       "wrong": "chichi",
+       "right": "xixi"
+      }
+     ]
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Varal de Parlendas",
+   "premise": "Lia e o avô Tomé inventam uma parlenda nova a cada dia. Eles escrevem cada uma num papel e penduram no varal da varanda. Lia já sabe todas de cor e agora aprende a ler as palavras com o dedo.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Um, dois, pão com mel",
+     "synopsis": "O avô Tomé ensina uma parlenda para Lia na hora do lanche. Eles escrevem a parlenda num papel e penduram no varal.",
+     "text": "Era hora do lanche na casa do avô Tomé.\n— Lia, vou te ensinar uma parlenda — disse o avô.\nEle bateu palmas e falou:\n— Um, dois, pão com mel. Três, quatro, chapéu de papel. Cinco, seis, pula o gato. Sete, oito, sobe no prato!\nLia riu muito. Um gato no prato? Que bobagem gostosa!\nEla repetiu uma vez, duas vezes, três vezes. Logo já sabia de cor.\nEntão o avô pegou um papel grande e escreveu a parlenda com letras bem bonitas.\n— Agora vamos ler juntos. Aponte cada palavra com o dedo — disse ele.\nLia colocou o dedo na primeira palavra: UM. Depois DOIS. Depois PÃO.\n— Eu estou lendo, vovô! — gritou ela.\nO avô prendeu o papel no varal da varanda com um prendedor amarelo.\n— Será o nosso varal de parlendas — disse ele, piscando um olho.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que hora o avô ensinou a parlenda?",
+       "options": [
+        "na hora do lanche",
+        "na hora de dormir",
+        "na hora do banho"
+       ],
+       "answer": "na hora do lanche",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que vinha junto com o pão na parlenda?",
+       "options": [
+        "mel",
+        "queijo",
+        "manteiga"
+       ],
+       "answer": "mel",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem pula na parlenda?",
+       "options": [
+        "o gato",
+        "o sapo",
+        "o cachorro"
+       ],
+       "answer": "o gato",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do avô?",
+       "options": [],
+       "answer": "Tomé",
+       "accept": [
+        "tomé",
+        "Tome",
+        "avô Tomé"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantas vezes Lia repetiu a parlenda?",
+       "options": [
+        "três vezes",
+        "uma vez",
+        "dez vezes"
+       ],
+       "answer": "três vezes",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia usou para apontar as palavras?",
+       "options": [
+        "o dedo",
+        "um lápis",
+        "uma régua"
+       ],
+       "answer": "o dedo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia gritou de alegria?",
+       "options": [
+        "porque percebeu que estava lendo",
+        "porque o gato fugiu",
+        "porque ganhou um presente"
+       ],
+       "answer": "porque percebeu que estava lendo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que é mais fácil ler uma parlenda que já sabemos de cor?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A parlenda da chuva",
+     "synopsis": "Começa a chover e Lia fica triste por não poder brincar lá fora. O avô inventa uma parlenda da chuva e ela encontra palavras conhecidas.",
+     "text": "No outro dia, choveu a manhã inteira.\nLia olhou pela janela, com o nariz encostado no vidro.\n— Não dá para brincar no quintal — reclamou.\nO avô sentou ao lado dela e começou:\n— Pinga, pinga, gota fria, molha o sapo e a cotovia. Pinga aqui, pinga ali, a chuva quer brincar aqui!\nLia gostou tanto que bateu o pé no ritmo: pinga, pinga, pinga.\nO avô escreveu a parlenda num papel azul.\n— Agora procure uma palavra que você conhece — pediu ele.\nLia passou o dedo devagar pelas linhas. Parou numa palavra curtinha.\n— SAPO! Eu sei ler SAPO, porque começa igual ao meu sapato!\nDepois achou a palavra CHUVA, que estava na capa do seu livro de desenhos.\nQuando a chuva parou, o papel azul já estava no varal, ao lado do primeiro.\n— Agora são dois — contou Lia, feliz.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como estava o tempo?",
+       "options": [
+        "chuvoso",
+        "ensolarado",
+        "com neve"
+       ],
+       "answer": "chuvoso",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia queria brincar?",
+       "options": [
+        "no quintal",
+        "na praia",
+        "na escola"
+       ],
+       "answer": "no quintal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor era o papel da parlenda?",
+       "options": [
+        "azul",
+        "vermelho",
+        "verde"
+       ],
+       "answer": "azul",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual foi a primeira palavra que Lia achou?",
+       "options": [],
+       "answer": "sapo",
+       "accept": [
+        "SAPO"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, Lia reconheceu a palavra SAPO porque começa igual a qual palavra?",
+       "options": [
+        "sapato",
+        "casa",
+        "bola"
+       ],
+       "answer": "sapato",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos papéis estavam no varal no fim?",
+       "options": [
+        "dois",
+        "um",
+        "cinco"
+       ],
+       "answer": "dois",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia ficou depois da parlenda?",
+       "options": [
+        "mais alegre",
+        "mais triste",
+        "com sono"
+       ],
+       "answer": "mais alegre",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô inventou uma parlenda sobre a chuva?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: Pipoca sumiu",
+     "synopsis": "A gata Pipoca desaparece e Lia e o avô procuram por ela pela casa. Uma parlenda ajuda na busca.",
+     "text": "A gata Pipoca sumiu!\nLia procurou embaixo da mesa. Nada. Procurou atrás do sofá. Nada.\n— Vamos fazer uma parlenda de procurar — disse o avô.\nOs dois andaram pela casa falando:\n— Cadê a gata? Foi pra lata. Cadê a lata? Foi pra mata. Cadê a mata? Pipoca, apareça, que a gente te cata!\nLia riu tanto que esqueceu de ficar preocupada.\nDe repente, ouviram um miau baixinho. Vinha do cesto de roupas!\nPipoca estava lá dentro, dormindo em cima de uma toalha quentinha.\nLia pegou a gata no colo e fez carinho.\nMais tarde, o avô escreveu a parlenda num papel verde. Lia leu apontando: CADÊ, A, GATA.\n— Esta palavra aparece muitas vezes! — disse ela, mostrando CADÊ.\n— Muito bem. Quando uma palavra se repete, fica fácil de achar — explicou o avô.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem sumiu?",
+       "options": [
+        "a gata Pipoca",
+        "o avô",
+        "o cachorro"
+       ],
+       "answer": "a gata Pipoca",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia procurou primeiro?",
+       "options": [
+        "embaixo da mesa",
+        "no jardim",
+        "no carro"
+       ],
+       "answer": "embaixo da mesa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Pipoca estava?",
+       "options": [
+        "no cesto de roupas",
+        "no telhado",
+        "na geladeira"
+       ],
+       "answer": "no cesto de roupas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como encontraram Pipoca?",
+       "options": [
+        "ouviram um miau",
+        "viram o rabo dela",
+        "o vizinho avisou"
+       ],
+       "answer": "ouviram um miau",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual palavra aparecia muitas vezes na parlenda?",
+       "options": [],
+       "answer": "cadê",
+       "accept": [
+        "CADÊ",
+        "cade"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor era o papel desta parlenda?",
+       "options": [
+        "verde",
+        "azul",
+        "amarelo"
+       ],
+       "answer": "verde",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a parlenda ajudou Lia a sentir?",
+       "options": [
+        "menos preocupação",
+        "mais medo",
+        "mais fome"
+       ],
+       "answer": "menos preocupação",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Pipoca escolheu dormir em cima da toalha?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O varal voou",
+     "synopsis": "Um vento forte derruba os papéis do varal. Lia precisa descobrir qual parlenda está em cada papel.",
+     "text": "Numa tarde de vento forte, os prendedores se soltaram.\nOs três papéis voaram e caíram espalhados pelo quintal!\nLia correu e pegou todos. Mas agora estavam misturados.\n— Qual é qual? — perguntou ela.\n— Você consegue descobrir — disse o avô. — Procure as palavras que você conhece.\nLia olhou o primeiro papel. Achou a palavra MEL.\n— Este é o do pão com mel!\nNo segundo papel, achou SAPO e CHUVA.\n— Este é o da chuva!\nNo terceiro, viu CADÊ três vezes.\n— E este é o da Pipoca!\nO avô bateu palmas.\n— Você leu como uma detetive de palavras!\nJuntos, eles penduraram os papéis de novo, agora com dois prendedores em cada um, para o vento não levar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que derrubou os papéis?",
+       "options": [
+        "um vento forte",
+        "a gata Pipoca",
+        "a chuva"
+       ],
+       "answer": "um vento forte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para onde os papéis voaram?",
+       "options": [
+        "para o quintal",
+        "para a rua",
+        "para o telhado"
+       ],
+       "answer": "para o quintal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos papéis caíram?",
+       "options": [
+        "três",
+        "dois",
+        "quatro"
+       ],
+       "answer": "três",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que palavra Lia achou no primeiro papel?",
+       "options": [],
+       "answer": "mel",
+       "accept": [
+        "MEL"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia descobriu qual era o papel da Pipoca?",
+       "options": [
+        "viu a palavra CADÊ três vezes",
+        "viu um desenho de gato",
+        "o avô contou"
+       ],
+       "answer": "viu a palavra CADÊ três vezes",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, do que o avô chamou Lia?",
+       "options": [
+        "detetive de palavras",
+        "princesa",
+        "professora"
+       ],
+       "answer": "detetive de palavras",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que usaram dois prendedores em cada papel?",
+       "options": [
+        "para o vento não levar",
+        "para ficar mais bonito",
+        "porque o avô gosta de prendedores"
+       ],
+       "answer": "para o vento não levar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia conseguiu descobrir qual parlenda estava em cada papel?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A parlenda da Lia",
+     "synopsis": "Lia decide inventar sozinha a sua própria parlenda. O avô escreve e ela lê para a gata.",
+     "text": "— Vovô, hoje eu quero inventar a parlenda — disse Lia.\nEla pensou, pensou e olhou para a gata.\n— Já sei! Pipoca, pipoquinha, pula na cozinha. Come uma bolacha e dorme na caixa!\nO avô riu.\n— Que parlenda divertida! Tem rima e tem ritmo.\nLia falou de novo, batendo palmas: Pi-po-ca, pi-po-qui-nha.\nO avô escreveu num papel cor-de-rosa. Lia pediu para escrever uma palavra sozinha. Ela escreveu LIA no cantinho, bem grande.\nDepois, sentou no chão e leu a parlenda para Pipoca, apontando cada palavra.\nA gata miou, como se tivesse gostado.\n— Ela entendeu! — disse Lia.\nNaquela noite, o papel cor-de-rosa foi para o varal. Era o primeiro papel com o nome de Lia.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem inventou a parlenda?",
+       "options": [
+        "Lia",
+        "o avô",
+        "a gata"
+       ],
+       "answer": "Lia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre quem era a parlenda nova?",
+       "options": [
+        "a gata Pipoca",
+        "o avô Tomé",
+        "um sapo"
+       ],
+       "answer": "a gata Pipoca",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a gata come na parlenda?",
+       "options": [
+        "uma bolacha",
+        "um peixe",
+        "uma maçã"
+       ],
+       "answer": "uma bolacha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor era o papel?",
+       "options": [
+        "cor-de-rosa",
+        "azul",
+        "verde"
+       ],
+       "answer": "cor-de-rosa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que palavra Lia escreveu sozinha?",
+       "options": [],
+       "answer": "Lia",
+       "accept": [
+        "LIA",
+        "lia"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para quem Lia leu a parlenda?",
+       "options": [
+        "para a gata Pipoca",
+        "para a mãe",
+        "para os amigos"
+       ],
+       "answer": "para a gata Pipoca",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o avô disse que a parlenda tinha?",
+       "options": [
+        "rima e ritmo",
+        "muitas figuras",
+        "letras pequenas"
+       ],
+       "answer": "rima e ritmo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia quis escrever o próprio nome no papel?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Parlenda na escola",
+     "synopsis": "Lia leva uma parlenda do varal para a escola. Ela ensina aos colegas e lê com eles apontando as palavras.",
+     "text": "Na segunda-feira, Lia levou o papel do pão com mel para a escola.\n— Posso mostrar uma parlenda? — perguntou ela à professora.\n— Claro! — respondeu a professora, e colou o papel na lousa.\nLia ficou na frente da turma. O coração batia rápido.\nMas ela sabia a parlenda de cor, então respirou fundo e começou:\n— Um, dois, pão com mel. Três, quatro, chapéu de papel!\nOs colegas repetiram. Na terceira vez, todos já sabiam.\nEntão Lia apontou as palavras na lousa, uma por uma. A turma leu junto, bem alto.\nO menino Davi achou a palavra GATO. A menina Joana achou PRATO.\n— Gato e prato rimam! — disse Joana.\nNo fim, a turma bateu palmas para Lia. Ela voltou para o lugar com um sorriso enorme.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia Lia levou a parlenda para a escola?",
+       "options": [
+        "segunda-feira",
+        "sábado",
+        "domingo"
+       ],
+       "answer": "segunda-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual parlenda Lia levou?",
+       "options": [
+        "a do pão com mel",
+        "a da chuva",
+        "a da Pipoca"
+       ],
+       "answer": "a do pão com mel",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a professora colou o papel?",
+       "options": [
+        "na lousa",
+        "na porta",
+        "no chão"
+       ],
+       "answer": "na lousa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia se sentiu no começo?",
+       "options": [
+        "nervosa",
+        "com sono",
+        "zangada"
+       ],
+       "answer": "nervosa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que palavra o menino Davi achou?",
+       "options": [],
+       "answer": "gato",
+       "accept": [
+        "GATO"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais palavras rimam, segundo Joana?",
+       "options": [
+        "gato e prato",
+        "mel e pão",
+        "dois e três"
+       ],
+       "answer": "gato e prato",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia conseguiu falar mesmo nervosa?",
+       "options": [
+        "porque sabia a parlenda de cor",
+        "porque a professora leu por ela",
+        "porque estava sozinha na sala"
+       ],
+       "answer": "porque sabia a parlenda de cor",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que os colegas aprenderam a parlenda tão depressa?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O varal cheio",
+     "synopsis": "O varal da varanda fica cheio de parlendas. Lia lê todas para o avô, que tem uma surpresa para ela.",
+     "text": "Uma semana depois, o varal estava cheio de papéis coloridos.\nTinha amarelo, azul, verde, cor-de-rosa e muitos outros.\n— Vovô, hoje eu vou ler todas para você — disse Lia.\nEla foi de papel em papel, apontando as palavras com o dedo.\nLeu a parlenda do pão com mel, a da chuva, a da Pipoca e a sua.\nÀs vezes, parava numa palavra difícil. Então lembrava a parlenda de cor e descobria a palavra.\nQuando terminou, o avô entregou um pacote para ela.\nLia abriu. Era um caderno grande, com capa de estrelas.\n— É para você colar as parlendas e escrever as novas — disse o avô.\nLia abraçou o avô bem forte.\n— Amanhã a gente inventa mais uma? — perguntou.\n— Amanhã e depois de amanhã — respondeu ele, sorrindo.\nPipoca deitou embaixo do varal, como quem guarda um tesouro.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como estava o varal?",
+       "options": [
+        "cheio de papéis coloridos",
+        "vazio",
+        "quebrado"
+       ],
+       "answer": "cheio de papéis coloridos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para quem Lia leu as parlendas?",
+       "options": [
+        "para o avô",
+        "para a professora",
+        "para os colegas"
+       ],
+       "answer": "para o avô",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia lia as palavras?",
+       "options": [
+        "apontando com o dedo",
+        "olhando de longe",
+        "com os olhos fechados"
+       ],
+       "answer": "apontando com o dedo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que o avô deu de presente para Lia?",
+       "options": [],
+       "answer": "um caderno",
+       "accept": [
+        "caderno",
+        "um caderno grande"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como era a capa do caderno?",
+       "options": [
+        "com estrelas",
+        "com flores",
+        "com carros"
+       ],
+       "answer": "com estrelas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia fazia quando parava numa palavra difícil?",
+       "options": [
+        "lembrava a parlenda de cor",
+        "pulava a palavra",
+        "chorava"
+       ],
+       "answer": "lembrava a parlenda de cor",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Pipoca parecia guardar um tesouro?",
+       "options": [
+        "porque deitou embaixo do varal",
+        "porque escondeu um peixe",
+        "porque subiu no caderno"
+       ],
+       "answer": "porque deitou embaixo do varal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô deu um caderno para Lia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
