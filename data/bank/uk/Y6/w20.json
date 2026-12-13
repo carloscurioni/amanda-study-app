@@ -1072,7 +1072,1873 @@
      ]
     }
    ]
+  },
+  "ipc": {
+   "topic": "Investigators — Science: light and shadows",
+   "questions": [
+    {
+     "id": "r1ftqr201iu6lvk",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "How does light travel from a source?",
+     "options": [
+      "In straight lines",
+      "In curved lines",
+      "In zigzags",
+      "In circles"
+     ],
+     "answer": "In straight lines",
+     "accept": [],
+     "hint": "Think about the beam from a torch in a dusty room.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgdpl3ppyo8ee",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Which of these is a light source?",
+     "options": [
+      "A candle flame",
+      "The Moon",
+      "A mirror",
+      "A white wall"
+     ],
+     "answer": "A candle flame",
+     "accept": [],
+     "hint": "A light source makes its own light.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d7s3j0q432qc",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Why can you see a book on a table in a bright room?",
+     "options": [
+      "Light reflects off the book into your eyes",
+      "Light comes out of your eyes and hits the book",
+      "The book makes its own light",
+      "Your eyes glow in the light"
+     ],
+     "answer": "Light reflects off the book into your eyes",
+     "accept": [],
+     "hint": "Follow the path of the light from the lamp.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqxlbpwekxl5m",
+     "subject": "ipc",
+     "type": "short",
+     "q": "What do we call the dark area that forms when an object blocks light?",
+     "options": [],
+     "answer": "shadow",
+     "accept": [
+      "a shadow",
+      "shadows"
+     ],
+     "hint": "You can see one behind you on a sunny day.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fvmctwxlw8yd",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Which material would make the darkest shadow?",
+     "options": [
+      "A wooden board",
+      "Clear glass",
+      "Tracing paper",
+      "Cling film"
+     ],
+     "answer": "A wooden board",
+     "accept": [],
+     "hint": "Which one lets no light through at all?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rtl04glyrz64",
+     "subject": "ipc",
+     "type": "short",
+     "q": "What word describes a material that lets almost all light pass through it, like clear glass?",
+     "options": [],
+     "answer": "transparent",
+     "accept": [],
+     "hint": "It starts with 't' and you can see clearly through it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl73wecqm3iqz",
+     "subject": "ipc",
+     "type": "short",
+     "q": "What word describes a material that lets some light through but you cannot see clearly through it, like frosted glass?",
+     "options": [],
+     "answer": "translucent",
+     "accept": [],
+     "hint": "It is between opaque and transparent.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6h2zhcmt86kc",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "A puppet is moved closer to the torch that is shining on it. What happens to its shadow on the wall?",
+     "options": [
+      "It gets bigger",
+      "It gets smaller",
+      "It stays the same size",
+      "It disappears"
+     ],
+     "answer": "It gets bigger",
+     "accept": [],
+     "hint": "Closer to the light, the object blocks more of the light.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgtuhxn1pgycbz",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "When are outdoor shadows usually shortest on a sunny day?",
+     "options": [
+      "Around midday",
+      "Early in the morning",
+      "Late in the afternoon",
+      "Just before sunset"
+     ],
+     "answer": "Around midday",
+     "accept": [],
+     "hint": "Think about where the Sun is in the sky.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdze3fs14bpgr4",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Why does a shadow have roughly the same outline as the object that makes it?",
+     "options": [
+      "Light travels in straight lines and cannot bend around the object",
+      "Shadows are made of reflected colours",
+      "The object pushes the light into its shape",
+      "Light travels faster around the edges"
+     ],
+     "answer": "Light travels in straight lines and cannot bend around the object",
+     "accept": [],
+     "hint": "Imagine straight lines from the torch passing the edges of the object.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6m8mg2bw3r6t",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "A simple periscope works by using...",
+     "options": [
+      "two mirrors",
+      "one magnifying glass",
+      "two pieces of black card",
+      "a torch"
+     ],
+     "answer": "two mirrors",
+     "accept": [],
+     "hint": "The light needs to change direction twice.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ragxfw7zc7ate",
+     "subject": "ipc",
+     "type": "short",
+     "q": "What is the name of the tube with two mirrors that lets you see over a wall?",
+     "options": [],
+     "answer": "periscope",
+     "accept": [
+      "a periscope"
+     ],
+     "hint": "Submarines use one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16xnugi1kfpaem",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "When light reflects off a flat mirror, how does the angle it leaves at compare to the angle it hits at?",
+     "options": [
+      "They are equal",
+      "It leaves at a bigger angle",
+      "It leaves at a smaller angle",
+      "It always leaves at a right angle"
+     ],
+     "answer": "They are equal",
+     "accept": [],
+     "hint": "Think of a ball bouncing off a wall.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h9g1zt1p99p9u",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "In the early morning the Sun is in the east. In which direction will your shadow point?",
+     "options": [
+      "West",
+      "East",
+      "North",
+      "Up"
+     ],
+     "answer": "West",
+     "accept": [],
+     "hint": "Your shadow is on the side away from the light.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2gk2faa720hc",
+     "subject": "ipc",
+     "type": "open",
+     "q": "Explain why you cannot see anything in a completely dark room, even with your eyes open.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what must enter your eyes for you to see.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rww3wsf1io3kel",
+     "subject": "ipc",
+     "type": "open",
+     "q": "A torch shines on a ball in front of a screen. Explain one way to make the ball's shadow on the screen smaller.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about moving the ball, the torch or the screen.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math": {
+   "topic": "Algebra: linear sequences and two unknowns",
+   "questions": [
+    {
+     "id": "rkp54511gncxdl",
+     "subject": "math",
+     "type": "num",
+     "q": "What is the next term in the sequence 4, 7, 10, 13, …?",
+     "options": [],
+     "answer": "16",
+     "accept": [],
+     "hint": "Find the difference between the terms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbs0hta12jplgn",
+     "subject": "math",
+     "type": "short",
+     "q": "Describe the rule for the sequence 5, 9, 13, 17, … as a term-to-term rule.",
+     "options": [],
+     "answer": "add 4",
+     "accept": [
+      "+4",
+      "add four",
+      "plus 4",
+      "plus four",
+      "adding 4"
+     ],
+     "hint": "What do you do to get from one term to the next?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13flzr2xixlfs",
+     "subject": "math",
+     "type": "num",
+     "q": "A sequence starts at 3 and the rule is 'add 6'. What is the 5th term?",
+     "options": [],
+     "answer": "27",
+     "accept": [],
+     "hint": "Write out the terms one by one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12796ru1rl2ef9",
+     "subject": "math",
+     "type": "num",
+     "q": "The nth term of a sequence is 2n + 1. What is the 10th term?",
+     "options": [],
+     "answer": "21",
+     "accept": [],
+     "hint": "Replace n with 10.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qvp243wcqswa",
+     "subject": "math",
+     "type": "num",
+     "q": "What is the next term in the sequence 50, 44, 38, 32, …?",
+     "options": [],
+     "answer": "26",
+     "accept": [],
+     "hint": "The terms are going down by the same amount.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12fffogmjcyum",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which expression gives the nth term of 3, 6, 9, 12, …?",
+     "options": [
+      "3n",
+      "n + 3",
+      "3n + 3",
+      "n + 6"
+     ],
+     "answer": "3n",
+     "accept": [],
+     "hint": "Test your choice with n = 1 and n = 2.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbpq0ce1jqdoh8",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which expression gives the nth term of 5, 9, 13, 17, …?",
+     "options": [
+      "4n + 1",
+      "4n + 5",
+      "n + 4",
+      "5n"
+     ],
+     "answer": "4n + 1",
+     "accept": [],
+     "hint": "The difference is 4, so start with 4n and adjust.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17nciyy14j35dz",
+     "subject": "math",
+     "type": "num",
+     "q": "a + b = 12. If a = 5, what is b?",
+     "options": [],
+     "answer": "7",
+     "accept": [],
+     "hint": "What must you add to 5 to make 12?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12npwo9k354fu",
+     "subject": "math",
+     "type": "num",
+     "q": "2x + y = 20. If x = 6, what is y?",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Work out 2 × 6 first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nccmpb1l1yxui",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which pair of numbers makes both a + b = 10 and a − b = 4 true?",
+     "options": [
+      "a = 7, b = 3",
+      "a = 6, b = 4",
+      "a = 8, b = 2",
+      "a = 5, b = 5"
+     ],
+     "answer": "a = 7, b = 3",
+     "accept": [],
+     "hint": "Check each pair in both equations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn3dlti1lyj7ea",
+     "subject": "math",
+     "type": "num",
+     "q": "a + b = 6, where a and b are whole numbers greater than 0. a = 1, b = 5 counts as a different pair from a = 5, b = 1. How many pairs are there?",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "List them in order, starting with a = 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f6aoy396wyk9",
+     "subject": "math",
+     "type": "num",
+     "q": "3p + 2q = 16. If p = 4, what is q?",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Work out 3 × 4, then see what is left.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6g8uq1iniy4a",
+     "subject": "math",
+     "type": "mc",
+     "q": "Pens cost £2 and notebooks cost £3. Sam spends exactly £12 and buys at least one of each. Which could he have bought?",
+     "options": [
+      "3 pens and 2 notebooks",
+      "2 pens and 3 notebooks",
+      "4 pens and 1 notebook",
+      "1 pen and 3 notebooks"
+     ],
+     "answer": "3 pens and 2 notebooks",
+     "accept": [],
+     "hint": "Work out the total cost of each option.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12e3xg014821d1",
+     "subject": "math",
+     "type": "num",
+     "q": "What is the 20th term of the sequence 7, 10, 13, 16, …?",
+     "options": [],
+     "answer": "64",
+     "accept": [],
+     "hint": "Find the nth term first: the difference is 3.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs2g4tuss48o5",
+     "subject": "math",
+     "type": "num",
+     "q": "The nth term of a sequence is 2n + 3. Which term is equal to 43?",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Solve 2n + 3 = 43.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ratjmyp1gvc496",
+     "subject": "math",
+     "type": "open",
+     "q": "Is 100 a term in the sequence 3, 7, 11, 15, …? Explain how you know.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Find the nth term, then see if any whole number n gives 100.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Produção de texto: carta de reclamação e carta do leitor",
+   "questions": [
+    {
+     "id": "rydcf8n1705703",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é uma carta do leitor?",
+     "options": [
+      "Um texto que o leitor envia a um jornal ou revista para opinar sobre algo publicado",
+      "Uma carta pessoal para um amigo",
+      "Um anúncio de venda",
+      "Uma notícia escrita pelo jornalista"
+     ],
+     "answer": "Um texto que o leitor envia a um jornal ou revista para opinar sobre algo publicado",
+     "accept": [],
+     "hint": "Pense em quem escreve e para onde a carta vai.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlj7zyo1st1xn3",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é o principal objetivo de uma carta de reclamação?",
+     "options": [
+      "Expor um problema e pedir uma solução",
+      "Contar uma história engraçada",
+      "Convidar alguém para uma festa",
+      "Agradecer um presente"
+     ],
+     "answer": "Expor um problema e pedir uma solução",
+     "accept": [],
+     "hint": "Pense no motivo de alguém reclamar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "racuwp137bjg2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Que tipo de linguagem é mais adequado em uma carta de reclamação para a prefeitura?",
+     "options": [
+      "Formal",
+      "Gírias",
+      "Linguagem de mensagem de celular",
+      "Abreviações como 'vc' e 'tb'"
+     ],
+     "answer": "Formal",
+     "accept": [],
+     "hint": "Quem vai ler a carta é uma autoridade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp2wlf41mt95ai",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual saudação é mais adequada para uma carta formal?",
+     "options": [
+      "Prezados senhores,",
+      "E aí, galera!",
+      "Oi, tudo bem?",
+      "Fala, pessoal!"
+     ],
+     "answer": "Prezados senhores,",
+     "accept": [],
+     "hint": "Escolha a que mostra respeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16svdopgexdyp",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual despedida é adequada para uma carta formal?",
+     "options": [
+      "Atenciosamente,",
+      "Beijos e abraços!",
+      "Falou, até mais!",
+      "Fui!"
+     ],
+     "answer": "Atenciosamente,",
+     "accept": [],
+     "hint": "Ela deve ser educada e séria.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10ec8bey8c93i",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em uma carta, onde costumam aparecer o local e a data?",
+     "options": [
+      "No início, antes da saudação",
+      "No meio do texto",
+      "Depois da assinatura",
+      "Dentro do título"
+     ],
+     "answer": "No início, antes da saudação",
+     "accept": [],
+     "hint": "É a primeira coisa que aparece no papel.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7qeoi9h8jqmg",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas frases é um argumento que ajuda a convencer?",
+     "options": [
+      "O buraco da Rua das Flores já causou três acidentes este mês.",
+      "Eu odeio buracos!!!",
+      "Que rua feia, credo.",
+      "Ninguém liga para nada."
+     ],
+     "answer": "O buraco da Rua das Flores já causou três acidentes este mês.",
+     "accept": [],
+     "hint": "Um bom argumento traz fatos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5kaxxh1r4qdo",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase está escrita em linguagem formal?",
+     "options": [
+      "Solicito que o problema seja resolvido com urgência.",
+      "Resolve isso aí logo, né?",
+      "Tipo, tá tudo errado.",
+      "Ô, dá um jeito nisso!"
+     ],
+     "answer": "Solicito que o problema seja resolvido com urgência.",
+     "accept": [],
+     "hint": "Procure a frase sem gírias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7rwseh25zz42",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama a parte final da carta em que quem escreve coloca o próprio nome?",
+     "options": [],
+     "answer": "assinatura",
+     "accept": [
+      "a assinatura"
+     ],
+     "hint": "É o que você faz em documentos com a caneta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh4ptlj1cfye6y",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual pronome de tratamento é usado em cartas formais para se dirigir com respeito a uma autoridade?",
+     "options": [
+      "Vossa Senhoria",
+      "Você",
+      "A gente",
+      "Tu"
+     ],
+     "answer": "Vossa Senhoria",
+     "accept": [],
+     "hint": "É um pronome de tratamento usado em documentos oficiais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v9ywtoxwoqkk",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a ordem mais comum das partes de uma carta de reclamação?",
+     "options": [
+      "Apresentação do problema, argumentos, pedido de solução, despedida",
+      "Despedida, pedido, problema, saudação",
+      "Argumentos, assinatura, problema, saudação",
+      "Pedido de solução, despedida, saudação, problema"
+     ],
+     "answer": "Apresentação do problema, argumentos, pedido de solução, despedida",
+     "accept": [],
+     "hint": "Primeiro o leitor precisa saber qual é o problema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16q1jcw1fubt8i",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que deixa uma carta de reclamação mais convincente?",
+     "options": [
+      "Apresentar fatos, datas e exemplos",
+      "Usar muitos pontos de exclamação",
+      "Escrever tudo em letras maiúsculas",
+      "Xingar o responsável"
+     ],
+     "answer": "Apresentar fatos, datas e exemplos",
+     "accept": [],
+     "hint": "Pense no que prova que o problema é real.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b6vdgqa6x24e",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Uma carta do leitor normalmente comenta:",
+     "options": [
+      "uma notícia ou reportagem publicada",
+      "um sonho que o leitor teve",
+      "uma receita de bolo",
+      "uma lista de compras"
+     ],
+     "answer": "uma notícia ou reportagem publicada",
+     "accept": [],
+     "hint": "O leitor reage ao que leu.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxbrdgz107iox8",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a melhor reescrita formal para 'Tipo, a merenda tá horrível.'?",
+     "options": [
+      "A qualidade da merenda tem piorado bastante.",
+      "A merenda tá muito ruim, mano.",
+      "Merenda horrível, socorro!",
+      "Tipo, a merenda não presta."
+     ],
+     "answer": "A qualidade da merenda tem piorado bastante.",
+     "accept": [],
+     "hint": "Tire as gírias e mantenha a ideia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmghjeq1rx5rog",
+     "subject": "pt",
+     "type": "open",
+     "q": "Escreva uma frase de abertura formal para uma carta à prefeitura reclamando de uma praça sem iluminação.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Comece apresentando-se e dizendo qual é o problema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t52toewr7nw",
+     "subject": "pt",
+     "type": "open",
+     "q": "Escreva dois argumentos para convencer um jornal de que sua cidade precisa de mais ciclovias.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em segurança, saúde e meio ambiente.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_leit": {
+   "topic": "Cordel: histórias e personagens nordestinos",
+   "questions": [
+    {
+     "id": "r1s5kcrr1rw57tp",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que é a literatura de cordel?",
+     "options": [
+      "Poemas populares rimados, impressos em folhetos",
+      "Romances longos de capa dura",
+      "Notícias de jornal",
+      "Peças de teatro sem rima"
+     ],
+     "answer": "Poemas populares rimados, impressos em folhetos",
+     "accept": [],
+     "hint": "Pense nos livrinhos vendidos em feiras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxvvmzgsuoe8o",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Por que esse tipo de literatura recebeu o nome de cordel?",
+     "options": [
+      "Porque os folhetos eram pendurados em cordões para serem vendidos",
+      "Porque os poemas falam de cordas",
+      "Porque os autores usavam cordas para escrever",
+      "Porque os folhetos eram amarrados nos livros"
+     ],
+     "answer": "Porque os folhetos eram pendurados em cordões para serem vendidos",
+     "accept": [],
+     "hint": "Imagine a banca de um vendedor na feira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x67esb105jncf",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Em qual região do Brasil o cordel é mais tradicional?",
+     "options": [
+      "Nordeste",
+      "Sul",
+      "Centro-Oeste",
+      "Norte"
+     ],
+     "answer": "Nordeste",
+     "accept": [],
+     "hint": "É a região do sertão e dos repentistas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rav0zku1iadtrn",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "As capas dos folhetos de cordel costumam ser ilustradas com:",
+     "options": [
+      "xilogravuras",
+      "fotografias coloridas",
+      "pinturas a óleo",
+      "histórias em quadrinhos"
+     ],
+     "answer": "xilogravuras",
+     "accept": [],
+     "hint": "É uma técnica de gravura em madeira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5j5xbu1qkwn6z",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Como se chama a técnica de gravura em que a imagem é entalhada na madeira e depois carimbada no papel?",
+     "options": [],
+     "answer": "xilogravura",
+     "accept": [
+      "a xilogravura"
+     ],
+     "hint": "'Xilo' quer dizer madeira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry7tpactriw8",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Como se chama a estrofe de seis versos, muito usada no cordel?",
+     "options": [
+      "Sextilha",
+      "Quadra",
+      "Soneto",
+      "Terceto"
+     ],
+     "answer": "Sextilha",
+     "accept": [],
+     "hint": "O nome lembra o número seis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n3uxlnp06rdf",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que é o repente?",
+     "options": [
+      "Poesia improvisada e cantada na hora, muitas vezes em dupla",
+      "Um poema decorado de um livro",
+      "Uma dança de quadrilha",
+      "Uma história contada sem rima"
+     ],
+     "answer": "Poesia improvisada e cantada na hora, muitas vezes em dupla",
+     "accept": [],
+     "hint": "O nome já dá a ideia de algo de repente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1070rvz5clrs0",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Como se chama o poeta que improvisa versos cantando, acompanhado de viola?",
+     "options": [],
+     "answer": "repentista",
+     "accept": [
+      "cantador",
+      "o repentista",
+      "violeiro"
+     ],
+     "hint": "A palavra vem de repente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mclxyp1fwzwc5",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Nos cordéis, é comum aparecer um personagem pobre que vence os poderosos usando principalmente:",
+     "options": [
+      "a esperteza",
+      "a força física",
+      "muito dinheiro",
+      "magia"
+     ],
+     "answer": "a esperteza",
+     "accept": [],
+     "hint": "Pense em personagens que enganam os mais fortes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fas1pwdtdocq",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que significa dizer que um cordel faz crítica social?",
+     "options": [
+      "Ele mostra problemas da sociedade, como injustiças, muitas vezes com humor",
+      "Ele elogia apenas os governantes",
+      "Ele ensina receitas",
+      "Ele conta só histórias de amor"
+     ],
+     "answer": "Ele mostra problemas da sociedade, como injustiças, muitas vezes com humor",
+     "accept": [],
+     "hint": "Pense em quem é ridicularizado na história.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t2f3cc9yufay",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Por que o ritmo e as rimas são tão importantes no cordel?",
+     "options": [
+      "Porque ajudam a memorizar e a recitar em voz alta",
+      "Porque deixam o texto mais longo",
+      "Porque substituem os desenhos",
+      "Porque escondem a história"
+     ],
+     "answer": "Porque ajudam a memorizar e a recitar em voz alta",
+     "accept": [],
+     "hint": "O cordel é feito para ser lido em voz alta na feira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rumv6yl1acf4ry",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia a estrofe: \"O coronel Zé Bezerra / tinha um cofre de ouro, / mas pagava ao vaqueiro / com um pedaço de couro. / Um dia o cofre sumiu: / foi parar no bebedouro!\" Que crítica social aparece nela?",
+     "options": [
+      "Um patrão rico que paga mal o trabalhador",
+      "Um vaqueiro que não gosta de trabalhar",
+      "Um cofre que foi bem guardado",
+      "Um bebedouro que estava quebrado"
+     ],
+     "answer": "Um patrão rico que paga mal o trabalhador",
+     "accept": [],
+     "hint": "Compare o que o coronel tinha com o que ele pagava.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12649eqqcgpdd",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia a estrofe: \"O coronel Zé Bezerra / tinha um cofre de ouro, / mas pagava ao vaqueiro / com um pedaço de couro. / Um dia o cofre sumiu: / foi parar no bebedouro!\" Quais palavras rimam entre si?",
+     "options": [
+      "ouro, couro e bebedouro",
+      "coronel, vaqueiro e cofre",
+      "Bezerra, dia e sumiu",
+      "tinha, pagava e foi"
+     ],
+     "answer": "ouro, couro e bebedouro",
+     "accept": [],
+     "hint": "Olhe o final do 2º, do 4º e do 6º verso.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13zyls0mcx3ry",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Numa sextilha de cordel, quais versos normalmente rimam entre si?",
+     "options": [
+      "O 2º, o 4º e o 6º",
+      "O 1º, o 2º e o 3º",
+      "Apenas o 1º e o 6º",
+      "Nenhum verso rima"
+     ],
+     "answer": "O 2º, o 4º e o 6º",
+     "accept": [],
+     "hint": "Os versos pares costumam rimar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzur4764yt2dk",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual é a principal diferença entre o cordel e o repente?",
+     "options": [
+      "O cordel é escrito e impresso; o repente é improvisado na hora",
+      "O cordel é cantado em inglês; o repente, em português",
+      "O cordel não tem rima; o repente tem",
+      "O repente é impresso em folhetos; o cordel não"
+     ],
+     "answer": "O cordel é escrito e impresso; o repente é improvisado na hora",
+     "accept": [],
+     "hint": "Pense em papel versus voz.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16nhi6rnsbzaj",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Por que você acha que os poetas de cordel usam o humor para fazer críticas sociais?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como as pessoas reagem quando riem de uma situação.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "Quina e o Cordão de Versos",
+   "premise": "Na feira de Vila do Caroá, Quina ajuda o avô cordelista e aprende xilogravura, repente, sextilhas e o poder do humor para fazer crítica social, até pendurar no cordão o seu próprio folheto.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A banca do avô",
+     "synopsis": "Quina passa o sábado ajudando o avô na feira e descobre por que os folhetos de cordel têm esse nome.",
+     "text": "Todo sábado, antes de o sol esquentar, Quina acordava com o barulho do avô arrumando a sacola. Seu Teotônio era poeta de cordel e tinha uma banca na feira de Vila do Caroá, entre a barraca de queijo e a de rapadura.\nNaquele sábado, Quina ganhou uma tarefa importante: pendurar os folhetos. O avô esticou um barbante entre duas varas de madeira e entregou a ela um maço de livrinhos finos, de capa cinzenta.\n— Um por um, sem amassar — disse ele. — Cada folheto é um filho.\nQuina foi dobrando os folhetos ao meio e pendurando no barbante, como roupa no varal. Quando terminou, a banca parecia uma cortina de histórias balançando ao vento.\n— Vô, por que o senhor pendura em vez de deixar numa caixa?\n— Porque assim todo mundo vê de longe. Antigamente os vendedores faziam igual, pendurando os folhetos num cordão. Daí veio o nome: literatura de cordel.\nLogo apareceu o primeiro freguês, um vaqueiro de chapéu de couro.\n— Seu Teotônio, tem a história do bode que enganou o fazendeiro?\n— Tem, sim. Mas quem vende hoje é minha neta.\nQuina gelou. O avô piscou para ela e disse baixinho:\n— Recita a primeira estrofe. Freguês de cordel compra com o ouvido.\nEla pegou o folheto, respirou fundo e leu em voz alta, no ritmo que tinha ouvido o avô usar tantas vezes:\n\"Vou contar a vocês / a história de um bodinho / que deixou um fazendeiro / sem dinheiro e sem caminho. / Quem é grande e se acha esperto / cai na esperteza do miudinho.\"\nO vaqueiro deu uma gargalhada e pagou na hora. Quina ficou vermelha de orgulho.\nNo fim da feira, enquanto desamarravam o barbante, o avô colocou a mão no ombro dela.\n— Um dia, Quina, você vai pendurar nesse cordão um folheto escrito por você.\nEla riu, achando que era brincadeira. Mas guardou aquela frase no bolso, junto com o troco.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia da semana Quina ia à feira com o avô?",
+       "options": [
+        "sábado",
+        "domingo",
+        "segunda-feira"
+       ],
+       "answer": "sábado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a profissão de Seu Teotônio?",
+       "options": [
+        "poeta de cordel",
+        "vendedor de queijo",
+        "vaqueiro"
+       ],
+       "answer": "poeta de cordel",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, onde Quina pendurou os folhetos?",
+       "options": [],
+       "answer": "num barbante",
+       "accept": [
+        "barbante",
+        "no barbante",
+        "num cordão",
+        "cordão",
+        "no cordão"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de onde vem o nome literatura de cordel, segundo o avô?",
+       "options": [
+        "dos folhetos pendurados num cordão",
+        "de um poeta chamado Cordel",
+        "das cordas da viola"
+       ],
+       "answer": "dos folhetos pendurados num cordão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que era o folheto que o vaqueiro queria?",
+       "options": [
+        "um bode que enganou o fazendeiro",
+        "um coronel muito rico",
+        "uma onça do sertão"
+       ],
+       "answer": "um bode que enganou o fazendeiro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o avô quis dizer com 'Freguês de cordel compra com o ouvido'?",
+       "options": [
+        "que as pessoas compram depois de ouvir os versos",
+        "que o freguês é surdo",
+        "que os folhetos fazem barulho"
+       ],
+       "answer": "que as pessoas compram depois de ouvir os versos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Quina se sentiu quando o vaqueiro comprou o folheto?",
+       "options": [
+        "orgulhosa",
+        "triste",
+        "com raiva"
+       ],
+       "answer": "orgulhosa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Quina guardou a frase do avô 'no bolso, junto com o troco'?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O bode ao contrário",
+     "synopsis": "O avô ensina Quina a fazer uma xilogravura, e ela aprende uma lição sobre imagens invertidas.",
+     "text": "Na terça-feira, Quina encontrou o avô no quintal, sentado num banquinho, com um pedaço de madeira no colo e uma faquinha especial na mão.\n— O que o senhor está fazendo, vô?\n— A capa do folheto novo. Isto aqui é uma xilogravura. Eu entalho o desenho na madeira, passo tinta e carimbo no papel.\nQuina pediu para tentar. O avô deu a ela uma tábua pequena de umburana, macia de cortar, e mostrou como segurar a goiva, sempre empurrando para longe do corpo.\n— O que fica alto pega tinta e vira preto. O que você cava fica branco. Entendeu?\nQuina resolveu desenhar o bode do folheto do vaqueiro. Passou a tarde inteira cavando com cuidado: os chifres, a barbicha, o rabinho virado para cima. Embaixo, escreveu com letras grandes: BODE.\nQuando terminou, o avô passou o rolinho de tinta preta, colocou o papel por cima e esfregou com uma colher de pau. Quina levantou o papel devagar, com o coração batendo.\nO bode estava lá, bonito e valente. Mas olhando para o lado errado. E a palavra embaixo dizia EDOB, com todas as letras viradas.\n— Vô! Estragou tudo!\nSeu Teotônio riu tanto que precisou tirar o chapéu.\n— Não estragou nada. Você aprendeu a lição mais importante da xilogravura: o carimbo sai ao contrário, como num espelho. Todo gravador já fez um EDOB na vida.\n— Até o senhor?\n— Eu fiz um GALO que virou OLAG. Sua avó guardou até hoje.\nQuina riu também. O avô disse que o bode podia ficar, porque olhar para o outro lado dava a ele um ar desconfiado. Mas as letras ela precisaria refazer.\nNo dia seguinte, Quina entalhou uma plaquinha nova, escrevendo a palavra de trás para a frente. Depois de carimbada, ela dizia certinho: BODE.\nO avô pendurou a primeira impressão, a do EDOB, na parede da cozinha.\n— Para a gente lembrar que errar também é desenhar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o avô estava fazendo no quintal?",
+       "options": [
+        "uma xilogravura para a capa de um folheto",
+        "um chapéu de couro",
+        "uma viola nova"
+       ],
+       "answer": "uma xilogravura para a capa de um folheto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que animal Quina resolveu entalhar?",
+       "options": [
+        "um bode",
+        "um galo",
+        "um jumento"
+       ],
+       "answer": "um bode",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que acontece com as partes da madeira que ficam altas?",
+       "options": [
+        "pegam tinta e ficam pretas",
+        "ficam brancas",
+        "são cortadas fora"
+       ],
+       "answer": "pegam tinta e ficam pretas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que palavra apareceu no papel no lugar de BODE?",
+       "options": [],
+       "answer": "EDOB",
+       "accept": [
+        "edob"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a palavra saiu errada?",
+       "options": [
+        "porque o carimbo sai ao contrário, como num espelho",
+        "porque a tinta estava fraca",
+        "porque Quina escreveu outra palavra"
+       ],
+       "answer": "porque o carimbo sai ao contrário, como num espelho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Quina resolveu o problema das letras?",
+       "options": [
+        "entalhou a palavra de trás para a frente",
+        "pintou as letras com pincel",
+        "desistiu da capa"
+       ],
+       "answer": "entalhou a palavra de trás para a frente",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o avô contou a história do GALO que virou OLAG?",
+       "options": [
+        "para mostrar a Quina que todo mundo erra quando está aprendendo",
+        "para vender mais folhetos",
+        "para reclamar da avó"
+       ],
+       "answer": "para mostrar a Quina que todo mundo erra quando está aprendendo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô pendurou o papel com EDOB na parede da cozinha?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O desafio na feira",
+     "synopsis": "Quina assiste a um desafio de repentistas e descobre a diferença entre o verso escrito e o verso improvisado.",
+     "text": "No sábado seguinte, uma roda de gente se formou no meio da feira. No centro, dois homens sentados em banquinhos afinavam suas violas.\n— É desafio de repente — explicou o avô. — Damião contra Severino.\nDamião era magro e alto, de bigode fino. Severino era baixinho e gordo, com um sorriso largo. Os dois eram amigos de muitos anos, mas, quando a viola começava, pareciam inimigos.\nAlguém da plateia gritou um tema:\n— O calor do sertão!\nDamião começou na hora, sem papel nenhum:\n\"O calor aqui é tanto / que o ovo frita no chão. / A galinha bota o ovo / já com sal e com feijão.\"\nA roda inteira caiu na risada. Severino nem piscou e respondeu:\n\"Esse calor não é nada, / meu amigo, preste atenção: / lá em casa o termômetro / pediu férias ao patrão!\"\nQuina batia palmas sem parar. Os dois foram trocando versos, um provocando o outro, e cada resposta era mais engraçada que a anterior.\n— Vô, como eles sabem os versos de cor?\n— Eles não sabem. Estão inventando agora. Isso é o repente: poesia de improviso. O cordel a gente escreve com calma, risca, corrige e imprime. O repente nasce e morre no mesmo minuto, a não ser que alguém guarde na memória.\n— Então o cordel é o repente que ficou no papel?\nO avô parou, pensativo.\n— Você disse uma coisa bonita. São primos. Os dois têm rima, ritmo e o povo como plateia. Muitos cordelistas começaram ouvindo repentistas.\nNo fim do desafio, as pessoas jogaram moedas no chapéu dos cantadores. Ninguém soube dizer quem tinha ganhado, e era assim mesmo: no repente, o vencedor é quem faz o povo rir mais alto.\nNa volta para casa, Quina tentou improvisar um verso sobre o jantar. Só conseguiu rimar \"feijão\" com \"feijão\". O avô deu risada.\n— Calma. Primeiro a gente aprende a escrever. O improviso vem com os anos.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como se chamavam os dois repentistas?",
+       "options": [
+        "Damião e Severino",
+        "Teotônio e Damião",
+        "Severino e Bezerra"
+       ],
+       "answer": "Damião e Severino",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual tema a plateia deu para o desafio?",
+       "options": [
+        "o calor do sertão",
+        "a chuva no sertão",
+        "a festa junina"
+       ],
+       "answer": "o calor do sertão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo o verso de Damião, o que fritava no chão?",
+       "options": [
+        "o ovo",
+        "o feijão",
+        "a galinha"
+       ],
+       "answer": "o ovo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como os repentistas sabiam os versos?",
+       "options": [
+        "inventavam na hora",
+        "tinham decorado",
+        "liam num papel"
+       ],
+       "answer": "inventavam na hora",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a diferença entre cordel e repente, segundo o avô?",
+       "options": [
+        "o cordel é escrito com calma; o repente é improvisado",
+        "o cordel é cantado; o repente é impresso",
+        "o cordel não tem rima"
+       ],
+       "answer": "o cordel é escrito com calma; o repente é improvisado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, a que palavra o avô compara a relação entre cordel e repente quando diz que eles são parentes?",
+       "options": [],
+       "answer": "primos",
+       "accept": [
+        "são primos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem vence um desafio de repente?",
+       "options": [
+        "quem faz o povo rir mais alto",
+        "quem canta mais tempo",
+        "quem tem a viola maior"
+       ],
+       "answer": "quem faz o povo rir mais alto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Damião e Severino pareciam inimigos durante o desafio, mesmo sendo amigos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O coronel e o açude",
+     "synopsis": "O avô recita um cordel sobre um coronel que fechou o açude e um vaqueiro esperto que o enganou.",
+     "text": "Choveu forte na quarta-feira e não houve escola. Quina e o primo Tonho ficaram presos em casa, entediados, até que o avô pegou um folheto antigo.\n— Vou contar a história do coronel Zé Bezerra e do vaqueiro João Ligeiro.\nO avô recitava andando pela sala, mudando a voz para cada personagem. Contou que o coronel era o homem mais rico da região e mandou cercar o único açude da vila. Quem quisesse água tinha de pagar.\n\"O povo andava com sede, / a criação a morrer, / e o coronel no alpendre / bebendo sem se mexer. / Dizia: — Água é ouro, / quem não paga, vai sofrer!\"\n— Que homem malvado! — disse Tonho.\n— Espera. Agora entra o João Ligeiro.\nJoão era um vaqueiro pobre, mas esperto como raposa. Foi até o coronel e disse que tinha visto, no fundo do açude, um baú cheio de moedas antigas. O coronel, que amava dinheiro mais que tudo, ficou de olhos arregalados.\n— E como eu tiro esse baú?\n— Só esvaziando o açude, coronel. Abra as comportas e deixe a água correr pelo vale.\nO coronel mandou abrir tudo. A água desceu pelo vale, encheu os barreiros, os poços e as cacimbas de todo mundo. O povo bebeu, a criação bebeu, as plantas beberam. E, quando o açude secou, no fundo só havia lama e um sapo cantando.\n\"O coronel, enlameado, / gritou: — Cadê o tesouro? / João respondeu sorrindo: / — Tá nos potes, no bebedouro. / Pra quem tem sede no sertão, / a água vale mais que ouro!\"\nQuina e Tonho rolaram de rir no chão da sala.\n— Vô, essa história é verdade?\n— A do baú, não. Mas coronel que guardava a água só para si existiu muito por aí. O cordel ri do poderoso para o povo pensar. Isso se chama crítica social.\nQuina ficou olhando pela janela a chuva cair. Pensou que rir também podia ser uma forma de reclamar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Quina e Tonho não foram à escola?",
+       "options": [
+        "porque choveu forte",
+        "porque era feriado",
+        "porque estavam doentes"
+       ],
+       "answer": "porque choveu forte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o coronel Zé Bezerra fez com o açude?",
+       "options": [
+        "mandou cercar e cobrar pela água",
+        "mandou aumentar o açude",
+        "deu a água de graça"
+       ],
+       "answer": "mandou cercar e cobrar pela água",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chamava o vaqueiro esperto?",
+       "options": [],
+       "answer": "João Ligeiro",
+       "accept": [
+        "João"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que João disse que havia no fundo do açude?",
+       "options": [
+        "um baú cheio de moedas",
+        "uma cobra gigante",
+        "um sino de ouro"
+       ],
+       "answer": "um baú cheio de moedas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o coronel encontrou quando o açude secou?",
+       "options": [
+        "lama e um sapo",
+        "um baú vazio",
+        "muitas moedas"
+       ],
+       "answer": "lama e um sapo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o plano de João ajudou a vila?",
+       "options": [
+        "a água correu pelo vale e encheu os poços de todos",
+        "o coronel ficou mais rico",
+        "João vendeu o tesouro"
+       ],
+       "answer": "a água correu pelo vale e encheu os poços de todos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual característica do coronel João usou para enganá-lo?",
+       "options": [
+        "a ganância",
+        "a bondade",
+        "o medo de sapos"
+       ],
+       "answer": "a ganância",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Quina pensou que rir também podia ser uma forma de reclamar?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Contando sílabas",
+     "synopsis": "Quina tenta escrever sua primeira sextilha e aprende sobre rima e métrica.",
+     "text": "Depois da história do coronel, Quina decidiu: ia escrever o seu primeiro cordel. Pegou um caderno, sentou-se à mesa da cozinha e ficou meia hora olhando para a página em branco.\n— Vô, por onde eu começo?\nSeu Teotônio puxou uma cadeira.\n— Pela sextilha. São seis versos. O segundo, o quarto e o sexto têm de rimar. O primeiro, o terceiro e o quinto ficam soltos.\n— Só isso?\n— Não. Também tem a métrica. Cada verso tem sete sílabas poéticas, contadas até a última sílaba forte. É isso que dá o balanço do cordel.\nQuina escreveu, toda animada:\n\"Minha gata Fumaça / dorme o dia inteirinho / e de noite ela sai / para caçar passarinho / mas nunca pega nenhum / porque é muito devagarzinho.\"\nO avô leu em voz alta, batendo o pé no chão para marcar o ritmo. No último verso, o pé tropeçou.\n— A rima está ótima: inteirinho, passarinho, devagarzinho. Mas o último verso está comprido demais. Escuta: \"porque é muito devagarzinho\". Tropeça, não tropeça?\nQuina repetiu, batendo o pé também. Tropeçava mesmo.\nEla apagou, coçou a cabeça, tentou de novo. Trocou para \"pois é lenta e ligeirinho\", mas não fazia sentido. Depois tentou \"pois cochila no caminho\". O avô leu, o pé bateu certinho, sem tropeçar.\n— Agora sim! E ainda ficou mais engraçado: uma gata caçadora que cochila no caminho.\nQuina copiou a sextilha inteira com letra caprichada:\n\"Minha gata Fumaça / dorme o dia inteirinho / e de noite ela sai / para caçar passarinho, / mas nunca pega nenhum: / ela cochila no caminho.\"\n— Ficou bom, vô?\n— Ficou seu. Isso é o mais importante. O resto é treino.\nNaquela noite, Fumaça dormiu em cima do caderno, como se aprovasse o poema.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos versos tem uma sextilha?",
+       "options": [
+        "seis",
+        "quatro",
+        "sete"
+       ],
+       "answer": "seis",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais versos da sextilha devem rimar, segundo o avô?",
+       "options": [
+        "o segundo, o quarto e o sexto",
+        "o primeiro, o segundo e o terceiro",
+        "todos os versos"
+       ],
+       "answer": "o segundo, o quarto e o sexto",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da gata de Quina?",
+       "options": [],
+       "answer": "Fumaça",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como o avô marcava o ritmo dos versos?",
+       "options": [
+        "batendo o pé no chão",
+        "batendo palmas",
+        "tocando viola"
+       ],
+       "answer": "batendo o pé no chão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema do último verso da primeira tentativa?",
+       "options": [
+        "estava comprido demais",
+        "não rimava",
+        "falava de outro animal"
+       ],
+       "answer": "estava comprido demais",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantas sílabas poéticas cada verso deve ter, segundo o avô?",
+       "options": [
+        "sete",
+        "cinco",
+        "dez"
+       ],
+       "answer": "sete",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a nova versão ficou mais engraçada, segundo o avô?",
+       "options": [
+        "porque a gata caçadora cochila no caminho",
+        "porque a gata pega muitos passarinhos",
+        "porque o verso ficou mais longo"
+       ],
+       "answer": "porque a gata caçadora cochila no caminho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô disse que o mais importante era o poema ter ficado 'seu'?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A rua dos buracos",
+     "synopsis": "Quina escreve um cordel com humor e crítica sobre os buracos da rua e recita na escola.",
+     "text": "A Rua do Sossego, onde Quina morava, tinha mais buracos que queijo suíço. Quando chovia, viravam lagoas. Dona Celeste já tinha torcido o pé, a bicicleta de Tonho entortou a roda e a carroça do leiteiro perdeu duas garrafas num tombo.\nOs moradores reclamavam com a prefeitura havia meses. Sempre ouviam a mesma resposta: \"Está na lista\". Mas a lista parecia não ter fim.\nNa escola, a professora Rosângela pediu que cada aluno apresentasse um texto sobre um problema da vila. Quina teve uma ideia. Em vez de uma redação comum, ia escrever um cordel.\nPassou três tardes trabalhando, contando sílabas e batendo o pé. O avô ajudou só com uma rima difícil. No dia da apresentação, Quina subiu na frente da turma, segurando o caderno com as mãos um pouco trêmulas.\n\"Na Rua do Sossego / ninguém tem sossego, não: / tem buraco tão fundo / que já tem peixe e camarão. / Se o prefeito passar lá, / vai pescar de caminhão!\"\nA turma explodiu em risadas. Quina ganhou coragem e continuou:\n\"Dona Celeste caiu, / o leiteiro tombou também, / a bicicleta do Tonho / hoje anda que nem trem. / A prefeitura promete, / mas a promessa não vem.\"\nNo final, a sala inteira aplaudiu de pé. A professora estava sorrindo.\n— Quina, você fez uma coisa muito difícil. Fez todo mundo rir de um problema sério, e ninguém vai esquecer esse problema tão cedo. Isso é crítica social com humor.\n— Foi o que o meu avô me ensinou com a história do coronel.\n— Então o seu avô é um ótimo professor. Que tal mostrarmos esse cordel para mais gente?\nQuina não sabia ainda, mas a professora tinha um plano. Naquela noite, contou tudo ao avô. Seu Teotônio ouviu calado, depois foi até o quintal e voltou com uma tábua de umburana nova.\n— Cordel bom merece capa. Vamos entalhar um buraco com peixe dentro.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema da Rua do Sossego?",
+       "options": [
+        "tinha muitos buracos",
+        "não tinha árvores",
+        "era muito barulhenta"
+       ],
+       "answer": "tinha muitos buracos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a resposta que os moradores ouviam da prefeitura?",
+       "options": [
+        "Está na lista",
+        "Amanhã resolvemos",
+        "Não é com a gente"
+       ],
+       "answer": "Está na lista",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chamava a professora de Quina?",
+       "options": [],
+       "answer": "Rosângela",
+       "accept": [
+        "professora Rosângela"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo o cordel de Quina, o que já havia dentro dos buracos?",
+       "options": [
+        "peixe e camarão",
+        "sapos e cobras",
+        "flores e plantas"
+       ],
+       "answer": "peixe e camarão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com a bicicleta de Tonho?",
+       "options": [
+        "entortou a roda",
+        "foi roubada",
+        "caiu no rio"
+       ],
+       "answer": "entortou a roda",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora disse que Quina fez uma coisa muito difícil?",
+       "options": [
+        "fez todos rirem de um problema sério sem esquecê-lo",
+        "escreveu um texto muito longo",
+        "decorou um livro inteiro"
+       ],
+       "answer": "fez todos rirem de um problema sério sem esquecê-lo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o verso 'a promessa não vem' é uma crítica?",
+       "options": [
+        "porque mostra que a prefeitura promete e não cumpre",
+        "porque elogia a prefeitura",
+        "porque fala do leiteiro"
+       ],
+       "answer": "porque mostra que a prefeitura promete e não cumpre",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Quina escolheu escrever um cordel em vez de uma redação comum?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: Um folheto no cordão",
+     "synopsis": "O cordel de Quina vira folheto, é vendido na feira e chega aonde ela nunca imaginou.",
+     "text": "O plano da professora Rosângela era simples: imprimir o cordel de Quina na copiadora da escola. O avô ensinou a dobrar as folhas em forma de folheto, e Quina carimbou em cada capa a xilogravura do buraco com um peixe dentro. Desta vez, escreveu as letras de trás para a frente desde o começo, e o título saiu certinho: \"A Pescaria da Rua do Sossego\".\nNo sábado, Quina chegou à feira com cinquenta folhetos. O avô esticou o barbante e deixou que ela mesma os pendurasse, um por um, sem amassar.\n— Cada folheto é um filho — disse Quina, antes que ele dissesse.\nSeu Teotônio sorriu com os olhos molhados.\nOs fregueses foram chegando. Quina recitava a primeira estrofe, e as pessoas riam e compravam. Dona Celeste comprou três. O leiteiro comprou dois. Até Damião e Severino apareceram, leram o folheto juntos e, ali mesmo, fizeram um repente sobre a rua esburacada, aproveitando as rimas dela.\nAo meio-dia, restava apenas um folheto. Foi então que um homem de camisa social parou na banca. Leu a capa, leu a primeira estrofe e ficou sério.\n— Quem escreveu isto?\n— Fui eu — disse Quina, com a voz firme.\n— Eu trabalho na prefeitura. Posso levar este?\nQuina olhou para o avô. Ele fez que sim com a cabeça. O homem pagou, guardou o folheto no bolso e foi embora sem dizer mais nada.\nDuas semanas depois, numa segunda-feira bem cedo, um caminhão parou na Rua do Sossego. Homens desceram com pás e asfalto quente. Em três dias, a rua estava lisa como mesa de cozinha.\nOs vizinhos fizeram uma pequena festa na calçada. Tonho andou de bicicleta para cima e para baixo. Dona Celeste trouxe bolo de milho.\nÀ noite, Quina abriu o caderno numa página nova.\n— Vai escrever o quê agora? — perguntou o avô.\n— Sobre a praça sem luz.\nSeu Teotônio riu e foi buscar mais uma tábua de umburana.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde o cordel de Quina foi impresso?",
+       "options": [
+        "na copiadora da escola",
+        "numa gráfica da cidade",
+        "na casa de Damião"
+       ],
+       "answer": "na copiadora da escola",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o título do folheto de Quina?",
+       "options": [],
+       "answer": "A Pescaria da Rua do Sossego",
+       "accept": [
+        "Pescaria da Rua do Sossego"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos folhetos Quina levou à feira?",
+       "options": [
+        "cinquenta",
+        "dez",
+        "cem"
+       ],
+       "answer": "cinquenta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Damião e Severino fizeram depois de ler o folheto?",
+       "options": [
+        "fizeram um repente sobre a rua esburacada",
+        "compraram todos os folhetos",
+        "foram embora"
+       ],
+       "answer": "fizeram um repente sobre a rua esburacada",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde trabalhava o homem de camisa social?",
+       "options": [
+        "na prefeitura",
+        "na escola",
+        "no jornal"
+       ],
+       "answer": "na prefeitura",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Quina disse 'Cada folheto é um filho' antes do avô?",
+       "options": [
+        "para mostrar que tinha aprendido com ele",
+        "porque queria vender mais rápido",
+        "porque estava com pressa"
+       ],
+       "answer": "para mostrar que tinha aprendido com ele",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que provavelmente levou a prefeitura a consertar a rua?",
+       "options": [
+        "o folheto que o homem levou da banca",
+        "uma forte chuva",
+        "um pedido de Damião"
+       ],
+       "answer": "o folheto que o homem levou da banca",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o avô ficou com os olhos molhados quando Quina pendurou seus folhetos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
