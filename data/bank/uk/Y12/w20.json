@@ -1475,6 +1475,2585 @@
      "errors": []
     }
    ]
+  },
+  "comp-hl": {
+   "topic": "A2.1 Network fundamentals",
+   "questions": [
+    {
+     "id": "r1bvfjm01dkq3ej",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which network type would best describe the connections between a bank's branches in different cities?",
+     "options": [
+      "WAN",
+      "LAN",
+      "PAN",
+      "WLAN"
+     ],
+     "answer": "WAN",
+     "accept": [],
+     "hint": "Consider the geographical distance involved.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f3sy6o4y5ywx",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which network type typically uses Bluetooth over a range of a few metres?",
+     "options": [
+      "PAN",
+      "LAN",
+      "WAN",
+      "VPN"
+     ],
+     "answer": "PAN",
+     "accept": [],
+     "hint": "It is centred on one person's devices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18sq1ffjlyy8l",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of a VPN?",
+     "options": [
+      "To create an encrypted tunnel over a public network",
+      "To increase the speed of a LAN",
+      "To assign MAC addresses",
+      "To replace a router"
+     ],
+     "answer": "To create an encrypted tunnel over a public network",
+     "accept": [],
+     "hint": "Think about privacy when using shared networks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jhc3wvyr3tut",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which address does a router mainly use to forward packets between networks?",
+     "options": [
+      "IP address",
+      "MAC address",
+      "Port number",
+      "URL"
+     ],
+     "answer": "IP address",
+     "accept": [],
+     "hint": "Routers operate at the network layer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jm11v25hs3v0",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A switch receives a frame for a MAC address it has not yet learned. What does it usually do?",
+     "options": [
+      "Floods it to all ports except the incoming one",
+      "Discards it",
+      "Sends it back to the sender",
+      "Sends it to the router only"
+     ],
+     "answer": "Floods it to all ports except the incoming one",
+     "accept": [],
+     "hint": "It does not know the correct port yet, so it tries them all.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9k1byi1pqwf0u",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which device converts digital data to a signal that can travel over a telephone or cable line, and back again?",
+     "options": [],
+     "answer": "Modem",
+     "accept": [
+      "a modem"
+     ],
+     "hint": "Its name joins two words: modulator and demodulator.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i06z9r11nfb4f",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which device allows wireless devices to join a wired LAN?",
+     "options": [
+      "Wireless access point",
+      "Switch",
+      "Repeater",
+      "Network interface card"
+     ],
+     "answer": "Wireless access point",
+     "accept": [],
+     "hint": "Its abbreviation is WAP.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qg8dkn1pw0pth",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which list gives the TCP/IP layers from top to bottom?",
+     "options": [
+      "Application, transport, internet, network access",
+      "Application, internet, transport, network access",
+      "Transport, application, internet, network access",
+      "Network access, internet, transport, application"
+     ],
+     "answer": "Application, transport, internet, network access",
+     "accept": [],
+     "hint": "Data from an app is passed down towards the physical medium.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1raj4f1saeazg",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which three OSI layers are combined into the application layer of the TCP/IP model?",
+     "options": [
+      "Application, presentation and session",
+      "Application, transport and network",
+      "Session, transport and network",
+      "Presentation, data link and physical"
+     ],
+     "answer": "Application, presentation and session",
+     "accept": [],
+     "hint": "They are the top three layers of the OSI model.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hdr2y01brn8my",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which protocol belongs to the application layer?",
+     "options": [
+      "HTTPS",
+      "TCP",
+      "IP",
+      "Ethernet"
+     ],
+     "answer": "HTTPS",
+     "accept": [],
+     "hint": "It is used by web browsers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtbgurk1ko2c91",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which transport-layer protocol is usually preferred for live video calls, where speed matters more than resending lost data?",
+     "options": [
+      "UDP",
+      "TCP",
+      "FTP",
+      "SMTP"
+     ],
+     "answer": "UDP",
+     "accept": [],
+     "hint": "It is connectionless and has no acknowledgements.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ly96ob1j2o2jq",
+     "subject": "comp",
+     "type": "short",
+     "q": "What is the name of the process in which each layer adds its own header to the data as it moves down the stack?",
+     "options": [],
+     "answer": "Encapsulation",
+     "accept": [
+      "data encapsulation"
+     ],
+     "hint": "The data is wrapped, like putting a letter in an envelope.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzotb3r1lnf7tj",
+     "subject": "comp",
+     "type": "mc",
+     "q": "At which OSI layer does a router operate?",
+     "options": [
+      "Layer 3 (network)",
+      "Layer 2 (data link)",
+      "Layer 1 (physical)",
+      "Layer 5 (session)"
+     ],
+     "answer": "Layer 3 (network)",
+     "accept": [],
+     "hint": "It works with logical (IP) addressing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjlt3py1gzit4",
+     "subject": "comp",
+     "type": "open",
+     "q": "Compare the role of a switch and a router in a school network that is connected to the internet.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention the type of address each uses and whether it works inside or between networks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwga25vylyhh4",
+     "subject": "comp",
+     "type": "open",
+     "q": "Evaluate the use of a VPN by a company whose employees work remotely.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh security benefits against issues such as speed, cost and trust in the VPN provider.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjo7mpaiahy3r",
+     "subject": "comp",
+     "type": "open",
+     "q": "Compare the OSI and TCP/IP models, referring to their number of layers and how they are used in practice.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about which is a theoretical reference and which is implemented in real networks.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-sl": {
+   "topic": "A2.1 Network fundamentals",
+   "questions": [
+    {
+     "id": "rrqatx4zx72vf",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which type of network covers a single building, such as a school?",
+     "options": [
+      "LAN",
+      "WAN",
+      "PAN",
+      "MAN"
+     ],
+     "answer": "LAN",
+     "accept": [],
+     "hint": "Think about the smallest area that still connects many computers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r37prab1j8revn",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A phone connected to wireless earbuds and a smartwatch forms which type of network?",
+     "options": [
+      "PAN",
+      "LAN",
+      "WAN",
+      "VPN"
+     ],
+     "answer": "PAN",
+     "accept": [],
+     "hint": "The devices all belong to one person and are very close together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rza87ng2d7pqa",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is the best-known example of a WAN?",
+     "options": [
+      "The internet",
+      "A home Wi-Fi network",
+      "A Bluetooth connection",
+      "A printer cable"
+     ],
+     "answer": "The internet",
+     "accept": [],
+     "hint": "Which network spans countries and continents?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpz7jvd10d5m8k",
+     "subject": "comp",
+     "type": "short",
+     "q": "What does the abbreviation VPN stand for?",
+     "options": [],
+     "answer": "Virtual Private Network",
+     "accept": [
+      "virtual private network"
+     ],
+     "hint": "It creates a private connection across a public network.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ixveyxamhz4o",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which device forwards data between different networks using IP addresses?",
+     "options": [
+      "Router",
+      "Switch",
+      "Hub",
+      "Network interface card"
+     ],
+     "answer": "Router",
+     "accept": [],
+     "hint": "This device decides the best path for packets to reach another network.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgiov294eoxls",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which device connects devices within one LAN and forwards frames using MAC addresses?",
+     "options": [
+      "Switch",
+      "Router",
+      "Modem",
+      "Firewall"
+     ],
+     "answer": "Switch",
+     "accept": [],
+     "hint": "It learns which port each device is plugged into.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jvd2bu1ed3ls4",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which hardware component gives a computer its MAC address and allows it to connect to a network? Give the abbreviation.",
+     "options": [],
+     "answer": "NIC",
+     "accept": [
+      "network interface card",
+      "network interface controller"
+     ],
+     "hint": "It is a card or chip inside the device.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfwigcopv12jc",
+     "subject": "comp",
+     "type": "mc",
+     "q": "How many layers does the OSI model have?",
+     "options": [
+      "7",
+      "4",
+      "5",
+      "9"
+     ],
+     "answer": "7",
+     "accept": [],
+     "hint": "Physical is the lowest and application is the highest.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6aq8nqnqfpy",
+     "subject": "comp",
+     "type": "mc",
+     "q": "How many layers does the TCP/IP model have?",
+     "options": [
+      "4",
+      "7",
+      "3",
+      "6"
+     ],
+     "answer": "4",
+     "accept": [],
+     "hint": "It merges several OSI layers together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r7u2xc1a4mc9r",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In the TCP/IP model, which layer is responsible for IP addressing and routing packets?",
+     "options": [
+      "Internet layer",
+      "Transport layer",
+      "Application layer",
+      "Network access layer"
+     ],
+     "answer": "Internet layer",
+     "accept": [],
+     "hint": "The protocol IP gives this layer its name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11h1zp1d7wg37",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which protocol works at the transport layer and guarantees reliable, ordered delivery?",
+     "options": [
+      "TCP",
+      "HTTP",
+      "IP",
+      "DNS"
+     ],
+     "answer": "TCP",
+     "accept": [],
+     "hint": "It uses acknowledgements and resends lost segments.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxeufzb1b3vh6g",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which OSI layer deals with the actual transmission of bits as electrical, light or radio signals?",
+     "options": [
+      "Physical layer",
+      "Data link layer",
+      "Session layer",
+      "Presentation layer"
+     ],
+     "answer": "Physical layer",
+     "accept": [],
+     "hint": "It is the bottom layer of the model.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sm7ei81324z9t",
+     "subject": "comp",
+     "type": "mc",
+     "q": "At which OSI layer does a typical switch operate?",
+     "options": [
+      "Layer 2 (data link)",
+      "Layer 3 (network)",
+      "Layer 4 (transport)",
+      "Layer 7 (application)"
+     ],
+     "answer": "Layer 2 (data link)",
+     "accept": [],
+     "hint": "Switches work with MAC addresses, not IP addresses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm262s11xurhy6",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe one advantage and one disadvantage of a WAN compared with a LAN for a company with offices in two countries.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about reach, cost, speed and who owns the connections.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ds7nw91r564u5",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain how a VPN helps an employee working from a café access the company network securely.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider encryption and the idea of a 'tunnel' across a public network.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rzpsyi1pef9w9",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why network communication is divided into layers in models such as TCP/IP and OSI.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how each layer can be changed or developed without affecting the others.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-hl": {
+   "topic": "Measuring well-being beyond GDP — HL: oligopoly and monopolistic competition",
+   "questions": [
+    {
+     "id": "r1uh9lcr1gnmls5",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which measure best compares real living standards between countries with different price levels?",
+     "options": [
+      "GDP per capita at PPP",
+      "Nominal GDP",
+      "Nominal GDP per capita at market exchange rates",
+      "GDP growth rate"
+     ],
+     "answer": "GDP per capita at PPP",
+     "accept": [],
+     "hint": "It adjusts for the cost of living.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16fo6s2payb0l",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following is one of the indicators used in the HDI?",
+     "options": [
+      "Expected years of schooling",
+      "Unemployment rate",
+      "Inflation rate",
+      "Carbon emissions per person"
+     ],
+     "answer": "Expected years of schooling",
+     "accept": [],
+     "hint": "It belongs to the education dimension.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yd5pkmd56l4t",
+     "subject": "econ",
+     "type": "mc",
+     "q": "The OECD Better Life Index differs from the HDI because it…",
+     "options": [
+      "lets users weight several dimensions of well-being themselves",
+      "measures only income",
+      "is calculated only for low-income countries",
+      "uses no data on health"
+     ],
+     "answer": "lets users weight several dimensions of well-being themselves",
+     "accept": [],
+     "hint": "It covers topics such as housing, environment and work-life balance.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lr10be1l6fr8",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A key weakness of happiness indices is that…",
+     "options": [
+      "answers are subjective and may be affected by culture",
+      "they ignore people's opinions",
+      "they use only GDP data",
+      "they cannot be compared over time at all"
+     ],
+     "answer": "answers are subjective and may be affected by culture",
+     "accept": [],
+     "hint": "People in different countries may interpret survey questions differently.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jodas8m8l0x3",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a characteristic of monopolistic competition?",
+     "options": [
+      "Many firms selling differentiated products",
+      "One firm with no close substitutes",
+      "A few interdependent firms",
+      "Identical products and perfect information"
+     ],
+     "answer": "Many firms selling differentiated products",
+     "accept": [],
+     "hint": "Think of hairdressers or restaurants in a city.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1udkyh01ardqi7",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the long run, a firm in monopolistic competition earns…",
+     "options": [
+      "normal profit",
+      "abnormal profit",
+      "losses",
+      "revenue equal to zero"
+     ],
+     "answer": "normal profit",
+     "accept": [],
+     "hint": "Low barriers to entry let new firms enter until profits are competed away.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2mzsgz17gihfm",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why does a firm in monopolistic competition face a downward-sloping demand curve?",
+     "options": [
+      "Its product is differentiated from rivals' products",
+      "It is the only seller in the market",
+      "The government sets its price",
+      "Its product is identical to rivals' products"
+     ],
+     "answer": "Its product is differentiated from rivals' products",
+     "accept": [],
+     "hint": "Some customers stay loyal even if the price rises a little.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17k9w2arb6tvi",
+     "subject": "econ",
+     "type": "short",
+     "q": "In long-run equilibrium, a firm in monopolistic competition produces below the output where average cost is lowest. What is this unused capacity called? (two words)",
+     "options": [],
+     "answer": "Excess capacity",
+     "accept": [
+      "spare capacity"
+     ],
+     "hint": "It shows the firm is not productively efficient.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re17rrrgm8t9e",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is the main feature that distinguishes oligopoly from other market structures?",
+     "options": [
+      "Interdependence between a few large firms",
+      "Freedom of entry and exit",
+      "A single seller",
+      "Homogeneous products and many sellers"
+     ],
+     "answer": "Interdependence between a few large firms",
+     "accept": [],
+     "hint": "Each firm must consider how its rivals will react.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y8x66r2nuqdx",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A formal agreement between firms to fix prices or limit output is called a…",
+     "options": [
+      "cartel",
+      "merger",
+      "franchise",
+      "subsidy"
+     ],
+     "answer": "cartel",
+     "accept": [],
+     "hint": "It is usually illegal under competition law.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmedbv17aa04i",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the prisoner's dilemma applied to two firms, the dominant strategy for each firm is usually to…",
+     "options": [
+      "cheat on the agreement",
+      "always keep prices high",
+      "leave the market",
+      "raise output to zero"
+     ],
+     "answer": "cheat on the agreement",
+     "accept": [],
+     "hint": "Each firm is better off cheating whatever the other one does.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oj6vkv12a06af",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Two oligopolists repeatedly cut prices to win customers, reducing both firms' profits. This is called a…",
+     "options": [
+      "price war",
+      "price ceiling",
+      "price discrimination",
+      "price leadership"
+     ],
+     "answer": "price war",
+     "accept": [],
+     "hint": "Think about what happens when collusion breaks down.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1glcviryr553i",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Firms that avoid price competition and compete with advertising and branding instead are using…",
+     "options": [
+      "non-price competition",
+      "predatory pricing",
+      "a price war",
+      "perfect competition"
+     ],
+     "answer": "non-price competition",
+     "accept": [],
+     "hint": "They try to make their product seem different and better.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r36ulcpsc8472",
+     "subject": "econ",
+     "type": "open",
+     "q": "Using a game theory payoff matrix described in words, explain why collusive agreements between two firms tend to be unstable.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Describe the outcome if both collude, if one cheats and if both cheat.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2oaaa613pbsoo",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain why a country could rank highly on GDP per capita at PPP but lower on the Better Life Index.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about dimensions such as work-life balance, environment and community.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r126fh2fsidast",
+     "subject": "econ",
+     "type": "open",
+     "q": "Evaluate the view that consumers benefit from monopolistic competition.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider product variety and choice against excess capacity and prices above marginal cost.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-sl": {
+   "topic": "Measuring well-being: GDP per capita, PPP and alternative measures",
+   "questions": [
+    {
+     "id": "r1i19n4c11qsyzg",
+     "subject": "econ",
+     "type": "mc",
+     "q": "GDP per capita is calculated by dividing GDP by…",
+     "options": [
+      "the population",
+      "the number of workers",
+      "the price level",
+      "the number of firms"
+     ],
+     "answer": "the population",
+     "accept": [],
+     "hint": "'Per capita' means 'per head'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjlrvnva9y9r2",
+     "subject": "econ",
+     "type": "short",
+     "q": "What does the abbreviation PPP stand for?",
+     "options": [],
+     "answer": "Purchasing power parity",
+     "accept": [
+      "purchasing power parity"
+     ],
+     "hint": "It adjusts for differences in what money can buy in each country.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11bdoem1phst7z",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why do economists use PPP-adjusted GDP per capita when comparing countries?",
+     "options": [
+      "It accounts for differences in the cost of living",
+      "It removes the effects of inflation over time",
+      "It includes the value of leisure",
+      "It measures income inequality"
+     ],
+     "answer": "It accounts for differences in the cost of living",
+     "accept": [],
+     "hint": "The same amount of dollars buys more in some countries than in others.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g86jtu4vi5dg",
+     "subject": "econ",
+     "type": "num",
+     "q": "A country has a GDP of $600 billion and a population of 40 million. Calculate its GDP per capita in dollars.",
+     "options": [],
+     "answer": "15000",
+     "accept": [],
+     "hint": "Divide GDP by the population; take care with billions and millions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwxmau6pm7s58",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which three dimensions does the Human Development Index (HDI) measure?",
+     "options": [
+      "Health, education and standard of living",
+      "Income, inflation and unemployment",
+      "Health, happiness and housing",
+      "Education, environment and equality"
+     ],
+     "answer": "Health, education and standard of living",
+     "accept": [],
+     "hint": "It is a composite indicator, not just an income measure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7wspaa19ezyof",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which indicator is used for the health dimension of the HDI?",
+     "options": [
+      "Life expectancy at birth",
+      "Infant mortality rate",
+      "Number of doctors per person",
+      "Hospital spending per person"
+     ],
+     "answer": "Life expectancy at birth",
+     "accept": [],
+     "hint": "It is measured in years.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v8wsqz1jad814",
+     "subject": "econ",
+     "type": "mc",
+     "q": "HDI values range between…",
+     "options": [
+      "0 and 1",
+      "0 and 10",
+      "1 and 100",
+      "−1 and 1"
+     ],
+     "answer": "0 and 1",
+     "accept": [],
+     "hint": "Values closer to the top indicate higher human development.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrp6b2a6e1rhd",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which organisation publishes the Better Life Index?",
+     "options": [
+      "OECD",
+      "World Bank",
+      "IMF",
+      "WTO"
+     ],
+     "answer": "OECD",
+     "accept": [],
+     "hint": "It is a group of mostly high-income countries.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2btuxn10ncsv7",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Happiness indices are mainly based on…",
+     "options": [
+      "surveys of people's own life evaluations",
+      "official GDP statistics",
+      "tax records",
+      "export data"
+     ],
+     "answer": "surveys of people's own life evaluations",
+     "accept": [],
+     "hint": "They measure subjective well-being.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15scvxc1dvqu93",
+     "subject": "econ",
+     "type": "mc",
+     "q": "'Green GDP' attempts to…",
+     "options": [
+      "subtract the costs of environmental damage from GDP",
+      "add the value of exports to GDP",
+      "measure only agricultural output",
+      "count only renewable energy production"
+     ],
+     "answer": "subtract the costs of environmental damage from GDP",
+     "accept": [],
+     "hint": "Think about the hidden costs of production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l7tsf01lv98hw",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is NOT included in GDP?",
+     "options": [
+      "Unpaid housework",
+      "Government spending on schools",
+      "Business investment",
+      "Household spending on food"
+     ],
+     "answer": "Unpaid housework",
+     "accept": [],
+     "hint": "GDP only counts transactions that go through markets.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hj2nbk118zvg7",
+     "subject": "econ",
+     "type": "short",
+     "q": "Country A and Country B have the same GDP per capita, but in Country A a small group earns most of the income. What issue does GDP per capita fail to show? (one word)",
+     "options": [],
+     "answer": "Inequality",
+     "accept": [
+      "income inequality",
+      "distribution",
+      "income distribution"
+     ],
+     "hint": "Think about how income is spread across the population.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rokuioljollq6",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A country's GDP rises because of more spending on cleaning up after a natural disaster. What does this show about GDP?",
+     "options": [
+      "Higher GDP does not always mean higher well-being",
+      "GDP always measures happiness accurately",
+      "GDP ignores government spending",
+      "GDP falls after disasters"
+     ],
+     "answer": "Higher GDP does not always mean higher well-being",
+     "accept": [],
+     "hint": "Ask whether people are actually better off.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rufiqfz2gba8a",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain two limitations of using GDP per capita to compare living standards between countries.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about inequality, non-market activity, the environment and the quality of goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9xirjc18equs1",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain why a country could have a higher GDP per capita but a lower HDI ranking than another country.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the health and education components.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16hr0u310wueqc",
+     "subject": "econ",
+     "type": "open",
+     "q": "Discuss whether happiness indices are a better measure of well-being than GDP per capita.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh the value of subjective data against problems of comparability and culture.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-hl": {
+   "topic": "The World's Wife: revisionist poetry and voice",
+   "questions": [
+    {
+     "id": "r8o2p9m13upef7",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'The World's Wife', most poems are spoken by…",
+     "options": [
+      "female figures from myth, history and stories",
+      "famous male heroes",
+      "an omniscient narrator",
+      "animals only"
+     ],
+     "answer": "female figures from myth, history and stories",
+     "accept": [],
+     "hint": "Look at the titles: many begin with 'Mrs'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh7uv0w1hzbtnn",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a dramatic monologue?",
+     "options": [
+      "A poem spoken by a single character to a silent listener",
+      "A conversation between two characters",
+      "A poem with no speaker",
+      "A play performed by a chorus"
+     ],
+     "answer": "A poem spoken by a single character to a silent listener",
+     "accept": [],
+     "hint": "Think about how many voices we hear.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11612jb1j4x4ne",
+     "subject": "en",
+     "type": "mc",
+     "q": "What does 'revisionist mythmaking' mean in relation to the collection?",
+     "options": [
+      "Retelling familiar stories from a new, often female, perspective",
+      "Copying myths exactly as they were first told",
+      "Writing only about the future",
+      "Translating myths into another language"
+     ],
+     "answer": "Retelling familiar stories from a new, often female, perspective",
+     "accept": [],
+     "hint": "The story is 'seen again' through different eyes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rreocid2lbh2i",
+     "subject": "en",
+     "type": "short",
+     "q": "What literary term describes a voice or character adopted by a poet to speak a poem? (one word)",
+     "options": [],
+     "answer": "Persona",
+     "accept": [
+      "a persona"
+     ],
+     "hint": "It comes from the Latin word for a mask.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kvyibfm48yc9",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Mrs Midas', what problem does the husband's wish create for the couple?",
+     "options": [
+      "Everything he touches turns to gold, so she cannot touch him",
+      "He loses all his money",
+      "He turns into an animal",
+      "He can no longer speak"
+     ],
+     "answer": "Everything he touches turns to gold, so she cannot touch him",
+     "accept": [],
+     "hint": "Recall the original myth of King Midas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ro5neyh8bl8hm",
+     "subject": "en",
+     "type": "mc",
+     "q": "'Mrs Darwin' is written in the form of…",
+     "options": [
+      "a short diary entry",
+      "a sonnet",
+      "a letter to a newspaper",
+      "a list of rules"
+     ],
+     "answer": "a short diary entry",
+     "accept": [],
+     "hint": "Look at how the poem opens with a date.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4fswjg9mbsa8",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main source of humour in 'Mrs Darwin'?",
+     "options": [
+      "The wife suggests that she noticed the link between her husband and a chimpanzee first",
+      "The husband falls into a river",
+      "The zoo animals start speaking",
+      "The wife forgets her own name"
+     ],
+     "answer": "The wife suggests that she noticed the link between her husband and a chimpanzee first",
+     "accept": [],
+     "hint": "Think about who gets credit for a famous idea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz9j7xb7wjlzi",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which poem opens the collection?",
+     "options": [
+      "Little Red-Cap",
+      "Demeter",
+      "Medusa",
+      "Mrs Midas"
+     ],
+     "answer": "Little Red-Cap",
+     "accept": [],
+     "hint": "It is based on a fairy tale about a girl in the woods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d2as651v74srg",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Little Red-Cap', the wolf is presented as…",
+     "options": [
+      "an older poet who attracts the young speaker",
+      "a friendly pet dog",
+      "a woodcutter",
+      "the speaker's grandmother"
+     ],
+     "answer": "an older poet who attracts the young speaker",
+     "accept": [],
+     "hint": "The speaker is drawn to his world of books and words.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvi96fcg2p8he",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which poem ends the collection on a hopeful note with a mother and daughter?",
+     "options": [
+      "Demeter",
+      "Medusa",
+      "Mrs Aesop",
+      "Mrs Sisyphus"
+     ],
+     "answer": "Demeter",
+     "accept": [],
+     "hint": "In myth, this goddess is the mother of Persephone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oxxd3a4vrjpi",
+     "subject": "en",
+     "type": "short",
+     "q": "Which literary device is used when a speaker says the opposite of what they mean, often to mock? (one word)",
+     "options": [],
+     "answer": "Irony",
+     "accept": [
+      "verbal irony",
+      "sarcasm"
+     ],
+     "hint": "It is common in the collection's sharper poems.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9xzc0q1pmo7wo",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Mrs Aesop', how does the wife respond to her husband's constant morals and fables?",
+     "options": [
+      "She mocks him and grows bored and contemptuous",
+      "She admires him and writes them down",
+      "She asks him to teach her more",
+      "She sells his stories"
+     ],
+     "answer": "She mocks him and grows bored and contemptuous",
+     "accept": [],
+     "hint": "Consider her tone towards his endless wise sayings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n1p8u7ct1y8i",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Medusa', the speaker's ability to turn things to stone is linked mainly to…",
+     "options": [
+      "jealousy and insecurity",
+      "joy and celebration",
+      "boredom with nature",
+      "a wish to become famous"
+     ],
+     "answer": "jealousy and insecurity",
+     "accept": [],
+     "hint": "Think about how she feels about her partner's faithfulness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1auo916g84umr",
+     "subject": "en",
+     "type": "open",
+     "q": "Analyse how the poet uses the dramatic monologue to challenge traditional power relationships between men and women in one poem from the collection.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Focus on who controls the story and how the form gives power to the speaker.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz4q442ip362c",
+     "subject": "en",
+     "type": "open",
+     "q": "To what extent is the collection more than simply comic? Support your answer with reference to two poems.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look for moments of loss, longing or anger behind the humour.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf4i01naa0upp",
+     "subject": "en",
+     "type": "open",
+     "q": "Analyse how a closing line or image in one poem shapes the reader's final view of the speaker.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how the ending shifts the tone or reveals a deeper feeling.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-sl": {
+   "topic": "The World's Wife: revisionist poetry and voice",
+   "questions": [
+    {
+     "id": "ropg1ud1t1pp9w",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'The World's Wife', most poems are spoken by…",
+     "options": [
+      "female figures from myth, history and stories",
+      "famous male heroes",
+      "an omniscient narrator",
+      "animals only"
+     ],
+     "answer": "female figures from myth, history and stories",
+     "accept": [],
+     "hint": "Look at the titles: many begin with 'Mrs'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtezhqn1bahlrc",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a dramatic monologue?",
+     "options": [
+      "A poem spoken by a single character to a silent listener",
+      "A conversation between two characters",
+      "A poem with no speaker",
+      "A play performed by a chorus"
+     ],
+     "answer": "A poem spoken by a single character to a silent listener",
+     "accept": [],
+     "hint": "Think about how many voices we hear.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jwc8dyv90mnj",
+     "subject": "en",
+     "type": "mc",
+     "q": "What does 'revisionist mythmaking' mean in relation to the collection?",
+     "options": [
+      "Retelling familiar stories from a new, often female, perspective",
+      "Copying myths exactly as they were first told",
+      "Writing only about the future",
+      "Translating myths into another language"
+     ],
+     "answer": "Retelling familiar stories from a new, often female, perspective",
+     "accept": [],
+     "hint": "The story is 'seen again' through different eyes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rigs16u1gzd4nd",
+     "subject": "en",
+     "type": "short",
+     "q": "What literary term describes a voice or character adopted by a poet to speak a poem? (one word)",
+     "options": [],
+     "answer": "Persona",
+     "accept": [
+      "a persona"
+     ],
+     "hint": "It comes from the Latin word for a mask.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbkqzyg11r55pi",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Mrs Midas', what problem does the husband's wish create for the couple?",
+     "options": [
+      "Everything he touches turns to gold, so she cannot touch him",
+      "He loses all his money",
+      "He turns into an animal",
+      "He can no longer speak"
+     ],
+     "answer": "Everything he touches turns to gold, so she cannot touch him",
+     "accept": [],
+     "hint": "Recall the original myth of King Midas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvlqk30sqkk9j",
+     "subject": "en",
+     "type": "mc",
+     "q": "'Mrs Darwin' is written in the form of…",
+     "options": [
+      "a short diary entry",
+      "a sonnet",
+      "a letter to a newspaper",
+      "a list of rules"
+     ],
+     "answer": "a short diary entry",
+     "accept": [],
+     "hint": "Look at how the poem opens with a date.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqqu5nl11s9azl",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main source of humour in 'Mrs Darwin'?",
+     "options": [
+      "The wife suggests that she noticed the link between her husband and a chimpanzee first",
+      "The husband falls into a river",
+      "The zoo animals start speaking",
+      "The wife forgets her own name"
+     ],
+     "answer": "The wife suggests that she noticed the link between her husband and a chimpanzee first",
+     "accept": [],
+     "hint": "Think about who gets credit for a famous idea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mufrruwtkaj3",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which poem opens the collection?",
+     "options": [
+      "Little Red-Cap",
+      "Demeter",
+      "Medusa",
+      "Mrs Midas"
+     ],
+     "answer": "Little Red-Cap",
+     "accept": [],
+     "hint": "It is based on a fairy tale about a girl in the woods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t5jfagvd0y4x",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Little Red-Cap', the wolf is presented as…",
+     "options": [
+      "an older poet who attracts the young speaker",
+      "a friendly pet dog",
+      "a woodcutter",
+      "the speaker's grandmother"
+     ],
+     "answer": "an older poet who attracts the young speaker",
+     "accept": [],
+     "hint": "The speaker is drawn to his world of books and words.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y9wfa31fob7pd",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which poem ends the collection on a hopeful note with a mother and daughter?",
+     "options": [
+      "Demeter",
+      "Medusa",
+      "Mrs Aesop",
+      "Mrs Sisyphus"
+     ],
+     "answer": "Demeter",
+     "accept": [],
+     "hint": "In myth, this goddess is the mother of Persephone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16q3o0x2gx0np",
+     "subject": "en",
+     "type": "short",
+     "q": "Which literary device is used when a speaker says the opposite of what they mean, often to mock? (one word)",
+     "options": [],
+     "answer": "Irony",
+     "accept": [
+      "verbal irony",
+      "sarcasm"
+     ],
+     "hint": "It is common in the collection's sharper poems.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fudoha1by7xnj",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Medusa', the speaker's ability to turn things to stone is linked mainly to…",
+     "options": [
+      "jealousy and insecurity",
+      "joy and celebration",
+      "boredom with nature",
+      "a wish to become famous"
+     ],
+     "answer": "jealousy and insecurity",
+     "accept": [],
+     "hint": "Think about how she feels about her partner's faithfulness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12lvx64144cgoh",
+     "subject": "en",
+     "type": "open",
+     "q": "How does the poet use humour in one poem from 'The World's Wife' to make a serious point? Refer to the poem in your answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Choose a funny moment and ask what it reveals about the relationship.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfi8xqhjbmk7s",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how giving voice to a silent wife changes the way readers see a familiar story.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about whose version of events we usually hear.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9lpza31iwkufk",
+     "subject": "en",
+     "type": "open",
+     "q": "Choose one poem and explain how the speaker's voice is created through word choice.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look at informal language, slang or tone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1af9kkj15fpovb",
+     "subject": "en",
+     "type": "mc",
+     "q": "Many speakers in the collection use informal, everyday language. What effect does this mostly create?",
+     "options": [
+      "It makes ancient figures sound modern and relatable",
+      "It makes the poems harder to understand",
+      "It hides the speaker's feelings",
+      "It turns the poems into prose"
+     ],
+     "answer": "It makes ancient figures sound modern and relatable",
+     "accept": [],
+     "hint": "Imagine a mythical figure speaking like someone today.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-hl": {
+   "topic": "Paper 2 skills: comparative thesis and structure",
+   "questions": [
+    {
+     "id": "r21fr931j5obyw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In IB Literature Paper 2, how many works must you write about?",
+     "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+     ],
+     "answer": "Two",
+     "accept": [],
+     "hint": "It is a comparative essay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1krjfdi1fdvnyu",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Paper 2, how is the question chosen?",
+     "options": [
+      "You answer one of four general questions",
+      "You answer a question about an unseen extract",
+      "Your teacher chooses the question",
+      "You write about any topic you like"
+     ],
+     "answer": "You answer one of four general questions",
+     "accept": [],
+     "hint": "The questions are general, not about specific texts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gppq7bcpg6sw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which works may NOT be used in Paper 2?",
+     "options": [
+      "Works already used in your individual oral or HL essay",
+      "Any work in translation",
+      "Any work of poetry",
+      "Works studied in the second year"
+     ],
+     "answer": "Works already used in your individual oral or HL essay",
+     "accept": [],
+     "hint": "Each assessment should use different works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16p80l51qpju0y",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which statement best describes a strong comparative thesis?",
+     "options": [
+      "It makes an arguable claim about how both works respond to the question",
+      "It lists the plots of both works",
+      "It describes only one work in detail",
+      "It states the authors' life stories"
+     ],
+     "answer": "It makes an arguable claim about how both works respond to the question",
+     "accept": [],
+     "hint": "A thesis should be debatable and linked to the question.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3v87azpsb9a1",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is a 'point-by-point' comparative structure?",
+     "options": [
+      "Each paragraph discusses both works around one idea",
+      "The first half covers one work and the second half the other",
+      "Each paragraph discusses only one quotation",
+      "The essay has no paragraphs"
+     ],
+     "answer": "Each paragraph discusses both works around one idea",
+     "accept": [],
+     "hint": "Think about weaving the two texts together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1trkl6l14uxg45",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A 'block' (or 'text-by-text') structure risks…",
+     "options": [
+      "turning the essay into two separate essays with little comparison",
+      "making the essay too comparative",
+      "using too many works",
+      "answering two questions at once"
+     ],
+     "answer": "turning the essay into two separate essays with little comparison",
+     "accept": [],
+     "hint": "Where does the comparison actually happen?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8emf7s1ownxqu",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "Which short word is often used in a thesis to show contrast between two works, such as '…, ___ Work B…'? Give one example.",
+     "options": [],
+     "answer": "whereas",
+     "accept": [
+      "while",
+      "whilst",
+      "however",
+      "although"
+     ],
+     "hint": "It joins two contrasting clauses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r52deb51dmzviq",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is the best topic sentence for a comparative paragraph?",
+     "options": [
+      "Both works use setting to reflect isolation, but one makes it physical while the other makes it psychological",
+      "The novel is set in a small village",
+      "The play has three acts",
+      "The author was born in a large city"
+     ],
+     "answer": "Both works use setting to reflect isolation, but one makes it physical while the other makes it psychological",
+     "accept": [],
+     "hint": "It should name a comparison and a difference linked to an idea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rweq7f0etgl9w",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "When choosing works for Paper 2, which is the most important consideration?",
+     "options": [
+      "The works offer enough to compare in response to the question",
+      "The works are the longest you studied",
+      "The works were written in the same year",
+      "The works have the same title"
+     ],
+     "answer": "The works offer enough to compare in response to the question",
+     "accept": [],
+     "hint": "Read the question first and then select.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l06zpv928m0s",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which criterion of Paper 2 rewards a clear, logical structure and sustained comparison?",
+     "options": [
+      "Focus and organisation",
+      "Language",
+      "Knowledge only",
+      "Use of sources"
+     ],
+     "answer": "Focus and organisation",
+     "accept": [],
+     "hint": "Think about how the essay is put together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmhx19fb47idy",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why should you refer to authorial choices, not just content, in Paper 2?",
+     "options": [
+      "Because the essay must analyse how meaning is created",
+      "Because plot details are not allowed",
+      "Because quotations are forbidden",
+      "Because only the conclusion is marked"
+     ],
+     "answer": "Because the essay must analyse how meaning is created",
+     "accept": [],
+     "hint": "Think about the difference between 'what' and 'how'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfdco8qgb0o8n",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which conclusion is most effective in a comparative essay?",
+     "options": [
+      "One that returns to the thesis and shows what the comparison reveals",
+      "One that introduces a third work",
+      "One that retells the plot of both works",
+      "One that only gives a personal opinion about the authors"
+     ],
+     "answer": "One that returns to the thesis and shows what the comparison reveals",
+     "accept": [],
+     "hint": "A conclusion should synthesise, not add new material.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rldteqriqmso",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Write a comparative thesis in response to the question: 'In what ways and for what purposes do two works present a character who is an outsider?'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Address both 'ways' and 'purposes' in your claim.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqssgcph0ld3u",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Evaluate the strengths and weaknesses of a point-by-point structure compared with a block structure for Paper 2.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider clarity, depth of analysis and amount of comparison.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r992vcq1vxj0y4",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain how you would decide which two of your studied works to use for a question about the presentation of time.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider form, techniques and how much each work offers on the topic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rj7z6r9yulkt",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which transition best develops a comparison within a paragraph?",
+     "options": [
+      "Similarly, the second work uses fragmented structure, yet to suggest hope rather than despair",
+      "Next, I will talk about something else",
+      "In conclusion, both works are good",
+      "The second work was written later"
+     ],
+     "answer": "Similarly, the second work uses fragmented structure, yet to suggest hope rather than despair",
+     "accept": [],
+     "hint": "Look for a link that compares technique and effect.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-sl": {
+   "topic": "Paper 2 skills: comparative thesis and structure",
+   "questions": [
+    {
+     "id": "r136jg641u3fd2r",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In IB Literature Paper 2, how many works must you write about?",
+     "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+     ],
+     "answer": "Two",
+     "accept": [],
+     "hint": "It is a comparative essay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oxjrd1dprmgl",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Paper 2, how is the question chosen?",
+     "options": [
+      "You answer one of four general questions",
+      "You answer a question about an unseen extract",
+      "Your teacher chooses the question",
+      "You write about any topic you like"
+     ],
+     "answer": "You answer one of four general questions",
+     "accept": [],
+     "hint": "The questions are general, not about specific texts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11s00201es1v63",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which works may NOT be used in Paper 2?",
+     "options": [
+      "Works already used in your individual oral or HL essay",
+      "Any work in translation",
+      "Any work of poetry",
+      "Works studied in the second year"
+     ],
+     "answer": "Works already used in your individual oral or HL essay",
+     "accept": [],
+     "hint": "Each assessment should use different works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg2tkq813jbjzf",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which statement best describes a strong comparative thesis?",
+     "options": [
+      "It makes an arguable claim about how both works respond to the question",
+      "It lists the plots of both works",
+      "It describes only one work in detail",
+      "It states the authors' life stories"
+     ],
+     "answer": "It makes an arguable claim about how both works respond to the question",
+     "accept": [],
+     "hint": "A thesis should be debatable and linked to the question.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12y91b61ob6t4o",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is a 'point-by-point' comparative structure?",
+     "options": [
+      "Each paragraph discusses both works around one idea",
+      "The first half covers one work and the second half the other",
+      "Each paragraph discusses only one quotation",
+      "The essay has no paragraphs"
+     ],
+     "answer": "Each paragraph discusses both works around one idea",
+     "accept": [],
+     "hint": "Think about weaving the two texts together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xzeqnq3xlopy",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A 'block' (or 'text-by-text') structure risks…",
+     "options": [
+      "turning the essay into two separate essays with little comparison",
+      "making the essay too comparative",
+      "using too many works",
+      "answering two questions at once"
+     ],
+     "answer": "turning the essay into two separate essays with little comparison",
+     "accept": [],
+     "hint": "Where does the comparison actually happen?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryk4by917opiov",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "Which short word is often used in a thesis to show contrast between two works, such as '…, ___ Work B…'? Give one example.",
+     "options": [],
+     "answer": "whereas",
+     "accept": [
+      "while",
+      "whilst",
+      "however",
+      "although"
+     ],
+     "hint": "It joins two contrasting clauses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8lveqg9cw7d7",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is the best topic sentence for a comparative paragraph?",
+     "options": [
+      "Both works use setting to reflect isolation, but one makes it physical while the other makes it psychological",
+      "The novel is set in a small village",
+      "The play has three acts",
+      "The author was born in a large city"
+     ],
+     "answer": "Both works use setting to reflect isolation, but one makes it physical while the other makes it psychological",
+     "accept": [],
+     "hint": "It should name a comparison and a difference linked to an idea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpmt61xig54v5",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "When choosing works for Paper 2, which is the most important consideration?",
+     "options": [
+      "The works offer enough to compare in response to the question",
+      "The works are the longest you studied",
+      "The works were written in the same year",
+      "The works have the same title"
+     ],
+     "answer": "The works offer enough to compare in response to the question",
+     "accept": [],
+     "hint": "Read the question first and then select.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcvaqws1hpfqo7",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which criterion of Paper 2 rewards a clear, logical structure and sustained comparison?",
+     "options": [
+      "Focus and organisation",
+      "Language",
+      "Knowledge only",
+      "Use of sources"
+     ],
+     "answer": "Focus and organisation",
+     "accept": [],
+     "hint": "Think about how the essay is put together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1607eag1jgywx1",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why should you refer to authorial choices, not just content, in Paper 2?",
+     "options": [
+      "Because the essay must analyse how meaning is created",
+      "Because plot details are not allowed",
+      "Because quotations are forbidden",
+      "Because only the conclusion is marked"
+     ],
+     "answer": "Because the essay must analyse how meaning is created",
+     "accept": [],
+     "hint": "Think about the difference between 'what' and 'how'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3ybqof1dligqm",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which conclusion is most effective in a comparative essay?",
+     "options": [
+      "One that returns to the thesis and shows what the comparison reveals",
+      "One that introduces a third work",
+      "One that retells the plot of both works",
+      "One that only gives a personal opinion about the authors"
+     ],
+     "answer": "One that returns to the thesis and shows what the comparison reveals",
+     "accept": [],
+     "hint": "A conclusion should synthesise, not add new material.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9nkzpm8tw3tm",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Write a comparative thesis in response to the question: 'How do two works you have studied present the conflict between duty and desire?' Use invented work titles if needed.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Make one arguable claim that names a similarity and a difference.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxdglfl6gapaz",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Plan, in three or four sentences, the topic of each body paragraph for a point-by-point essay on how two works present power.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Each paragraph should cover one idea and both works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14zaouljethrj",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain why comparing differences can be as valuable as comparing similarities in Paper 2.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what a contrast reveals about each work.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbgoxztx78v3r",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Paper 2, which is the best way to use evidence from memory?",
+     "options": [
+      "Short, accurate quotations or close references to key moments",
+      "Long passages copied out in full",
+      "Only page numbers",
+      "No evidence, only opinion"
+     ],
+     "answer": "Short, accurate quotations or close references to key moments",
+     "accept": [],
+     "hint": "You will not have the books in the exam.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre-hl": {
+   "topic": "Text type: article and review",
+   "questions": [
+    {
+     "id": "r3h220bllvd1u",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which French word means 'a review' (for example, of a film or book)?",
+     "options": [
+      "une critique",
+      "un article de fond",
+      "une recette",
+      "un journal intime"
+     ],
+     "answer": "une critique",
+     "accept": [],
+     "hint": "It expresses an evaluation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yg33p810pwc4m",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which element normally appears at the top of a newspaper article in French?",
+     "options": [
+      "Un titre",
+      "Une signature à la fin seulement",
+      "Une formule de politesse",
+      "« Cher journal »"
+     ],
+     "answer": "Un titre",
+     "accept": [],
+     "hint": "Think about what catches the reader's eye first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjutnxqa57yt8",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is a 'chapeau' in a French press article?",
+     "options": [
+      "A short introductory paragraph summarising the main point",
+      "The author's photo",
+      "The final sentence",
+      "An advertisement"
+     ],
+     "answer": "A short introductory paragraph summarising the main point",
+     "accept": [],
+     "hint": "It comes just under the headline.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpy56ef1l8fdis",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which register is most appropriate for an article in a national newspaper?",
+     "options": [
+      "Formal (vous, no slang)",
+      "Very informal with slang",
+      "Text-message abbreviations",
+      "Childish language"
+     ],
+     "answer": "Formal (vous, no slang)",
+     "accept": [],
+     "hint": "Consider the audience of a serious publication.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13r5bb8k6iqe8",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the positive evaluative expression.",
+     "options": [
+      "un film captivant",
+      "un scénario décevant",
+      "des acteurs peu convaincants",
+      "une fin ennuyeuse"
+     ],
+     "answer": "un film captivant",
+     "accept": [],
+     "hint": "Which adjective would make you want to watch it?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ipmcuthio5ae",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the negative evaluative expression.",
+     "options": [
+      "une intrigue prévisible",
+      "une mise en scène remarquable",
+      "un roman passionnant",
+      "des personnages attachants"
+     ],
+     "answer": "une intrigue prévisible",
+     "accept": [],
+     "hint": "If you can guess what happens, is it a good plot?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnt6czcixjdvr",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'I recommend this book.' (start with Je)",
+     "options": [],
+     "answer": "Je recommande ce livre",
+     "accept": [
+      "je recommande ce livre.",
+      "Je vous recommande ce livre"
+     ],
+     "hint": "Use the verb recommander in the present tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvhjxnj1sdub3w",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: « Ce film m'a beaucoup ___. » (it moved me)",
+     "options": [
+      "ému",
+      "émouvoir",
+      "émeut",
+      "émotion"
+     ],
+     "answer": "ému",
+     "accept": [],
+     "hint": "After avoir you need a past participle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ro9rjpx1tjwwzu",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which conclusion suits a review?",
+     "options": [
+      "« Bref, un film à ne pas manquer ! »",
+      "« Cordialement, Lucie »",
+      "« Ingrédients : 200 g de farine »",
+      "« Cher Paul, comment vas-tu ? »"
+     ],
+     "answer": "« Bref, un film à ne pas manquer ! »",
+     "accept": [],
+     "hint": "A review ends with a final judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr8o3d211hvrx3",
+     "subject": "fre",
+     "type": "mc",
+     "q": "In a review, which section usually gives a brief outline of the story without spoiling the ending?",
+     "options": [
+      "Le résumé de l'intrigue",
+      "La signature",
+      "La date de naissance de l'auteur",
+      "La liste des prix"
+     ],
+     "answer": "Le résumé de l'intrigue",
+     "accept": [],
+     "hint": "Readers want to know what it is about, but not how it ends.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gl9dpa24rzl3",
+     "subject": "fre",
+     "type": "short",
+     "q": "Give the French word for 'the media' (with article).",
+     "options": [],
+     "answer": "les médias",
+     "accept": [
+      "les medias",
+      "médias"
+     ],
+     "hint": "It is plural and has an accent.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfz5886zthun2",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which connector introduces a contrasting opinion?",
+     "options": [
+      "cependant",
+      "de plus",
+      "d'abord",
+      "ainsi"
+     ],
+     "answer": "cependant",
+     "accept": [],
+     "hint": "It means 'however'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcss63z19jpho4",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which sentence uses the subjunctive correctly in an evaluation?",
+     "options": [
+      "Il est dommage que la fin soit si rapide.",
+      "Il est dommage que la fin est si rapide.",
+      "Il est dommage que la fin être si rapide.",
+      "Il est dommage que la fin sera si rapide."
+     ],
+     "answer": "Il est dommage que la fin soit si rapide.",
+     "accept": [],
+     "hint": "Expressions of emotion followed by que need the subjunctive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a05j1r1wlzsgh",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write three or four sentences in French for a critique of a novel, including one positive and one negative point.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use connectors such as « certes… mais… » to balance your view.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwi9lwma7a01c",
+     "subject": "fre",
+     "type": "open",
+     "q": "Écrivez un chapeau de deux phrases pour un article sur l'influence des réseaux sociaux sur l'information des jeunes.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Give the key facts and make the reader want to continue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13tgxwsaqr6uc",
+     "subject": "fre",
+     "type": "open",
+     "q": "In English, explain how a writer can make a review persuasive while still being balanced.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about evidence, tone and acknowledging weaknesses.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre-sl": {
+   "topic": "Text type: article and review",
+   "questions": [
+    {
+     "id": "rzzrjmimb1opl",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which French word means 'a review' (for example, of a film or book)?",
+     "options": [
+      "une critique",
+      "un article de fond",
+      "une recette",
+      "un journal intime"
+     ],
+     "answer": "une critique",
+     "accept": [],
+     "hint": "It expresses an evaluation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ibumzz1pcnx4r",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which element normally appears at the top of a newspaper article in French?",
+     "options": [
+      "Un titre",
+      "Une signature à la fin seulement",
+      "Une formule de politesse",
+      "« Cher journal »"
+     ],
+     "answer": "Un titre",
+     "accept": [],
+     "hint": "Think about what catches the reader's eye first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9rkvgl1x5pzp9",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is a 'chapeau' in a French press article?",
+     "options": [
+      "A short introductory paragraph summarising the main point",
+      "The author's photo",
+      "The final sentence",
+      "An advertisement"
+     ],
+     "answer": "A short introductory paragraph summarising the main point",
+     "accept": [],
+     "hint": "It comes just under the headline.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj4lo5c7015c5",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which register is most appropriate for an article in a national newspaper?",
+     "options": [
+      "Formal (vous, no slang)",
+      "Very informal with slang",
+      "Text-message abbreviations",
+      "Childish language"
+     ],
+     "answer": "Formal (vous, no slang)",
+     "accept": [],
+     "hint": "Consider the audience of a serious publication.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pvwdg3129h5fp",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the positive evaluative expression.",
+     "options": [
+      "un film captivant",
+      "un scénario décevant",
+      "des acteurs peu convaincants",
+      "une fin ennuyeuse"
+     ],
+     "answer": "un film captivant",
+     "accept": [],
+     "hint": "Which adjective would make you want to watch it?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3byxaa57c33j",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the negative evaluative expression.",
+     "options": [
+      "une intrigue prévisible",
+      "une mise en scène remarquable",
+      "un roman passionnant",
+      "des personnages attachants"
+     ],
+     "answer": "une intrigue prévisible",
+     "accept": [],
+     "hint": "If you can guess what happens, is it a good plot?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pi01cp1oiikf8",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'I recommend this book.' (start with Je)",
+     "options": [],
+     "answer": "Je recommande ce livre",
+     "accept": [
+      "je recommande ce livre.",
+      "Je vous recommande ce livre"
+     ],
+     "hint": "Use the verb recommander in the present tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eeor9u64t0ur",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: « Ce film m'a beaucoup ___. » (it moved me)",
+     "options": [
+      "ému",
+      "émouvoir",
+      "émeut",
+      "émotion"
+     ],
+     "answer": "ému",
+     "accept": [],
+     "hint": "After avoir you need a past participle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfbdzyws8ve7l",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which conclusion suits a review?",
+     "options": [
+      "« Bref, un film à ne pas manquer ! »",
+      "« Cordialement, Lucie »",
+      "« Ingrédients : 200 g de farine »",
+      "« Cher Paul, comment vas-tu ? »"
+     ],
+     "answer": "« Bref, un film à ne pas manquer ! »",
+     "accept": [],
+     "hint": "A review ends with a final judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rufqjb51sqn7q",
+     "subject": "fre",
+     "type": "mc",
+     "q": "In a review, which section usually gives a brief outline of the story without spoiling the ending?",
+     "options": [
+      "Le résumé de l'intrigue",
+      "La signature",
+      "La date de naissance de l'auteur",
+      "La liste des prix"
+     ],
+     "answer": "Le résumé de l'intrigue",
+     "accept": [],
+     "hint": "Readers want to know what it is about, but not how it ends.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruewu5lw37p7y",
+     "subject": "fre",
+     "type": "short",
+     "q": "Give the French word for 'the media' (with article).",
+     "options": [],
+     "answer": "les médias",
+     "accept": [
+      "les medias",
+      "médias"
+     ],
+     "hint": "It is plural and has an accent.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rudkiaj1buk82d",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which connector introduces a contrasting opinion?",
+     "options": [
+      "cependant",
+      "de plus",
+      "d'abord",
+      "ainsi"
+     ],
+     "answer": "cependant",
+     "accept": [],
+     "hint": "It means 'however'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dlw6wjcaz7q0",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is the French verb meaning 'to evaluate'?",
+     "options": [
+      "évaluer",
+      "éveiller",
+      "élever",
+      "éviter"
+     ],
+     "answer": "évaluer",
+     "accept": [],
+     "hint": "It appears in the keyword list for this topic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s85ljhx03lv8",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two or three sentences in French giving your opinion of a film you have seen recently. Use at least one evaluative adjective.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use expressions such as « J'ai trouvé que… » or « À mon avis… ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rna1vyo1vv0wjz",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write a catchy title and a one-sentence chapeau in French for an article about teenagers and social media.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "The title should be short; the chapeau should give the main idea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkgv6f75wactp",
+     "subject": "fre",
+     "type": "open",
+     "q": "In English, explain two differences between a news article and a review.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about purpose, tone and whether the writer gives an opinion.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
