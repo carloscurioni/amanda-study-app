@@ -2013,6 +2013,2557 @@
      "errors": []
     }
    ]
+  },
+  "fmath": {
+   "topic": "Kinematics: using integration and total distance travelled",
+   "questions": [
+    {
+     "id": "r1ok8bk25yqzcs",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle starts at the origin and moves with velocity v = 3t² m/s. Find its displacement, in metres, at t = 2.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Integrate v and use s = 0 when t = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14gi6ht7icqbu",
+     "subject": "fmath",
+     "type": "short",
+     "q": "A particle has acceleration a = 6t m/s² and starts from rest. Find v in terms of t.",
+     "options": [],
+     "answer": "3t²",
+     "accept": [
+      "3t^2",
+      "v = 3t²",
+      "v=3t^2"
+     ],
+     "hint": "Integrate a, then use v = 0 when t = 0 to find the constant.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs8npfx1hxub4y",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle moves with v = 4t + 1 m/s and s = 0 when t = 0. Find s, in metres, when t = 3.",
+     "options": [],
+     "answer": "21",
+     "accept": [],
+     "hint": "Integrate to get s, then substitute t = 3.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18o38lc1okvh1x",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "To find displacement from a velocity function v(t), you should:",
+     "options": [
+      "integrate v with respect to t",
+      "differentiate v with respect to t",
+      "multiply v by t²",
+      "divide v by t"
+     ],
+     "answer": "integrate v with respect to t",
+     "accept": [],
+     "hint": "Think about the reverse of finding velocity from displacement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmx1rho4arvch",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle has constant acceleration 2 m/s² and velocity 5 m/s at t = 0. Find its velocity, in m/s, at t = 4.",
+     "options": [],
+     "answer": "13",
+     "accept": [],
+     "hint": "Integrate a = 2 and use the initial velocity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j1o66egbxsqx",
+     "subject": "fmath",
+     "type": "short",
+     "q": "A particle has v = 6t − 2 m/s and is at s = 3 m when t = 0. Find s in terms of t.",
+     "options": [],
+     "answer": "3t² − 2t + 3",
+     "accept": [
+      "3t^2-2t+3",
+      "3t^2 - 2t + 3",
+      "3t²-2t+3",
+      "s = 3t² − 2t + 3"
+     ],
+     "hint": "Don't forget the constant of integration from the initial condition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16ru83s1ldhf3y",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle has v = t² − 4t + 3 m/s. Find the displacement, in metres, from t = 0 to t = 1. Give your answer as a fraction.",
+     "options": [],
+     "answer": "4/3",
+     "accept": [],
+     "hint": "Evaluate t³/3 − 2t² + 3t between the limits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc31d1iufd8r3",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle has v = t² − 4t + 3 m/s. Find the distance travelled, in metres, between t = 1 and t = 3. Give your answer as a fraction.",
+     "options": [],
+     "answer": "4/3",
+     "accept": [],
+     "hint": "The velocity is negative between these times; distance is always positive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ra93hz48zs5v",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle has v = t² − 4t + 3 m/s. Find the total distance travelled, in metres, from t = 0 to t = 3. Give your answer as a fraction.",
+     "options": [],
+     "answer": "8/3",
+     "accept": [],
+     "hint": "Split the interval where v = 0 and add the sizes of each part.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q75eqr19y0xk3",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "For v = t² − 4t + 3, the displacement from t = 0 to t = 3 is 0. What does this tell you?",
+     "options": [
+      "The particle is back at its starting point",
+      "The particle never moved",
+      "The particle travelled 0 m",
+      "The particle's velocity is always 0"
+     ],
+     "answer": "The particle is back at its starting point",
+     "accept": [],
+     "hint": "Displacement compares final and initial positions only.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1toovy6k8pona",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "When finding total distance, why must you split the integral at a time where v = 0?",
+     "options": [
+      "Because the particle changes direction there",
+      "Because the acceleration is zero there",
+      "Because the integral cannot be calculated otherwise",
+      "Because displacement is always positive"
+     ],
+     "answer": "Because the particle changes direction there",
+     "accept": [],
+     "hint": "What happens to the sign of v either side of that time?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ts0fuhaxwywh",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle has v = 3t² − 12 m/s. Find the total distance travelled, in metres, from t = 0 to t = 3.",
+     "options": [],
+     "answer": "23",
+     "accept": [],
+     "hint": "Find when v = 0, then work out each part separately using s = t³ − 12t.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rltfl89p8awge",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle has v = 3t² − 12 m/s and starts at the origin. Find its displacement, in metres, at t = 3.",
+     "options": [],
+     "answer": "-9",
+     "accept": [],
+     "hint": "Use s = t³ − 12t; a negative answer is allowed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rebu0tfwjtij4",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle starts from rest with acceleration a = 4 − 2t m/s². At what time t > 0, in seconds, is it instantaneously at rest again?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Find v by integrating, then solve v = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwqj5ec14pwl38",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A particle has v = 2t + 3 m/s. Find the distance travelled, in metres, between t = 1 and t = 4.",
+     "options": [],
+     "answer": "24",
+     "accept": [],
+     "hint": "Check v is positive throughout, then use a definite integral.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcaydpw1astg0m",
+     "subject": "fmath",
+     "type": "open",
+     "q": "Explain why the total distance travelled by a particle can be greater than the magnitude of its displacement. Use the idea of velocity changing sign.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think of a particle that moves forward and then comes back.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "Reading skills: longer texts and inference (Paper 2)",
+   "questions": [
+    {
+     "id": "r1phapncku12yy",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Marion adore le sport, mais elle déteste la natation parce que l'eau est trop froide. » What does Marion dislike?",
+     "options": [
+      "Swimming",
+      "All sport",
+      "Cold drinks",
+      "Running"
+     ],
+     "answer": "Swimming",
+     "accept": [],
+     "hint": "Look at the verb after « mais ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8x4s081p13bqg",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Je ne mange jamais de viande. » What does this tell you about the speaker?",
+     "options": [
+      "They never eat meat",
+      "They sometimes eat meat",
+      "They only eat meat",
+      "They eat meat every day"
+     ],
+     "answer": "They never eat meat",
+     "accept": [],
+     "hint": "« ne … jamais » is a negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dynvl4ocvf9",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Hier, Paul est allé au cinéma avec sa sœur, mais il a trouvé le film ennuyeux. » What was Paul's opinion of the film?",
+     "options": [
+      "It was boring",
+      "It was scary",
+      "It was funny",
+      "It was too long"
+     ],
+     "answer": "It was boring",
+     "accept": [],
+     "hint": "Look at the adjective describing the film.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9cce8zwe4bff",
+     "subject": "fre",
+     "type": "short",
+     "q": "What does the French adjective « ennuyeux » mean in English?",
+     "options": [],
+     "answer": "boring",
+     "accept": [
+      "dull",
+      "tedious"
+     ],
+     "hint": "It is the opposite of « passionnant ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlhejui4h65mg",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Selon Léa, les réseaux sociaux sont utiles pour rester en contact, mais ils lui font perdre beaucoup de temps. » What is Léa's opinion of social media?",
+     "options": [
+      "Mixed: useful but time-wasting",
+      "Completely positive",
+      "Completely negative",
+      "She has never used it"
+     ],
+     "answer": "Mixed: useful but time-wasting",
+     "accept": [],
+     "hint": "Look for the word that introduces a contrast.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fu0241wxbm8t",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Malgré la pluie, nous avons fait une randonnée. » What can you infer?",
+     "options": [
+      "They went hiking even though it rained",
+      "They cancelled the hike because of the rain",
+      "It did not rain at all",
+      "They stayed at home"
+     ],
+     "answer": "They went hiking even though it rained",
+     "accept": [],
+     "hint": "« Malgré » changes the meaning of the whole sentence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y8l0ib1pm6y3i",
+     "subject": "fre",
+     "type": "short",
+     "q": "What does « malgré » mean in English?",
+     "options": [],
+     "answer": "despite",
+     "accept": [
+      "in spite of"
+     ],
+     "hint": "It introduces something that does not stop the action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhpnduo1sbbvyh",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Karim travaille dans un supermarché le samedi pour économiser de l'argent ; il voudrait acheter une moto. » Why does Karim work on Saturdays?",
+     "options": [
+      "To save up for a motorbike",
+      "Because he likes shopping",
+      "To help his parents",
+      "Because he has no school"
+     ],
+     "answer": "To save up for a motorbike",
+     "accept": [],
+     "hint": "Look at « pour » and « il voudrait ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx6zmhb19pix3h",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Avant, j'habitais à la campagne ; maintenant j'habite en ville et je préfère ça. » Where does the speaker prefer to live?",
+     "options": [
+      "In the town",
+      "In the countryside",
+      "By the sea",
+      "In the mountains"
+     ],
+     "answer": "In the town",
+     "accept": [],
+     "hint": "« ça » refers to their current situation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1su6jygbddt97",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Je n'ai pas réussi à mon examen de maths, alors je vais réviser davantage. » What happened?",
+     "options": [
+      "The speaker failed a maths exam",
+      "The speaker passed a maths exam",
+      "The speaker missed a maths exam",
+      "The speaker teaches maths"
+     ],
+     "answer": "The speaker failed a maths exam",
+     "accept": [],
+     "hint": "« ne … pas » makes « réussir » negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18u7ne1fukglw",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Ma grand-mère a quatre-vingt-dix ans, mais elle fait du vélo tous les jours. » What can you infer about the grandmother?",
+     "options": [
+      "She is very active for her age",
+      "She is ill",
+      "She does not like cycling",
+      "She is ninety-nine"
+     ],
+     "answer": "She is very active for her age",
+     "accept": [],
+     "hint": "Work out the number, then think about « mais ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14qck3v133fj0m",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Il faisait si chaud que nous sommes restés à l'intérieur tout l'après-midi. » Why did they stay inside?",
+     "options": [
+      "Because it was very hot",
+      "Because it was raining",
+      "Because they were tired",
+      "Because the shops were closed"
+     ],
+     "answer": "Because it was very hot",
+     "accept": [],
+     "hint": "« si … que » shows cause and result.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jpcihw18q8b7k",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Watch out for false friends! What does « une librairie » mean?",
+     "options": [
+      "A bookshop",
+      "A library",
+      "A laboratory",
+      "A bakery"
+     ],
+     "answer": "A bookshop",
+     "accept": [],
+     "hint": "It is not the place where you borrow books.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vge8ay40nclk",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Read: « Thomas pense que le recyclage est important ; cependant, il oublie souvent de trier ses déchets. » Which statement is true?",
+     "options": [
+      "Thomas does not always act on what he believes",
+      "Thomas thinks recycling is pointless",
+      "Thomas always sorts his rubbish",
+      "Thomas works in recycling"
+     ],
+     "answer": "Thomas does not always act on what he believes",
+     "accept": [],
+     "hint": "« cependant » introduces a contrast.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gvvajtrqdl7g",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is the best strategy for multiple-choice questions on a long unseen text?",
+     "options": [
+      "Read the questions first, then find the matching part of the text",
+      "Translate every word before reading the questions",
+      "Choose the option with the most words",
+      "Answer only from general knowledge"
+     ],
+     "answer": "Read the questions first, then find the matching part of the text",
+     "accept": [],
+     "hint": "Knowing what you are looking for saves time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cqth0s4147j6",
+     "subject": "fre",
+     "type": "open",
+     "q": "Read: « Nadia dit : “Le collège, c'est stressant, mais mes amis me rendent heureuse.” » In English, explain Nadia's opinion of school and how you can tell.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look at both halves of the sentence and the linking word.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "geog": {
+   "topic": "How energy is produced: renewable and non-renewable sources",
+   "questions": [
+    {
+     "id": "r1klr1j81m678ri",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which of these is a non-renewable energy source?",
+     "options": [
+      "Coal",
+      "Wind",
+      "Solar",
+      "Tidal"
+     ],
+     "answer": "Coal",
+     "accept": [],
+     "hint": "Which one will eventually run out?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rihheb5ha5y7",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which of these is a renewable energy source?",
+     "options": [
+      "Wind",
+      "Natural gas",
+      "Oil",
+      "Coal"
+     ],
+     "answer": "Wind",
+     "accept": [],
+     "hint": "Which one is naturally replaced?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ccohty1eyhr77",
+     "subject": "geog",
+     "type": "short",
+     "q": "What is the name of energy taken from heat inside the Earth?",
+     "options": [],
+     "answer": "geothermal",
+     "accept": [
+      "geothermal energy",
+      "geothermal power"
+     ],
+     "hint": "The word contains the Greek for 'earth' and 'heat'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gdcvht1vqeoqu",
+     "subject": "geog",
+     "type": "mc",
+     "q": "How does hydroelectric power generate electricity?",
+     "options": [
+      "Moving water turns turbines",
+      "Burning wood heats water",
+      "Sunlight hits panels",
+      "Uranium atoms split"
+     ],
+     "answer": "Moving water turns turbines",
+     "accept": [],
+     "hint": "Think about dams and rivers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpzga0eyajhwd",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which fuel is used in most nuclear power stations?",
+     "options": [
+      "Uranium",
+      "Coal",
+      "Ethanol",
+      "Hydrogen"
+     ],
+     "answer": "Uranium",
+     "accept": [],
+     "hint": "It is a radioactive metal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkt1egeu81cg6",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What are biofuels made from?",
+     "options": [
+      "Plant or animal material",
+      "Rocks and minerals",
+      "Seawater",
+      "Radioactive waste"
+     ],
+     "answer": "Plant or animal material",
+     "accept": [],
+     "hint": "'Bio' means life.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwash69tg093i",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is a major environmental disadvantage of burning fossil fuels?",
+     "options": [
+      "They release carbon dioxide, contributing to climate change",
+      "They need lots of sunshine",
+      "They produce radioactive waste",
+      "They only work near the coast"
+     ],
+     "answer": "They release carbon dioxide, contributing to climate change",
+     "accept": [],
+     "hint": "Think about greenhouse gases.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwgmlea1fu4shy",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is a key disadvantage of nuclear power?",
+     "options": [
+      "It produces radioactive waste that must be stored safely for a long time",
+      "It releases large amounts of carbon dioxide",
+      "It only works on windy days",
+      "It needs huge amounts of farmland"
+     ],
+     "answer": "It produces radioactive waste that must be stored safely for a long time",
+     "accept": [],
+     "hint": "Think about what is left over after the fuel is used.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f2njmogw7bqe",
+     "subject": "geog",
+     "type": "short",
+     "q": "What term describes the combination of different energy sources a country uses?",
+     "options": [],
+     "answer": "energy mix",
+     "accept": [
+      "the energy mix"
+     ],
+     "hint": "It is one of this week's keywords.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2k42yumeorbn",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why is solar power considered less reliable than gas power stations?",
+     "options": [
+      "Its output depends on daylight and cloud cover",
+      "It produces too much carbon dioxide",
+      "It is non-renewable",
+      "It needs to be refuelled every day"
+     ],
+     "answer": "Its output depends on daylight and cloud cover",
+     "accept": [],
+     "hint": "What happens at night?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cn5cb4bnwofg",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which source produces the largest share of Brazil's electricity?",
+     "options": [
+      "Hydroelectric power",
+      "Nuclear power",
+      "Coal",
+      "Oil"
+     ],
+     "answer": "Hydroelectric power",
+     "accept": [],
+     "hint": "Brazil has many large rivers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "robyvrddlmq2d",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why can Iceland produce a lot of geothermal energy?",
+     "options": [
+      "It has high volcanic activity on a plate boundary",
+      "It has large coal reserves",
+      "It is very sunny",
+      "It has no rivers"
+     ],
+     "answer": "It has high volcanic activity on a plate boundary",
+     "accept": [],
+     "hint": "Think about what is happening beneath its surface.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6cecn71hxl9p9",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which of these is an economic factor affecting a country's energy choice?",
+     "options": [
+      "The cost of building and running power stations",
+      "The amount of wildlife nearby",
+      "Public opinion about pollution",
+      "The country's flag"
+     ],
+     "answer": "The cost of building and running power stations",
+     "accept": [],
+     "hint": "Economic means linked to money.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r499u95x1i0a2",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is a social disadvantage of building a large dam for hydroelectric power?",
+     "options": [
+      "Flooding land can force people to leave their homes",
+      "It increases air pollution in cities",
+      "It produces radioactive waste",
+      "It only works in winter"
+     ],
+     "answer": "Flooding land can force people to leave their homes",
+     "accept": [],
+     "hint": "What happens behind a dam?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eq59ti1g7rhj4",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Many cars in Brazil can run on ethanol. What crop is this biofuel mainly made from in Brazil?",
+     "options": [
+      "Sugar cane",
+      "Coffee",
+      "Cotton",
+      "Rice"
+     ],
+     "answer": "Sugar cane",
+     "accept": [],
+     "hint": "It is a sweet, tall grass.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxea66s9svav4",
+     "subject": "geog",
+     "type": "open",
+     "q": "Explain two factors that influence a country's choice of energy sources. Use examples where possible.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider physical factors (e.g. resources, climate) and human ones (e.g. cost, technology, politics).",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "hist": {
+   "topic": "Paper 1 skills: structured questions and essay planning",
+   "questions": [
+    {
+     "id": "r1gs8tktzvble9",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What does the command word 'Describe' ask you to do in a history exam?",
+     "options": [
+      "Give accurate details and features",
+      "Give your opinion only",
+      "Compare two sources",
+      "Reach a final judgement"
+     ],
+     "answer": "Give accurate details and features",
+     "accept": [],
+     "hint": "Explanation is not needed for this command word.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d73gitu0mhb9",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What does an 'Explain why' question require?",
+     "options": [
+      "Reasons, supported by detail, showing how they caused the event",
+      "A list of dates",
+      "A story of what happened in order",
+      "Only one sentence"
+     ],
+     "answer": "Reasons, supported by detail, showing how they caused the event",
+     "accept": [],
+     "hint": "Focus on cause and effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r94hxfq1fre5cr",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What does a 'How far do you agree?' question require?",
+     "options": [
+      "Arguments for and against, then a supported judgement",
+      "Only arguments that agree",
+      "A description of events",
+      "A summary of a source"
+     ],
+     "answer": "Arguments for and against, then a supported judgement",
+     "accept": [],
+     "hint": "The word 'how far' asks you to weigh things up.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf32yyiz3lma3",
+     "subject": "hist",
+     "type": "short",
+     "q": "A common paragraph structure is Point, Evidence, ___. What is the missing word?",
+     "options": [],
+     "answer": "Explanation",
+     "accept": [
+      "Explain"
+     ],
+     "hint": "This part links the evidence back to the question.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15g7z5y7g8y5g",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What makes a conclusion strong in a 'how far' essay?",
+     "options": [
+      "A clear judgement supported by the arguments",
+      "Repeating the introduction word for word",
+      "Introducing a brand-new topic",
+      "Ending with a question"
+     ],
+     "answer": "A clear judgement supported by the arguments",
+     "accept": [],
+     "hint": "The examiner wants to see your final answer and why.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18iohjp1i3vsvy",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which is the most precise supporting evidence?",
+     "options": [
+      "A specific date, event or statistic",
+      "'Lots of things happened'",
+      "'Many people were unhappy'",
+      "'It was a long time ago'"
+     ],
+     "answer": "A specific date, event or statistic",
+     "accept": [],
+     "hint": "Precise knowledge earns more marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1079gmy3g1ww1",
+     "subject": "hist",
+     "type": "mc",
+     "q": "When planning an essay, what should you decide first?",
+     "options": [
+      "Your overall line of argument",
+      "Which pen to use",
+      "How long your conclusion will be",
+      "Which fact is most interesting"
+     ],
+     "answer": "Your overall line of argument",
+     "accept": [],
+     "hint": "Every paragraph should support it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb1m9n91fu9wls",
+     "subject": "hist",
+     "type": "mc",
+     "q": "In a 'how far' essay, what does a balanced answer include?",
+     "options": [
+      "Points on both sides of the argument",
+      "Only the strongest point",
+      "Only the counter-argument",
+      "No evidence"
+     ],
+     "answer": "Points on both sides of the argument",
+     "accept": [],
+     "hint": "Balance means looking at more than one side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9f1pog1nyzvb1",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which sentence is description rather than explanation?",
+     "options": [
+      "The Treaty of Versailles was signed in 1919.",
+      "The Treaty caused resentment because Germany lost territory.",
+      "This led to anger, which helped extremist parties gain support.",
+      "As a result, Germany's economy was weakened."
+     ],
+     "answer": "The Treaty of Versailles was signed in 1919.",
+     "accept": [],
+     "hint": "Which sentence gives no reason or consequence?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f5xysg1taq8ky",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which phrase best links a paragraph back to the question?",
+     "options": [
+      "'This shows that … was important because …'",
+      "'Another thing that happened was …'",
+      "'Next, …'",
+      "'Once upon a time …'"
+     ],
+     "answer": "'This shows that … was important because …'",
+     "accept": [],
+     "hint": "Linking means connecting evidence to the question.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz2mmz7smag6",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Why should you compare the importance of different factors?",
+     "options": [
+      "To show which factor mattered most and why",
+      "To make the essay longer",
+      "To avoid making a judgement",
+      "Because examiners like lists"
+     ],
+     "answer": "To show which factor mattered most and why",
+     "accept": [],
+     "hint": "Higher marks come from analysis, not lists.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r139n81mkf34bi",
+     "subject": "hist",
+     "type": "mc",
+     "q": "How should you manage time in a structured-question paper?",
+     "options": [
+      "Spend more time on questions worth more marks",
+      "Spend equal time on every question",
+      "Answer the last question first, always",
+      "Write as much as possible on the first question"
+     ],
+     "answer": "Spend more time on questions worth more marks",
+     "accept": [],
+     "hint": "Check the mark allocation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh080321rqobme",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What is a common weakness in answers to 'Explain why' questions?",
+     "options": [
+      "Telling the story instead of giving reasons",
+      "Using too much evidence",
+      "Writing a conclusion",
+      "Using paragraphs"
+     ],
+     "answer": "Telling the story instead of giving reasons",
+     "accept": [],
+     "hint": "Narrative is not analysis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnm6p111mh0bab",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which conclusion is strongest?",
+     "options": [
+      "'Although several factors mattered, X was most important because it made the others possible.'",
+      "'There were lots of causes.'",
+      "'In conclusion, I have written about causes.'",
+      "'Nobody really knows.'"
+     ],
+     "answer": "'Although several factors mattered, X was most important because it made the others possible.'",
+     "accept": [],
+     "hint": "Look for a judgement with a reason.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbk5ugfobw6ee",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What is the purpose of an essay plan in an exam?",
+     "options": [
+      "To organise arguments and evidence before writing",
+      "To copy the question",
+      "To write the full essay twice",
+      "To list every date you know"
+     ],
+     "answer": "To organise arguments and evidence before writing",
+     "accept": [],
+     "hint": "A plan saves time later.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2s5e3d3mbjjh",
+     "subject": "hist",
+     "type": "open",
+     "q": "Explain why including a counter-argument makes a 'how far' essay stronger.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what 'balance' and 'judgement' need.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math": {
+   "topic": "Compound measures: speed, density and pressure",
+   "questions": [
+    {
+     "id": "r1nxcg4s1dg1yjt",
+     "subject": "math",
+     "type": "num",
+     "q": "A car travels 150 km in 2.5 hours. Work out its average speed in km/h.",
+     "options": [],
+     "answer": "60",
+     "accept": [],
+     "hint": "Speed = distance ÷ time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r142ttd5xhestx",
+     "subject": "math",
+     "type": "num",
+     "q": "A block has a mass of 240 g and a volume of 30 cm³. Work out its density in g/cm³.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Density = mass ÷ volume.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsivk8viq0pp6",
+     "subject": "math",
+     "type": "num",
+     "q": "A force of 500 N acts on an area of 2.5 m². Work out the pressure in N/m².",
+     "options": [],
+     "answer": "200",
+     "accept": [],
+     "hint": "Pressure = force ÷ area.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7lv5c719m7typ",
+     "subject": "math",
+     "type": "short",
+     "q": "Force is measured in N and area in m². What unit is pressure measured in?",
+     "options": [],
+     "answer": "N/m²",
+     "accept": [
+      "N/m^2",
+      "Pa",
+      "pascals",
+      "pascal"
+     ],
+     "hint": "Divide the unit of force by the unit of area.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry0443u1s76fk8",
+     "subject": "math",
+     "type": "num",
+     "q": "Convert 72 km/h into m/s.",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Change km to m, and hours to seconds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7sq0c818yfs5a",
+     "subject": "math",
+     "type": "num",
+     "q": "Convert 15 m/s into km/h.",
+     "options": [],
+     "answer": "54",
+     "accept": [],
+     "hint": "How many metres in an hour? Then change to km.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10j83nu3stc3d",
+     "subject": "math",
+     "type": "num",
+     "q": "How many cm² are there in 1 m²?",
+     "options": [],
+     "answer": "10000",
+     "accept": [],
+     "hint": "1 m = 100 cm, and area has two dimensions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl4iwu15dhopm",
+     "subject": "math",
+     "type": "num",
+     "q": "How many cm³ are there in 1 m³?",
+     "options": [],
+     "answer": "1000000",
+     "accept": [],
+     "hint": "1 m = 100 cm, and volume has three dimensions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc327vf1fr4ejp",
+     "subject": "math",
+     "type": "num",
+     "q": "A metal has density 7.8 g/cm³. Work out the mass, in grams, of 50 cm³ of the metal.",
+     "options": [],
+     "answer": "390",
+     "accept": [],
+     "hint": "Mass = density × volume.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mmfq6u17eel9z",
+     "subject": "math",
+     "type": "num",
+     "q": "How many hours does it take to travel 210 km at 70 km/h?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Time = distance ÷ speed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r61bp9kavfabb",
+     "subject": "math",
+     "type": "num",
+     "q": "What force, in N, gives a pressure of 40 N/m² on an area of 0.5 m²?",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Rearrange pressure = force ÷ area.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l44pi21slcoi1",
+     "subject": "math",
+     "type": "num",
+     "q": "Convert 3.5 m² into cm².",
+     "options": [],
+     "answer": "35000",
+     "accept": [],
+     "hint": "Use how many cm² are in 1 m².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rumm4ct1h5um5k",
+     "subject": "math",
+     "type": "num",
+     "q": "Aluminium has density 2.7 g/cm³. Write this in kg/m³.",
+     "options": [],
+     "answer": "2700",
+     "accept": [],
+     "hint": "Change grams to kg and cm³ to m³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rui44f3z3dyyx",
+     "subject": "math",
+     "type": "num",
+     "q": "A cyclist rides for 2 hours 15 minutes at 48 km/h. How far, in km, does she travel?",
+     "options": [],
+     "answer": "108",
+     "accept": [],
+     "hint": "Write 15 minutes as a decimal of an hour first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1um1ka012c7k5q",
+     "subject": "math",
+     "type": "num",
+     "q": "A bus travels 30 km at 60 km/h and then another 30 km at 30 km/h. Work out its average speed, in km/h, for the whole journey.",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "Average speed = total distance ÷ total time, not the average of the two speeds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9ce0y7yte0vk",
+     "subject": "math",
+     "type": "mc",
+     "q": "The force on a surface stays the same but the area is halved. What happens to the pressure?",
+     "options": [
+      "It doubles",
+      "It halves",
+      "It stays the same",
+      "It quarters"
+     ],
+     "answer": "It doubles",
+     "accept": [],
+     "hint": "Pressure and area are inversely proportional.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys": {
+   "topic": "Detection of radioactivity and background radiation",
+   "questions": [
+    {
+     "id": "rzh39po1574esk",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which device is commonly used to detect ionising radiation and measure count rate?",
+     "options": [
+      "Geiger–Müller tube",
+      "Voltmeter",
+      "Thermometer",
+      "Ammeter"
+     ],
+     "answer": "Geiger–Müller tube",
+     "accept": [],
+     "hint": "It produces clicks when radiation enters it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oltnkz15h8x4n",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Count rate is measured in:",
+     "options": [
+      "counts per second or counts per minute",
+      "joules",
+      "newtons",
+      "metres per second"
+     ],
+     "answer": "counts per second or counts per minute",
+     "accept": [],
+     "hint": "It is a number of detections in a time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12da8yvhp0n8z",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What is background radiation?",
+     "options": [
+      "Low-level radiation that is always present from natural and artificial sources",
+      "Radiation only from nuclear power stations",
+      "Radiation from mobile phones",
+      "Radiation that only occurs at night"
+     ],
+     "answer": "Low-level radiation that is always present from natural and artificial sources",
+     "accept": [],
+     "hint": "It is there even when no source is nearby.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbykv1o5jn4jd",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In many parts of the UK, which is the largest natural source of background radiation?",
+     "options": [
+      "Radon gas",
+      "Cosmic rays",
+      "Food",
+      "Medical X-rays"
+     ],
+     "answer": "Radon gas",
+     "accept": [],
+     "hint": "It seeps out of the ground.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6ho00a25dk5u",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Where do cosmic rays come from?",
+     "options": [
+      "Space, including the Sun",
+      "Rocks in the ground",
+      "Power lines",
+      "The sea"
+     ],
+     "answer": "Space, including the Sun",
+     "accept": [],
+     "hint": "Think about 'cosmos'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4xnh6dl5fzta",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which is an artificial (human-made) source of background radiation?",
+     "options": [
+      "Medical X-rays",
+      "Radon gas",
+      "Cosmic rays",
+      "Rocks"
+     ],
+     "answer": "Medical X-rays",
+     "accept": [],
+     "hint": "Which one is produced by people on purpose?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12m0x3h1fomhnq",
+     "subject": "phys",
+     "type": "num",
+     "q": "A G-M tube measures 85 counts per minute near a source. The background count rate is 20 counts per minute. What is the corrected count rate, in counts per minute?",
+     "options": [],
+     "answer": "65",
+     "accept": [],
+     "hint": "Corrected = measured − background.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwi3v9fk0gh88",
+     "subject": "phys",
+     "type": "num",
+     "q": "The corrected count rate from a source is 120 counts per minute and the background is 15 counts per minute. What count rate, in counts per minute, does the detector measure?",
+     "options": [],
+     "answer": "135",
+     "accept": [],
+     "hint": "The detector records the source and the background together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ni4hn1immo1k",
+     "subject": "phys",
+     "type": "mc",
+     "q": "How should background count rate be measured?",
+     "options": [
+      "Take readings with no source present and find an average",
+      "Take one reading next to the source",
+      "Measure the source's temperature",
+      "Shield the detector with lead and the source together"
+     ],
+     "answer": "Take readings with no source present and find an average",
+     "accept": [],
+     "hint": "You want only the radiation that is always there.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qubjljun2uok",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why should several readings be taken and averaged?",
+     "options": [
+      "Radioactive decay is random",
+      "The detector gets tired",
+      "The source gets hotter",
+      "Radiation only happens every few minutes"
+     ],
+     "answer": "Radioactive decay is random",
+     "accept": [],
+     "hint": "Can you predict when a nucleus will decay?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k8t42yykn2mq",
+     "subject": "phys",
+     "type": "mc",
+     "q": "How does a Geiger–Müller tube detect radiation?",
+     "options": [
+      "Radiation ionises the gas inside, causing a pulse of current",
+      "Radiation heats the tube",
+      "Radiation makes the tube glow",
+      "Radiation bends a magnet"
+     ],
+     "answer": "Radiation ionises the gas inside, causing a pulse of current",
+     "accept": [],
+     "hint": "What does 'ionising' radiation do to atoms?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roxchnb1wqulto",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What is radon?",
+     "options": [
+      "A radioactive gas produced by the decay of uranium in rocks",
+      "A metal used in pipes",
+      "A type of cosmic ray",
+      "A medical scanner"
+     ],
+     "answer": "A radioactive gas produced by the decay of uranium in rocks",
+     "accept": [],
+     "hint": "It comes from the ground.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1woim53sbluot",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why do aircraft crews receive a higher dose of background radiation?",
+     "options": [
+      "There is more cosmic radiation at high altitude",
+      "Aircraft engines are radioactive",
+      "Airports contain radon",
+      "They eat more food"
+     ],
+     "answer": "There is more cosmic radiation at high altitude",
+     "accept": [],
+     "hint": "Less atmosphere above you means less protection.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r90mcn21ujdjxq",
+     "subject": "phys",
+     "type": "num",
+     "q": "A background count rate is 0.4 counts per second. What is this in counts per minute?",
+     "options": [],
+     "answer": "24",
+     "accept": [],
+     "hint": "There are 60 seconds in a minute.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16j3mtwlc9hqu",
+     "subject": "phys",
+     "type": "num",
+     "q": "A detector records 300 counts in 5 minutes near a source. The background count rate is 30 counts per minute. What is the corrected count rate, in counts per minute?",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "First find the measured count rate per minute.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8wkrffe37lcs",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain why the background count rate must be subtracted when using measurements to find the half-life of a source.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "What would happen to readings near the end, when the source's activity is low?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych": {
+   "topic": "Biological explanation of language acquisition",
+   "questions": [
+    {
+     "id": "rtfj8l9186kvwh",
+     "subject": "psych",
+     "type": "mc",
+     "q": "According to Chomsky, children are born with:",
+     "options": [
+      "An innate language acquisition device",
+      "No ability to learn language",
+      "Full knowledge of one language",
+      "A fear of speaking"
+     ],
+     "answer": "An innate language acquisition device",
+     "accept": [],
+     "hint": "Think about this week's keyword 'LAD'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjmdx361j586py",
+     "subject": "psych",
+     "type": "short",
+     "q": "What does LAD stand for?",
+     "options": [],
+     "answer": "language acquisition device",
+     "accept": [
+      "Language Acquisition Device"
+     ],
+     "hint": "It is the mental 'tool' Chomsky proposed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10vc77tgmvbdx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does 'innate' mean?",
+     "options": [
+      "Present from birth",
+      "Learned at school",
+      "Copied from parents",
+      "Developed in old age"
+     ],
+     "answer": "Present from birth",
+     "accept": [],
+     "hint": "It is the opposite of learned.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnfj6ig1pey5g8",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What is universal grammar?",
+     "options": [
+      "Basic rules shared by all human languages",
+      "The grammar of English only",
+      "A school textbook",
+      "Rules invented by each child"
+     ],
+     "answer": "Basic rules shared by all human languages",
+     "accept": [],
+     "hint": "'Universal' means everywhere.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hhas139oe4gv",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does the critical period hypothesis suggest?",
+     "options": [
+      "Language is acquired most easily during a limited window in childhood",
+      "Language can only be learned after age 18",
+      "Adults learn languages faster than children",
+      "Language develops at the same speed at any age"
+     ],
+     "answer": "Language is acquired most easily during a limited window in childhood",
+     "accept": [],
+     "hint": "'Critical' suggests a time that matters most.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qxably1m9scty",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A child says 'I goed to the park'. What does this suggest?",
+     "options": [
+      "The child is applying a grammar rule, not just imitating",
+      "The child has a hearing problem",
+      "The child copied an adult exactly",
+      "The child cannot learn language"
+     ],
+     "answer": "The child is applying a grammar rule, not just imitating",
+     "accept": [],
+     "hint": "Would an adult usually say 'goed'?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s56pomwvz1qh",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What is meant by the 'poverty of the stimulus' argument?",
+     "options": [
+      "The language children hear is too limited to explain how much they learn",
+      "Children from poor families cannot speak",
+      "Children need lots of toys to learn",
+      "Adults speak too much to children"
+     ],
+     "answer": "The language children hear is too limited to explain how much they learn",
+     "accept": [],
+     "hint": "Compare the input children receive with what they produce.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rivos7qi8f9e8",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which finding supports a biological explanation of language?",
+     "options": [
+      "Children across many cultures reach language milestones at similar ages",
+      "Children learn the accent of their parents",
+      "Children learn new words from books",
+      "Some children like talking more than others"
+     ],
+     "answer": "Children across many cultures reach language milestones at similar ages",
+     "accept": [],
+     "hint": "Biological processes tend to follow a similar timetable.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdab4hr11pkxvf",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which evidence supports the critical period hypothesis?",
+     "options": [
+      "Children deprived of language early in life often struggle to fully learn grammar later",
+      "Adults can learn new vocabulary",
+      "Children enjoy songs",
+      "Babies cry when hungry"
+     ],
+     "answer": "Children deprived of language early in life often struggle to fully learn grammar later",
+     "accept": [],
+     "hint": "Think about what happens if the window is missed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y0uqjd199gd8u",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which observation is often used to support the critical period hypothesis?",
+     "options": [
+      "People who learn a second language in early childhood are more likely to sound native-like",
+      "Adults read faster than children",
+      "Older people forget words",
+      "Children prefer pictures to words"
+     ],
+     "answer": "People who learn a second language in early childhood are more likely to sound native-like",
+     "accept": [],
+     "hint": "Consider the effect of age on accent.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r99q6681109cuf",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a weakness of Chomsky's theory?",
+     "options": [
+      "The LAD is hard to test directly and the theory underplays social interaction",
+      "It has no link to biology",
+      "It says children learn only by imitation",
+      "It ignores grammar completely"
+     ],
+     "answer": "The LAD is hard to test directly and the theory underplays social interaction",
+     "accept": [],
+     "hint": "Can we observe a LAD in the brain?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ynkt851alc1yi",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which explanation of language acquisition contrasts most with Chomsky's?",
+     "options": [
+      "The behaviourist explanation based on imitation and reinforcement",
+      "The universal grammar explanation",
+      "The innate explanation",
+      "The critical period explanation"
+     ],
+     "answer": "The behaviourist explanation based on imitation and reinforcement",
+     "accept": [],
+     "hint": "Which one is about nurture rather than nature?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbknpaveb8fne",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which brain area is mainly associated with speech production?",
+     "options": [
+      "Broca's area",
+      "The cerebellum",
+      "The occipital lobe",
+      "The spinal cord"
+     ],
+     "answer": "Broca's area",
+     "accept": [],
+     "hint": "It is usually found in the left frontal lobe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rae69yoyx18b4",
+     "subject": "psych",
+     "type": "short",
+     "q": "Is Chomsky's explanation of language acquisition on the 'nature' or the 'nurture' side of the debate?",
+     "options": [],
+     "answer": "nature",
+     "accept": [
+      "Nature"
+     ],
+     "hint": "Does he emphasise inborn abilities or the environment?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rony5x41ghohne",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why do children produce sentences they have never heard before?",
+     "options": [
+      "They use underlying grammatical rules creatively",
+      "They memorise every sentence",
+      "Adults teach them each sentence",
+      "They repeat television programmes"
+     ],
+     "answer": "They use underlying grammatical rules creatively",
+     "accept": [],
+     "hint": "Language is generative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17y0mnkpiwygz",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate the biological explanation of language acquisition. Include one strength and one weakness.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider evidence such as overgeneralisation and milestones, and the role of the environment.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Gêneros textuais e sequências tipológicas",
+   "questions": [
+    {
+     "id": "razb3703gnfb6",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Uma receita culinária apresenta predominantemente qual sequência textual?",
+     "options": [
+      "Injuntiva",
+      "Narrativa",
+      "Argumentativa",
+      "Descritiva"
+     ],
+     "answer": "Injuntiva",
+     "accept": [],
+     "hint": "Ela ensina alguém a fazer algo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m7orn91xwqrht",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Um conto apresenta predominantemente qual sequência textual?",
+     "options": [
+      "Narrativa",
+      "Injuntiva",
+      "Expositiva",
+      "Argumentativa"
+     ],
+     "answer": "Narrativa",
+     "accept": [],
+     "hint": "Pense em personagens, tempo e ações.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtb6gnmy30qre",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Um artigo de opinião apresenta predominantemente qual sequência textual?",
+     "options": [
+      "Argumentativa",
+      "Narrativa",
+      "Injuntiva",
+      "Descritiva"
+     ],
+     "answer": "Argumentativa",
+     "accept": [],
+     "hint": "O autor defende um ponto de vista.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xkgt1um1gq1n",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Um verbete de enciclopédia apresenta predominantemente qual sequência textual?",
+     "options": [
+      "Expositiva",
+      "Narrativa",
+      "Injuntiva",
+      "Argumentativa"
+     ],
+     "answer": "Expositiva",
+     "accept": [],
+     "hint": "Ele informa e explica um conceito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16ihcp3b6x3me",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a diferença entre gênero textual e tipo textual?",
+     "options": [
+      "Gênero é o texto concreto usado socialmente; tipo é a sequência linguística (narrar, descrever etc.)",
+      "Gênero e tipo são a mesma coisa",
+      "Tipo é o texto concreto; gênero é a sequência linguística",
+      "Gênero só existe em textos literários"
+     ],
+     "answer": "Gênero é o texto concreto usado socialmente; tipo é a sequência linguística (narrar, descrever etc.)",
+     "accept": [],
+     "hint": "Carta e notícia são exemplos de quê?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp2w1no441tn9",
+     "subject": "pt",
+     "type": "short",
+     "q": "Que tipo de sequência aparece em: \"Misture a farinha e o leite; depois, leve ao forno.\"?",
+     "options": [],
+     "answer": "injuntiva",
+     "accept": [
+      "injuntivo",
+      "instrucional",
+      "sequência injuntiva"
+     ],
+     "hint": "Observe os verbos no imperativo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpefn4v15uxee9",
+     "subject": "pt",
+     "type": "mc",
+     "q": "\"A sala era ampla, com janelas altas e cortinas azuis.\" Que sequência predomina?",
+     "options": [
+      "Descritiva",
+      "Narrativa",
+      "Injuntiva",
+      "Argumentativa"
+     ],
+     "answer": "Descritiva",
+     "accept": [],
+     "hint": "O trecho mostra como algo é.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rytrxus1iiz1vk",
+     "subject": "pt",
+     "type": "mc",
+     "q": "\"Na manhã seguinte, Rui saiu cedo e encontrou o portão aberto.\" Que sequência predomina?",
+     "options": [
+      "Narrativa",
+      "Descritiva",
+      "Expositiva",
+      "Injuntiva"
+     ],
+     "answer": "Narrativa",
+     "accept": [],
+     "hint": "Há ações em sequência no tempo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r81pev5m526ri",
+     "subject": "pt",
+     "type": "mc",
+     "q": "\"Portanto, reduzir o uso de plástico é urgente, pois os oceanos estão cada vez mais poluídos.\" Que sequência predomina?",
+     "options": [
+      "Argumentativa",
+      "Narrativa",
+      "Descritiva",
+      "Injuntiva"
+     ],
+     "answer": "Argumentativa",
+     "accept": [],
+     "hint": "Repare em \"portanto\" e \"pois\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j7mwoo4p1dj",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual modo verbal é típico da sequência injuntiva?",
+     "options": [
+      "Imperativo",
+      "Pretérito mais-que-perfeito",
+      "Futuro do pretérito",
+      "Gerúndio"
+     ],
+     "answer": "Imperativo",
+     "accept": [],
+     "hint": "É o modo das ordens e instruções.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmfh2iz1qk25xd",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Sobre gêneros e sequências, é correto afirmar:",
+     "options": [
+      "Um mesmo gênero pode combinar várias sequências textuais",
+      "Cada gênero tem só uma sequência",
+      "Sequências só aparecem em poemas",
+      "Notícias nunca têm trechos descritivos"
+     ],
+     "answer": "Um mesmo gênero pode combinar várias sequências textuais",
+     "accept": [],
+     "hint": "Pense em uma notícia que conta um fato e descreve o local.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rir8cvw6m56ki",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas opções é um gênero textual?",
+     "options": [
+      "Bula de remédio",
+      "Narração",
+      "Descrição",
+      "Argumentação"
+     ],
+     "answer": "Bula de remédio",
+     "accept": [],
+     "hint": "As outras são tipos (sequências).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bs5gnxpfsu8u",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Quais marcas linguísticas são comuns na sequência expositiva?",
+     "options": [
+      "Verbos no presente, linguagem objetiva e definições",
+      "Muitas interjeições e gírias",
+      "Verbos no imperativo",
+      "Diálogos entre personagens"
+     ],
+     "answer": "Verbos no presente, linguagem objetiva e definições",
+     "accept": [],
+     "hint": "Ela explica um assunto de forma clara.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kb1ncc1c9gien",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Quais marcas são típicas da sequência narrativa?",
+     "options": [
+      "Sucessão de ações no tempo e verbos no pretérito",
+      "Verbos no imperativo",
+      "Definições de conceitos",
+      "Listas de ingredientes"
+     ],
+     "answer": "Sucessão de ações no tempo e verbos no pretérito",
+     "accept": [],
+     "hint": "Pense em \"era uma vez\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mtfamw1vvhme0",
+     "subject": "pt",
+     "type": "short",
+     "q": "\"Os mamíferos são animais vertebrados que amamentam seus filhotes.\" Que tipo de sequência é essa?",
+     "options": [],
+     "answer": "expositiva",
+     "accept": [
+      "expositivo",
+      "explicativa",
+      "sequência expositiva"
+     ],
+     "hint": "O trecho apresenta uma definição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhv616n1anjbkp",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique por que uma carta do leitor pode combinar sequências narrativa e argumentativa.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em um leitor que conta um fato e depois dá sua opinião sobre ele.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit": {
+   "topic": "Cláudio Manuel da Costa e Tomás Antônio Gonzaga: Marília de Dirceu",
+   "questions": [
+    {
+     "id": "r1sihpd5v5r3nm",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a obra mais conhecida de Tomás Antônio Gonzaga?",
+     "options": [
+      "Marília de Dirceu",
+      "Obras",
+      "Vila Rica",
+      "O Uraguai"
+     ],
+     "answer": "Marília de Dirceu",
+     "accept": [],
+     "hint": "O título traz o nome da amada e do pastor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4q4a4x1u42wji",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual é o nome pastoril que Gonzaga usa para o eu lírico de suas liras?",
+     "options": [],
+     "answer": "Dirceu",
+     "accept": [],
+     "hint": "Ele aparece no título da obra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjaytiea8heqr",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A que movimento literário pertencem Gonzaga e Cláudio Manuel da Costa?",
+     "options": [
+      "Arcadismo",
+      "Barroco",
+      "Romantismo",
+      "Realismo"
+     ],
+     "answer": "Arcadismo",
+     "accept": [],
+     "hint": "O nome vem de uma região da Grécia ligada aos pastores.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhlhasuybbu56",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que significa a expressão árcade \"fugere urbem\"?",
+     "options": [
+      "Fugir da cidade",
+      "Aproveitar o dia",
+      "Lugar agradável",
+      "Cortar o inútil"
+     ],
+     "answer": "Fugir da cidade",
+     "accept": [],
+     "hint": "\"Urbem\" lembra \"urbano\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx4w6fv10wrrvl",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que é o \"locus amoenus\" na poesia árcade?",
+     "options": [
+      "Um lugar ameno, de natureza idealizada",
+      "Uma cidade grande e agitada",
+      "Um castelo medieval",
+      "Um campo de batalha"
+     ],
+     "answer": "Um lugar ameno, de natureza idealizada",
+     "accept": [],
+     "hint": "Pense em riachos, sombras e prados.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15bny511uavnxa",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que expressa o tema \"carpe diem\"?",
+     "options": [
+      "Aproveitar o momento presente",
+      "Fugir da cidade",
+      "Valorizar a riqueza",
+      "Temer a morte eterna"
+     ],
+     "answer": "Aproveitar o momento presente",
+     "accept": [],
+     "hint": "\"Diem\" quer dizer \"dia\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1klv3oo13wloo7",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual publicação de 1768 costuma marcar o início do Arcadismo no Brasil?",
+     "options": [
+      "Obras, de Cláudio Manuel da Costa",
+      "Marília de Dirceu, de Gonzaga",
+      "Prosopopeia",
+      "Os Lusíadas"
+     ],
+     "answer": "Obras, de Cláudio Manuel da Costa",
+     "accept": [],
+     "hint": "É do outro poeta estudado nesta semana.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjv267p385amk",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em qual movimento político do século XVIII Gonzaga e Cláudio Manuel da Costa se envolveram?",
+     "options": [
+      "Inconfidência Mineira",
+      "Revolução Farroupilha",
+      "Guerra do Paraguai",
+      "Independência dos EUA"
+     ],
+     "answer": "Inconfidência Mineira",
+     "accept": [],
+     "hint": "Aconteceu em Minas Gerais, em 1789.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtm1c0dvvtsiz",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Como costuma ser descrita a segunda parte de Marília de Dirceu?",
+     "options": [
+      "Mais melancólica, escrita na prisão",
+      "Mais alegre, escrita numa festa",
+      "Escrita por Marília",
+      "Composta só de sonetos satíricos"
+     ],
+     "answer": "Mais melancólica, escrita na prisão",
+     "accept": [],
+     "hint": "Pense no que aconteceu ao poeta depois da Inconfidência.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpavugz1fzx1jm",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Na lira que começa com \"Eu, Marília, não sou algum vaqueiro, / que viva de guardar alheio gado\", o que Dirceu quer mostrar?",
+     "options": [
+      "Que tem bens próprios e posição digna para oferecer a Marília",
+      "Que é pobre e trabalha para outros",
+      "Que não gosta de animais",
+      "Que deseja ir para a cidade"
+     ],
+     "answer": "Que tem bens próprios e posição digna para oferecer a Marília",
+     "accept": [],
+     "hint": "Ele NÃO cuida de gado \"alheio\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc4th5c1n1ygh",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Que característica marca os sonetos de Cláudio Manuel da Costa?",
+     "options": [
+      "Traços ainda barrocos e presença da paisagem rochosa de Minas",
+      "Linguagem romântica e exagerada",
+      "Versos livres sem rima",
+      "Temas urbanos modernos"
+     ],
+     "answer": "Traços ainda barrocos e presença da paisagem rochosa de Minas",
+     "accept": [],
+     "hint": "Ele é considerado um poeta de transição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhtftim1w8p77z",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que é a convenção pastoril na poesia árcade?",
+     "options": [
+      "O poeta se apresenta como pastor num cenário campestre",
+      "O poeta escreve sobre guerras",
+      "O poeta usa apenas versos livres",
+      "O poeta critica a natureza"
+     ],
+     "answer": "O poeta se apresenta como pastor num cenário campestre",
+     "accept": [],
+     "hint": "Lembre-se do keyword \"pastor\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5oqmf5ycygb5",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que significa \"aurea mediocritas\"?",
+     "options": [
+      "Valorização da vida simples e equilibrada",
+      "Busca de riqueza e luxo",
+      "Fuga para o mar",
+      "Desprezo pela natureza"
+     ],
+     "answer": "Valorização da vida simples e equilibrada",
+     "accept": [],
+     "hint": "\"Áurea\" = de ouro; \"mediocritas\" = meio-termo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12h7zpwpjt8wo",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Comparada à do Barroco, a linguagem árcade é geralmente:",
+     "options": [
+      "Mais simples, clara e equilibrada",
+      "Mais rebuscada e cheia de contrastes",
+      "Totalmente coloquial",
+      "Escrita em prosa"
+     ],
+     "answer": "Mais simples, clara e equilibrada",
+     "accept": [],
+     "hint": "Lembre do lema \"inutilia truncat\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re959nnm3qdei",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Por que a crítica aponta traços pré-românticos em Marília de Dirceu?",
+     "options": [
+      "Pela expressão de sentimentos pessoais e confessionais do eu lírico",
+      "Pelo uso de versos livres",
+      "Pela ausência de natureza",
+      "Pela temática industrial"
+     ],
+     "answer": "Pela expressão de sentimentos pessoais e confessionais do eu lírico",
+     "accept": [],
+     "hint": "O Romantismo valoriza a subjetividade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bpuwx41vetq99",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique como a convenção pastoril aparece em Marília de Dirceu e que efeito ela produz na representação do amor.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no pastor Dirceu, na pastora Marília e no cenário.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Eixo temático: cultura, identidade e diversidade",
+   "questions": [
+    {
+     "id": "r1tfmv5n1kovglx",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual destes é um exemplo de patrimônio cultural imaterial?",
+     "options": [
+      "O samba de roda",
+      "Uma igreja colonial",
+      "Um museu",
+      "Uma ponte histórica"
+     ],
+     "answer": "O samba de roda",
+     "accept": [],
+     "hint": "Imaterial = saberes, festas, expressões.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj3iy33179r20e",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual destes é um exemplo de patrimônio cultural material?",
+     "options": [
+      "Um centro histórico tombado",
+      "Uma receita tradicional",
+      "Uma dança folclórica",
+      "Uma lenda contada oralmente"
+     ],
+     "answer": "Um centro histórico tombado",
+     "accept": [],
+     "hint": "Material = algo que se pode tocar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbzctaq1ppxkfh",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a tese mais adequada para o tema \"A valorização da cultura popular no Brasil\"?",
+     "options": [
+      "A cultura popular precisa ser valorizada, pois fortalece a identidade e a memória coletiva",
+      "A cultura popular é um assunto interessante",
+      "Existem muitas festas no Brasil",
+      "Eu gosto de música"
+     ],
+     "answer": "A cultura popular precisa ser valorizada, pois fortalece a identidade e a memória coletiva",
+     "accept": [],
+     "hint": "A tese é um ponto de vista com justificativa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hk3qpmin3mrh",
+     "subject": "pt_red",
+     "type": "num",
+     "q": "Quantos elementos uma proposta de intervenção completa no ENEM deve ter (agente, ação, meio/modo, finalidade e detalhamento)?",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Conte os elementos citados no enunciado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4wx6jx1s2melc",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual artigo da Constituição Federal de 1988 afirma que \"todos são iguais perante a lei\"?",
+     "options": [
+      "Art. 5º",
+      "Art. 1º",
+      "Art. 100",
+      "Art. 250"
+     ],
+     "answer": "Art. 5º",
+     "accept": [],
+     "hint": "É o artigo dos direitos e garantias fundamentais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5ta6rc1rfv64w",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual lei tornou obrigatório o ensino de história e cultura afro-brasileira nas escolas?",
+     "options": [
+      "Lei 10.639/2003",
+      "Lei Áurea",
+      "Lei Maria da Penha",
+      "Lei de Diretrizes e Bases de 1961"
+     ],
+     "answer": "Lei 10.639/2003",
+     "accept": [],
+     "hint": "É uma lei do início dos anos 2000.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbez4b6m1hwae",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual conectivo introduz uma consequência?",
+     "options": [
+      "Consequentemente",
+      "Embora",
+      "Porque",
+      "Por exemplo"
+     ],
+     "answer": "Consequentemente",
+     "accept": [],
+     "hint": "O próprio nome ajuda.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqg5ftq1fvty3p",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase evita generalização e preconceito?",
+     "options": [
+      "Parte da população ainda desconhece a cultura indígena",
+      "Todos os brasileiros desprezam a cultura indígena",
+      "Ninguém se importa com diversidade",
+      "Os jovens nunca respeitam as tradições"
+     ],
+     "answer": "Parte da população ainda desconhece a cultura indígena",
+     "accept": [],
+     "hint": "Desconfie de \"todos\", \"ninguém\" e \"nunca\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wj1l1kk3fbla",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que é identidade cultural?",
+     "options": [
+      "O sentimento de pertencer a um grupo com valores, costumes e memórias em comum",
+      "Um documento oficial",
+      "A nacionalidade escrita no passaporte",
+      "Uma lista de leis"
+     ],
+     "answer": "O sentimento de pertencer a um grupo com valores, costumes e memórias em comum",
+     "accept": [],
+     "hint": "Pense em pertencimento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2qrasa12u9l0",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual proposta de intervenção respeita os direitos humanos?",
+     "options": [
+      "Escolas promoverem oficinas sobre culturas diversas para combater o preconceito",
+      "Proibir manifestações culturais minoritárias",
+      "Punir quem fala com sotaque",
+      "Separar alunos por origem"
+     ],
+     "answer": "Escolas promoverem oficinas sobre culturas diversas para combater o preconceito",
+     "accept": [],
+     "hint": "A proposta deve incluir, não excluir.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r181wwaj11t8si8",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que é preconceito linguístico?",
+     "options": [
+      "Discriminar alguém pela variedade da língua que usa",
+      "Estudar várias línguas",
+      "Corrigir erros de digitação",
+      "Aprender gramática"
+     ],
+     "answer": "Discriminar alguém pela variedade da língua que usa",
+     "accept": [],
+     "hint": "Pense em sotaques e regionalismos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cbscyjayqfg3",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Qual língua é reconhecida por lei como meio legal de comunicação da comunidade surda brasileira?",
+     "options": [],
+     "answer": "Libras",
+     "accept": [
+      "Língua Brasileira de Sinais",
+      "LIBRAS"
+     ],
+     "hint": "É uma língua de sinais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx3zbq2xudqlz",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a função do tópico frasal num parágrafo de desenvolvimento?",
+     "options": [
+      "Apresentar a ideia principal do parágrafo",
+      "Encerrar o texto",
+      "Repetir o título",
+      "Listar as fontes"
+     ],
+     "answer": "Apresentar a ideia principal do parágrafo",
+     "accept": [],
+     "hint": "Fica normalmente no início do parágrafo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11czuh9c362s",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que é etnocentrismo?",
+     "options": [
+      "Julgar outras culturas a partir dos valores da própria",
+      "Estudar a origem das palavras",
+      "Valorizar todas as culturas igualmente",
+      "Viajar para conhecer outros países"
+     ],
+     "answer": "Julgar outras culturas a partir dos valores da própria",
+     "accept": [],
+     "hint": "\"Etno\" = povo; \"centro\" = no meio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt8g8zo7k7bmb",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva um parágrafo de desenvolvimento (3 a 5 frases) defendendo a importância de valorizar a diversidade cultural na escola, com tópico frasal, argumento e repertório.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Comece pela ideia principal e use um exemplo ou lei como repertório.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19068nss0nu9v",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual proposta está completa (agente, ação, meio, finalidade e detalhamento)?",
+     "options": [
+      "O MEC deve criar oficinas com artistas locais nas escolas, a fim de fortalecer a identidade dos alunos, que conhecerão a história da região",
+      "É preciso valorizar a cultura",
+      "O governo deve fazer algo",
+      "As pessoas devem respeitar mais as diferenças"
+     ],
+     "answer": "O MEC deve criar oficinas com artistas locais nas escolas, a fim de fortalecer a identidade dos alunos, que conhecerão a história da região",
+     "accept": [],
+     "hint": "Procure quem faz, o quê, como, para quê e um detalhe.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
