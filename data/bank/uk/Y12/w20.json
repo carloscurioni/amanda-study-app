@@ -1,0 +1,502 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y12",
+ "academic_week": 20,
+ "subjects": {
+  "bio-hl": {
+   "topic": "C1.2 Cell respiration",
+   "questions": [
+    {
+     "id": "r1513wotui8yjo",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which molecule is the immediate source of energy for most cell activities?",
+     "options": [
+      "ATP",
+      "Glucose",
+      "Lactate",
+      "Pyruvate"
+     ],
+     "answer": "ATP",
+     "accept": [],
+     "hint": "It is hydrolysed to ADP and phosphate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r147w88s1laxm53",
+     "subject": "bio",
+     "type": "short",
+     "q": "Name the stage of cell respiration that takes place in the cytoplasm and splits glucose into two molecules of pyruvate.",
+     "options": [],
+     "answer": "glycolysis",
+     "accept": [],
+     "hint": "Its name means 'sugar splitting'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13sme7k1qgqbbp",
+     "subject": "bio",
+     "type": "num",
+     "q": "What is the net yield of ATP molecules from glycolysis for one molecule of glucose?",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Some ATP is used at the start and more is made later.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1469r6wtx67r",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which is a correct difference between aerobic and anaerobic respiration in humans?",
+     "options": [
+      "Aerobic respiration produces much more ATP per glucose",
+      "Anaerobic respiration produces carbon dioxide",
+      "Aerobic respiration happens only in the cytoplasm",
+      "Anaerobic respiration requires oxygen"
+     ],
+     "answer": "Aerobic respiration produces much more ATP per glucose",
+     "accept": [],
+     "hint": "Think about the yield of each type.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1safx2cea8bba",
+     "subject": "bio",
+     "type": "short",
+     "q": "In human muscle during anaerobic respiration, pyruvate is converted into what substance?",
+     "options": [],
+     "answer": "lactate",
+     "accept": [
+      "lactic acid"
+     ],
+     "hint": "It is linked to muscle fatigue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcderna1hlqsus",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why is it important for anaerobic respiration to convert pyruvate into lactate or ethanol?",
+     "options": [
+      "To regenerate NAD+ so glycolysis can continue",
+      "To produce extra ATP",
+      "To release oxygen",
+      "To make glucose again"
+     ],
+     "answer": "To regenerate NAD+ so glycolysis can continue",
+     "accept": [],
+     "hint": "Glycolysis needs a hydrogen carrier to accept electrons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpblluacj6bmb",
+     "subject": "bio",
+     "type": "short",
+     "q": "In a respirometer, which type of substance is placed in the chamber to absorb carbon dioxide?",
+     "options": [],
+     "answer": "an alkali",
+     "accept": [
+      "alkali",
+      "soda lime",
+      "potassium hydroxide",
+      "KOH",
+      "sodium hydroxide"
+     ],
+     "hint": "Examples include soda lime or potassium hydroxide.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bpf00rf2e9o2",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In a respirometer containing germinating seeds and soda lime, the coloured liquid moves towards the seeds. What does this movement measure?",
+     "options": [
+      "Oxygen consumption",
+      "Carbon dioxide production",
+      "Water loss",
+      "Temperature change"
+     ],
+     "answer": "Oxygen consumption",
+     "accept": [],
+     "hint": "The carbon dioxide produced is absorbed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15euf2bkl37pu",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which control would be most suitable for a respirometer experiment with germinating peas?",
+     "options": [
+      "An identical tube with boiled (dead) peas or glass beads",
+      "A tube with twice as many peas",
+      "A tube without soda lime",
+      "A tube kept in the dark"
+     ],
+     "answer": "An identical tube with boiled (dead) peas or glass beads",
+     "accept": [],
+     "hint": "The control should contain no respiring tissue but the same volume.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n0b6es16wyqup",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where does the link reaction take place?",
+     "options": [
+      "Mitochondrial matrix",
+      "Cytoplasm",
+      "Inner mitochondrial membrane",
+      "Intermembrane space"
+     ],
+     "answer": "Mitochondrial matrix",
+     "accept": [],
+     "hint": "It happens after pyruvate enters the mitochondrion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2aatmf9a2jw9",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which of these is produced in the link reaction?",
+     "options": [
+      "Acetyl CoA, CO2 and reduced NAD",
+      "Pyruvate and ATP",
+      "Oxaloacetate and FADH2",
+      "Lactate and NAD+"
+     ],
+     "answer": "Acetyl CoA, CO2 and reduced NAD",
+     "accept": [],
+     "hint": "Pyruvate is decarboxylated and oxidised.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6gi93k1refdms",
+     "subject": "bio",
+     "type": "num",
+     "q": "How many molecules of carbon dioxide are released in the Krebs cycle for one molecule of glucose?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Each turn releases two, and one glucose gives two acetyl groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrv2png1m0afr3",
+     "subject": "bio",
+     "type": "short",
+     "q": "What is the final electron acceptor in the electron transport chain?",
+     "options": [],
+     "answer": "oxygen",
+     "accept": [
+      "O2",
+      "molecular oxygen"
+     ],
+     "hint": "It combines with electrons and protons to form water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk9wo79e19vsa",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In chemiosmosis, protons are pumped into which region?",
+     "options": [
+      "The intermembrane space",
+      "The matrix",
+      "The cytoplasm",
+      "The outer membrane"
+     ],
+     "answer": "The intermembrane space",
+     "accept": [],
+     "hint": "This builds a gradient across the inner membrane.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rozt8mdi51zy9",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain why ATP is described as a short-term energy store, while glucose is not used directly by most cell processes.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how quickly ATP can be broken down and remade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11d2n455swc5p",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain how chemiosmosis leads to the production of ATP in mitochondria.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention the proton gradient and the enzyme that protons flow through.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bio-sl": {
+   "topic": "C1.2 Cell respiration",
+   "questions": [
+    {
+     "id": "roypym2zc5dmp",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which molecule is the immediate source of energy for most cell activities?",
+     "options": [
+      "ATP",
+      "Glucose",
+      "Lactate",
+      "Pyruvate"
+     ],
+     "answer": "ATP",
+     "accept": [],
+     "hint": "It is hydrolysed to ADP and phosphate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbka8h63ioag",
+     "subject": "bio",
+     "type": "short",
+     "q": "Name the stage of cell respiration that takes place in the cytoplasm and splits glucose into two molecules of pyruvate.",
+     "options": [],
+     "answer": "glycolysis",
+     "accept": [],
+     "hint": "Its name means 'sugar splitting'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhbtzffrfydqo",
+     "subject": "bio",
+     "type": "num",
+     "q": "What is the net yield of ATP molecules from glycolysis for one molecule of glucose?",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Some ATP is used at the start and more is made later.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1plwimba3k8mg",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which is a correct difference between aerobic and anaerobic respiration in humans?",
+     "options": [
+      "Aerobic respiration produces much more ATP per glucose",
+      "Anaerobic respiration produces carbon dioxide",
+      "Aerobic respiration happens only in the cytoplasm",
+      "Anaerobic respiration requires oxygen"
+     ],
+     "answer": "Aerobic respiration produces much more ATP per glucose",
+     "accept": [],
+     "hint": "Think about the yield of each type.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14njbb96wvln9",
+     "subject": "bio",
+     "type": "short",
+     "q": "In human muscle during anaerobic respiration, pyruvate is converted into what substance?",
+     "options": [],
+     "answer": "lactate",
+     "accept": [
+      "lactic acid"
+     ],
+     "hint": "It is linked to muscle fatigue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nqmb8j1ygnc07",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What are the products of anaerobic respiration in yeast?",
+     "options": [
+      "Ethanol and carbon dioxide",
+      "Lactate only",
+      "Water and carbon dioxide",
+      "Lactate and carbon dioxide"
+     ],
+     "answer": "Ethanol and carbon dioxide",
+     "accept": [],
+     "hint": "This process is used in baking and brewing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1977szpmoekdt",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why is it important for anaerobic respiration to convert pyruvate into lactate or ethanol?",
+     "options": [
+      "To regenerate NAD+ so glycolysis can continue",
+      "To produce extra ATP",
+      "To release oxygen",
+      "To make glucose again"
+     ],
+     "answer": "To regenerate NAD+ so glycolysis can continue",
+     "accept": [],
+     "hint": "Glycolysis needs a hydrogen carrier to accept electrons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kjzj8d17ikfpi",
+     "subject": "bio",
+     "type": "short",
+     "q": "In a respirometer, which type of substance is placed in the chamber to absorb carbon dioxide?",
+     "options": [],
+     "answer": "an alkali",
+     "accept": [
+      "alkali",
+      "soda lime",
+      "potassium hydroxide",
+      "KOH",
+      "sodium hydroxide"
+     ],
+     "hint": "Examples include soda lime or potassium hydroxide.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvksx2016ahhw3",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In a respirometer containing germinating seeds and soda lime, the coloured liquid moves towards the seeds. What does this movement measure?",
+     "options": [
+      "Oxygen consumption",
+      "Carbon dioxide production",
+      "Water loss",
+      "Temperature change"
+     ],
+     "answer": "Oxygen consumption",
+     "accept": [],
+     "hint": "The carbon dioxide produced is absorbed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16tp3lf1nvd06e",
+     "subject": "bio",
+     "type": "num",
+     "q": "In a respirometer, the drop moves 24 mm in 8 minutes. Calculate the rate of movement in mm per minute.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Divide distance by time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfxa70810mk0sz",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which of these is a use of ATP in cells?",
+     "options": [
+      "Active transport across membranes",
+      "Diffusion of oxygen",
+      "Osmosis",
+      "Absorbing light"
+     ],
+     "answer": "Active transport across membranes",
+     "accept": [],
+     "hint": "Which process moves substances against a concentration gradient?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d25y8d1p3hhb5",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where in a eukaryotic cell does most ATP production in aerobic respiration take place?",
+     "options": [
+      "Mitochondria",
+      "Nucleus",
+      "Ribosomes",
+      "Chloroplasts"
+     ],
+     "answer": "Mitochondria",
+     "accept": [],
+     "hint": "It is often called the 'powerhouse' of the cell.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dk9succw38fn",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which control would be most suitable for a respirometer experiment with germinating peas?",
+     "options": [
+      "An identical tube with boiled (dead) peas or glass beads",
+      "A tube with twice as many peas",
+      "A tube without soda lime",
+      "A tube kept in the dark"
+     ],
+     "answer": "An identical tube with boiled (dead) peas or glass beads",
+     "accept": [],
+     "hint": "The control should contain no respiring tissue but the same volume.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rern2r21uop83o",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain why ATP is described as a short-term energy store, while glucose is not used directly by most cell processes.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how quickly ATP can be broken down and remade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dh7xnm110ac02",
+     "subject": "bio",
+     "type": "open",
+     "q": "Suggest why a sprinter's muscles may switch to anaerobic respiration during a 400 m race, and state one consequence of this.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Can oxygen be supplied fast enough?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15vosodl9cw0l",
+     "subject": "bio",
+     "type": "open",
+     "q": "Outline how temperature could affect the rate of respiration measured in a respirometer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Respiration is controlled by enzymes.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}

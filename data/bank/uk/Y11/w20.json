@@ -4564,7 +4564,1392 @@
      "errors": []
     }
    ]
+  },
+  "sci": {
+   "topic": "Biology: energy flow, food chains, food webs and the carbon cycle",
+   "questions": [
+    {
+     "id": "r6x21he8osyt8",
+     "subject": "sci",
+     "type": "mc",
+     "q": "In a food chain, what do the arrows show?",
+     "options": [
+      "The direction of energy transfer",
+      "Which organism is larger",
+      "Which organism eats the other first",
+      "The flow of water"
+     ],
+     "answer": "The direction of energy transfer",
+     "accept": [],
+     "hint": "Think about what moves from the eaten organism to the eater.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhsj0m71r79t8q",
+     "subject": "sci",
+     "type": "short",
+     "q": "What name is given to an organism that makes its own food by photosynthesis?",
+     "options": [],
+     "answer": "producer",
+     "accept": [
+      "a producer",
+      "producers",
+      "autotroph"
+     ],
+     "hint": "It starts almost every food chain.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rfq1p156y306",
+     "subject": "sci",
+     "type": "mc",
+     "q": "In the food chain grass → rabbit → fox → flea, which organism is the secondary consumer?",
+     "options": [
+      "Fox",
+      "Rabbit",
+      "Grass",
+      "Flea"
+     ],
+     "answer": "Fox",
+     "accept": [],
+     "hint": "Count the consumers along the chain from the producer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16ok2461axlvps",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which statement best describes a food web?",
+     "options": [
+      "A set of interconnected food chains in an ecosystem",
+      "A single line of feeding relationships",
+      "A diagram showing the mass of each trophic level",
+      "A list of producers in a habitat"
+     ],
+     "answer": "A set of interconnected food chains in an ecosystem",
+     "accept": [],
+     "hint": "Most animals eat more than one thing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r80tpsi16rfthp",
+     "subject": "sci",
+     "type": "short",
+     "q": "What term describes the position an organism occupies in a food chain?",
+     "options": [],
+     "answer": "trophic level",
+     "accept": [
+      "trophic levels"
+     ],
+     "hint": "It is a 'level' of feeding.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ryko35113ubq0",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Approximately what percentage of energy is passed on from one trophic level to the next?",
+     "options": [
+      "10%",
+      "50%",
+      "90%",
+      "100%"
+     ],
+     "answer": "10%",
+     "accept": [],
+     "hint": "Most energy is lost at each step.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14jdwbgy4l386",
+     "subject": "sci",
+     "type": "num",
+     "q": "A field of producers contains 20 000 kJ of energy. If 10% is passed to each next trophic level, how much energy (in kJ) reaches the secondary consumers?",
+     "options": [],
+     "answer": "200",
+     "accept": [],
+     "hint": "Apply the 10% rule twice.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gasrq8nrtynt",
+     "subject": "sci",
+     "type": "num",
+     "q": "Herbivores in a pond receive 1500 kJ and pass 120 kJ to the carnivores. Calculate the efficiency of energy transfer as a percentage.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Efficiency = energy transferred ÷ energy received × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nc0leq56k8fe",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which of these is NOT a way energy is lost between trophic levels?",
+     "options": [
+      "Photosynthesis",
+      "Heat from respiration",
+      "Egestion of undigested food",
+      "Parts of organisms not eaten"
+     ],
+     "answer": "Photosynthesis",
+     "accept": [],
+     "hint": "Three of the options remove energy from the chain.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpc0ynps71u65",
+     "subject": "sci",
+     "type": "open",
+     "q": "Explain why food chains rarely have more than five trophic levels.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how much energy is left at each level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r72fm131d9fd1i",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which process removes carbon dioxide from the atmosphere?",
+     "options": [
+      "Photosynthesis",
+      "Respiration",
+      "Combustion",
+      "Decomposition"
+     ],
+     "answer": "Photosynthesis",
+     "accept": [],
+     "hint": "Plants use this gas to make glucose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yzr5q4y6s5ur",
+     "subject": "sci",
+     "type": "short",
+     "q": "Name the process in which fossil fuels release carbon dioxide when burned.",
+     "options": [],
+     "answer": "combustion",
+     "accept": [
+      "burning"
+     ],
+     "hint": "It is another word for burning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp9outfvp8b31",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which organisms release carbon dioxide by breaking down dead material?",
+     "options": [
+      "Decomposers such as bacteria and fungi",
+      "Producers such as grass",
+      "Top carnivores",
+      "Herbivores such as cows"
+     ],
+     "answer": "Decomposers such as bacteria and fungi",
+     "accept": [],
+     "hint": "They feed on dead organisms and waste.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fu54ubh0j809",
+     "subject": "sci",
+     "type": "mc",
+     "q": "How is carbon passed from a rabbit to a fox?",
+     "options": [
+      "By feeding, as carbon compounds in the rabbit's body",
+      "By the fox breathing out carbon dioxide",
+      "By photosynthesis",
+      "By combustion"
+     ],
+     "answer": "By feeding, as carbon compounds in the rabbit's body",
+     "accept": [],
+     "hint": "Carbon in living things is found in molecules such as proteins and fats.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a955z0s3b1ik",
+     "subject": "sci",
+     "type": "open",
+     "q": "Describe two ways in which human activities increase the concentration of carbon dioxide in the atmosphere.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about fuels and forests.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bpfw11dvg03h",
+     "subject": "sci",
+     "type": "open",
+     "q": "In a food web, foxes eat both rabbits and voles. Suggest and explain what might happen to the vole population if a disease killed most of the rabbits.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what the foxes would eat instead.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa": {
+   "topic": "Reading skills: longer texts and inference (Paper 2)",
+   "questions": [
+    {
+     "id": "r1eolfmm1s2dxsp",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Lucía vive en un pueblo pequeño, pero sueña con estudiar en Madrid.» What does Lucía want to do?",
+     "options": [
+      "Study in Madrid",
+      "Stay in her village",
+      "Work in a shop",
+      "Visit her grandparents"
+     ],
+     "answer": "Study in Madrid",
+     "accept": [],
+     "hint": "Look at the verb 'sueña con'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r74dwen2d6pa2",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: «Echo de menos a mis amigos del colegio antiguo.» What does 'echo de menos' mean in English?",
+     "options": [],
+     "answer": "I miss",
+     "accept": [
+      "miss",
+      "I miss them"
+     ],
+     "hint": "It describes a feeling about people who are far away.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmxzth9tt3haw",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Desde que empecé a hacer deporte, duermo mejor y estoy menos estresado.» What is the writer's opinion of sport?",
+     "options": [
+      "Positive",
+      "Negative",
+      "Indifferent",
+      "Confused"
+     ],
+     "answer": "Positive",
+     "accept": [],
+     "hint": "Look at the effects he mentions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvakt2gxqq1go",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «El concierto fue largo y el sonido malísimo, aunque los músicos se esforzaron.» How did the writer feel about the concert overall?",
+     "options": [
+      "Disappointed",
+      "Delighted",
+      "Frightened",
+      "Bored by the musicians"
+     ],
+     "answer": "Disappointed",
+     "accept": [],
+     "hint": "Notice the word 'aunque' – which part is the main idea?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11ft6plbf23gp",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: «Mi hermano siempre deja los platos sucios en la mesa.» What does the brother always leave on the table? Answer in English.",
+     "options": [],
+     "answer": "dirty plates",
+     "accept": [
+      "dirty dishes",
+      "the dirty plates",
+      "the dirty dishes"
+     ],
+     "hint": "Two words: an adjective and a noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlzq5x71x6ok26",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Tomás llegó tarde otra vez. La profesora suspiró y no dijo nada.» What can you infer about the teacher?",
+     "options": [
+      "She is tired of Tomás being late",
+      "She is happy to see Tomás",
+      "She did not notice Tomás",
+      "She was late too"
+     ],
+     "answer": "She is tired of Tomás being late",
+     "accept": [],
+     "hint": "Think about what 'otra vez' and 'suspiró' suggest.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vds7591ygy4kp",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which word in this sentence shows a contrast: «Me gusta la ciudad, sin embargo prefiero el campo»?",
+     "options": [
+      "sin embargo",
+      "me gusta",
+      "prefiero",
+      "el campo"
+     ],
+     "answer": "sin embargo",
+     "accept": [],
+     "hint": "Look for a connective meaning 'however'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tgru7zed57c",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Antes iba al colegio en autobús; ahora voy en bicicleta.» What has changed?",
+     "options": [
+      "How the writer travels to school",
+      "Where the writer lives",
+      "The writer's school",
+      "The time school starts"
+     ],
+     "answer": "How the writer travels to school",
+     "accept": [],
+     "hint": "Compare 'antes' and 'ahora'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1akr6f9pag7m2",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: «Ayer mi abuela cumplió ochenta años y lo celebramos en el jardín.» How old did the grandmother turn? Answer with a number.",
+     "options": [],
+     "answer": "80",
+     "accept": [
+      "eighty"
+     ],
+     "hint": "'Ochenta' is a multiple of ten.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r92r0os2pp39q",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Ojalá no lloviera mañana, porque tenemos la excursión.» How does the speaker feel about tomorrow's weather?",
+     "options": [
+      "Hopes it will not rain",
+      "Is glad it will rain",
+      "Knows it will be sunny",
+      "Does not care about the weather"
+     ],
+     "answer": "Hopes it will not rain",
+     "accept": [],
+     "hint": "'Ojalá' expresses a wish.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp9ojfnfsehtz",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Carmen dice que los videojuegos son una pérdida de tiempo, pero juega todas las noches.» What does this suggest?",
+     "options": [
+      "Carmen's actions contradict what she says",
+      "Carmen never plays video games",
+      "Carmen thinks video games are educational",
+      "Carmen plays only at weekends"
+     ],
+     "answer": "Carmen's actions contradict what she says",
+     "accept": [],
+     "hint": "Compare her words with what she does every night.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r35uugb1rqgwfa",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: «El pueblo se ha quedado casi vacío porque los jóvenes se van a la ciudad.» Who is leaving the village? Answer in English.",
+     "options": [],
+     "answer": "young people",
+     "accept": [
+      "the young people",
+      "the young",
+      "youngsters"
+     ],
+     "hint": "'Los jóvenes' is the subject of 'se van'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq0l7g1s6652g",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Por fin he aprobado el examen de conducir, después de tres intentos.» How does the writer probably feel?",
+     "options": [
+      "Relieved",
+      "Angry",
+      "Nervous about the first attempt",
+      "Bored"
+     ],
+     "answer": "Relieved",
+     "accept": [],
+     "hint": "'Por fin' means 'at last'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvqjrs516bxu50",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: «Reciclar está bien, pero lo más importante es consumir menos.» What is the writer's main point?",
+     "options": [
+      "Reducing consumption matters more than recycling",
+      "Recycling is useless",
+      "We should buy more recycled products",
+      "Recycling is the most important action"
+     ],
+     "answer": "Reducing consumption matters more than recycling",
+     "accept": [],
+     "hint": "Look at what comes after 'pero'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1116iqzhihcz0",
+     "subject": "spa",
+     "type": "open",
+     "q": "Read: «Mi primer día en el instituto nuevo fue raro. Nadie me habló en el recreo, pero en clase de música una chica me prestó su partitura y me sonrió.» In English, explain how the writer's feelings change during the day. Refer to details from the text.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare break time with the music lesson.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzxbnp41viaf6t",
+     "subject": "spa",
+     "type": "open",
+     "q": "Read: «Muchos turistas vienen a nuestra isla por las playas, pero el agua escasea en verano y los precios suben para los vecinos.» In English, infer the writer's attitude towards tourism and justify your answer with two details.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Is the writer completely for or against tourism? Look at the 'pero'.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_lit",
+   "level": "",
+   "read_level": "at",
+   "title": "As Liras do Sótão",
+   "premise": "Em Vila do Ouro Fino, uma cidade histórica mineira, Lívia e Teodoro encontram no sótão de um casarão um caderno de liras do século XVIII assinado pelo pastor Alcino e dedicado a Nise. Ao investigar o caderno, eles descobrem as convenções da poesia árcade e a história verdadeira por trás da máscara pastoril.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O caderno do sótão",
+     "synopsis": "Lívia e Teodoro ajudam a organizar a biblioteca de um antigo casarão em Vila do Ouro Fino e encontram um caderno de liras do século XVIII assinado por um pastor chamado Alcino. A professora Helena explica que os poetas árcades se disfarçavam de pastores.",
+     "text": "Vila do Ouro Fino tinha mais ladeiras do que ruas planas, e o casarão amarelo da praça era a construção mais antiga de todas. Havia dois séculos, ele fora a morada de um juiz; agora era a biblioteca municipal, e precisava de voluntários para organizar o sótão antes da reforma.\nLívia se inscreveu porque gostava de coisas velhas. Teodoro se inscreveu porque Lívia tinha se inscrito, embora jurasse que era pelo certificado de horas complementares.\nO sótão cheirava a poeira e madeira úmida. Entre jornais amarelados e cadeiras sem assento, Lívia encontrou uma caixa de lata. Dentro, embrulhado num pano azul desbotado, havia um caderno de capa de couro com letras finas e inclinadas.\n— Teo, olha isso. \"Liras de Alcino, pastor destas serras, à sua Nise.\"\n— Pastor? Aqui só tinha minerador — riu Teodoro. — Ninguém criava ovelha nestas pedras.\nLívia abriu numa página ao acaso e leu em voz alta:\n\"Eu, Alcino, que apascento / o rebanho junto ao rio, / não troco o meu pobre assento / pelo ouro do senhorio.\"\nTeodoro franziu a testa. Aquilo não parecia uma lista de compras de um pastor de verdade. Era cuidadoso demais, cheio de rimas, quase como uma música antiga.\nNo dia seguinte, levaram o caderno para a professora Helena, de Literatura. Ela vestiu luvas de algodão antes de tocar nas páginas, e os olhos dela brilharam.\n— Vocês sabem o que acharam? Parece um caderno de um poeta árcade. No século XVIII, muitos poetas que viviam nas vilas mineradoras escreviam como se fossem pastores. Eles adotavam nomes pastoris, quase sempre inspirados na poesia grega e latina, e chamavam as amadas de pastoras.\n— Então o Alcino não era pastor? — perguntou Lívia.\n— Provavelmente era um funcionário, um advogado, alguém da cidade. O pastor é uma máscara, uma convenção. Chamamos isso de pseudônimo pastoril. O poeta finge uma vida simples no campo, mesmo morando no meio da agitação do ouro.\nTeodoro cruzou os braços.\n— Então é tudo mentira?\nA professora sorriu.\n— É fingimento poético, que é diferente. O fingimento é uma forma de dizer uma verdade de outro jeito. Descobrir que verdade o Alcino queria dizer pode ser um bom trabalho para a feira literária.\nLívia já estava anotando no celular: \"Alcino = máscara. Nise = quem?\"\nNa saída da escola, o sol se punha atrás da serra, pintando de laranja as torres das igrejas. Teodoro olhou para os morros cheios de buracos antigos de mineração e pensou que, para quem vivia ali dois séculos antes, imaginar um rio calmo e um rebanho talvez fosse uma forma de respirar.\n— Tá bom — disse ele. — Eu topo descobrir quem era a Nise.\nLívia guardou o caderno no envelope que a professora tinha emprestado, com o cuidado de quem carrega um passarinho.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde Lívia encontra o caderno?",
+       "options": [
+        "No sótão do casarão da biblioteca",
+        "Na sala da professora Helena",
+        "Numa loja de antiguidades",
+        "No porão da escola"
+       ],
+       "answer": "No sótão do casarão da biblioteca",
+       "accept": [],
+       "hint": "Releia o começo do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da pastora a quem as liras são dedicadas?",
+       "options": [],
+       "answer": "Nise",
+       "accept": [],
+       "hint": "Está no título escrito na primeira página do caderno.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Teodoro estranha a palavra \"pastor\"?",
+       "options": [
+        "Porque na região havia mineradores, não criadores de ovelhas",
+        "Porque ele não sabia o que era um pastor",
+        "Porque o caderno era moderno demais",
+        "Porque o caderno falava de pescadores"
+       ],
+       "answer": "Porque na região havia mineradores, não criadores de ovelhas",
+       "accept": [],
+       "hint": "Lembre o que ele diz sobre as pedras da serra.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora faz antes de tocar nas páginas?",
+       "options": [
+        "Veste luvas de algodão",
+        "Lava as mãos com álcool",
+        "Fotografa o caderno",
+        "Chama o diretor"
+       ],
+       "answer": "Veste luvas de algodão",
+       "accept": [],
+       "hint": "É um cuidado com documentos antigos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, como a professora chama o nome inventado que o poeta usava como pastor?",
+       "options": [],
+       "answer": "pseudônimo pastoril",
+       "accept": [
+        "pseudonimo pastoril",
+        "um pseudônimo pastoril"
+       ],
+       "hint": "São duas palavras; a segunda vem de \"pastor\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, nos versos lidos por Lívia, o que Alcino diz que não troca pelo ouro?",
+       "options": [
+        "O seu pobre assento junto ao rio",
+        "O seu rebanho de cabras",
+        "A sua casa na cidade",
+        "As suas liras"
+       ],
+       "answer": "O seu pobre assento junto ao rio",
+       "accept": [],
+       "hint": "Releia a quadra citada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora quer dizer com \"fingimento poético\"?",
+       "options": [
+        "Uma forma de dizer uma verdade de outro jeito",
+        "Uma mentira para enganar o leitor",
+        "Um erro de quem copiou o poema",
+        "Uma brincadeira sem sentido"
+       ],
+       "answer": "Uma forma de dizer uma verdade de outro jeito",
+       "accept": [],
+       "hint": "Ela diz que é diferente de mentira.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Teodoro conclui que imaginar um rio calmo era \"uma forma de respirar\" para quem vivia ali?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense nos buracos de mineração e na agitação das vilas do ouro.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O riacho que não existe",
+     "synopsis": "Lívia e Teodoro tentam encontrar o riacho descrito por Alcino e descobrem que a paisagem das liras é idealizada. A professora explica o locus amoenus e o desejo de fugir da cidade.",
+     "text": "Numa das liras, Alcino descrevia um lugar com detalhes tão precisos que Lívia teve certeza de que ele existia:\n\"Ali, onde o regato brando / murmura entre os salgueiros, / as aves vêm cantando / e os ventos são ligeiros; / ali, Nise, não há pranto, / nem há ouro, nem há espanto.\"\n— Um regato com salgueiros, perto da vila — disse ela. — Deve ser o córrego do Bananal, atrás do cemitério.\nNo sábado, os dois pegaram as bicicletas. O córrego do Bananal existia, mas era estreito, cheio de pedras e com as margens tomadas por capim. Não havia salgueiro nenhum, e o único canto era o de um bem-te-vi irritado.\n— Talvez tenha mudado em dois séculos — sugeriu Teodoro.\n— Ou talvez nunca tenha sido assim — respondeu Lívia, sentando numa pedra. — Lembra o que a professora disse? Máscara.\nNa segunda-feira, a professora Helena confirmou a suspeita.\n— Os árcades descreviam um cenário ideal, quase sempre o mesmo: água corrente, sombra fresca, brisa suave, pássaros, flores. Em latim, chamavam isso de locus amoenus, o \"lugar ameno\". Não é retrato de um lugar real; é um modelo de beleza tranquila.\n— Mas por que copiar sempre o mesmo lugar? — perguntou Teodoro.\n— Porque o que importava era o contraste. Repare no último verso: \"nem há ouro, nem há espanto\". O que existia na vila deles?\nLívia respondeu devagar:\n— Ouro. E espanto. Barulho, cobrança de impostos, briga por terra, gente com medo.\n— Exato. Outra expressão latina ajuda aqui: fugere urbem, \"fugir da cidade\". O poeta não fugia de verdade, mas escrevia como quem foge. O campo era o lugar onde a vida seria simples, natural e justa.\nTeodoro passou o resto da aula olhando pela janela. Do segundo andar da escola, dava para ver o centro histórico, os ônibus de turistas e a fila do banco. Ele rabiscou no caderno: \"Meu locus amoenus: a quadra vazia às seis da manhã.\"\nLívia espiou e riu.\n— Isso é árcade?\n— Tem brisa, tem silêncio, não tem prova de Química. Pra mim serve.\nÀ tarde, os dois voltaram ao córrego. Sem a expectativa dos salgueiros, o lugar pareceu diferente. A água fazia um barulhinho constante, o capim balançava, e o bem-te-vi continuava reclamando de alguma coisa.\n— Sabe que nem é feio? — disse Lívia.\n— O Alcino ia trocar o capim por salgueiro e o bem-te-vi por um rouxinol — respondeu Teodoro. — Mas a sensação seria a mesma.\nLívia anotou no caderno de pesquisa: \"Locus amoenus: lugar ideal, não real. Serve para criticar a vila do ouro sem dizer isso diretamente.\" Depois acrescentou, menor, no canto da página: \"Talvez todo mundo precise de um riacho que não existe.\"\nQuando voltaram para casa, o céu estava riscado de andorinhas. Nenhum dos dois comentou, mas ambos pensaram que aquilo daria um bom verso.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que lugar real Lívia acha que é o regato das liras?",
+       "options": [
+        "O córrego do Bananal",
+        "O rio da praça",
+        "A cachoeira da serra",
+        "O lago do parque"
+       ],
+       "answer": "O córrego do Bananal",
+       "accept": [],
+       "hint": "Fica atrás do cemitério.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Lívia e Teodoro encontram no córrego?",
+       "options": [
+        "Um córrego estreito, com pedras, capim e um bem-te-vi",
+        "Salgueiros e rouxinóis",
+        "Um lago com flores",
+        "Uma ponte antiga de pedra"
+       ],
+       "answer": "Um córrego estreito, com pedras, capim e um bem-te-vi",
+       "accept": [],
+       "hint": "Compare com o que o poema descrevia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual expressão latina significa \"lugar ameno\"?",
+       "options": [],
+       "answer": "locus amoenus",
+       "accept": [],
+       "hint": "São duas palavras em latim.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual expressão latina significa \"fugir da cidade\"?",
+       "options": [],
+       "answer": "fugere urbem",
+       "accept": [],
+       "hint": "A professora a apresenta depois de falar do ouro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, por que os árcades repetiam o mesmo cenário ideal?",
+       "options": [
+        "Porque o importante era o contraste com a vida na vila",
+        "Porque não conheciam outros lugares",
+        "Porque era proibido descrever cidades",
+        "Porque copiavam uns aos outros por preguiça"
+       ],
+       "answer": "Porque o importante era o contraste com a vida na vila",
+       "accept": [],
+       "hint": "Pense no verso \"nem há ouro, nem há espanto\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o \"locus amoenus\" de Teodoro?",
+       "options": [
+        "A quadra vazia às seis da manhã",
+        "O córrego do Bananal",
+        "A biblioteca do casarão",
+        "A janela da sala de aula"
+       ],
+       "answer": "A quadra vazia às seis da manhã",
+       "accept": [],
+       "hint": "Ele escreve isso no caderno durante a aula.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Lívia quer dizer com \"Talvez todo mundo precise de um riacho que não existe\"?",
+       "options": [
+        "Todos precisam imaginar um lugar de paz, mesmo que idealizado",
+        "Todos deveriam procurar riachos perdidos",
+        "O riacho do poema foi destruído",
+        "Ninguém deveria ler poesia árcade"
+       ],
+       "answer": "Todos precisam imaginar um lugar de paz, mesmo que idealizado",
+       "accept": [],
+       "hint": "Relacione a frase com a ideia de lugar ideal.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que o córrego parece diferente para os dois na segunda visita?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que mudou nas expectativas deles, e não no lugar.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: Aproveita o dia, Nise",
+     "synopsis": "Uma lira em que Alcino pede a Nise que aproveite a juventude leva os amigos a discutir o carpe diem. Teodoro adia uma decisão importante e percebe que o tema fala também com ele.",
+     "text": "A lira da página doze era diferente das outras. Não falava de rio nem de rebanho. Falava de tempo.\n\"Vês, Nise, aquela rosa / que hoje abre tão vermelha? / Amanhã, já sem a prosa / do orvalho, a flor envelhece. / Não deixes que a hora fuja: / colhe o dia, que ele passa.\"\n— \"Colhe o dia\" — repetiu Lívia. — Parece conselho de avó.\n— Parece o professor de Educação Física dizendo pra gente correr enquanto tem joelho — disse Teodoro.\nA professora Helena gostou da comparação.\n— Vocês acharam o carpe diem, outra expressão latina que os árcades herdaram dos poetas antigos. Quer dizer \"colhe o dia\", ou \"aproveita o momento presente\". Na poesia árcade, aparece muitas vezes como um convite à amada: a juventude e a beleza passam, então é preciso viver o amor agora.\n— E a rosa? — perguntou Lívia.\n— É uma imagem clássica da brevidade da vida. Ela abre de manhã e murcha logo. O poeta usa a flor para falar da pessoa amada. É uma metáfora, mas também um aviso.\nTeodoro ficou quieto o resto da aula. Lívia notou e, na saída, perguntou o que era.\n— É o teste do coral — confessou ele. — As inscrições terminam sexta. Faz dois anos que eu digo que vou fazer \"no ano que vem\".\n— E por que não faz?\n— Porque, se eu não passar, vou ter certeza de que não canto bem. Se eu não tentar, posso continuar achando que talvez cante.\nLívia parou no meio da calçada.\n— Teo, isso é exatamente o contrário do que o Alcino diz. Você está guardando a rosa numa gaveta pra ela não murchar.\n— Rosa na gaveta murcha do mesmo jeito.\n— Pois é.\nNaquela noite, Teodoro releu a lira várias vezes. Notou coisas que não tinha visto antes: o poeta falava com Nise usando o \"tu\", como se estivesse ali do lado; os verbos estavam no imperativo, \"vês\", \"não deixes\", \"colhe\"; e a linguagem era simples, sem palavras difíceis, quase uma conversa. A professora tinha explicado que isso também era árcade: depois de um período de poesia muito rebuscada, os árcades queriam clareza e equilíbrio.\nEle abriu o site da escola e, antes de mudar de ideia, preencheu o formulário do coral.\nNa sexta, depois do teste, mandou uma mensagem para Lívia: \"Passei. Contralto não, tenor. Mas passei.\"\nEla respondeu com uma figurinha de rosa e um texto curto: \"Colheste o dia, pastor.\"\nNo caderno de pesquisa, Lívia escreveu: \"Carpe diem: aproveitar o presente porque o tempo passa. Imagem da rosa. Tom de conselho, verbos no imperativo, fala direta com a amada.\" E logo abaixo, entre parênteses: \"Funciona com coral também.\"\nAinda faltava descobrir quem tinha sido Nise. Mas, naquela semana, os dois concordaram que o caderno já estava ensinando mais do que eles esperavam.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, que flor aparece na lira da página doze?",
+       "options": [],
+       "answer": "rosa",
+       "accept": [
+        "a rosa",
+        "uma rosa"
+       ],
+       "hint": "Ela abre vermelha e murcha no dia seguinte.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual expressão latina significa \"colhe o dia\"?",
+       "options": [],
+       "answer": "carpe diem",
+       "accept": [],
+       "hint": "São duas palavras muito conhecidas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, o que a rosa simboliza?",
+       "options": [
+        "A brevidade da vida e da juventude",
+        "A riqueza do ouro",
+        "A vida no campo",
+        "A tristeza do poeta"
+       ],
+       "answer": "A brevidade da vida e da juventude",
+       "accept": [],
+       "hint": "Pense no que acontece com a flor no dia seguinte.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que decisão Teodoro vinha adiando?",
+       "options": [
+        "Fazer o teste do coral",
+        "Entrar no time de futebol",
+        "Mudar de escola",
+        "Apresentar o trabalho na feira"
+       ],
+       "answer": "Fazer o teste do coral",
+       "accept": [],
+       "hint": "As inscrições terminavam na sexta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Teodoro não fazia o teste?",
+       "options": [
+        "Tinha medo de confirmar que não cantava bem",
+        "Não gostava de música",
+        "Não tinha tempo por causa da biblioteca",
+        "Os pais não deixavam"
+       ],
+       "answer": "Tinha medo de confirmar que não cantava bem",
+       "accept": [],
+       "hint": "Releia o que ele confessa a Lívia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que característica da linguagem árcade Teodoro percebe ao reler a lira?",
+       "options": [
+        "Linguagem simples, quase uma conversa",
+        "Palavras raras e frases muito longas",
+        "Versos sem nenhuma rima",
+        "Uso de gírias da época"
+       ],
+       "answer": "Linguagem simples, quase uma conversa",
+       "accept": [],
+       "hint": "Ele nota o uso do \"tu\" e do imperativo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Lívia quer dizer com \"Você está guardando a rosa numa gaveta\"?",
+       "options": [
+        "Teodoro está desperdiçando o presente por medo",
+        "Teodoro esconde flores no quarto",
+        "Teodoro quer dar uma rosa a alguém",
+        "Teodoro guardou o caderno de Alcino"
+       ],
+       "answer": "Teodoro está desperdiçando o presente por medo",
+       "accept": [],
+       "hint": "Relacione com a ideia do carpe diem.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que a lira de Alcino ajudou Teodoro a tomar coragem?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que o poema diz sobre o tempo e no medo dele.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O ouro e a choupana",
+     "synopsis": "Ao lerem uma lira em que Alcino recusa riquezas, Lívia e Teodoro conhecem a aurea mediocritas. Uma conversa com o avô de Lívia, que trabalhou numa mineradora, mostra que o tema continua atual.",
+     "text": "— Essa aqui eu entendi sozinho — anunciou Teodoro, batendo de leve na página. — O Alcino não quer ficar rico.\nA lira dizia:\n\"Tenha outro o seu tesouro / e casas de cem janelas; / eu quero, em vez do ouro, / a choupana e as estrelas. / Com pouco, Nise, e contigo, / sou mais rico que o mais rico.\"\nA professora Helena escreveu duas palavras no quadro: aurea mediocritas.\n— \"Mediocridade de ouro\"? — leu Lívia, desconfiada. — Isso não é elogio.\n— Em latim, mediocritas quer dizer \"meio-termo\", \"medida justa\", e não \"coisa ruim\" — explicou a professora. — Aurea mediocritas é o \"meio-termo dourado\": a ideia de que a felicidade está numa vida simples e equilibrada, sem excesso de luxo nem de miséria. Os árcades gostavam muito desse tema.\n— Faz sentido numa vila de mineração — disse Teodoro. — Todo mundo correndo atrás de ouro, e o poeta dizendo que o ouro não importa.\n— E a choupana? — perguntou um colega do fundo.\n— É uma casa pobre, de palha ou barro. Ela aparece como símbolo da vida modesta. Repare como o poema constrói uma oposição: \"casas de cem janelas\" contra \"choupana\"; \"tesouro\" contra \"estrelas\". Essa oposição é uma antítese.\nNaquele domingo, Lívia almoçou na casa do avô Benedito. Ele tinha trabalhado trinta anos numa mineradora, depois se aposentado e passado a cuidar de uma horta. Ela leu a lira para ele.\nO avô limpou as mãos de terra no avental e ficou um tempo calado.\n— Esse moço sabia das coisas — disse por fim. — Quando eu era novo, o pessoal fazia hora extra até de madrugada. Tinha colega que comprou carro novo e nunca viu o filho dar o primeiro passo.\n— E o senhor?\n— Eu também fiz muita hora extra. Comprei esta casa, paguei os estudos da sua mãe. Não me arrependo. Mas hoje, se me perguntassem o que é riqueza, eu ia mostrar o pé de couve ali e o céu às seis da tarde.\n— A choupana e as estrelas — sorriu Lívia.\n— Mas olha, menina — completou o avô, apontando com o garfo —, pobreza não é poesia. Quem não tem o que comer não acha bonito. O moço falava de pouco, não de nada.\nLívia anotou aquilo com cuidado. Na segunda-feira, mostrou para a turma.\n— Meu avô entendeu o meio-termo melhor do que eu — disse ela. — Não é elogio da miséria. É não deixar o ouro ocupar a vida inteira.\nA professora concordou.\n— E vale lembrar: muitos poetas árcades eram homens bem colocados na sociedade. Elogiar a choupana, para eles, era também uma pose literária. Isso não torna a ideia falsa, mas mostra que o texto é construído.\nTeodoro escreveu no caderno: \"Aurea mediocritas: vida simples, equilíbrio. Antítese: ouro x choupana. Cuidado: pode ser pose.\" E desenhou, na margem, um pé de couve debaixo de três estrelas.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Alcino prefere ao ouro na lira lida?",
+       "options": [
+        "A choupana e as estrelas",
+        "Uma casa de cem janelas",
+        "Um rebanho maior",
+        "Uma viagem a Lisboa"
+       ],
+       "answer": "A choupana e as estrelas",
+       "accept": [],
+       "hint": "Releia os dois versos do meio da lira.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual expressão latina a professora escreve no quadro?",
+       "options": [],
+       "answer": "aurea mediocritas",
+       "accept": [],
+       "hint": "São duas palavras: a primeira lembra \"ouro\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que quer dizer \"mediocritas\" em latim, segundo a professora?",
+       "options": [
+        "Meio-termo, medida justa",
+        "Coisa ruim, sem valor",
+        "Riqueza escondida",
+        "Trabalho duro"
+       ],
+       "answer": "Meio-termo, medida justa",
+       "accept": [],
+       "hint": "A professora explica que não é um sentido negativo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, que figura de linguagem é a oposição entre \"tesouro\" e \"estrelas\"?",
+       "options": [],
+       "answer": "antítese",
+       "accept": [
+        "antitese",
+        "uma antítese"
+       ],
+       "hint": "É o nome para ideias contrárias postas lado a lado.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, em que o avô Benedito trabalhou durante trinta anos?",
+       "options": [
+        "Numa mineradora",
+        "Numa horta comunitária",
+        "Numa biblioteca",
+        "Numa escola"
+       ],
+       "answer": "Numa mineradora",
+       "accept": [],
+       "hint": "Depois de se aposentar, ele passou a cuidar de outra coisa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que ressalva o avô faz sobre a lira?",
+       "options": [
+        "Pobreza não é poesia: o poeta falava de pouco, não de nada",
+        "O poeta deveria ter ficado rico",
+        "As estrelas não aparecem na vila",
+        "A choupana era uma casa de luxo"
+       ],
+       "answer": "Pobreza não é poesia: o poeta falava de pouco, não de nada",
+       "accept": [],
+       "hint": "Releia o que ele diz apontando com o garfo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora diz que elogiar a choupana podia ser \"uma pose literária\"?",
+       "options": [
+        "Porque muitos poetas árcades eram homens bem colocados na sociedade",
+        "Porque os poetas viviam em choupanas de verdade",
+        "Porque era proibido falar de ouro",
+        "Porque Nise não gostava de riqueza"
+       ],
+       "answer": "Porque muitos poetas árcades eram homens bem colocados na sociedade",
+       "accept": [],
+       "hint": "Pense na vida real de quem escrevia esses poemas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Lívia diz que o avô entendeu o meio-termo melhor do que ela?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Compare a experiência de vida do avô com a leitura que Lívia fez do poema.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Deuses na serra",
+     "synopsis": "Uma lira cheia de deuses gregos e romanos confunde Teodoro, até que a professora explica o gosto árcade pela mitologia clássica. Os amigos montam um mural que traduz as referências para a turma.",
+     "text": "— Agora complicou — reclamou Teodoro. — Esse aqui parece aula de História Antiga.\nA lira da página vinte dizia:\n\"Se Vênus te visse agora, / teria ciúme, Nise; / Cupido, que te namora, / já não sabe o que decide; / e Apolo, que doura a serra, / para o carro e olha a terra.\"\n— Vênus, Cupido, Apolo… O que esse povo está fazendo numa vila de Minas? — perguntou ele.\nA professora Helena riu.\n— Ótima pergunta. Os árcades admiravam a cultura da Grécia e de Roma antigas. Por isso enchiam os poemas de deuses e figuras mitológicas. Era um jeito de mostrar cultura e de ligar a própria poesia a uma tradição considerada nobre e equilibrada. Chamamos esse período também de Neoclassicismo: \"novo clássico\".\n— Mas quem entendia isso? — insistiu Teodoro.\n— Os leitores da época, que tinham estudado latim e os autores antigos. Para eles, cada nome era um atalho. Vênus é a deusa do amor e da beleza. Cupido é o filho dela, que atira flechas e faz as pessoas se apaixonarem. Apolo é o deus do sol e da poesia; o \"carro\" é a carruagem com que ele atravessa o céu.\nLívia já estava montando a explicação em voz alta:\n— Então ele está dizendo que a Nise é tão bonita que a deusa da beleza teria ciúme, que o próprio deus do amor está apaixonado por ela e que até o sol para pra olhar.\n— Exatamente. E percebem o exagero? — perguntou a professora.\n— Hipérbole — respondeu um colega.\n— Isso. A mitologia ajuda o poeta a elogiar a amada de forma grandiosa, mas ainda com linguagem clara e versos bem medidos.\nTeodoro coçou a cabeça.\n— Então é tipo fazer referência a filme de herói pra elogiar alguém. Se eu digo que você é mais rápida que um velocista de desenho animado, todo mundo entende porque conhece a história.\n— É exatamente isso — disse a professora. — Referências compartilhadas.\nNaquela semana, os dois decidiram fazer um mural para a turma: de um lado, os nomes mitológicos que apareciam no caderno; do outro, uma \"tradução\" moderna. Vênus virou \"a mais bonita do universo\"; Cupido, \"o algoritmo que junta casais\"; Apolo, \"o sol, versão celebridade\"; Zéfiro, o vento do oeste que aparecia em outra lira, virou \"o ventilador da natureza\".\nO mural fez sucesso. Até a coordenadora parou para ler.\nNo fim da semana, porém, Lívia notou algo que a incomodou. Ela comparou as liras e percebeu que, nas primeiras páginas, havia deuses, pastores e rios perfeitos. Nas últimas, os deuses quase desapareciam. As frases ficavam mais curtas, mais tristes, e o poeta falava de uma janela estreita, de uma porta fechada, de noites compridas.\n— Teo — chamou ela, virando o caderno. — Aconteceu alguma coisa com o Alcino.\nTeodoro leu o último verso da página trinta e dois em voz baixa: \"Já não te vejo, Nise, / nem sei se o sol existe.\"\nOs dois ficaram em silêncio. Pela primeira vez, a máscara do pastor parecia ter rachado.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual deusa teria ciúme de Nise, segundo a lira?",
+       "options": [
+        "Vênus",
+        "Minerva",
+        "Diana",
+        "Juno"
+       ],
+       "answer": "Vênus",
+       "accept": [],
+       "hint": "É a deusa do amor e da beleza.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, Apolo é o deus de quê?",
+       "options": [
+        "Do sol e da poesia",
+        "Da guerra",
+        "Do mar",
+        "Do vento do oeste"
+       ],
+       "answer": "Do sol e da poesia",
+       "accept": [],
+       "hint": "Ele atravessa o céu numa carruagem.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, que outro nome a professora dá ao período árcade, que significa \"novo clássico\"?",
+       "options": [],
+       "answer": "Neoclassicismo",
+       "accept": [
+        "neoclassicismo",
+        "o Neoclassicismo"
+       ],
+       "hint": "O prefixo \"neo\" quer dizer \"novo\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, como se chama a figura de linguagem do exagero, citada por um colega?",
+       "options": [],
+       "answer": "hipérbole",
+       "accept": [
+        "hiperbole",
+        "uma hipérbole"
+       ],
+       "hint": "Começa com a letra h.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como Cupido foi \"traduzido\" no mural?",
+       "options": [
+        "O algoritmo que junta casais",
+        "O ventilador da natureza",
+        "O sol, versão celebridade",
+        "A mais bonita do universo"
+       ],
+       "answer": "O algoritmo que junta casais",
+       "accept": [],
+       "hint": "Pense no que Cupido faz com as flechas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que os árcades usavam tantas figuras mitológicas?",
+       "options": [
+        "Para mostrar cultura e ligar sua poesia à tradição greco-romana",
+        "Porque acreditavam nesses deuses",
+        "Para esconder mensagens políticas",
+        "Porque não sabiam descrever pessoas reais"
+       ],
+       "answer": "Para mostrar cultura e ligar sua poesia à tradição greco-romana",
+       "accept": [],
+       "hint": "Releia a primeira explicação da professora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que mudança Lívia percebe nas últimas liras do caderno?",
+       "options": [
+        "Os deuses desaparecem e o tom fica mais triste",
+        "Os poemas ficam mais longos e alegres",
+        "O poeta passa a escrever em latim",
+        "Nise começa a responder"
+       ],
+       "answer": "Os deuses desaparecem e o tom fica mais triste",
+       "accept": [],
+       "hint": "Pense na janela estreita e na porta fechada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que a narradora diz que \"a máscara do pastor parecia ter rachado\" no fim do capítulo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Lembre o que a máscara representava no capítulo 1 e compare com o último verso lido.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A janela estreita",
+     "synopsis": "Pesquisando no arquivo da biblioteca, Lívia e Teodoro descobrem que o autor das liras foi afastado da vila por uma acusação injusta. As últimas liras, escritas longe de Nise, mostram um eu lírico mais pessoal e sofrido.",
+     "text": "A bibliotecária, dona Celeste, ouviu a história do caderno com as mãos cruzadas sobre o balcão.\n— Se o caderno estava no sótão do casarão, ele pode ter alguma relação com o juiz que morou ali. Os papéis antigos da vila estão no arquivo, lá embaixo. Ninguém mexe neles faz anos.\nO arquivo era uma sala sem janelas, com estantes de ferro e caixas numeradas. Durante três tardes, Lívia e Teodoro leram documentos com letras difíceis, ajudados por uma lupa e pela paciência de dona Celeste. Encontraram registros de impostos, inventários de escravizados, que deixaram os dois em silêncio por um bom tempo, e listas de compras da câmara.\nNa terceira tarde, Teodoro achou um processo com uma fita vermelha.\n— Lívia. Olha o nome do acusado.\nEra um escrivão da vila, um rapaz de vinte e poucos anos. Fora acusado de desviar ouro dos impostos, preso por alguns meses na cadeia da vila e depois mandado para trabalhar numa comarca distante, no interior. Uma anotação no final, de outro punho, dizia que anos depois o verdadeiro culpado fora descoberto: um fiscal que tinha fugido para o litoral.\n— Ele era inocente — murmurou Lívia.\nNa margem do processo, alguém tinha desenhado um pequeno cajado de pastor.\nEles correram para comparar a letra com a do caderno. Era a mesma letra fina e inclinada.\nNa aula seguinte, a professora Helena leu com eles as últimas liras à luz daquela descoberta.\n\"Desta janela estreita / vejo um pedaço de céu; / a serra já não me espreita, / o rio já não é meu. / Não peço ouro nem glória: / peço, Nise, a tua memória.\"\n— Reparem como o cenário mudou — disse ela. — O locus amoenus sumiu. No lugar do riacho, uma janela estreita. A convenção pastoril continua ali, o rio, a serra, mas agora como coisas perdidas. E o eu lírico fala muito mais de si mesmo, da própria dor.\n— Isso ainda é árcade? — perguntou Teodoro.\n— É árcade na forma: versos curtos, rimas regulares, vocabulário simples. Mas a emoção pessoal está mais forte. Alguns críticos dizem que certos poemas desse período já anunciam o Romantismo, que vai valorizar justamente a subjetividade, o sofrimento individual. É uma obra de transição.\nLívia ergueu a mão.\n— Então, quando a vida real apertou, a máscara não deu conta.\n— Talvez. Ou talvez a máscara tenha sido o que permitiu a ele continuar escrevendo. Ele ainda se chama Alcino até o fim.\nNa saída, Teodoro estava calado.\n— O que foi? — perguntou Lívia.\n— Fiquei pensando que a gente passou semanas achando graça nas ovelhas e nos deuses. E o cara estava preso por uma coisa que não fez.\n— A gente não sabia.\n— Pois é. Às vezes a gente lê um texto e acha que entende tudo, e falta a parte mais importante.\nLívia anotou: \"Últimas liras: prisão, saudade, subjetividade. Forma árcade, sentimento quase romântico. Contexto muda a leitura.\" E, embaixo, sublinhado duas vezes: \"Ainda falta Nise.\"",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da bibliotecária que ajuda Lívia e Teodoro?",
+       "options": [],
+       "answer": "Celeste",
+       "accept": [
+        "dona Celeste"
+       ],
+       "hint": "Ela os leva ao arquivo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde ficavam os papéis antigos da vila?",
+       "options": [
+        "No arquivo, numa sala sem janelas",
+        "No sótão do casarão",
+        "Na sala da professora",
+        "Na igreja da praça"
+       ],
+       "answer": "No arquivo, numa sala sem janelas",
+       "accept": [],
+       "hint": "Dona Celeste diz que ficam \"lá embaixo\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, de que o escrivão foi acusado?",
+       "options": [
+        "De desviar ouro dos impostos",
+        "De roubar livros da biblioteca",
+        "De escrever poemas proibidos",
+        "De fugir para o litoral"
+       ],
+       "answer": "De desviar ouro dos impostos",
+       "accept": [],
+       "hint": "Releia o processo com a fita vermelha.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que desenho aparece na margem do processo?",
+       "options": [
+        "Um pequeno cajado de pastor",
+        "Uma rosa vermelha",
+        "Uma lira",
+        "Um pé de couve"
+       ],
+       "answer": "Um pequeno cajado de pastor",
+       "accept": [],
+       "hint": "É um objeto ligado à figura do pastor.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que prova liga o escrivão ao caderno de liras?",
+       "options": [
+        "A letra fina e inclinada é a mesma",
+        "O nome Alcino está no processo",
+        "A professora reconhece o papel",
+        "Dona Celeste se lembra dele"
+       ],
+       "answer": "A letra fina e inclinada é a mesma",
+       "accept": [],
+       "hint": "Eles comparam a caligrafia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, o que muda nas últimas liras?",
+       "options": [
+        "O eu lírico fala mais da própria dor e o cenário ideal some",
+        "Os versos deixam de rimar",
+        "O poeta passa a usar mais deuses",
+        "As liras viram cartas em prosa"
+       ],
+       "answer": "O eu lírico fala mais da própria dor e o cenário ideal some",
+       "accept": [],
+       "hint": "Compare a janela estreita com o riacho do capítulo 2.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora chama essas liras de \"obra de transição\"?",
+       "options": [
+        "Têm forma árcade, mas já mostram a subjetividade do Romantismo",
+        "Foram escritas durante uma viagem",
+        "Misturam português e latim",
+        "Foram terminadas por outro poeta"
+       ],
+       "answer": "Têm forma árcade, mas já mostram a subjetividade do Romantismo",
+       "accept": [],
+       "hint": "Pense no que o Romantismo vai valorizar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Teodoro diz que \"às vezes falta a parte mais importante\" quando lemos um texto?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como a descoberta do processo mudou a leitura das liras.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A resposta de Nise",
+     "synopsis": "Na véspera da feira literária, Lívia encontra uma folha escondida no forro do caderno: uma resposta de Nise. Na apresentação, os dois amigos leem as liras, contam a história do escrivão e apresentam uma lira escrita por eles.",
+     "text": "Na véspera da feira literária, Lívia estava digitalizando o caderno quando sentiu um volume estranho na contracapa. O couro tinha se soltado num canto. Com a ajuda da professora Helena e de uma pinça, elas puxaram com cuidado uma folha dobrada em quatro.\nA letra era diferente: redonda, firme, um pouco tremida no fim das linhas. No alto, estava escrito: \"Nise a Alcino\".\n\"Dizes que perdeste o rio. / Eu guardo o rio por ti. / Cada tarde, no estio, / vou à margem e sorri / o regato em teu lugar. / Volta, pastor, que há de passar.\"\n— Ela respondeu — disse Lívia, com a voz falhando.\nA professora examinou a folha.\n— E respondeu no mesmo código. Ela também usa o nome pastoril, o rio, o tom simples. Entrou na máscara para falar com ele.\n— Mas quem era ela? — perguntou Teodoro.\nNão havia nome verdadeiro, data nem assinatura. Dona Celeste procurou no arquivo a semana toda e não achou nada. Nise continuaria sendo Nise.\n— Talvez seja melhor assim — disse Lívia, depois de um tempo. — Ela fica sendo o que ele escolheu chamar.\nNo sábado, o pátio da escola estava cheio de barracas, cartazes e famílias. A apresentação dos dois era às onze, no auditório pequeno. Teodoro estava pálido.\n— Você cantou no coral na frente de trezentas pessoas — lembrou Lívia.\n— Cantar é fácil. Falar é que é difícil.\nEles começaram mostrando fotos do sótão e do caderno. Lívia explicou o pseudônimo pastoril e o locus amoenus, mostrando a foto do córrego do Bananal ao lado do verso dos salgueiros, e a plateia riu. Teodoro falou do carpe diem e contou, ficando vermelho, a história do teste do coral. Lívia apresentou a aurea mediocritas com a frase do avô Benedito, que estava na terceira fila e acenou, todo orgulhoso. O mural dos deuses foi projetado na tela.\nDepois, a sala ficou séria. Eles contaram sobre o processo, a acusação injusta, a janela estreita. Leram a última lira de Alcino. E então Lívia leu a resposta de Nise.\nHouve um silêncio comprido.\nPara terminar, Teodoro abriu uma folha.\n— A gente quis tentar escrever uma lira também. Do nosso jeito, mas com as regras deles.\nE leu:\n\"Não temos rio nem gado, / temos ônibus e prova; / mas um caderno guardado / faz a vila ficar nova. / Alcino, a tua voz / chegou, enfim, até nós.\"\nOs aplausos demoraram a acabar. A professora Helena, que nunca chorava em público, tirou os óculos para limpar alguma coisa.\nNa saída, o avô de Lívia apertou a mão de Teodoro.\n— Bonito, rapaz. Pouco e bem-feito.\n— Aurea mediocritas — respondeu Teodoro, e os dois riram.\nO caderno foi doado ao arquivo da biblioteca, com uma etiqueta nova escrita por Lívia: \"Liras de Alcino e uma resposta de Nise. Encontradas por quem procurava outra coisa.\" Naquela tarde, os dois voltaram ao córrego do Bananal. O bem-te-vi ainda reclamava. Agora, porém, parecia que ele também estava recitando.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde estava escondida a folha de Nise?",
+       "options": [
+        "Na contracapa do caderno, sob o couro solto",
+        "Numa caixa do arquivo",
+        "No processo com fita vermelha",
+        "Debaixo de uma tábua do sótão"
+       ],
+       "answer": "Na contracapa do caderno, sob o couro solto",
+       "accept": [],
+       "hint": "Lívia sente um volume estranho enquanto digitaliza o caderno.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Nise diz que faz pelo rio enquanto Alcino está longe?",
+       "options": [
+        "Ela guarda o rio e vai à margem todas as tardes",
+        "Ela vende o terreno perto do rio",
+        "Ela muda para outra vila",
+        "Ela pinta o rio num quadro"
+       ],
+       "answer": "Ela guarda o rio e vai à margem todas as tardes",
+       "accept": [],
+       "hint": "Releia os primeiros versos da resposta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora diz que Nise respondeu \"no mesmo código\"?",
+       "options": [
+        "Ela usa o nome pastoril, o rio e o tom simples da poesia árcade",
+        "Ela escreve em latim",
+        "Ela usa uma linguagem secreta de números",
+        "Ela copia os versos de Alcino"
+       ],
+       "answer": "Ela usa o nome pastoril, o rio e o tom simples da poesia árcade",
+       "accept": [],
+       "hint": "Pense nas convenções estudadas nos capítulos anteriores.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, quem procura no arquivo o nome verdadeiro de Nise, sem sucesso?",
+       "options": [],
+       "answer": "dona Celeste",
+       "accept": [
+        "Celeste",
+        "a bibliotecária"
+       ],
+       "hint": "É a bibliotecária.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde é a apresentação de Lívia e Teodoro?",
+       "options": [
+        "No auditório pequeno da escola",
+        "No casarão da biblioteca",
+        "No pátio, numa barraca",
+        "Na praça da vila"
+       ],
+       "answer": "No auditório pequeno da escola",
+       "accept": [],
+       "hint": "Ela acontece às onze horas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual verso da lira dos dois amigos mostra o contraste entre o mundo árcade e o deles?",
+       "options": [
+        "\"Não temos rio nem gado, / temos ônibus e prova\"",
+        "\"Volta, pastor, que há de passar\"",
+        "\"Desta janela estreita / vejo um pedaço de céu\"",
+        "\"Eu guardo o rio por ti\""
+       ],
+       "answer": "\"Não temos rio nem gado, / temos ônibus e prova\"",
+       "accept": [],
+       "hint": "Procure os versos escritos por Teodoro e Lívia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Teodoro responde \"Aurea mediocritas\" ao avô?",
+       "options": [
+        "Porque o elogio \"pouco e bem-feito\" lembra a ideia do meio-termo dourado",
+        "Porque quer mostrar que sabe latim",
+        "Porque o avô pediu uma tradução",
+        "Porque é o título da lira deles"
+       ],
+       "answer": "Porque o elogio \"pouco e bem-feito\" lembra a ideia do meio-termo dourado",
+       "accept": [],
+       "hint": "Lembre o tema do capítulo 4.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Lívia escreveu na etiqueta que o caderno foi encontrado \"por quem procurava outra coisa\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no motivo de cada um ter ido ao sótão e no que eles acabaram aprendendo.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
