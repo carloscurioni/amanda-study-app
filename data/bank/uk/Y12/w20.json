@@ -496,6 +496,985 @@
      "errors": []
     }
    ]
+  },
+  "bus-hl": {
+   "topic": "Costs and revenues",
+   "questions": [
+    {
+     "id": "r47uvor1cep1m2",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of the following is a fixed cost for a car repair garage?",
+     "options": [
+      "Spare parts fitted to cars",
+      "Annual business insurance",
+      "Paint used on each job",
+      "Overtime paid per job"
+     ],
+     "answer": "Annual business insurance",
+     "accept": [],
+     "hint": "It does not change with the number of repairs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl8q1or19dsjnm",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A hotel pays cleaners an hourly wage only for rooms that were occupied. How should this cost be classified?",
+     "options": [
+      "Fixed cost",
+      "Variable cost",
+      "Indirect fixed cost",
+      "Sunk cost"
+     ],
+     "answer": "Variable cost",
+     "accept": [],
+     "hint": "Does the cost change with the number of guests?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i39tsd17rlv9t",
+     "subject": "bus",
+     "type": "short",
+     "q": "State the term for costs that cannot be traced to a single product and are shared across the business.",
+     "options": [],
+     "answer": "Indirect costs",
+     "accept": [
+      "indirect cost",
+      "overheads",
+      "overhead costs"
+     ],
+     "hint": "Another name for them is overheads.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18jc4vs16st25d",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A salesperson receives a basic salary of $1,500 per month plus 5% commission on sales. For the business, this is best classified as a:",
+     "options": [
+      "fixed cost",
+      "variable cost",
+      "semi-variable cost",
+      "direct fixed cost"
+     ],
+     "answer": "semi-variable cost",
+     "accept": [],
+     "hint": "There is a part that stays the same and a part that changes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x2icac3rpjig",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which cost is both direct and variable for a chocolate manufacturer?",
+     "options": [
+      "Cocoa beans",
+      "Factory rent",
+      "Head office lighting",
+      "Marketing manager's salary"
+     ],
+     "answer": "Cocoa beans",
+     "accept": [],
+     "hint": "Which cost is traceable to each bar and rises with output?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kzrn3c1umky6b",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm's fixed costs are $30,000. Average variable cost is $12 per unit and output is 4,500 units. Calculate total costs in $.",
+     "options": [],
+     "answer": "84000",
+     "accept": [],
+     "hint": "TC = FC + (AVC × Q).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rouoa8txueic7",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm sells 6,000 units at $15 each. Its fixed costs are $25,000 and variable costs are $9 per unit. Calculate its profit in $.",
+     "options": [],
+     "answer": "11000",
+     "accept": [],
+     "hint": "Profit = total revenue − total costs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1umfbffskxdz1",
+     "subject": "bus",
+     "type": "num",
+     "q": "When output rises from 1,000 to 1,500 units, total costs rise from $40,000 to $47,500. Fixed costs do not change. Calculate the variable cost per unit in $.",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "The change in total costs is caused only by variable costs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp4n9nid5c274",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm's total costs are $60,000 at an output of 4,000 units. Calculate the average cost per unit in $.",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Average cost = total costs ÷ output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raki6ag1wkcuks",
+     "subject": "bus",
+     "type": "num",
+     "q": "A gym has 400 members paying $35 per month and earns $2,600 per month from personal training sessions. Calculate monthly total revenue in $.",
+     "options": [],
+     "answer": "16600",
+     "accept": [],
+     "hint": "Add the revenue from both streams.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wr6zfe1ruy0w7",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A software company allows another firm to use its patented code in exchange for a fee. This revenue stream is:",
+     "options": [
+      "Subscription revenue",
+      "Licensing fees",
+      "Dividends",
+      "Merchandise sales"
+     ],
+     "answer": "Licensing fees",
+     "accept": [],
+     "hint": "The other firm pays for the right to use intellectual property.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8cw5la160g9wj",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A free social media platform earns most of its income from companies that pay to reach its users. This revenue stream is:",
+     "options": [
+      "Advertising revenue",
+      "Donations",
+      "Leasing",
+      "Sales revenue"
+     ],
+     "answer": "Advertising revenue",
+     "accept": [],
+     "hint": "Who pays, and for what?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5caed51km2zdf",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which statement about the relationship between costs and output is correct?",
+     "options": [
+      "Average fixed cost falls as output rises",
+      "Total fixed cost rises as output rises",
+      "Total variable cost is constant at all outputs",
+      "Average fixed cost rises as output rises"
+     ],
+     "answer": "Average fixed cost falls as output rises",
+     "accept": [],
+     "hint": "The same fixed cost is spread over more units.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxy0lwm1ipm9nq",
+     "subject": "bus",
+     "type": "mc",
+     "q": "An online marketplace takes a percentage of each sale made by sellers on its site. This revenue stream is called:",
+     "options": [
+      "Commission",
+      "Sponsorship",
+      "Subscription",
+      "Franchise royalty"
+     ],
+     "answer": "Commission",
+     "accept": [],
+     "hint": "It is a share of the value of each transaction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7l0imkznde2n",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain why it may be difficult for a business to allocate indirect costs fairly between its products.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about shared resources such as rent, administration and management time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r117l4ylmdqd8p",
+     "subject": "bus",
+     "type": "open",
+     "q": "Discuss the benefits to a business of having several revenue streams rather than relying on one.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider risk, seasonality and dependence on one group of customers. Give a judgement.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus-sl": {
+   "topic": "Costs and revenues",
+   "questions": [
+    {
+     "id": "rhelcgi5z51k",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of the following is an example of a fixed cost for a bakery?",
+     "options": [
+      "Flour",
+      "Rent on the shop",
+      "Packaging for each cake",
+      "Electricity used by each oven batch"
+     ],
+     "answer": "Rent on the shop",
+     "accept": [],
+     "hint": "Fixed costs do not change with the level of output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc66cz41ygo86h",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which cost is most likely to be a variable cost for a T-shirt manufacturer?",
+     "options": [
+      "Insurance premium",
+      "Managers' salaries",
+      "Cotton fabric",
+      "Loan interest"
+     ],
+     "answer": "Cotton fabric",
+     "accept": [],
+     "hint": "Which cost rises with each extra T-shirt made?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra6h5o01vq1wrx",
+     "subject": "bus",
+     "type": "short",
+     "q": "State the term for a cost that has both a fixed element and a variable element.",
+     "options": [],
+     "answer": "Semi-variable cost",
+     "accept": [
+      "semi-variable",
+      "semi variable cost",
+      "semi-variable costs",
+      "semi-fixed cost"
+     ],
+     "hint": "Think of a phone bill with a monthly line rental plus a charge per call.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rte85ev11mfj4i",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A mobile phone contract has a monthly fee of $20 plus $0.10 per minute of calls. What type of cost is this for a business?",
+     "options": [
+      "Fixed cost",
+      "Variable cost",
+      "Semi-variable cost",
+      "Sunk cost"
+     ],
+     "answer": "Semi-variable cost",
+     "accept": [],
+     "hint": "It has two parts: one that stays the same and one that changes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bealp21b8r62m",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of the following is a direct cost for a furniture maker producing tables?",
+     "options": [
+      "Wood used in each table",
+      "Rent for the head office",
+      "Accountant's salary",
+      "Advertising for the whole company"
+     ],
+     "answer": "Wood used in each table",
+     "accept": [],
+     "hint": "Direct costs can be traced to a specific product.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2eanusr2xzc6",
+     "subject": "bus",
+     "type": "short",
+     "q": "State another term for indirect costs.",
+     "options": [],
+     "answer": "Overheads",
+     "accept": [
+      "overhead costs",
+      "overhead"
+     ],
+     "hint": "They are general costs of running the business.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri1tuny1fl5wtf",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm has fixed costs of $12,000 and variable costs of $8 per unit. Calculate total costs, in $, when it produces 2,000 units.",
+     "options": [],
+     "answer": "28000",
+     "accept": [],
+     "hint": "Total costs = fixed costs + (variable cost per unit × quantity).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5rljga1ftl70i",
+     "subject": "bus",
+     "type": "num",
+     "q": "A café sells 1,500 coffees at $3.20 each in a month. Calculate its total revenue in $.",
+     "options": [],
+     "answer": "4800",
+     "accept": [],
+     "hint": "Total revenue = price × quantity sold.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15nnoqzmnjx4m",
+     "subject": "bus",
+     "type": "num",
+     "q": "A business has total costs of $45,000 when it produces 5,000 units. Its fixed costs are $20,000. Calculate the average variable cost per unit in $.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Find total variable costs first, then divide by output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryrdjkahyk5uc",
+     "subject": "bus",
+     "type": "num",
+     "q": "A cinema sells 800 tickets at $9 each and earns $2,400 from selling snacks. Calculate its total revenue in $.",
+     "options": [],
+     "answer": "9600",
+     "accept": [],
+     "hint": "Add revenue from each stream.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r195tg48ejdle5",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is an example of a revenue stream from licensing?",
+     "options": [
+      "Selling products in a shop",
+      "Charging another firm for the right to use a brand or patent",
+      "Paying rent to a landlord",
+      "Cutting the price of a product"
+     ],
+     "answer": "Charging another firm for the right to use a brand or patent",
+     "accept": [],
+     "hint": "Licensing lets others use intellectual property for a fee.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh443z819iv4zu",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A music streaming app charges users $10 every month. What type of revenue stream is this?",
+     "options": [
+      "Subscription fees",
+      "Donations",
+      "Franchise fees",
+      "Commission"
+     ],
+     "answer": "Subscription fees",
+     "accept": [],
+     "hint": "Users pay regularly for continued access.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yraewzheocie",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A franchisor receives regular payments from franchisees. What type of revenue stream is this?",
+     "options": [
+      "Sponsorship",
+      "Royalties or franchise fees",
+      "Sales revenue",
+      "Advertising revenue"
+     ],
+     "answer": "Royalties or franchise fees",
+     "accept": [],
+     "hint": "Think about what franchisees pay for the right to use the business model.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r218h9esr7mq3",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which statement about fixed costs is correct?",
+     "options": [
+      "They are zero when output is zero",
+      "They must be paid even when output is zero in the short run",
+      "They rise in direct proportion to output",
+      "They are always direct costs"
+     ],
+     "answer": "They must be paid even when output is zero in the short run",
+     "accept": [],
+     "hint": "Think about rent when a factory is closed for a week.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdr9j2q1p269xp",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain why classifying costs as direct or indirect can help a business that sells several different products.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about pricing decisions and how overheads are shared between products.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r89funcz5tazj",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain two revenue streams, other than sales revenue, that a football club might use.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what fans, companies and broadcasters pay for.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem-hl": {
+   "topic": "R2.2 Rates of reaction: collision theory and measurement",
+   "questions": [
+    {
+     "id": "r1w44nj19s62y3",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which statement is correct about rate of reaction?",
+     "options": [
+      "It is constant throughout most reactions",
+      "It is usually fastest at the start of a reaction",
+      "It increases as reactants are used up",
+      "It is measured in mol dm⁻³ only"
+     ],
+     "answer": "It is usually fastest at the start of a reaction",
+     "accept": [],
+     "hint": "Think about when reactant concentration is highest.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j3gz4d12jmbkx",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the term for the minimum energy required for a collision between particles to result in a reaction.",
+     "options": [],
+     "answer": "Activation energy",
+     "accept": [
+      "activation energy (Ea)",
+      "Ea",
+      "the activation energy"
+     ],
+     "hint": "Symbol Ea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq59zu313m9rpb",
+     "subject": "chem",
+     "type": "mc",
+     "q": "On a Maxwell–Boltzmann distribution curve, what does the area under the curve to the right of Ea represent?",
+     "options": [
+      "The total number of particles",
+      "The number of particles with energy equal to or greater than Ea",
+      "The average kinetic energy",
+      "The activation energy"
+     ],
+     "answer": "The number of particles with energy equal to or greater than Ea",
+     "accept": [],
+     "hint": "Only these particles can react on collision.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j93cd31fo9r5",
+     "subject": "chem",
+     "type": "mc",
+     "q": "When the temperature of a gas sample is increased, how does its Maxwell–Boltzmann curve change?",
+     "options": [
+      "The peak moves left and becomes higher",
+      "The peak moves right and becomes lower",
+      "The curve does not change",
+      "The total area increases"
+     ],
+     "answer": "The peak moves right and becomes lower",
+     "accept": [],
+     "hint": "The number of particles stays the same.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r61bvaint5si0",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which explains why most collisions between reactant particles do not lead to a reaction?",
+     "options": [
+      "The particles have the wrong mass",
+      "The particles lack sufficient energy or have the wrong orientation",
+      "The particles are moving too slowly to collide",
+      "The reaction is endothermic"
+     ],
+     "answer": "The particles lack sufficient energy or have the wrong orientation",
+     "accept": [],
+     "hint": "Collision theory has two requirements.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbdlf0f1h6l6mv",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Increasing the pressure of a gaseous reaction increases the rate mainly because:",
+     "options": [
+      "the activation energy is lowered",
+      "the particles have more kinetic energy",
+      "the frequency of collisions increases",
+      "the orientation of collisions improves"
+     ],
+     "answer": "the frequency of collisions increases",
+     "accept": [],
+     "hint": "More particles per unit volume.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4e6qqqi2f8ut",
+     "subject": "chem",
+     "type": "num",
+     "q": "A reaction produces 84 cm³ of gas in 1 min 10 s. Calculate the mean rate of reaction in cm³ s⁻¹.",
+     "options": [],
+     "answer": "1.2",
+     "accept": [],
+     "hint": "Convert the time to seconds first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ev6s2o10ce3p4",
+     "subject": "chem",
+     "type": "num",
+     "q": "The concentration of a product rises from 0 to 0.036 mol dm⁻³ in 2.0 minutes. Calculate the mean rate in mol dm⁻³ s⁻¹.",
+     "options": [],
+     "answer": "0.0003",
+     "accept": [],
+     "hint": "Convert minutes to seconds before dividing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrb9cmotyexgw",
+     "subject": "chem",
+     "type": "num",
+     "q": "A tangent drawn at t = 0 on a volume–time graph passes through (0 s, 0 cm³) and (25 s, 45 cm³). Calculate the initial rate in cm³ s⁻¹.",
+     "options": [],
+     "answer": "1.8",
+     "accept": [],
+     "hint": "Gradient = change in volume ÷ change in time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u312ibnd8zk5",
+     "subject": "chem",
+     "type": "num",
+     "q": "In a reaction between calcium carbonate and hydrochloric acid, 0.44 g of carbon dioxide is lost in 2 minutes. Calculate the mean rate in mol s⁻¹ (M(CO₂) = 44.01 g mol⁻¹). Give your answer to 2 significant figures.",
+     "options": [],
+     "answer": "0.000083",
+     "accept": [],
+     "hint": "Convert the mass to moles, then divide by the time in seconds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgvopjy1s2logk",
+     "subject": "chem",
+     "type": "mc",
+     "q": "In the reaction between sodium thiosulfate and hydrochloric acid, a cross under the flask disappears. What does the time taken for the cross to disappear allow you to compare?",
+     "options": [
+      "The relative rates of reaction",
+      "The final mass of product",
+      "The activation energy directly",
+      "The enthalpy change"
+     ],
+     "answer": "The relative rates of reaction",
+     "accept": [],
+     "hint": "Rate is proportional to 1/time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6otl5l199pcib",
+     "subject": "chem",
+     "type": "short",
+     "q": "In the sodium thiosulfate and hydrochloric acid reaction, name the solid product that makes the solution cloudy.",
+     "options": [],
+     "answer": "Sulfur",
+     "accept": [
+      "sulphur",
+      "S"
+     ],
+     "hint": "It is a yellow element.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jc9qtd69xjfl",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is measuring loss of mass unsuitable for a reaction that produces hydrogen gas in small amounts?",
+     "options": [
+      "Hydrogen is coloured",
+      "Hydrogen has a very low molar mass, so the mass change is too small to measure accurately",
+      "Hydrogen dissolves in the balance",
+      "Hydrogen reacts with air instantly"
+     ],
+     "answer": "Hydrogen has a very low molar mass, so the mass change is too small to measure accurately",
+     "accept": [],
+     "hint": "Compare the molar mass of H₂ with CO₂.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rttnaicks6kk0",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which change will NOT affect the rate of reaction between magnesium ribbon and excess hydrochloric acid?",
+     "options": [
+      "Increasing the acid concentration",
+      "Increasing the temperature",
+      "Using the same mass of magnesium as powder",
+      "Using a larger flask with the same volume of acid"
+     ],
+     "answer": "Using a larger flask with the same volume of acid",
+     "accept": [],
+     "hint": "Which change does not affect concentration, surface area or energy?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rznrn1awrpm3",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain, with reference to a Maxwell–Boltzmann distribution, why a small increase in temperature can cause a large increase in rate.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Focus on how the fraction of particles with E ≥ Ea changes compared with collision frequency.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbbcxftemseqo",
+     "subject": "chem",
+     "type": "open",
+     "q": "Evaluate the use of a gas syringe compared with a data logger and pressure sensor to measure the rate of a gas-producing reaction.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider precision, sampling frequency, gas leakage and the plunger sticking.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem-sl": {
+   "topic": "R2.2 Rates of reaction: collision theory and measurement",
+   "questions": [
+    {
+     "id": "r128yd951xpq7ws",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which is the best definition of rate of reaction?",
+     "options": [
+      "The total amount of product formed",
+      "The change in concentration of a reactant or product per unit time",
+      "The time taken for a reaction to finish",
+      "The energy released by a reaction"
+     ],
+     "answer": "The change in concentration of a reactant or product per unit time",
+     "accept": [],
+     "hint": "Rate always involves something changing over time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvkwjfe1sg67r1",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which are common units for rate of reaction?",
+     "options": [
+      "mol dm⁻³ s⁻¹",
+      "mol dm⁻³",
+      "kJ mol⁻¹",
+      "s mol⁻¹"
+     ],
+     "answer": "mol dm⁻³ s⁻¹",
+     "accept": [],
+     "hint": "Concentration divided by time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwskm3hko655z",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the term for the minimum energy that colliding particles need in order to react.",
+     "options": [],
+     "answer": "Activation energy",
+     "accept": [
+      "activation energy (Ea)",
+      "Ea",
+      "the activation energy"
+     ],
+     "hint": "It is given the symbol Ea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru47bau1ukevqf",
+     "subject": "chem",
+     "type": "mc",
+     "q": "According to collision theory, which two conditions must be met for a collision to lead to a reaction?",
+     "options": [
+      "Sufficient energy and correct orientation",
+      "High temperature and a catalyst",
+      "High pressure and large particles",
+      "Correct colour and correct mass"
+     ],
+     "answer": "Sufficient energy and correct orientation",
+     "accept": [],
+     "hint": "Not every collision is successful.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtrfpsy189h84i",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why does increasing the concentration of a reactant in solution increase the rate?",
+     "options": [
+      "Particles gain more kinetic energy",
+      "The activation energy decreases",
+      "Collisions become more frequent",
+      "The particles become larger"
+     ],
+     "answer": "Collisions become more frequent",
+     "accept": [],
+     "hint": "More particles in the same volume.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl6iimf14lkgen",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why does a powder react faster than a lump of the same mass?",
+     "options": [
+      "The powder has a lower activation energy",
+      "The powder has a larger surface area, so more frequent collisions",
+      "The powder is hotter",
+      "The powder contains more particles"
+     ],
+     "answer": "The powder has a larger surface area, so more frequent collisions",
+     "accept": [],
+     "hint": "Think about how many particles are exposed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwd9xqvftwh8d",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Marble chips react with hydrochloric acid in an open flask on a balance. Why does the mass decrease?",
+     "options": [
+      "Water evaporates",
+      "Carbon dioxide gas escapes",
+      "The acid is used up",
+      "Heat is released"
+     ],
+     "answer": "Carbon dioxide gas escapes",
+     "accept": [],
+     "hint": "A carbonate reacts with acid to form a gas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5t38zmhp4bv6",
+     "subject": "chem",
+     "type": "num",
+     "q": "A reaction produces 60 cm³ of gas in the first 40 s. Calculate the mean rate of gas production in cm³ s⁻¹.",
+     "options": [],
+     "answer": "1.5",
+     "accept": [],
+     "hint": "Divide the volume by the time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc679va1gdfn7n",
+     "subject": "chem",
+     "type": "num",
+     "q": "In a reaction, the mass of a flask falls by 0.66 g in 30 s. Calculate the mean rate of mass loss in g s⁻¹.",
+     "options": [],
+     "answer": "0.022",
+     "accept": [],
+     "hint": "Rate = change in mass ÷ time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1shs0wrr8hec7",
+     "subject": "chem",
+     "type": "num",
+     "q": "The concentration of a reactant falls from 0.80 mol dm⁻³ to 0.50 mol dm⁻³ in 60 s. Calculate the mean rate in mol dm⁻³ s⁻¹.",
+     "options": [],
+     "answer": "0.005",
+     "accept": [],
+     "hint": "Use the change in concentration divided by time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvaaol71d6ymlx",
+     "subject": "chem",
+     "type": "mc",
+     "q": "On a graph of volume of gas against time, how is the rate at a particular time found?",
+     "options": [
+      "By reading the final volume",
+      "By drawing a tangent and finding its gradient",
+      "By finding the area under the curve",
+      "By reading the time when the curve stops"
+     ],
+     "answer": "By drawing a tangent and finding its gradient",
+     "accept": [],
+     "hint": "Rate is how steep the curve is at that point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r122mmn31fb879l",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why does the gradient of a volume–time graph decrease as a reaction proceeds?",
+     "options": [
+      "The temperature rises",
+      "Reactant concentration decreases, so collisions are less frequent",
+      "The activation energy increases",
+      "More catalyst is formed"
+     ],
+     "answer": "Reactant concentration decreases, so collisions are less frequent",
+     "accept": [],
+     "hint": "What is being used up?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nkszk01wnxuu8",
+     "subject": "chem",
+     "type": "short",
+     "q": "Name the piece of apparatus used to measure the volume of gas produced in a reaction, other than an inverted measuring cylinder over water.",
+     "options": [],
+     "answer": "Gas syringe",
+     "accept": [
+      "a gas syringe",
+      "syringe"
+     ],
+     "hint": "It has a plunger that moves out as gas is produced.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6ct6z1go3ghc",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which method is most suitable for following a reaction in which a coloured reactant is used up?",
+     "options": [
+      "Measuring the mass with a balance",
+      "Using a colorimeter to measure absorbance",
+      "Collecting gas in a syringe",
+      "Measuring pH with litmus paper"
+     ],
+     "answer": "Using a colorimeter to measure absorbance",
+     "accept": [],
+     "hint": "The colour of the solution changes over time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14r4qjiz8ujhg",
+     "subject": "chem",
+     "type": "open",
+     "q": "Outline one advantage of using a data logger with a sensor, rather than manual readings, to measure the rate of a reaction.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about frequency of readings and human error.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3msy12n5t4d3",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain, using collision theory, why increasing the temperature increases the rate of a reaction.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention both collision frequency and the proportion of particles with energy ≥ Ea.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
