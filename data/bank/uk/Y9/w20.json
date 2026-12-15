@@ -3946,6 +3946,881 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "The True Log of the Albatross",
+   "premise": "After a hungry crew takes over their cargo ship from a greedy captain, they promise each other equal shares and an equal voice. But as the clever navigator gathers power, the ship's boy Pip begins to see the promises change. Each episode works as an allegory, inviting readers to compare the ship's story with how real revolutions have been betrayed.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Bosun's Dream",
+     "synopsis": "On the cargo ship Albatross, the crew go hungry while Captain Grimsby feasts. Old Bosun Halloran describes a dream of a ship where every share is equal, and the ship's boy Pip writes it down.",
+     "text": "The cargo ship Albatross had been at sea for forty days, and the crew had been hungry for thirty of them. Every evening the smell of roast chicken drifted up from the captain's cabin, while the sailors below deck chewed hard biscuits that crawled with weevils.\nCaptain Grimsby was a heavy man with a gold chain across his blue coat. He said the ship's stores belonged to the owners in port, and the owners had trusted them to him. That was why the extra barrels of salted pork were kept behind a locked door to which only he had the key. \"A crew that eats too much grows lazy,\" he liked to say, patting his stomach.\nPip, the ship's boy, was thirteen and the only person on board, apart from the captain, who could read and write well. His job was to copy the captain's notes into the ship's log each night. He wrote down the weather, the speed of the wind and the position of the ship. He never wrote down that the cook's mate had fainted from hunger, because nobody told him to.\nOne stormy night, old Bosun Halloran called the crew together in the forecastle, the cramped room at the front of the ship where they slept. Halloran had sailed for fifty years. His beard was white and his hands shook, but his voice was still strong.\n\"I had a dream,\" he said. \"I dreamed of a ship with no captain's cabin. Every sailor pulled the ropes, and every sailor ate from the same pot. When a decision was needed, the whole crew gathered on deck and every voice was heard. Nobody locked the food away. Nobody grew fat while others grew thin.\"\nThe sailors listened in silence. Ollo, the enormous cook's mate, wiped his eyes with the back of his hand. Corva Vane, the clever navigator who understood the stars and the charts, narrowed her eyes thoughtfully. Tamsin Reed, the youngest rigger, whispered, \"Could it really happen?\"\n\"Not tonight,\" said Halloran. \"Perhaps not while I live. But one day the crew of this ship will decide that the sea belongs to everyone who sails it.\" Then he taught them a song about an equal ship, and they sang it softly so that the captain would not hear.\nPip wrote down every word of the bosun's speech, not in the official log but on loose pages that he hid inside his pillow. Three days later, Halloran caught a fever and died in his hammock. The crew buried him at sea. Captain Grimsby did not come up on deck for the ceremony; he said it was too cold.\nThat night, Pip read the bosun's words again by candlelight. They felt like a map to a place that did not exist yet.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why are the extra barrels of salted pork locked away?",
+       "options": [
+        "The captain claims he is protecting the owners' stores",
+        "The pork has gone bad",
+        "The crew asked for them to be saved",
+        "The cook is afraid of thieves"
+       ],
+       "answer": "The captain claims he is protecting the owners' stores",
+       "accept": [],
+       "hint": "Look at what Captain Grimsby says about who the stores belong to.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the ship?",
+       "options": [],
+       "answer": "Albatross",
+       "accept": [
+        "the Albatross"
+       ],
+       "hint": "It is named after a large seabird.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is Pip's job each night?",
+       "options": [
+        "Copying the captain's notes into the ship's log",
+        "Cooking supper for the crew",
+        "Steering the ship",
+        "Guarding the food store"
+       ],
+       "answer": "Copying the captain's notes into the ship's log",
+       "accept": [],
+       "hint": "Pip is one of the few people on board who can read and write well.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Bosun Halloran describe in his dream?",
+       "options": [
+        "A ship where everyone shares equally and every voice is heard",
+        "A ship full of gold and treasure",
+        "A ship that can sail without wind",
+        "A ship where he is the new captain"
+       ],
+       "answer": "A ship where everyone shares equally and every voice is heard",
+       "accept": [],
+       "hint": "Think about the food pot and the meetings on deck.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, where does Pip hide his copy of the bosun's speech?",
+       "options": [],
+       "answer": "inside his pillow",
+       "accept": [
+        "his pillow",
+        "in his pillow"
+       ],
+       "hint": "It is somewhere close to where he sleeps.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the captain's absence from the burial suggest about him?",
+       "options": [
+        "He cares more about his own comfort than about his crew",
+        "He was too ill to attend",
+        "He was busy steering through the storm",
+        "He disliked the bosun's singing"
+       ],
+       "answer": "He cares more about his own comfort than about his crew",
+       "accept": [],
+       "hint": "Consider the reason he gives for staying inside.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, if the story is read as an allegory of a revolution, what does Halloran most likely represent?",
+       "options": [
+        "The thinker whose ideas inspire a revolution before he dies",
+        "The ruler who is overthrown",
+        "The ordinary hard-working labourer",
+        "The secret police"
+       ],
+       "answer": "The thinker whose ideas inspire a revolution before he dies",
+       "accept": [],
+       "hint": "In an allegory, characters stand for types of people or groups. Which role fits an old man with a dream?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the writer shows Corva Vane 'narrowing her eyes thoughtfully' while the others are moved by the speech?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Compare her reaction with Ollo's and Tamsin's. What might she be thinking about?",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: The Morning of the Mutiny",
+     "synopsis": "When Captain Grimsby orders Ollo to be punished for taking a biscuit, the crew rise up and take control of the ship. They paint three promises on the mainmast.",
+     "text": "It began with a single biscuit.\nOn a grey morning two weeks after Halloran's death, Ollo was caught taking an extra biscuit from the galley. He had worked through the night pumping water out of the leaking hold, and his legs were trembling. Captain Grimsby, who had drunk too much wine at breakfast, stormed onto the deck and ordered the first mate to tie Ollo to the mast and leave him there without water until sunset.\nFor a moment, nobody moved. Then Tamsin Reed stepped forward and stood in front of Ollo. Another rigger joined her, then the sailmaker, then the carpenter. Within a minute, the whole crew had formed a wall around the cook's mate. Somebody began to hum the bosun's song. Others took it up until the deck was ringing with it.\nThe first mate looked at the captain, then at the thirty silent faces, and slowly lowered the rope. Captain Grimsby shouted and threatened, but his voice sounded thin against the song. When he reached for the pistol in his belt, Corva Vane calmly took it out of his hand. She had been standing behind him the whole time.\nThere was no fighting. By noon, the captain and his two officers had been rowed ashore to a green island with a freshwater stream, a tent, and enough food for a month. \"A passing ship will find you,\" Tamsin told them. \"That is more kindness than you ever showed us.\"\nThat evening, the crew broke open the locked store. For the first time in forty days, everyone ate salted pork and drank clean water. Ollo laughed so hard that he cried. Pip watched from the rigging and thought that he had never seen so many happy people in one place.\nAfterwards, the sailors gathered on deck to decide how the ship would be run. Tamsin climbed onto a barrel and suggested that they should write down their rules so that nobody could forget them. Corva Vane agreed and said that, since she had the steadiest hand, she would paint them. On the mainmast, in large white letters, she painted the Three Promises:\nEQUAL SHARES FOR EVERY SAILOR.\nEVERY VOICE HEARD AT THE GATHERING.\nNO SAILOR SLEEPS IN THE CAPTAIN'S CABIN.\nEverybody cheered. They agreed that the Gathering, a meeting of the whole crew, would take place every Sunday on the main deck. Pip was asked to keep the new ship's log, and this time he wrote the truth: that the crew had freed themselves without a single injury.\nAs the sun set, the crew sang the bosun's song again, loudly now. The empty captain's cabin stood at the back of the ship with its door wide open, and the sea breeze blew through it. Only Corva Vane glanced back at it, once, before she went below.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Ollo do that angers the captain?",
+       "options": [
+        "He takes an extra biscuit",
+        "He falls asleep on watch",
+        "He refuses to pump water",
+        "He sings the bosun's song"
+       ],
+       "answer": "He takes an extra biscuit",
+       "accept": [],
+       "hint": "Look at the very first line of the chapter.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who is the first person to step in front of Ollo?",
+       "options": [],
+       "answer": "Tamsin Reed",
+       "accept": [
+        "Tamsin"
+       ],
+       "hint": "She is the youngest rigger.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Corva Vane stop the captain from using his pistol?",
+       "options": [
+        "She takes it calmly out of his hand",
+        "She throws it overboard from the rigging",
+        "She hides his bullets the night before",
+        "She persuades him to put it down"
+       ],
+       "answer": "She takes it calmly out of his hand",
+       "accept": [],
+       "hint": "Notice where she has been standing.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what happens to the captain and his officers?",
+       "options": [
+        "They are left on an island with food, water and a tent",
+        "They are locked in the hold",
+        "They are thrown into the sea",
+        "They are allowed to stay on board as ordinary sailors"
+       ],
+       "answer": "They are left on an island with food, water and a tent",
+       "accept": [],
+       "hint": "Tamsin says a passing ship will find them.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name for the crew's weekly meeting?",
+       "options": [],
+       "answer": "the Gathering",
+       "accept": [
+        "Gathering"
+       ],
+       "hint": "It is mentioned in the second promise.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does the crew decide to write the rules down?",
+       "options": [
+        "So that nobody can forget them",
+        "So that the owners in port can read them",
+        "So that Pip can practise his handwriting",
+        "So that the captain will see them from the island"
+       ],
+       "answer": "So that nobody can forget them",
+       "accept": [],
+       "hint": "Look at Tamsin's suggestion on the barrel.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what might the Three Promises represent in an allegory of a revolution?",
+       "options": [
+        "The founding ideals that a new government promises to follow",
+        "The old ruler's secret laws",
+        "A treaty with a foreign enemy",
+        "The ship owners' business contract"
+       ],
+       "answer": "The founding ideals that a new government promises to follow",
+       "accept": [],
+       "hint": "Think about what new governments often publish after taking power.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the writer ends the chapter with Corva Vane glancing back at the empty captain's cabin?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what the cabin stands for and about the third promise.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: Two Plans",
+     "synopsis": "Tamsin and Corva propose different plans for the ship's future, and the Gatherings become heated. Corva uses three harpooners she has trained in secret to drive Tamsin off the ship.",
+     "text": "For a few weeks, life on the Albatross was better than anyone could remember. Food was shared fairly, the work was divided by rota, and every Sunday the crew met at the Gathering to make decisions together.\nBut the ship was still far from any friendly port, and the stores would not last for ever. At one Gathering, Tamsin Reed unrolled a large drawing. It showed a new arrangement of sails and ropes that she had designed. \"If we rebuild the rigging,\" she explained, \"the Albatross will sail twice as fast. We will reach the Free Harbour in the south before winter, and we can trade our cargo for food and tools for everyone.\"\nThe sailors crowded round the drawing, excited. Then Corva Vane spoke. \"Rebuilding the rigging would take months of hard labour,\" she said. \"We should stay in these waters and fish. A fishing ship needs no fancy sails, only patience.\" Some sailors nodded. Fishing sounded easier.\nWeek after week, the two plans were argued over. Tamsin spoke with energy, waving her arms and drawing diagrams on the deck in chalk. Corva spoke less often, but when she did, she spoke quietly and seriously, as if she alone understood the dangers. Between Gatherings, she was often seen talking with small groups of sailors in corners of the ship.\nPip noticed something else. Three young sailors, the strongest on board, had started training with harpoons at dawn, before anyone else was awake. They answered only to Corva. When Pip asked one of them what they were training for, the sailor said, \"To protect the Promises,\" and turned away.\nAt last, the crew agreed to vote. Tamsin climbed onto her barrel to make a final speech, and it was clear that most of the sailors were on her side. Before she could finish, Corva raised her hand and gave a short whistle. The three harpooners rushed forward, pointing their weapons at Tamsin.\n\"Traitor!\" one of them shouted. \"She wants to sail us into danger!\"\nTamsin jumped from the barrel and ran. The harpooners chased her along the deck. With nowhere else to go, she leapt into a small lifeboat hanging over the side, cut the ropes, and dropped into the sea. By the time the crew reached the rail, the little boat was drifting towards a distant coastline. Tamsin raised one hand, then picked up the oars and rowed away.\nThe deck was silent. Corva Vane stood on Tamsin's barrel and looked down at the crew, with the three harpooners beside her. \"There will be no more vote today,\" she said. \"From now on, I will make the difficult decisions, so that you do not have to. The Gathering will still meet, but only to hear the plans.\"\nNobody dared to argue. Pip went to his hammock and wrote everything down on his secret pages, pressing so hard that the pencil broke.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is Tamsin's plan for the ship?",
+       "options": [
+        "Rebuild the rigging and sail to the Free Harbour",
+        "Stay in the same waters and fish",
+        "Return to the island to fetch the captain",
+        "Sell the ship at the nearest port"
+       ],
+       "answer": "Rebuild the rigging and sail to the Free Harbour",
+       "accept": [],
+       "hint": "Look at the drawing she unrolls at the Gathering.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Corva Vane want the crew to do instead?",
+       "options": [
+        "Stay in these waters and fish",
+        "Build a second ship",
+        "Attack other ships for food",
+        "Sail home to the owners"
+       ],
+       "answer": "Stay in these waters and fish",
+       "accept": [],
+       "hint": "She says this needs only patience.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many sailors train with harpoons at dawn?",
+       "options": [],
+       "answer": "three",
+       "accept": [
+        "3"
+       ],
+       "hint": "Count the young sailors who answer only to Corva.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Corva speak at the Gatherings, compared with Tamsin?",
+       "options": [
+        "Less often, but quietly and seriously",
+        "More loudly and with more diagrams",
+        "Only in writing",
+        "Never, because she refuses to attend"
+       ],
+       "answer": "Less often, but quietly and seriously",
+       "accept": [],
+       "hint": "Compare the two speaking styles described in the fourth paragraph.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what does Tamsin escape in?",
+       "options": [],
+       "answer": "a lifeboat",
+       "accept": [
+        "lifeboat",
+        "a small lifeboat",
+        "small lifeboat"
+       ],
+       "hint": "It is hanging over the side of the ship.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do Corva's private conversations in corners of the ship suggest?",
+       "options": [
+        "She is quietly building support before the vote",
+        "She is planning a party for the crew",
+        "She is teaching sailors to navigate",
+        "She is trying to make peace with Tamsin"
+       ],
+       "answer": "She is quietly building support before the vote",
+       "accept": [],
+       "hint": "Think about what a politician might do between public debates.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, in an allegory of a revolution, what do the three harpooners most likely represent?",
+       "options": [
+        "A private force or secret police loyal to one leader",
+        "Ordinary workers who support equality",
+        "Foreign enemies of the ship",
+        "The old captain's officers"
+       ],
+       "answer": "A private force or secret police loyal to one leader",
+       "accept": [],
+       "hint": "Consider whom they obey and what they are used for.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the crew does not argue when Corva announces that she will make the difficult decisions?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about the harpooners standing beside her and what has just happened to Tamsin.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: The Purser's Words",
+     "synopsis": "Fennick the purser becomes Corva's spokesman, explaining every change to the crew. Food rations shrink, but Fennick's numbers always seem to show that life is getting better.",
+     "text": "The morning after Tamsin's escape, a new voice was heard on the deck of the Albatross. It belonged to Fennick, the purser, a thin man with a soft voice and a talent for numbers. Before the mutiny, he had kept the accounts for Captain Grimsby. Now he kept them for Corva Vane.\n\"Comrades of the Albatross,\" Fennick began, climbing onto the famous barrel, \"I bring good news. Our navigator has discovered that Tamsin Reed was working against us from the very start. Her drawing of the new rigging was full of deliberate mistakes. If we had followed it, the masts would have snapped in the first storm.\"\nThe sailors murmured. Some of them remembered Tamsin standing in front of Ollo on the morning of the mutiny. \"But she was brave,\" said the sailmaker. \"She was the first to stand up to the captain.\"\nFennick smiled patiently. \"Was she? Are you certain? Memory is a tricky thing, my friend. Our navigator was the one who took the captain's pistol. Tamsin merely stood in the way.\" He paused. \"In any case, I can tell you that our navigator has decided, after much careful thought, that we will rebuild the rigging after all and sail for the Free Harbour.\"\n\"But that was Tamsin's plan!\" cried a young rigger.\n\"No, no,\" Fennick said gently. \"It was always the navigator's plan. She only pretended to oppose it, to reveal who the traitor was. A very clever move, you will agree.\"\nThe crew looked at one another, confused. Before anyone could ask another question, the three harpooners stepped forward, and the questions stopped.\nIn the weeks that followed, Fennick climbed onto the barrel every Sunday to read out numbers. Rope production had increased by forty per cent. Fish caught had increased by sixty per cent. Sailors were happier than they had ever been under Captain Grimsby. Yet Pip noticed that the soup was thinner each week and that the bread ration had been cut from two pieces to one. When he asked Fennick about it, the purser laughed. \"Ration cut? Not at all, young Pip. It has been readjusted for maximum health.\"\nOllo, who worked harder than anyone on the new rigging, had begun to repeat two phrases whenever something troubled him: \"I will work harder,\" and \"The navigator is always right.\" He said them so often that other sailors started saying them too.\nMeanwhile, the Sunday Gathering grew shorter and shorter. Now it lasted only as long as it took Fennick to read out the plans. Then the crew sang the bosun's song, which Fennick had added a new final verse to, in praise of the navigator.\nThat night, Pip lay awake looking at his secret pages. He compared them with what Fennick said and found that they did not match. He wondered whether the problem was his memory, or Fennick's words.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is Fennick's job on the ship?",
+       "options": [],
+       "answer": "purser",
+       "accept": [
+        "the purser"
+       ],
+       "hint": "He keeps the ship's accounts.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Fennick claim about Tamsin's drawing?",
+       "options": [
+        "It was full of deliberate mistakes",
+        "It was stolen from the captain",
+        "It was never finished",
+        "It was too expensive to follow"
+       ],
+       "answer": "It was full of deliberate mistakes",
+       "accept": [],
+       "hint": "Listen to the 'good news' Fennick brings.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what surprising decision does Fennick announce?",
+       "options": [
+        "The ship will rebuild the rigging and sail for the Free Harbour",
+        "The ship will return to the island",
+        "Tamsin will be invited back",
+        "The Gathering will vote again"
+       ],
+       "answer": "The ship will rebuild the rigging and sail for the Free Harbour",
+       "accept": [],
+       "hint": "Compare the decision with Tamsin's plan in the previous chapter.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Fennick explain why the navigator now supports the rigging plan?",
+       "options": [
+        "He says it was always her plan and she only pretended to oppose it",
+        "He says the crew voted for it",
+        "He says Tamsin begged her to adopt it",
+        "He says the captain ordered it before he left"
+       ],
+       "answer": "He says it was always her plan and she only pretended to oppose it",
+       "accept": [],
+       "hint": "He calls it 'a very clever move'.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what are Ollo's two repeated phrases?",
+       "options": [
+        "'I will work harder' and 'The navigator is always right'",
+        "'Equal shares' and 'Every voice heard'",
+        "'Sail south' and 'Trust Tamsin'",
+        "'Remember the bosun' and 'Never give up'"
+       ],
+       "answer": "'I will work harder' and 'The navigator is always right'",
+       "accept": [],
+       "hint": "Other sailors start repeating them too.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which technique of propaganda does Fennick use when he makes the sailors doubt their own memories?",
+       "options": [
+        "Rewriting the past to suit the leader",
+        "Offering the crew money",
+        "Telling jokes to distract them",
+        "Asking the crew to vote"
+       ],
+       "answer": "Rewriting the past to suit the leader",
+       "accept": [],
+       "hint": "Look at how he changes the story of who took the pistol.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Fennick uses impressive numbers and percentages in his Sunday speeches?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how numbers can make a claim sound scientific and hard to question, even when people feel hungry.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: The Rewritten Log",
+     "synopsis": "Pip discovers that pages of the official ship's log have been replaced with a false history. Two sailors who complain are forced to 'confess' and are put ashore.",
+     "text": "One evening, Pip went to the chart room to write the day's entry in the official log, as he always did. The heavy book was in its usual place, but when he opened it, something felt wrong. The pages describing the morning of the mutiny were in a different hand. The ink was fresher, and the handwriting was neat and careful, like Fennick's.\nPip read the new pages with growing horror. According to them, Corva Vane had led the uprising alone, bravely facing the captain while the rest of the crew hesitated. Tamsin Reed was described as hiding behind the water barrels \"trembling with fear\". Ollo was not mentioned at all, and neither was the biscuit.\nPip's own pages, the true ones, had been cut out neatly with a knife. He ran his finger along the stubs that remained. His hands were shaking. He returned the book to the shelf and left without writing a word.\nThe next morning, two sailors, an old net-mender named Brack and a young deckhand called Lida, complained openly about the food. \"We were promised equal shares,\" Lida said loudly, \"but the navigator eats in the captain's old cabin, and we eat fish heads.\"\nBy evening, the harpooners had taken Brack and Lida to the chart room. The next day, the whole crew was called on deck. Brack and Lida stood in front of everyone, pale and tired. In flat voices, they said that they had been secretly sending messages to Tamsin Reed by tying notes to seagulls, and that they had planned to sink the ship.\nEveryone knew that this was impossible. But nobody said so.\nCorva Vane announced that the two \"confessed traitors\" would be left on a rocky island that the ship was passing, with a small store of food and a sail for shelter. As the rowing boat carried them away, Lida looked back at the ship. Pip raised his hand slightly, and she nodded.\nThat night, Pip went to look at the Three Promises on the mainmast. He had read them a hundred times. Now he noticed that the third promise had a few small words added in fresh paint at the end: NO SAILOR SLEEPS IN THE CAPTAIN'S CABIN UNLESS GUARDING THE CHARTS.\nHe found Ollo coiling ropes on the deck. \"Ollo,\" he whispered, \"did the third promise always say that?\"\nOllo frowned for a long time. \"I don't remember,\" he said at last. \"I suppose it must have. The navigator is always right.\"\nPip went back to his hammock. He took out his secret pages and read the true story of the mutiny, slowly, to make sure he still remembered it. Then, by the light of a stub of candle, he began to write a second copy, smaller and neater, in case the first one was ever found. When he finished, he hid one copy in his pillow and the other in a crack in the hull behind his hammock.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Pip notice about the pages describing the mutiny?",
+       "options": [
+        "They are in a different hand with fresher ink",
+        "They have been torn and stained with seawater",
+        "They are written in a foreign language",
+        "They are completely blank"
+       ],
+       "answer": "They are in a different hand with fresher ink",
+       "accept": [],
+       "hint": "Look at how Pip first realises something is wrong.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how is Tamsin described in the new version of the log?",
+       "options": [
+        "Hiding behind the water barrels, trembling with fear",
+        "Leading the uprising alone",
+        "Taking the captain's pistol",
+        "Singing the bosun's song"
+       ],
+       "answer": "Hiding behind the water barrels, trembling with fear",
+       "accept": [],
+       "hint": "The new pages give all the credit to someone else.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what are the names of the two sailors who complain?",
+       "options": [],
+       "answer": "Brack and Lida",
+       "accept": [
+        "Lida and Brack"
+       ],
+       "hint": "One is an old net-mender; the other is a young deckhand.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do Brack and Lida 'confess' to?",
+       "options": [
+        "Sending messages to Tamsin with seagulls and planning to sink the ship",
+        "Stealing fish from the store",
+        "Rewriting the ship's log",
+        "Sleeping in the captain's cabin"
+       ],
+       "answer": "Sending messages to Tamsin with seagulls and planning to sink the ship",
+       "accept": [],
+       "hint": "The crew knows their confession is impossible.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what has been added to the third promise?",
+       "options": [
+        "Unless guarding the charts",
+        "Except on Sundays",
+        "Unless the crew votes for it",
+        "Except in a storm"
+       ],
+       "answer": "Unless guarding the charts",
+       "accept": [],
+       "hint": "Read the promise on the mainmast carefully.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why is it significant that 'nobody said so' after the confessions?",
+       "options": [
+        "It shows that fear has silenced the crew",
+        "It shows that the crew believe the confessions",
+        "It shows that the crew did not hear them",
+        "It shows that the crew agree with Tamsin"
+       ],
+       "answer": "It shows that fear has silenced the crew",
+       "accept": [],
+       "hint": "Everyone knows the story is impossible.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what historical events might the forced confessions of Brack and Lida represent in an allegory?",
+       "options": [
+        "Show trials in which accused people confess to invented crimes",
+        "Free elections",
+        "A peace treaty",
+        "A royal coronation"
+       ],
+       "answer": "Show trials in which accused people confess to invented crimes",
+       "accept": [],
+       "hint": "Think about confessions that everyone knows are false.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Pip makes a second copy of his secret pages and hides them in two places?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what has just happened to the official log and what the true story means to him.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Ollo's Last Shift",
+     "synopsis": "During a violent storm, Ollo saves the new rigging but is badly injured. Corva praises him in a grand speech, yet his rations are cut because he can no longer work.",
+     "text": "The new rigging was almost finished when the storm came. It rolled in from the west, black and roaring, and by midnight the waves were taller than the masts.\nOllo was on deck when the main rope began to tear. If it snapped, the new sails would be ripped away, and months of work would be lost. Without waiting for an order, he wrapped the rope around his huge arms and held it while two riggers tied a new knot above him. The rope burned his skin. The ship tilted, and he was thrown against the rail, but he did not let go.\n\"I will work harder,\" he muttered through clenched teeth. \"I will work harder.\"\nBy dawn, the storm had passed. The rigging was saved. But Ollo lay on the deck, unable to stand. His left leg was badly hurt, and his hands were raw. Pip sat beside him and gave him water.\nCorva Vane came out of the captain's cabin wearing a heavy coat. She looked at Ollo for a moment, then turned to the crew. \"This sailor,\" she announced, \"is a hero of the Albatross. He represents everything that is best about our ship. Fennick will write a special verse about him for our song, and his name will be painted on the mainmast for ever.\"\nThe crew cheered. Ollo smiled weakly.\nA week later, Fennick climbed onto the barrel with a new announcement. \"In these times of great progress,\" he said, \"every share must be earned. From now on, rations will be given according to work done.\" The sailors understood immediately what that meant for Ollo, who could not yet stand. Nobody spoke.\nOllo's bowl of soup became half a bowl, and then a quarter. Pip began giving him half of his own ration each evening, hiding the bread inside his shirt as he walked to Ollo's hammock. The sailmaker did the same. So did two riggers. They never discussed it; they simply did it.\n\"Why does the navigator not help me?\" Ollo asked one night. His voice was quiet, and for the first time it sounded uncertain. \"I always worked harder.\"\nPip did not know what to say. Finally, he told Ollo the truth about the log, about the cut pages, and about the words added to the third promise. Ollo listened without interrupting. When Pip finished, the big man stared at the ceiling for a long time.\n\"Bosun Halloran said every sailor would eat from the same pot,\" he said at last. \"I remember that. I remember it exactly.\"\nPip noticed that Ollo did not say, \"The navigator is always right.\" He did not say it the next day either.\nA few days later, Pip passed the mainmast. Ollo's name had been painted there as promised, in bright gold letters. Below it, the paint of the Three Promises was beginning to crack and peel in the salty wind.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Ollo do during the storm?",
+       "options": [
+        "He holds the tearing main rope while a new knot is tied",
+        "He steers the ship away from the waves",
+        "He climbs the mast to fold the sails",
+        "He pumps water out of the hold"
+       ],
+       "answer": "He holds the tearing main rope while a new knot is tied",
+       "accept": [],
+       "hint": "Look at what happens when the main rope begins to tear.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what injuries does Ollo suffer?",
+       "options": [
+        "A badly hurt left leg and raw hands",
+        "A broken arm and a cut head",
+        "A fever and a cough",
+        "Burned feet"
+       ],
+       "answer": "A badly hurt left leg and raw hands",
+       "accept": [],
+       "hint": "Read the paragraph that begins 'By dawn'.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Corva honour Ollo at first?",
+       "options": [
+        "She promises a song verse and his name painted on the mainmast",
+        "She gives him extra food and a bed in her cabin",
+        "She makes him first mate",
+        "She gives him a gold medal"
+       ],
+       "answer": "She promises a song verse and his name painted on the mainmast",
+       "accept": [],
+       "hint": "Notice that her honours cost nothing.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what new rule does Fennick announce?",
+       "options": [
+        "Rations will be given according to work done",
+        "Everyone will eat in the captain's cabin",
+        "The Gathering will vote on rations",
+        "Injured sailors will get double rations"
+       ],
+       "answer": "Rations will be given according to work done",
+       "accept": [],
+       "hint": "Think about what the rule means for someone who cannot stand.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how much of his own ration does Pip give Ollo each evening?",
+       "options": [],
+       "answer": "half",
+       "accept": [
+        "half of it",
+        "half his ration",
+        "1/2"
+       ],
+       "hint": "It is a fraction.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what change in Ollo shows that he has started to think for himself?",
+       "options": [
+        "He stops saying 'The navigator is always right'",
+        "He refuses to eat",
+        "He asks to leave the ship",
+        "He paints over the Three Promises"
+       ],
+       "answer": "He stops saying 'The navigator is always right'",
+       "accept": [],
+       "hint": "Pay attention to what Pip notices at the end of the conversation.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the contrast between the gold letters of Ollo's name and the cracking Three Promises suggest?",
+       "options": [
+        "The leaders give empty honours while the original ideals decay",
+        "The ship needs a new coat of paint",
+        "Ollo has become more powerful than the navigator",
+        "The crew have forgotten Ollo"
+       ],
+       "answer": "The leaders give empty honours while the original ideals decay",
+       "accept": [],
+       "hint": "Symbols can carry meaning in an allegory. Compare the two images.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Pip and the other sailors share their food with Ollo without ever discussing it?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about the bosun's dream and about why talking openly might be dangerous.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: The True Log",
+     "synopsis": "When the Albatross finally reaches the Free Harbour, Corva Vane goes ashore dressed like the old captain. Pip and Ollo decide how to keep the true story alive for future crews.",
+     "text": "On the first morning of winter, the Albatross sailed into the Free Harbour. The new rigging carried her swiftly past the lighthouse, and the crew lined the rail to stare at the busy quays, the warehouses and the market stalls piled with fruit they had not seen for months.\nCorva Vane stepped out of the captain's cabin. Pip, standing beside Ollo, caught his breath. She was wearing a long blue coat with brass buttons, and a gold chain hung across her chest. It was Captain Grimsby's coat. It had been left behind in the cabin on the day of the mutiny. On her, it fitted perfectly.\n\"I will go ashore to trade our cargo,\" she announced. \"Fennick will come with me. The rest of you will stay on board and guard the ship.\"\n\"But the Gathering should decide—\" began the sailmaker.\n\"The Gathering has decided,\" said Fennick smoothly. \"It decided to trust the navigator. Remember?\"\nThe crew watched Corva walk down the gangplank, with the three harpooners behind her. On the quay, a group of merchants in fine coats bowed to her, and she bowed back. From a distance, Pip could not tell whether she was a sailor who had freed a ship or a captain who owned one. He realised that perhaps there was no longer any difference.\nThat evening, while Corva and Fennick dined in a harbour inn, Ollo limped to Pip's hammock. \"Show me,\" he said.\nPip took out both copies of his secret pages: the bosun's dream, the morning of the mutiny, Tamsin's plan, the cut pages of the log, the confessions of Brack and Lida, and the words added to the promise. Ollo could not read well, so Pip read them aloud, quietly, by candlelight. Two riggers and the sailmaker crept closer to listen.\n\"If we show these to the crew now,\" whispered one rigger, \"the harpooners will take them.\"\n\"Then we will not show them now,\" said Ollo slowly. \"We will keep them. One day there will be another crew, on another ship, with another captain who eats chicken while everyone else starves. They should know how the story goes, so that they can make it end differently.\"\nPip thought about this for a long time. Then he took a fresh sheet of paper and wrote a title at the top: The True Log of the Albatross. Underneath, in his smallest handwriting, he copied everything once more.\nAt midnight, Ollo lifted a loose board in the floor of the forecastle, the same room where Bosun Halloran had shared his dream, and Pip placed the bundle of pages inside, wrapped in oilcloth to keep it dry. They pressed the board back into place.\nAbove them, the harbour lights shone on the water. Somewhere out there, Pip hoped, Tamsin Reed was still rowing. Very softly, so that only Ollo could hear, he hummed the bosun's song, the first version, without Fennick's extra verse.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, where does the Albatross finally arrive?",
+       "options": [],
+       "answer": "the Free Harbour",
+       "accept": [
+        "Free Harbour"
+       ],
+       "hint": "It was the destination in Tamsin's plan.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is Corva Vane wearing when she goes ashore?",
+       "options": [
+        "Captain Grimsby's blue coat and gold chain",
+        "A plain sailor's shirt",
+        "Tamsin's rigging gloves",
+        "A merchant's fur cloak"
+       ],
+       "answer": "Captain Grimsby's blue coat and gold chain",
+       "accept": [],
+       "hint": "Compare her clothes with the captain's in Chapter 1.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who goes ashore with Corva?",
+       "options": [
+        "Fennick and the three harpooners",
+        "Pip and Ollo",
+        "The whole crew",
+        "The sailmaker and two riggers"
+       ],
+       "answer": "Fennick and the three harpooners",
+       "accept": [],
+       "hint": "The rest of the crew are told to guard the ship.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Pip read the pages aloud to Ollo?",
+       "options": [
+        "Ollo cannot read well",
+        "Ollo has injured his eyes",
+        "It is too dark for Ollo to see",
+        "Ollo wants to memorise them for a speech"
+       ],
+       "answer": "Ollo cannot read well",
+       "accept": [],
+       "hint": "Remember who on board can read and write well.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Ollo decide to keep the pages hidden rather than show them to the crew now?",
+       "options": [
+        "So that future crews can learn from the story and make it end differently",
+        "Because he thinks the pages are false",
+        "Because he wants to sell them in the harbour",
+        "Because Corva asked him to"
+       ],
+       "answer": "So that future crews can learn from the story and make it end differently",
+       "accept": [],
+       "hint": "Read Ollo's speech about 'another crew, on another ship'.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what do Pip and Ollo wrap the pages in to keep them dry?",
+       "options": [],
+       "answer": "oilcloth",
+       "accept": [
+        "an oilcloth"
+       ],
+       "hint": "It is a waterproof material.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the main message of the allegory as a whole?",
+       "options": [
+        "Revolutions can be betrayed when power is taken by a few, so truth and memory matter",
+        "Sailors should never trust a navigator",
+        "Long sea voyages are always dangerous",
+        "Hard work is always rewarded fairly"
+       ],
+       "answer": "Revolutions can be betrayed when power is taken by a few, so truth and memory matter",
+       "accept": [],
+       "hint": "Think about how the ship at the end compares with the ship at the beginning.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Pip hums the first version of the bosun's song, without Fennick's extra verse?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what Fennick's verse changed and what the original song stood for.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }

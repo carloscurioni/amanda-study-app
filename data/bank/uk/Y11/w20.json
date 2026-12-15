@@ -1039,6 +1039,980 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Logic expressions from problem statements and circuits",
+   "questions": [
+    {
+     "id": "r1vth382zfdz69",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which logic gate gives an output of 1 only when both inputs are 1?",
+     "options": [
+      "AND",
+      "OR",
+      "XOR",
+      "NOR"
+     ],
+     "answer": "AND",
+     "accept": [],
+     "hint": "Think of the word 'both'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx7qj51xrbg4m",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A problem statement says: 'The alarm (X) sounds if the door (A) is open OR the window (B) is open.' Which expression is correct?",
+     "options": [
+      "X = A OR B",
+      "X = A AND B",
+      "X = NOT (A OR B)",
+      "X = A XOR B"
+     ],
+     "answer": "X = A OR B",
+     "accept": [],
+     "hint": "Either condition alone is enough to sound the alarm.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9tki5umy58qh",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which single gate outputs 1 when its inputs are different and 0 when they are the same?",
+     "options": [],
+     "answer": "XOR",
+     "accept": [
+      "exclusive OR",
+      "EOR"
+     ],
+     "hint": "It is sometimes called 'exclusive OR'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11c66ca1samyeo",
+     "subject": "comp",
+     "type": "num",
+     "q": "For X = A AND (NOT B), what is the output X when A = 1 and B = 0?",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "First work out NOT B, then combine it with A.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwcybxg189edy0",
+     "subject": "comp",
+     "type": "num",
+     "q": "For X = (A OR B) AND C, what is the output X when A = 0, B = 1 and C = 0?",
+     "options": [],
+     "answer": "0",
+     "accept": [],
+     "hint": "Work out the bracket first, then apply the final gate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rif9ty3132jrf4",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A pump (P) runs when the tank is NOT full (T) AND the switch (S) is on. Which expression is correct?",
+     "options": [
+      "P = (NOT T) AND S",
+      "P = T AND S",
+      "P = NOT (T AND S)",
+      "P = (NOT T) OR S"
+     ],
+     "answer": "P = (NOT T) AND S",
+     "accept": [],
+     "hint": "Two conditions must both be true, and one of them is negated.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7sz8sg1o8h5mu",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many rows (excluding the header row) does a truth table for a circuit with 3 inputs need?",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Each input can be 0 or 1; multiply the possibilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra0ty8j1aikr68",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A circuit has an OR gate with inputs A and B. Its output goes into a NOT gate. Which single gate is equivalent to this circuit?",
+     "options": [
+      "NOR",
+      "NAND",
+      "XOR",
+      "AND"
+     ],
+     "answer": "NOR",
+     "accept": [],
+     "hint": "The name combines the inverting gate and the first gate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru5tie54k4kc7",
+     "subject": "comp",
+     "type": "num",
+     "q": "For X = NOT (A AND B), how many of the four possible input combinations of A and B give X = 1?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Find the only combination where A AND B equals 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r52eaoi1wh48os",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which expression matches this statement: 'A light (L) turns on if movement (M) is detected AND it is dark (D), OR if the manual override (O) is pressed'?",
+     "options": [
+      "L = (M AND D) OR O",
+      "L = M AND (D OR O)",
+      "L = (M OR D) AND O",
+      "L = M AND D AND O"
+     ],
+     "answer": "L = (M AND D) OR O",
+     "accept": [],
+     "hint": "The override works on its own, whatever the other two inputs are.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbvw9bk1qiqq8x",
+     "subject": "comp",
+     "type": "num",
+     "q": "For X = (A XOR B) OR (NOT C), what is the output X when A = 1, B = 1 and C = 1?",
+     "options": [],
+     "answer": "0",
+     "accept": [],
+     "hint": "Evaluate each bracket separately before combining them.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y3orko5d8c45",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A truth table for inputs A and B has output 1 only in the row A = 0, B = 0. Which expression produces it?",
+     "options": [
+      "NOT (A OR B)",
+      "NOT (A AND B)",
+      "A XOR B",
+      "A AND B"
+     ],
+     "answer": "NOT (A OR B)",
+     "accept": [],
+     "hint": "The output is 1 only when neither input is 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nw6xg51ykjfqk",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A safety system on a machine: the machine (M) can start only if the guard is closed (G = 1) and exactly one of two start buttons, B1 or B2, is pressed. Which expression is correct?",
+     "options": [
+      "M = G AND (B1 XOR B2)",
+      "M = G AND (B1 OR B2)",
+      "M = G OR (B1 XOR B2)",
+      "M = G AND B1 AND B2"
+     ],
+     "answer": "M = G AND (B1 XOR B2)",
+     "accept": [],
+     "hint": "'Exactly one' rules out both buttons being pressed at once.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lxe61iohvuoa",
+     "subject": "comp",
+     "type": "num",
+     "q": "For X = (A AND B) OR (NOT A AND C), what is the output X when A = 0, B = 1 and C = 1?",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "With A = 0, decide which of the two brackets can be true.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4uu3zt1vnpg6f",
+     "subject": "comp",
+     "type": "open",
+     "q": "A greenhouse vent (V) opens if the temperature is high (T = 1) and it is not raining (R = 0), or if the humidity is high (H = 1). Write the logic expression for V and explain how you used the problem statement to decide where the brackets go.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Identify which condition works on its own and which conditions must happen together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru2w99v1upx8qw",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe the steps you would follow to complete a truth table from the logic circuit for X = NOT (A OR B) AND C.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about listing inputs, working out intermediate columns and then the final output.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Calculation skills: PED, PES, costs, inflation and exchange rates",
+   "questions": [
+    {
+     "id": "r1wisjii1s3u7hx",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which formula is used to calculate price elasticity of demand (PED)?",
+     "options": [
+      "% change in quantity demanded ÷ % change in price",
+      "% change in price ÷ % change in quantity demanded",
+      "change in quantity demanded × change in price",
+      "% change in quantity supplied ÷ % change in price"
+     ],
+     "answer": "% change in quantity demanded ÷ % change in price",
+     "accept": [],
+     "hint": "Elasticity measures how much quantity responds to price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r158yqnqzy97dn",
+     "subject": "econ",
+     "type": "num",
+     "q": "The price of a sandwich rises by 10% and quantity demanded falls by 20%. Calculate the PED (give the value ignoring the minus sign).",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Divide the percentage change in quantity by the percentage change in price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzf5eke1aw0378",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A product has a PED of 0.4 (ignoring the sign). How would demand for it be described?",
+     "options": [
+      "Price inelastic",
+      "Price elastic",
+      "Perfectly elastic",
+      "Unitary elastic"
+     ],
+     "answer": "Price inelastic",
+     "accept": [],
+     "hint": "Compare the value with 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17v30391u322om",
+     "subject": "econ",
+     "type": "num",
+     "q": "The price of a bus ticket rises from $2.00 to $2.50. Calculate the percentage change in price.",
+     "options": [],
+     "answer": "25",
+     "accept": [],
+     "hint": "Change ÷ original price × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17kimlv19o7my6",
+     "subject": "econ",
+     "type": "num",
+     "q": "The price of wheat rises by 5% and the quantity supplied rises by 2%. Calculate the price elasticity of supply (PES).",
+     "options": [],
+     "answer": "0.4",
+     "accept": [],
+     "hint": "Use % change in quantity supplied ÷ % change in price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gssryw1fnxubc",
+     "subject": "econ",
+     "type": "num",
+     "q": "A firm has fixed costs of $500 and variable costs of $3 per unit. Calculate its total cost of producing 200 units, in dollars.",
+     "options": [],
+     "answer": "1100",
+     "accept": [],
+     "hint": "Total cost = fixed cost + (variable cost per unit × output).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r1pkvc6l2j3v",
+     "subject": "econ",
+     "type": "num",
+     "q": "A firm's total cost of producing 50 units is $1,000. Calculate the average total cost per unit, in dollars.",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Average cost = total cost ÷ output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xf3c8gqvzhy8",
+     "subject": "econ",
+     "type": "num",
+     "q": "A firm sells 400 units at $6 each. Calculate its total revenue, in dollars.",
+     "options": [],
+     "answer": "2400",
+     "accept": [],
+     "hint": "Total revenue = price × quantity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c1wc8uqylbir",
+     "subject": "econ",
+     "type": "num",
+     "q": "A consumer price index rises from 120 to 126 in one year. Calculate the rate of inflation, as a percentage.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Find the change in the index, divide by the original value and multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11cz2km2k2ji2",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If the inflation rate falls from 6% to 3%, what is happening to the general price level?",
+     "options": [
+      "It is still rising, but more slowly",
+      "It is falling",
+      "It is staying the same",
+      "It is rising more quickly"
+     ],
+     "answer": "It is still rising, but more slowly",
+     "accept": [],
+     "hint": "A positive inflation rate means prices are still increasing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k2fqz3qhykru",
+     "subject": "econ",
+     "type": "num",
+     "q": "The exchange rate is £1 = $1.25. How many US dollars would a tourist receive for £400?",
+     "options": [],
+     "answer": "500",
+     "accept": [],
+     "hint": "Multiply the amount in pounds by the dollar value of one pound.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ert65v1q9g6j1",
+     "subject": "econ",
+     "type": "num",
+     "q": "The exchange rate is €1 = 5.50 Brazilian reais. A machine costs €2,000. Calculate its price in reais.",
+     "options": [],
+     "answer": "11000",
+     "accept": [],
+     "hint": "Convert by multiplying by the number of reais per euro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ltzbmsk3hoyh",
+     "subject": "econ",
+     "type": "num",
+     "q": "The exchange rate changes from $1 = 0.80 euros to $1 = 0.88 euros. Calculate the percentage change in the value of the dollar.",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Change ÷ original rate × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e997av3p3xvk",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A firm raises its price and its total revenue falls. What does this suggest about the PED for its product?",
+     "options": [
+      "Demand is price elastic",
+      "Demand is price inelastic",
+      "Demand is perfectly inelastic",
+      "Supply is price elastic"
+     ],
+     "answer": "Demand is price elastic",
+     "accept": [],
+     "hint": "Think about whether the fall in quantity is larger or smaller than the rise in price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bre50w184bdfl",
+     "subject": "econ",
+     "type": "open",
+     "q": "A cinema calculates that the PED for its tickets is 0.5 (ignoring the sign). Explain whether it should raise its ticket price to increase total revenue.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Link the value of PED to the size of the change in quantity compared with the change in price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rstbq4xv566gk",
+     "subject": "econ",
+     "type": "open",
+     "q": "A country's currency appreciates by 15%. Using a simple calculation of your own, explain how this could affect the price of its exports in foreign markets.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pick an export price and convert it at the old and new exchange rates.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Understanding mark schemes and level descriptors",
+   "questions": [
+    {
+     "id": "r7xqutj1eu0rpe",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main purpose of a mark scheme?",
+     "options": [
+      "To show examiners how to award marks consistently",
+      "To give students the answers before the exam",
+      "To list the texts that will appear in the exam",
+      "To set the time limit for each question"
+     ],
+     "answer": "To show examiners how to award marks consistently",
+     "accept": [],
+     "hint": "Think about why many different examiners must mark in the same way.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn58ryw1e5wwxc",
+     "subject": "en",
+     "type": "mc",
+     "q": "What does a 'level descriptor' describe?",
+     "options": [
+      "The qualities of a response at a particular band of marks",
+      "The difficulty of the reading passage",
+      "The number of words a student must write",
+      "The order in which questions must be answered"
+     ],
+     "answer": "The qualities of a response at a particular band of marks",
+     "accept": [],
+     "hint": "Mark schemes for longer answers are often divided into levels or bands.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1brpvwj7bfgz3",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase from a writing descriptor suggests the HIGHEST level?",
+     "options": [
+      "Sophisticated and consistently effective",
+      "Some attempt to",
+      "Limited and basic",
+      "Generally clear"
+     ],
+     "answer": "Sophisticated and consistently effective",
+     "accept": [],
+     "hint": "Look for the most confident, positive wording.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1055npfxc7gbv",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase from a reading descriptor suggests a LOW level?",
+     "options": [
+      "Simple, straightforward comments with little reference to the text",
+      "Perceptive analysis of the writer's methods",
+      "Detailed, well-chosen references",
+      "Developed explanation of effects"
+     ],
+     "answer": "Simple, straightforward comments with little reference to the text",
+     "accept": [],
+     "hint": "Look for words that suggest a narrow or undeveloped response.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j1oxgph9nc2x",
+     "subject": "en",
+     "type": "short",
+     "q": "In many mark schemes, what single word is used to describe an answer that explains ideas in depth and builds on them?",
+     "options": [],
+     "answer": "developed",
+     "accept": [
+      "well developed",
+      "well-developed"
+     ],
+     "hint": "It suggests ideas that are extended rather than left simple.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vzot1m8k9op4",
+     "subject": "en",
+     "type": "mc",
+     "q": "In a writing mark scheme, which skill is usually assessed under 'technical accuracy'?",
+     "options": [
+      "Spelling, punctuation and grammar",
+      "The originality of the ideas",
+      "How well the reader is persuaded",
+      "The length of the paragraphs"
+     ],
+     "answer": "Spelling, punctuation and grammar",
+     "accept": [],
+     "hint": "Think about the rules of written English.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uimsrwquch9o",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the best first step when using a level descriptor to self-assess an essay?",
+     "options": [
+      "Read the descriptors and highlight the key words for each level",
+      "Count the words in your essay",
+      "Give yourself the highest mark",
+      "Rewrite the whole essay"
+     ],
+     "answer": "Read the descriptors and highlight the key words for each level",
+     "accept": [],
+     "hint": "You need to understand the criteria before you can match your work to them.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx7xni31a6n3z0",
+     "subject": "en",
+     "type": "mc",
+     "q": "A descriptor says 'a range of vocabulary is used for effect'. What does 'for effect' mean here?",
+     "options": [
+      "Words are chosen deliberately to influence the reader",
+      "Long words are used as often as possible",
+      "The same words are repeated for emphasis",
+      "Only technical vocabulary is used"
+     ],
+     "answer": "Words are chosen deliberately to influence the reader",
+     "accept": [],
+     "hint": "Think about the purpose behind word choices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r187nkdwrnht62",
+     "subject": "en",
+     "type": "mc",
+     "q": "A student's essay matches most of Level 3 and some of Level 4. Where should they usually place it?",
+     "options": [
+      "Near the top of Level 3",
+      "At the bottom of Level 2",
+      "At the top of Level 5",
+      "Exactly halfway through Level 1"
+     ],
+     "answer": "Near the top of Level 3",
+     "accept": [],
+     "hint": "Examiners use a 'best fit' approach.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r83xpjb1rhzm0u",
+     "subject": "en",
+     "type": "short",
+     "q": "What two-word phrase describes the approach of placing an answer in the level whose description matches it most closely overall?",
+     "options": [],
+     "answer": "best fit",
+     "accept": [
+      "best-fit",
+      "a best fit"
+     ],
+     "hint": "Examiners use it when an answer does not perfectly match one level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vyvm561sv5qlz",
+     "subject": "en",
+     "type": "mc",
+     "q": "In a reading question, what does 'analyse the writer's use of language' require, beyond identifying techniques?",
+     "options": [
+      "Explaining the effects of the language on the reader",
+      "Listing as many techniques as possible",
+      "Retelling the events of the passage",
+      "Giving your opinion of the writer"
+     ],
+     "answer": "Explaining the effects of the language on the reader",
+     "accept": [],
+     "hint": "Naming a technique alone rarely earns high marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p332da1cwdb22",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which comment on a student's paragraph is most useful for self-assessment?",
+     "options": [
+      "'My quotation is relevant, but I need to explain the effect of the verb'",
+      "'This is quite good'",
+      "'I wrote a lot'",
+      "'This paragraph is finished'"
+     ],
+     "answer": "'My quotation is relevant, but I need to explain the effect of the verb'",
+     "accept": [],
+     "hint": "Useful feedback is specific and links to the criteria.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryogn8x1n9ddrt",
+     "subject": "en",
+     "type": "mc",
+     "q": "A writing descriptor says 'structure is controlled and varied'. Which feature would show this?",
+     "options": [
+      "Paragraphs of different lengths used deliberately, with clear links between them",
+      "Every paragraph exactly the same length",
+      "One long paragraph with no breaks",
+      "Bullet points instead of paragraphs"
+     ],
+     "answer": "Paragraphs of different lengths used deliberately, with clear links between them",
+     "accept": [],
+     "hint": "Think about purposeful choices in organisation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rof0c5x17ixb8i",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why is it helpful to compare your work with an example answer from a higher level?",
+     "options": [
+      "It shows the specific features you need to add to improve",
+      "It allows you to copy the answer in the exam",
+      "It proves your answer is wrong",
+      "It tells you the exact mark you will get"
+     ],
+     "answer": "It shows the specific features you need to add to improve",
+     "accept": [],
+     "hint": "Think about the gap between your work and the next level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv0ddf2n1t7d5",
+     "subject": "en",
+     "type": "open",
+     "q": "Choose one piece of your own writing. Using the language of a level descriptor, explain which level you think it reaches and why.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Quote key words from the descriptor and match them to features of your writing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv2whjl1qo2sjq",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how understanding the difference between 'clear' and 'perceptive' in a reading descriptor could help you improve your answers.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what a perceptive comment does that a clear one does not.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "Brooklyn: essay practice on themes",
+   "questions": [
+    {
+     "id": "rn6ncc1ihm19d",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, from which Irish town does Eilis Lacey emigrate?",
+     "options": [
+      "Enniscorthy",
+      "Galway",
+      "Cork",
+      "Limerick"
+     ],
+     "answer": "Enniscorthy",
+     "accept": [],
+     "hint": "It is a town in County Wexford.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19b8p567lt9gw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, which character arranges Eilis's job and lodgings in America?",
+     "options": [
+      "Father Flood",
+      "Miss Kelly",
+      "Jim Farrell",
+      "Mrs Kehoe"
+     ],
+     "answer": "Father Flood",
+     "accept": [],
+     "hint": "He is an Irish priest living in Brooklyn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfpjkfn1ktq3ij",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "In Brooklyn, what is the name of Eilis's older sister?",
+     "options": [],
+     "answer": "Rose",
+     "accept": [],
+     "hint": "She stays at home in Ireland with their mother.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7id6ek1t2a7gq",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, what does Eilis study at evening classes?",
+     "options": [
+      "Bookkeeping",
+      "Nursing",
+      "Law",
+      "Teaching"
+     ],
+     "answer": "Bookkeeping",
+     "accept": [],
+     "hint": "It is connected to her skill with numbers and accounts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12tjdt21exwgs",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, how does Eilis first meet Tony?",
+     "options": [
+      "At a dance in the parish hall",
+      "At the department store where she works",
+      "On the ship from Ireland",
+      "At Coney Island"
+     ],
+     "answer": "At a dance in the parish hall",
+     "accept": [],
+     "hint": "It is a social event organised by the church.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fphpk14v59fq",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which theme is most clearly explored through Eilis's severe homesickness in her early months in Brooklyn?",
+     "options": [
+      "Home and belonging",
+      "Revenge",
+      "Ambition for wealth",
+      "War and conflict"
+     ],
+     "answer": "Home and belonging",
+     "accept": [],
+     "hint": "Think about what she misses and where she feels she fits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1re4zf41fcxlto",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In an essay on identity in Brooklyn, what is the most useful focus?",
+     "options": [
+      "How Eilis changes as she moves between Ireland and America",
+      "A list of every place Eilis visits",
+      "The plot of the novel in order",
+      "The author's biography"
+     ],
+     "answer": "How Eilis changes as she moves between Ireland and America",
+     "accept": [],
+     "hint": "A theme essay is analytical, not a retelling.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gsvkn51lnioxo",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which event forces Eilis to return to Ireland in the second half of the novel?",
+     "options": [
+      "The sudden death of her sister",
+      "Losing her job in Brooklyn",
+      "An argument with Tony",
+      "Being asked to leave her lodgings"
+     ],
+     "answer": "The sudden death of her sister",
+     "accept": [],
+     "hint": "It is a family tragedy that happens while she is in America.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riqhy3d24eys2",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In Brooklyn, which character's discovery of Eilis's secret prompts her decision to return to America?",
+     "options": [
+      "Miss Kelly",
+      "Father Flood",
+      "Mrs Kehoe",
+      "Jim Farrell"
+     ],
+     "answer": "Miss Kelly",
+     "accept": [],
+     "hint": "She is the shop owner Eilis worked for before emigrating.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f7k2m715nen7k",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the name of the young man who courts Eilis during her return visit to Ireland?",
+     "options": [],
+     "answer": "Jim Farrell",
+     "accept": [
+      "Jim"
+     ],
+     "hint": "He is a young man from Eilis's home town.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhxz94h144y0za",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which of these is the strongest thesis statement for an essay on the theme of home in Brooklyn?",
+     "options": [
+      "The novel presents home as something Eilis must choose rather than simply inherit",
+      "Brooklyn is a novel about a girl who moves to America",
+      "There are many places in Brooklyn",
+      "Eilis lives in Ireland and then in Brooklyn"
+     ],
+     "answer": "The novel presents home as something Eilis must choose rather than simply inherit",
+     "accept": [],
+     "hint": "A strong thesis is an arguable interpretation, not a fact.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1izfnpnpg0652",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In a timed literature essay, what is the best way to use quotations?",
+     "options": [
+      "Short, embedded quotations followed by analysis of key words",
+      "Long quotations copied without comment",
+      "No quotations, only plot description",
+      "Quotations only in the conclusion"
+     ],
+     "answer": "Short, embedded quotations followed by analysis of key words",
+     "accept": [],
+     "hint": "Examiners reward close analysis of language.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b9uqzc162nhox",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does a 'personal response' in a literature essay mean?",
+     "options": [
+      "Your own supported interpretation of the text",
+      "Your opinion of whether you liked the book, without evidence",
+      "A description of your own life",
+      "Copying the views of a critic"
+     ],
+     "answer": "Your own supported interpretation of the text",
+     "accept": [],
+     "hint": "It must still be backed up with evidence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12132dukihinp",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why is Eilis's quietness and passivity important when writing about her identity?",
+     "options": [
+      "It allows readers to see how others' expectations shape her choices",
+      "It shows she has no feelings",
+      "It proves she dislikes both countries",
+      "It means she is not the main character"
+     ],
+     "answer": "It allows readers to see how others' expectations shape her choices",
+     "accept": [],
+     "hint": "Think about how many decisions are made for her early in the novel.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8omue71a2lwx7",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "'In Brooklyn, home is a place Eilis loses rather than finds.' How far do you agree? Write a short argued paragraph with reference to the novel.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider her feelings at both the start and the end, and decide where you stand.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y3g65hh4b84u",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Plan a timed essay on how the writer presents the theme of identity in Brooklyn. Write your thesis and the focus of three main paragraphs.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about Eilis in Enniscorthy, in Brooklyn and on her return visit.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
