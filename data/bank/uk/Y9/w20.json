@@ -3039,5 +3039,913 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Caderno de Capa Verde",
+   "premise": "Num projeto de escrita sobre a própria vida, Nina, aluna do 8º ano da zona leste de São Paulo, descobre a palavra escrevivência e começa a transformar em poemas e contos as histórias da avó cozinheira, da mãe enfermeira e de pessoas que se reconhecem nelas.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A palavra nova",
+     "synopsis": "A professora Marta propõe à turma do 8º ano um projeto de escrita a partir da própria vida e apresenta a palavra escrevivência. Nina acha que sua vida é comum demais para virar texto, até lembrar das mãos da avó.",
+     "text": "Na primeira aula depois das férias, a professora Marta escreveu uma única palavra no quadro, em letras grandes: ESCREVIVÊNCIA. A turma do 8º ano ficou olhando, desconfiada. Caio, que sentava no fundo, levantou a mão antes de todo mundo.\n— Professora, isso está escrito errado. Faltou um pedaço.\nEla sorriu, como se esperasse exatamente aquela pergunta.\n— Não faltou nada. É uma palavra inventada de propósito. Ela junta \"escrever\" e \"vivência\". Nasceu na literatura afro-brasileira contemporânea, para nomear uma escrita que vem da vida de quem escreve, e principalmente da vida de mulheres negras, que por muito tempo foram contadas pelos outros e quase nunca puderam contar a si mesmas.\nNina anotou a palavra no canto do caderno e desenhou um quadradinho em volta. Gostou do jeito como ela soava, meio comprida, meio teimosa.\nA professora continuou explicando. Escrevivência não era só escrever um diário, disse ela. Quando alguém escreve a partir da própria experiência, carrega junto a experiência de muita gente parecida. O \"eu\" do texto acaba virando um \"nós\". A história de uma avó que trabalhou a vida inteira em casa de família pode ser a história de milhares de avós. Por isso, escrever a própria vivência também é guardar a memória de uma comunidade inteira.\n— O projeto deste bimestre é este — anunciou Marta. — Cada um vai escrever um conjunto de textos curtos, poemas ou contos, a partir de alguma coisa vivida por vocês ou pela família de vocês. No fim, faremos um sarau, e quem quiser lê em voz alta.\nA sala virou um barulho só. Uns comemoraram, outros reclamaram. Nina ficou quieta. Olhou pela janela, para o pátio cinzento, e pensou que sua vida não tinha nada de especial. Morava com a mãe e a avó num apartamento pequeno na zona leste de São Paulo. Pegava dois ônibus para chegar à escola. Nunca tinha viajado de avião. O que é que ela ia escrever?\nNa saída, ela comentou com Caio, que esperava o mesmo ônibus.\n— Não tenho história nenhuma.\n— Nem eu — respondeu ele, dando de ombros. — Meu pai é pedreiro, minha mãe vende bolo. Que graça tem isso?\nNina não respondeu. No ônibus, encostou a cabeça no vidro e ficou pensando na palavra. Escre-vivência. Lembrou, sem saber por quê, das mãos da avó Zezé: grossas, cheias de pequenas manchas e cicatrizes de queimadura de forno, mãos que sabiam o ponto exato de um doce de leite sem precisar de relógio.\nQuando chegou em casa, a avó estava na cozinha, mexendo uma panela. Nina sentou à mesa, abriu o caderno na página do quadradinho e escreveu, logo abaixo da palavra nova: \"As mãos da minha avó sabem coisas que nenhum livro me ensinou\".\nFicou olhando para a frase por um tempo. Não era um poema ainda. Mas também não era nada.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que palavra a professora Marta escreve no quadro?",
+       "options": [
+        "Escrevivência",
+        "Sobrevivência",
+        "Convivência",
+        "Experiência"
+       ],
+       "answer": "Escrevivência",
+       "accept": [],
+       "hint": "É a palavra que Caio acha que está errada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais palavras se juntam para formar a palavra nova?",
+       "options": [
+        "Escrever e vivência",
+        "Escrita e ciência",
+        "Escrever e convivência",
+        "Escola e vivência"
+       ],
+       "answer": "Escrever e vivência",
+       "accept": [],
+       "hint": "Releia a explicação da professora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, o \"eu\" de um texto de escrevivência acaba virando:",
+       "options": [
+        "um \"nós\"",
+        "um \"ele\"",
+        "um \"você\"",
+        "um \"ninguém\""
+       ],
+       "answer": "um \"nós\"",
+       "accept": [],
+       "hint": "Pense em quem mais está dentro da história de uma pessoa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que evento vai acontecer no fim do projeto?",
+       "options": [],
+       "answer": "sarau",
+       "accept": [
+        "um sarau",
+        "o sarau"
+       ],
+       "hint": "É um encontro em que se leem textos em voz alta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que região de São Paulo Nina mora?",
+       "options": [
+        "Zona leste",
+        "Zona sul",
+        "Centro",
+        "Zona oeste"
+       ],
+       "answer": "Zona leste",
+       "accept": [],
+       "hint": "Releia o parágrafo em que ela pensa na própria vida.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nina fica quieta quando o projeto é anunciado?",
+       "options": [
+        "Acha que sua vida não tem nada de especial",
+        "Não entendeu a palavra nova",
+        "Não gosta de poesia",
+        "Está brava com Caio"
+       ],
+       "answer": "Acha que sua vida não tem nada de especial",
+       "accept": [],
+       "hint": "Veja o que ela pensa olhando pela janela.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a frase final de Nina mostra sobre como ela começa a ver a avó?",
+       "options": [
+        "Que a experiência da avó é um tipo de saber",
+        "Que a avó não gosta de livros",
+        "Que Nina quer aprender a cozinhar",
+        "Que a avó precisa de ajuda na cozinha"
+       ],
+       "answer": "Que a experiência da avó é um tipo de saber",
+       "accept": [],
+       "hint": "Compare as mãos da avó com os livros.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a professora diz que escrever a própria vivência é também guardar a memória de uma comunidade?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense nas pessoas que viveram coisas parecidas com as da avó Zezé.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: As mãos da avó Zezé",
+     "synopsis": "Nina entrevista a avó Zezé, que conta como saiu do interior de Minas Gerais e trabalhou muitos anos como cozinheira em casas de família. Pela primeira vez, Nina ouve a história inteira e percebe quanto não sabia.",
+     "text": "No sábado, Nina esperou a avó terminar o café e pediu, meio sem jeito:\n— Vó, posso te fazer umas perguntas? É para a escola.\nZezé tirou o avental, sentou na cadeira de palha e cruzou as mãos sobre os joelhos.\n— Pergunta. Mas eu não sei se tenho resposta boa.\nNina ligou o gravador do celular e começou pelo começo: onde a avó tinha nascido. Zezé contou que era de uma cidadezinha do interior de Minas Gerais, onde a estrada de terra virava lama na época das chuvas. Era a terceira de oito irmãos. Aos doze anos, já ajudava a mãe a lavar roupa para fora, na beira do córrego, e por isso quase não terminou a escola.\n— Eu gostava de ler — disse ela, e Nina levou um susto. — Lia tudo que aparecia. Bula de remédio, folhinha de calendário, jornal velho que embrulhava as coisas. Mas não tinha tempo. Livro era luxo.\nAos dezessete, Zezé veio para São Paulo num ônibus que demorou quase um dia inteiro. Trouxe uma mala de papelão e um endereço anotado num pedaço de papel. Foi trabalhar como cozinheira numa casa grande, onde dormia num quartinho nos fundos, ao lado da lavanderia.\n— Eu acordava às cinco. Fazia o café, o almoço, o jantar. Às vezes passava a semana sem ver a rua. No domingo à tarde, quando tinha folga, ia até a praça só para ver gente.\nNina parou de anotar. Olhou para as mãos da avó, as mesmas que tinha descrito no caderno, e reparou numa cicatriz comprida no dorso da mão esquerda.\n— E isso, vó?\n— Isso foi uma assadeira, numa véspera de Natal. A patroa tinha vinte convidados. Eu me queimei e continuei trabalhando, porque não dava para parar. — Zezé passou o dedo sobre a marca, devagar. — Cada mancha dessas tem uma data, menina.\nElas ficaram em silêncio. Lá fora, um vizinho consertava uma moto, e o barulho do motor ia e voltava.\n— Por que a senhora nunca me contou isso? — perguntou Nina, por fim.\nA avó demorou a responder.\n— Porque ninguém nunca perguntou. E porque eu achava que não tinha importância. A gente aprende a achar que a nossa vida não tem importância.\nAquela frase ficou batendo na cabeça de Nina o resto do dia. Era quase a mesma coisa que ela tinha dito a Caio no ônibus: \"Não tenho história nenhuma\". Ela percebeu que tinha aprendido aquilo de algum lugar, sem que ninguém precisasse ensinar em voz alta.\nÀ noite, ouviu a gravação de novo, com fone, deitada no escuro. Anotou palavras soltas, as que mais tinham pesado: mala de papelão, quartinho dos fundos, assadeira, domingo, gente. Embaixo, escreveu: \"Minha avó lia bula de remédio porque não tinha livro\". E depois, com letra mais firme: \"Eu tenho livro. Então eu vou escrever\".\nAntes de dormir, Nina foi até a cozinha. A avó ainda estava acordada, tomando chá. Nina não disse nada; só segurou a mão dela, a da cicatriz, por um tempo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que estado a avó Zezé veio?",
+       "options": [
+        "Minas Gerais",
+        "Bahia",
+        "Paraná",
+        "Goiás"
+       ],
+       "answer": "Minas Gerais",
+       "accept": [],
+       "hint": "Ela fala da cidadezinha onde nasceu.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com quantos anos Zezé chegou a São Paulo?",
+       "options": [
+        "Dezessete",
+        "Doze",
+        "Vinte",
+        "Quinze"
+       ],
+       "answer": "Dezessete",
+       "accept": [],
+       "hint": "Procure a idade da viagem de ônibus.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de que material era a mala que Zezé trouxe?",
+       "options": [],
+       "answer": "papelão",
+       "accept": [
+        "de papelão"
+       ],
+       "hint": "Não era de couro nem de tecido.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que trabalho Zezé começou em São Paulo?",
+       "options": [
+        "Cozinheira numa casa de família",
+        "Costureira numa fábrica",
+        "Vendedora numa loja",
+        "Professora numa escola"
+       ],
+       "answer": "Cozinheira numa casa de família",
+       "accept": [],
+       "hint": "Ela acordava às cinco para fazer o café.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Zezé lia quando era menina?",
+       "options": [
+        "Bula de remédio, calendário e jornal velho",
+        "Romances da biblioteca",
+        "Revistas em quadrinhos",
+        "Livros da escola"
+       ],
+       "answer": "Bula de remédio, calendário e jornal velho",
+       "accept": [],
+       "hint": "Ela diz que lia tudo que aparecia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Zezé ganhou a cicatriz na mão?",
+       "options": [
+        "Queimou-se numa assadeira na véspera de Natal",
+        "Cortou-se lavando roupa no córrego",
+        "Machucou-se na viagem de ônibus",
+        "Caiu de uma escada"
+       ],
+       "answer": "Queimou-se numa assadeira na véspera de Natal",
+       "accept": [],
+       "hint": "A patroa tinha vinte convidados.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Nina percebe ao ouvir \"a gente aprende a achar que a nossa vida não tem importância\"?",
+       "options": [
+        "Que ela mesma também pensava assim sobre a própria vida",
+        "Que a avó estava cansada de falar",
+        "Que a gravação tinha ficado ruim",
+        "Que Caio tinha razão"
+       ],
+       "answer": "Que ela mesma também pensava assim sobre a própria vida",
+       "accept": [],
+       "hint": "Lembre o que Nina disse a Caio no capítulo anterior.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Nina segura a mão da avó sem dizer nada no fim do capítulo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que ela acabou de descobrir sobre a cicatriz.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O primeiro poema",
+     "synopsis": "Nina escreve um poema sobre as mãos da avó e o mostra à turma. Caio diz que o texto é \"só sobre a avó dela\", e a professora Marta mostra como o poema fala de muitas mulheres ao mesmo tempo.",
+     "text": "Nina passou a semana escrevendo e riscando. Escrevia de manhã no ônibus, no intervalo, à noite depois do jantar. Na quinta-feira, finalmente, chegou a um poema que não quis jogar fora. Chamou-o de \"Mapa\".\nNa aula de sexta, a professora pediu voluntários para ler o que já tinham. Ninguém levantou a mão. Depois de um minuto inteiro de silêncio, Nina respirou fundo e foi até a frente da sala, com o caderno tremendo um pouco.\n— Chama \"Mapa\" — disse, e leu:\n\"As mãos da minha avó são um mapa / sem nome de cidade. / Cada mancha é uma estrada / que ela fez a pé. / Esta aqui é um Natal / em que ela não sentou à mesa. / Esta é um domingo / em que ela só olhou a praça. / Quando ela mexe o doce, / o mapa inteiro se move, / e eu aprendo, sem livro, / o caminho de volta para mim.\"\nQuando terminou, a sala ficou quieta. Alguém no fundo bateu palmas baixinho, depois mais gente. Nina voltou para o lugar com o rosto quente.\nCaio levantou a mão.\n— Ficou bonito. Mas é só sobre a avó dela, né? Como isso é escrevivência se a vivência é da avó, não da Nina?\nA professora gostou da pergunta. Foi até o quadro e desenhou três círculos, um dentro do outro.\n— Olhem. No centro está a avó. Em volta, a Nina, que cresce perto dessas mãos e aprende com elas. E em volta das duas, este círculo maior, que é de muitas mulheres que saíram do interior, trabalharam em casas de outras famílias e quase nunca tiveram o próprio nome escrito em lugar nenhum. O poema não fala só de uma avó. Fala de todas que cabem nesse círculo.\n— Mas ela não disse isso no poema — insistiu Caio.\n— Não precisou dizer. Ela mostrou. Repare: o poema não explica nada, ele dá imagens. A mancha que vira estrada, o Natal em que ela não sentou à mesa. Quem tem uma avó parecida reconhece na hora. Isso é o \"nós\" de que falamos na primeira aula.\nNina olhou para o próprio caderno. Ela não tinha pensado em nada disso enquanto escrevia. Só tinha tentado contar o que via.\n— E o último verso? — perguntou Marta, virando-se para ela. — \"O caminho de volta para mim.\" O que você quis dizer?\nNina pensou um pouco antes de responder.\n— Acho que... quando eu entendo a história dela, eu entendo um pouco da minha. De onde eu vim.\nA professora fez que sim com a cabeça e escreveu no quadro: memória, origem, identidade.\nNo fim da aula, Caio parou do lado da carteira de Nina.\n— Desculpa se pareceu que eu estava zoando. Eu só não entendia.\n— Tudo bem — disse ela. — Eu também não entendia até escrever.\nEle ficou parado mais um segundo, como se quisesse dizer outra coisa. Depois só pegou a mochila e saiu. Nina reparou que ele levava o caderno de português na mão, e não guardado na mochila, como sempre.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é o título do poema de Nina?",
+       "options": [
+        "Mapa",
+        "Mãos",
+        "Estrada",
+        "Domingo"
+       ],
+       "answer": "Mapa",
+       "accept": [],
+       "hint": "Ela diz o título antes de ler.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que o poema compara as mãos da avó?",
+       "options": [
+        "Um mapa",
+        "Um livro",
+        "Uma praça",
+        "Um relógio"
+       ],
+       "answer": "Um mapa",
+       "accept": [],
+       "hint": "Veja o primeiro verso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que cada mancha representa no poema?",
+       "options": [
+        "Uma estrada",
+        "Uma cidade",
+        "Um irmão",
+        "Uma receita"
+       ],
+       "answer": "Uma estrada",
+       "accept": [],
+       "hint": "Releia o terceiro verso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que pergunta Caio faz depois da leitura?",
+       "options": [
+        "Como o texto é escrevivência se a vivência é da avó",
+        "Se o poema rima",
+        "Quanto tempo Nina demorou para escrever",
+        "Se a avó sabe do poema"
+       ],
+       "answer": "Como o texto é escrevivência se a vivência é da avó",
+       "accept": [],
+       "hint": "Ele acha que o poema é \"só sobre a avó\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos círculos a professora desenha no quadro?",
+       "options": [],
+       "answer": "três",
+       "accept": [
+        "3",
+        "tres"
+       ],
+       "hint": "Um dentro do outro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, como o poema fala de muitas mulheres sem dizer isso?",
+       "options": [
+        "Usando imagens que outras pessoas reconhecem",
+        "Citando nomes de várias mulheres",
+        "Explicando a história do Brasil",
+        "Repetindo a palavra \"nós\""
+       ],
+       "answer": "Usando imagens que outras pessoas reconhecem",
+       "accept": [],
+       "hint": "Ela diz que o poema \"mostrou\" em vez de explicar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o detalhe de Caio levar o caderno na mão sugere que ele:",
+       "options": [
+        "Está pensando em escrever algo também",
+        "Esqueceu a mochila aberta",
+        "Quer copiar o poema de Nina",
+        "Vai entregar o caderno à professora"
+       ],
+       "answer": "Está pensando em escrever algo também",
+       "accept": [],
+       "hint": "Ele parecia querer dizer outra coisa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "O que você acha que Nina quis dizer com o verso \"o caminho de volta para mim\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em origem e identidade.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O plantão",
+     "synopsis": "Nina tenta escrever sobre a mãe, técnica de enfermagem que trabalha de madrugada, mas a mãe fala pouco. Nina descobre que o silêncio também pode virar texto.",
+     "text": "Depois do poema da avó, Nina decidiu escrever sobre a mãe. Parecia fácil: elas moravam juntas, se viam todo dia. Mas, quando sentou para escrever, percebeu que quase não sabia nada sobre o trabalho dela.\nA mãe, Lúcia, era técnica de enfermagem num hospital público e fazia plantões de doze horas, quase sempre à noite. Saía às seis da tarde, quando Nina estava chegando da escola, e voltava às sete da manhã, quando Nina já estava no ônibus. Às vezes passavam dias se cruzando só pelos bilhetes na geladeira.\nNum domingo de folga, Nina tentou a entrevista.\n— Mãe, como é um plantão?\n— Cansativo — respondeu Lúcia, sem tirar os olhos da roupa que dobrava.\n— Mas o que acontece?\n— Acontece de tudo, filha. Gente chega, gente vai embora. A gente cuida.\nE foi só isso. Nina tentou outras perguntas, mas as respostas vinham curtas, como portas que se fecham devagar. Ela desistiu e foi para o quarto, frustrada. Escreveu no caderno: \"Minha mãe não quer falar\".\nNa segunda, contou à professora Marta, meio chateada.\n— Não consegui. Ela não conta nada.\nMarta pensou um pouco.\n— E se o texto for justamente sobre isso? Sobre o que ela não conta? Às vezes uma pessoa não fala porque o que viveu é pesado demais para virar conversa. O silêncio também faz parte da vivência. Você pode escrever o que observa: o que ela faz quando chega, como ela dorme, o que fica nos bilhetes.\nNaquela semana, Nina prestou atenção. Reparou que a mãe, ao chegar, lavava as mãos por muito tempo, mesmo já tendo lavado no hospital. Que tirava o sapato na porta e ficava um minuto sentada no degrau, de olhos fechados, antes de entrar. Que nunca reclamava das costas, mas andava com a mão na cintura. Que os bilhetes dela terminavam sempre do mesmo jeito: \"Come direito. Te amo. Mãe\".\nNa sexta, Nina escreveu um conto curto, de uma página. Não tinha diálogo. Contava a manhã de uma mulher que chega do plantão, senta no degrau, lava as mãos e escreve um bilhete para a filha que já saiu. O conto terminava assim: \"Ela não conta da noite. A noite fica guardada nas mãos, que ela lava e lava, como quem tenta devolver ao mundo um pouco do cansaço que o mundo deu\".\nDeixou o caderno aberto em cima da mesa da cozinha, sem dizer nada, e foi para a escola.\nQuando voltou, à tarde, a mãe ainda estava em casa. Era a folga dela. O caderno estava fechado, no mesmo lugar. Lúcia não falou sobre ele. Mas no jantar, do nada, começou a contar de um senhor que tinha atendido na semana anterior, que cantava sambas antigos para as enfermeiras às três da manhã. Contou rindo, depois ficou séria, depois riu de novo.\nNina ouviu tudo sem interromper. Não pegou o celular para gravar. Achou que aquela história, por enquanto, era só delas.\nAntes de dormir, encontrou um bilhete novo na geladeira: \"Gostei do seu conto. Come direito. Te amo. Mãe\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a profissão de Lúcia, a mãe de Nina?",
+       "options": [
+        "Técnica de enfermagem",
+        "Médica",
+        "Cozinheira",
+        "Professora"
+       ],
+       "answer": "Técnica de enfermagem",
+       "accept": [],
+       "hint": "Ela trabalha num hospital público.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas horas dura cada plantão da mãe?",
+       "options": [],
+       "answer": "doze",
+       "accept": [
+        "12",
+        "doze horas",
+        "12 horas"
+       ],
+       "hint": "Procure o número no segundo parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como mãe e filha se comunicam nos dias em que só se cruzam?",
+       "options": [
+        "Por bilhetes na geladeira",
+        "Por mensagens de celular",
+        "Pela avó",
+        "Por cartas pelo correio"
+       ],
+       "answer": "Por bilhetes na geladeira",
+       "accept": [],
+       "hint": "Pense em onde Nina encontra o último recado.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora sugere quando Nina diz que a mãe não conta nada?",
+       "options": [
+        "Escrever sobre o silêncio e o que ela observa",
+        "Desistir e escolher outro tema",
+        "Pedir ajuda à avó para entrevistar a mãe",
+        "Inventar uma história sobre hospitais"
+       ],
+       "answer": "Escrever sobre o silêncio e o que ela observa",
+       "accept": [],
+       "hint": "Releia a fala de Marta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destes hábitos da mãe Nina NÃO observa?",
+       "options": [
+        "Ouvir música alta ao chegar",
+        "Lavar as mãos por muito tempo",
+        "Sentar no degrau de olhos fechados",
+        "Andar com a mão na cintura"
+       ],
+       "answer": "Ouvir música alta ao chegar",
+       "accept": [],
+       "hint": "Volte à lista do que Nina repara durante a semana.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o conto de Nina sugere que as mãos lavadas muitas vezes representam:",
+       "options": [
+        "O cansaço e o peso da noite de trabalho",
+        "Que a mãe tem medo de germes",
+        "Que a casa está suja",
+        "Que a mãe quer sair de novo"
+       ],
+       "answer": "O cansaço e o peso da noite de trabalho",
+       "accept": [],
+       "hint": "Releia a frase final do conto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que a mãe leu o conto de Nina?",
+       "options": [
+        "Ela conta uma história do plantão no jantar e deixa um bilhete novo",
+        "Ela devolve o caderno com correções",
+        "Ela liga para a professora",
+        "Ela pede para Nina ler em voz alta"
+       ],
+       "answer": "Ela conta uma história do plantão no jantar e deixa um bilhete novo",
+       "accept": [],
+       "hint": "Pense nas duas coisas que acontecem à noite.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Nina decide não gravar a história que a mãe conta no jantar?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que aquele momento significa para as duas.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O caderno no ônibus",
+     "synopsis": "Nina esquece o caderno com todos os textos no ônibus e entra em desespero. Uma cobradora o encontra, lê uma página e o devolve dizendo que aquela história também era a dela.",
+     "text": "Foi numa terça-feira de chuva. O ônibus estava lotado, Nina dormiu encostada no vidro e acordou quase passando do ponto. Desceu correndo, empurrando gente, e só na porta de casa percebeu: o caderno não estava na mochila.\nEla revirou tudo. Estojo, livros, casaco. Nada. O caderno com o poema da avó, o conto da mãe, as anotações da entrevista, as palavras soltas, tudo tinha ficado no banco do ônibus.\nNina sentou no degrau da escada do prédio e chorou de um jeito que não chorava desde pequena. Não era só um caderno. Era a voz da avó, a mão da mãe, a palavra nova com o quadradinho em volta.\nA avó desceu para ver o que era.\n— Perdeu? — perguntou, sem bronca.\n— Tudo, vó. Perdi tudo.\nZezé sentou do lado dela, com dificuldade por causa do joelho.\n— Tudo não. O que estava no caderno estava antes na sua cabeça. E antes disso estava na minha. A gente já perdeu muita coisa nessa família, menina, e a memória ficou. Mas amanhã você vai até a garagem da empresa de ônibus. Às vezes as coisas voltam.\nNo dia seguinte, Nina foi com a mãe até a garagem, no fim da linha. Um funcionário olhou numa caixa de achados e perdidos e balançou a cabeça: nenhum caderno. Elas já estavam indo embora quando uma mulher de uniforme azul, com o cabelo preso num lenço amarelo, chamou da porta de um ônibus parado.\n— Vocês estão procurando um caderno de capa verde?\nEra a cobradora. Chamava-se dona Socorro. Tinha guardado o caderno na própria bolsa, com medo de que se perdesse na caixa.\n— Desculpa, menina — disse ela, entregando o caderno. — Eu precisava achar o nome do dono, então abri. E acabei lendo uma página. A do poema das mãos.\nNina não sabia o que responder. Dona Socorro olhou para as próprias mãos, depois para Nina.\n— Minha mãe também foi cozinheira em casa de família. Veio do Ceará. Queimou o braço inteiro uma vez, numa panela de pressão, e no dia seguinte estava trabalhando. Quando li o seu poema, parecia que você tinha escrito sobre ela. — Ela riu, meio sem graça, e enxugou o canto do olho. — Pode continuar escrevendo, viu? Tem muita gente que precisa ler isso.\nNo ônibus de volta, Nina abraçou o caderno o caminho inteiro. A mãe, do lado, perguntou baixinho:\n— Lembrou do que a professora falou? Do círculo maior?\nNina lembrou. Até aquele dia, o círculo maior tinha sido só um desenho no quadro. Agora tinha um rosto, um lenço amarelo e uma mãe que veio do Ceará.\nÀ noite, abriu o caderno numa página em branco e escreveu um poema novo, curto, em quatro versos: \"Escrevi sobre uma avó / e uma mulher no ônibus / reconheceu a mãe dela. / Então o poema nunca foi só meu\".\nEmbaixo, anotou o nome da cobradora, para nunca esquecer.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Nina esquece o caderno?",
+       "options": [
+        "No ônibus",
+        "Na escola",
+        "Na casa de Caio",
+        "Na garagem"
+       ],
+       "answer": "No ônibus",
+       "accept": [],
+       "hint": "Ela dormiu encostada no vidro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a cor da capa do caderno?",
+       "options": [
+        "Verde",
+        "Azul",
+        "Amarela",
+        "Vermelha"
+       ],
+       "answer": "Verde",
+       "accept": [],
+       "hint": "A cobradora pergunta pela cor.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó diz para consolar Nina?",
+       "options": [
+        "Que o que estava no caderno também estava na memória dela",
+        "Que ela pode comprar outro caderno",
+        "Que os textos não eram tão bons",
+        "Que a professora vai entender"
+       ],
+       "answer": "Que o que estava no caderno também estava na memória dela",
+       "accept": [],
+       "hint": "Releia a fala de Zezé no degrau.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da cobradora?",
+       "options": [],
+       "answer": "Socorro",
+       "accept": [
+        "dona Socorro",
+        "Dona Socorro"
+       ],
+       "hint": "Nina anota esse nome no fim.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a cobradora abriu o caderno?",
+       "options": [
+        "Para achar o nome do dono",
+        "Porque gosta de poesia",
+        "Para saber se era dela",
+        "Porque a capa estava molhada"
+       ],
+       "answer": "Para achar o nome do dono",
+       "accept": [],
+       "hint": "Ela pede desculpas e explica.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que estado veio a mãe da cobradora?",
+       "options": [
+        "Ceará",
+        "Minas Gerais",
+        "Pernambuco",
+        "Bahia"
+       ],
+       "answer": "Ceará",
+       "accept": [],
+       "hint": "Ela conta a história da mãe ao devolver o caderno.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Nina entende quando a cobradora se reconhece no poema?",
+       "options": [
+        "Que o \"círculo maior\" da professora é real",
+        "Que deve parar de escrever sobre a avó",
+        "Que o poema tinha erros",
+        "Que precisa guardar melhor as coisas"
+       ],
+       "answer": "Que o \"círculo maior\" da professora é real",
+       "accept": [],
+       "hint": "Veja o que a mãe pergunta no ônibus de volta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o novo poema de Nina termina com \"o poema nunca foi só meu\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que aconteceu com dona Socorro.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: O texto do Caio",
+     "synopsis": "Na semana do sarau, Caio mostra a Nina um texto sobre o pai pedreiro, que nunca teve coragem de mostrar a ninguém. Os dois se ajudam a ensaiar e a vencer o medo de ler em público.",
+     "text": "A uma semana do sarau, a professora Marta montou a lista de leitores. Nina se inscreveu, embora o estômago revirasse só de pensar. Caio não se inscreveu. Pelo menos foi o que pareceu.\nNa saída, no ponto de ônibus, ele tirou do bolso uma folha dobrada em quatro e estendeu para ela, sem olhar.\n— Lê. Mas não fala nada até terminar.\nNina desdobrou o papel. Era um texto em prosa, curto, com letra apertada. Chamava-se \"Prédios\". Contava a história de um homem que tinha ajudado a levantar mais de trinta prédios em São Paulo e nunca tinha entrado em nenhum deles depois de prontos. Que conhecia cada andar pelo cheiro do cimento fresco, mas que, quando o prédio ganhava portaria e porteiro, não podia mais passar do portão. \"Meu pai constrói casas para os outros morarem\", terminava o texto, \"e volta de dois ônibus para a nossa, que ele também construiu, tijolo por tijolo, nos fins de semana, durante seis anos\".\nNina leu duas vezes. Quando levantou os olhos, Caio estava olhando para o outro lado da rua, fingindo interesse num cachorro.\n— Caio, isso é muito bom.\n— Não é nada.\n— É escrevivência — disse ela, e ele riu, porque era exatamente o tipo de coisa que a professora diria.\n— Eu escrevi depois daquele dia do seu poema — confessou ele. — Eu achava que a vida do meu pai era sem graça. Depois fiquei pensando nas mãos dele também. Ele tem uma unha que nunca cresceu direito, de uma marretada.\n— Por que você não se inscreveu?\nCaio demorou a responder.\n— Porque eu vou chorar. Na frente de todo mundo. E aí vão zoar.\nNina entendeu. Ela também tinha medo de chorar. Então fizeram um acordo: iam ensaiar juntos, todos os dias, no ponto de ônibus, até que a voz parasse de tremer.\nE ensaiaram. Na segunda, Caio não conseguiu passar do segundo parágrafo. Na terça, chegou ao fim, mas falando tão baixo que Nina mal ouviu. Na quarta, foi a vez de Nina travar no verso do Natal, porque lembrou da cicatriz da avó. Caio esperou, sem dizer nada, até ela conseguir continuar.\nNa quinta, uma senhora que esperava o mesmo ônibus parou de mexer no celular para ouvir o texto de Caio. Quando ele terminou, ela disse só:\n— Meu marido também foi pedreiro.\nE subiu no ônibus dela.\nCaio ficou olhando a porta fechar. Depois tirou uma caneta da mochila e, ali mesmo, apoiado no poste, escreveu o próprio nome na folha dobrada.\n— Vou falar com a professora amanhã — disse. — Se ainda tiver vaga.\n— E se você chorar?\nEle deu de ombros, mas desta vez sorrindo.\n— Aí eu choro. Meu pai também chora quando termina uma casa. Ele diz que é suor saindo pelo olho.\nNa sexta, a professora Marta acrescentou um nome ao fim da lista, à caneta.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Caio entrega o texto a Nina?",
+       "options": [
+        "Numa folha dobrada em quatro",
+        "Pelo celular",
+        "Dentro do caderno de português",
+        "Lendo em voz alta"
+       ],
+       "answer": "Numa folha dobrada em quatro",
+       "accept": [],
+       "hint": "Ele tira do bolso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o título do texto de Caio?",
+       "options": [],
+       "answer": "Prédios",
+       "accept": [
+        "prédios",
+        "Predios"
+       ],
+       "hint": "Tem a ver com o trabalho do pai.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a profissão do pai de Caio?",
+       "options": [
+        "Pedreiro",
+        "Porteiro",
+        "Motorista de ônibus",
+        "Eletricista"
+       ],
+       "answer": "Pedreiro",
+       "accept": [],
+       "hint": "Ele ajudou a levantar mais de trinta prédios.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por quanto tempo o pai construiu a casa da família?",
+       "options": [
+        "Seis anos",
+        "Dois anos",
+        "Trinta anos",
+        "Um ano"
+       ],
+       "answer": "Seis anos",
+       "accept": [],
+       "hint": "Veja a frase final do texto \"Prédios\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Caio não tinha se inscrito no sarau?",
+       "options": [
+        "Tinha medo de chorar e ser zoado",
+        "Achava o texto muito curto",
+        "Ia viajar no dia",
+        "A professora não deixou"
+       ],
+       "answer": "Tinha medo de chorar e ser zoado",
+       "accept": [],
+       "hint": "Ele confessa no ponto de ônibus.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Nina e Caio ensaiam?",
+       "options": [
+        "No ponto de ônibus",
+        "Na biblioteca",
+        "Na casa de Nina",
+        "Na sala de aula"
+       ],
+       "answer": "No ponto de ônibus",
+       "accept": [],
+       "hint": "É onde eles se encontram todo dia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que faz Caio decidir se inscrever no sarau?",
+       "options": [
+        "Uma senhora no ponto se reconhece no texto dele",
+        "A professora o obriga",
+        "Nina desiste de ler",
+        "O pai pede para ele ler"
+       ],
+       "answer": "Uma senhora no ponto se reconhece no texto dele",
+       "accept": [],
+       "hint": "Pense no que acontece na quinta-feira.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o texto de Caio diz que o pai nunca entrou nos prédios depois de prontos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em quem constrói e em quem pode morar.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: Nossa voz",
+     "synopsis": "No dia do sarau, Nina lê seus textos com a avó e a mãe na plateia, e Caio lê o seu. A turma decide reunir todos os textos num livro coletivo.",
+     "text": "O sarau aconteceu numa sexta-feira à noite, no pátio da escola. Os alunos penduraram varais de barbante com os textos impressos, como roupas secando, e espalharam cadeiras de plástico em semicírculo. Havia um microfone que chiava um pouco e uma lâmpada amarela pendurada sobre o pequeno palco de madeira.\nNina chegou cedo, com a avó Zezé de braço dado e a mãe logo atrás. Lúcia tinha trocado o plantão com uma colega só para estar ali. Zezé usava o vestido azul que guardava para casamentos e segurava a bolsa no colo com as duas mãos, como quem segura algo importante.\nNina viu outra pessoa conhecida na plateia e quase não acreditou: dona Socorro, a cobradora, com o mesmo lenço amarelo. Nina tinha deixado um convite com ela na semana anterior, sem esperança de que viesse.\nA professora Marta abriu a noite explicando a palavra que tinha começado tudo. Disse que escrevivência era escrever a partir da vida, mas sem ficar preso só ao \"eu\"; que, quando alguém conta a própria história, abre espaço para que outras pessoas se reconheçam. Disse também que, por muito tempo, pessoas como as avós e as mães de muitos ali tinham sido personagens das histórias dos outros, e quase nunca autoras.\n— Hoje, elas são as autoras — completou. — Ou melhor: vocês escrevem com elas.\nCaio foi o quinto a ler. Subiu no palco com a folha dobrada, agora meio amassada de tanto ensaio. No segundo parágrafo, a voz falhou. Ele parou. O pátio inteiro esperou em silêncio. Então, do fundo, um homem de camisa xadrez e mãos grossas levantou o polegar. Caio respirou e terminou o texto inteiro, chorando e lendo ao mesmo tempo. Quando acabou, o homem de camisa xadrez foi o primeiro a se levantar para aplaudir.\nNina foi a última. Leu \"Mapa\", depois o conto do plantão, depois o poema curto que tinha escrito no dia em que recuperou o caderno. Não olhou para o papel no último; sabia de cor. Quando disse \"então o poema nunca foi só meu\", olhou para dona Socorro, que sorria com a mão no peito.\nDepois das palmas, a avó Zezé fez uma coisa que ninguém esperava. Levantou-se devagar, apoiada na bengala, e pediu o microfone.\n— Eu só queria dizer uma coisa — falou, com a voz baixa, mas firme. — Eu sempre gostei de ler e nunca tive tempo. Hoje eu virei poema. Não sabia que isso podia acontecer com uma pessoa como eu.\nNinguém conseguiu dizer nada por alguns segundos. Depois, o pátio inteiro aplaudiu de pé.\nNa segunda-feira seguinte, a turma decidiu juntar todos os textos num livro, impresso na própria escola, com capa feita à mão. Discutiram muito o título. No fim, ganhou a sugestão de Caio: \"Escrevivências do 8º ano: o que nossas famílias sabem\".\nO primeiro exemplar foi para a avó Zezé. Ela o guardou na estante da sala, ao lado da bula de remédio mais antiga que tinha, aquela que lia quando menina, e disse que, finalmente, tinha um livro com o nome da família dentro.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde acontece o sarau?",
+       "options": [
+        "No pátio da escola",
+        "Na biblioteca do bairro",
+        "No auditório de um teatro",
+        "Na sala de aula"
+       ],
+       "answer": "No pátio da escola",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como os textos estavam expostos no sarau?",
+       "options": [
+        "Pendurados em varais de barbante",
+        "Colados num mural",
+        "Projetados numa tela",
+        "Empilhados numa mesa"
+       ],
+       "answer": "Pendurados em varais de barbante",
+       "accept": [],
+       "hint": "A imagem lembra roupas secando.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a mãe de Nina fez para poder ir ao sarau?",
+       "options": [
+        "Trocou o plantão com uma colega",
+        "Pediu demissão",
+        "Saiu mais cedo da escola",
+        "Faltou ao trabalho sem avisar"
+       ],
+       "answer": "Trocou o plantão com uma colega",
+       "accept": [],
+       "hint": "Ela trabalha à noite.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que posição Caio lê no sarau?",
+       "options": [],
+       "answer": "quinto",
+       "accept": [
+        "5º",
+        "o quinto",
+        "quinta",
+        "5"
+       ],
+       "hint": "Procure o número ordinal.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem provavelmente é o homem de camisa xadrez que levanta o polegar para Caio?",
+       "options": [
+        "O pai de Caio",
+        "O diretor da escola",
+        "O motorista do ônibus",
+        "O avô de Nina"
+       ],
+       "answer": "O pai de Caio",
+       "accept": [],
+       "hint": "Repare nas mãos grossas dele.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó Zezé diz ao microfone?",
+       "options": [
+        "Que hoje ela virou poema",
+        "Que vai escrever um livro",
+        "Que não gostou da leitura",
+        "Que quer voltar para Minas"
+       ],
+       "answer": "Que hoje ela virou poema",
+       "accept": [],
+       "hint": "Ela fala sobre gostar de ler e nunca ter tido tempo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que é significativo a avó guardar o livro ao lado da bula de remédio antiga?",
+       "options": [
+        "Mostra a distância entre a menina sem livros e a avó que agora está num livro",
+        "Mostra que ela organiza a estante por cor",
+        "Mostra que ela precisa tomar remédio",
+        "Mostra que ela não leu o livro"
+       ],
+       "answer": "Mostra a distância entre a menina sem livros e a avó que agora está num livro",
+       "accept": [],
+       "hint": "Lembre o que Zezé lia quando era menina, no capítulo 2.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Para você, por que é importante que pessoas como a avó Zezé sejam autoras das próprias histórias, e não só personagens das histórias dos outros?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que muda quando alguém conta a própria vida.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

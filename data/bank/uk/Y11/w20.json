@@ -1,0 +1,1045 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y11",
+ "academic_week": 20,
+ "subjects": {
+  "bio": {
+   "topic": "Adaptive features, natural selection and selective breeding",
+   "questions": [
+    {
+     "id": "r1l1o8b9gktn1n",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is an adaptive feature?",
+     "options": [
+      "An inherited feature that helps an organism survive and reproduce in its environment",
+      "A feature an organism develops during its lifetime by practice",
+      "Any change caused by the environment",
+      "A feature that is never passed to offspring"
+     ],
+     "answer": "An inherited feature that helps an organism survive and reproduce in its environment",
+     "accept": [],
+     "hint": "Think about whether it is inherited.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhodfcc1dz7hs3",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to plants adapted to living in very dry conditions?",
+     "options": [],
+     "answer": "xerophytes",
+     "accept": [
+      "xerophyte",
+      "Xerophytes"
+     ],
+     "hint": "The prefix means \"dry\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18rneyq1uduu3h",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to plants adapted to living in water?",
+     "options": [],
+     "answer": "hydrophytes",
+     "accept": [
+      "hydrophyte",
+      "Hydrophytes"
+     ],
+     "hint": "The prefix means \"water\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13hfp47fmy678",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which feature helps a xerophyte such as a cactus reduce water loss?",
+     "options": [
+      "Leaves reduced to spines",
+      "Large, thin leaves",
+      "Many stomata on the upper surface",
+      "A very thin cuticle"
+     ],
+     "answer": "Leaves reduced to spines",
+     "accept": [],
+     "hint": "Less surface area means less transpiration.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riw7lru169wrtw",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why do many xerophytes have sunken stomata?",
+     "options": [
+      "Humid air is trapped near the stomata, reducing the water vapour gradient",
+      "They let in more carbon dioxide",
+      "They absorb water from the air",
+      "They increase the rate of transpiration"
+     ],
+     "answer": "Humid air is trapped near the stomata, reducing the water vapour gradient",
+     "accept": [],
+     "hint": "Think about the concentration gradient for diffusion of water vapour.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uiduj81t3qf5p",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where are the stomata found on the floating leaves of a water lily?",
+     "options": [
+      "On the upper surface",
+      "On the lower surface",
+      "On the roots",
+      "There are no stomata"
+     ],
+     "answer": "On the upper surface",
+     "accept": [],
+     "hint": "The lower surface is in contact with water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r80ymjhm72yvc",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why do hydrophytes often have large air spaces in their stems and leaves?",
+     "options": [
+      "To help them float and allow gases to diffuse",
+      "To store water",
+      "To reduce transpiration",
+      "To protect against herbivores"
+     ],
+     "answer": "To help them float and allow gases to diffuse",
+     "accept": [],
+     "hint": "Think about light and oxygen under water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn7pll075bixr",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why do many hydrophytes have very little xylem tissue?",
+     "options": [
+      "Water surrounds the plant and supports it, so less transport and support tissue is needed",
+      "They do not need water",
+      "Their roots absorb too much water",
+      "Xylem would make them sink"
+     ],
+     "answer": "Water surrounds the plant and supports it, so less transport and support tissue is needed",
+     "accept": [],
+     "hint": "Consider support and water supply.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rubws42ma33wz",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In natural selection, what is the source of variation within a population?",
+     "options": [
+      "Mutation and sexual reproduction",
+      "Organisms trying to change",
+      "Use and disuse of organs",
+      "The environment changing their genes on purpose"
+     ],
+     "answer": "Mutation and sexual reproduction",
+     "accept": [],
+     "hint": "Variation must be genetic to be inherited.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bc6ea24su4va",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which sequence correctly describes natural selection?",
+     "options": [
+      "Variation → competition → survival of the best adapted → reproduction → allele passed on",
+      "Competition → variation → mutation → extinction",
+      "Reproduction → variation → death → adaptation",
+      "Survival → mutation → competition → variation"
+     ],
+     "answer": "Variation → competition → survival of the best adapted → reproduction → allele passed on",
+     "accept": [],
+     "hint": "Start with differences between individuals.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwkduhp1bn902k",
+     "subject": "bio",
+     "type": "short",
+     "q": "What term describes the change in adaptive features of a population over time as a result of natural selection?",
+     "options": [],
+     "answer": "evolution",
+     "accept": [
+      "Evolution"
+     ],
+     "hint": "It happens over many generations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn5tfgm1vdygjz",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Bacteria exposed to an antibiotic become resistant over many generations. What is the best explanation?",
+     "options": [
+      "A resistant mutant survives, reproduces and passes on the resistance allele",
+      "The antibiotic causes all bacteria to become resistant",
+      "The bacteria learn to avoid the antibiotic",
+      "Resistant bacteria are made by the antibiotic"
+     ],
+     "answer": "A resistant mutant survives, reproduces and passes on the resistance allele",
+     "accept": [],
+     "hint": "Resistance already existed by chance in one bacterium.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvnjbzn11aec5a",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In selective breeding, who chooses which organisms reproduce?",
+     "options": [
+      "Humans",
+      "The environment",
+      "Predators",
+      "Chance alone"
+     ],
+     "answer": "Humans",
+     "accept": [],
+     "hint": "It is also called artificial selection.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1djo6hm43akly",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which is an example of selective breeding?",
+     "options": [
+      "Breeding cows that produce the most milk over many generations",
+      "Peppered moths becoming darker in polluted areas",
+      "Bacteria becoming resistant to antibiotics",
+      "Giraffes with longer necks surviving droughts"
+     ],
+     "answer": "Breeding cows that produce the most milk over many generations",
+     "accept": [],
+     "hint": "Look for a feature chosen by people.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rutz1mp1fmralg",
+     "subject": "bio",
+     "type": "open",
+     "q": "Compare natural selection and selective breeding.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention who or what does the selecting, which features are selected and how quickly change occurs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ctq7kgx86ho6",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain how natural selection could lead to a population of desert plants with thick waxy cuticles.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the ideas of variation, water loss, survival, reproduction and alleles.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bss": {
+   "topic": "Domínios morfoclimáticos do Brasil (Ab'Sáber)",
+   "questions": [
+    {
+     "id": "ro6fu8p1avagne",
+     "subject": "bss",
+     "type": "short",
+     "q": "Como se chamam as grandes áreas do território brasileiro que combinam relevo, clima, vegetação, solo e hidrografia semelhantes?",
+     "options": [],
+     "answer": "domínios morfoclimáticos",
+     "accept": [
+      "domínio morfoclimático",
+      "domínios morfoclimáticos brasileiros"
+     ],
+     "hint": "O nome junta \"forma\" e \"clima\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryl2tfkvbpemy",
+     "subject": "bss",
+     "type": "short",
+     "q": "Quantos domínios morfoclimáticos principais existem na classificação mais usada no Brasil?",
+     "options": [],
+     "answer": "seis",
+     "accept": [
+      "6"
+     ],
+     "hint": "Conte: Amazônico, Cerrado, Mares de Morros, Caatinga, Araucárias, Pradarias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r174meyp1979lhr",
+     "subject": "bss",
+     "type": "short",
+     "q": "Como se chamam as áreas entre dois domínios onde suas características se misturam?",
+     "options": [],
+     "answer": "faixas de transição",
+     "accept": [
+      "faixa de transição",
+      "zonas de transição",
+      "áreas de transição"
+     ],
+     "hint": "Ficam \"entre\" um domínio e outro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kdj8hkwld2qw",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual domínio é marcado por terras baixas, clima equatorial quente e úmido e floresta densa?",
+     "options": [
+      "Amazônico",
+      "Caatinga",
+      "Pradarias",
+      "Araucárias"
+     ],
+     "answer": "Amazônico",
+     "accept": [],
+     "hint": "É o maior domínio do país.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs9uxys58m07m",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual domínio predomina no Sertão nordestino, com clima semiárido e vegetação adaptada à seca?",
+     "options": [
+      "Caatinga",
+      "Cerrado",
+      "Mares de Morros",
+      "Amazônico"
+     ],
+     "answer": "Caatinga",
+     "accept": [],
+     "hint": "A vegetação perde as folhas na estação seca.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3zst401marlby",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual domínio ocupa o Planalto Central, com chapadões, clima tropical com estação seca e árvores de troncos retorcidos?",
+     "options": [
+      "Cerrado",
+      "Caatinga",
+      "Araucárias",
+      "Pradarias"
+     ],
+     "answer": "Cerrado",
+     "accept": [],
+     "hint": "É o domínio onde fica Brasília.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kugfkt1idcdxt",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O domínio dos Mares de Morros tem relevo de morros arredondados e era coberto originalmente por qual vegetação?",
+     "options": [
+      "Mata Atlântica",
+      "Caatinga",
+      "Campos",
+      "Mata de Araucárias"
+     ],
+     "answer": "Mata Atlântica",
+     "accept": [],
+     "hint": "É a floresta da faixa litorânea e serras do Sudeste.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13xe03m1vrhp2c",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Que nome recebem os morros arredondados típicos do domínio dos Mares de Morros?",
+     "options": [
+      "Meias-laranjas",
+      "Chapadas",
+      "Coxilhas",
+      "Inselbergs"
+     ],
+     "answer": "Meias-laranjas",
+     "accept": [],
+     "hint": "O formato lembra uma fruta cortada ao meio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13hp8n1md6nn4",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual domínio se localiza nos planaltos do Sul, com clima subtropical, invernos frios e pinheiros?",
+     "options": [
+      "Araucárias",
+      "Pradarias",
+      "Cerrado",
+      "Mares de Morros"
+     ],
+     "answer": "Araucárias",
+     "accept": [],
+     "hint": "O pinheiro-do-paraná dá nome ao domínio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqd71k51gbyrvy",
+     "subject": "bss",
+     "type": "mc",
+     "q": "No extremo sul do Rio Grande do Sul, o domínio das Pradarias é marcado por colinas suaves chamadas:",
+     "options": [
+      "coxilhas",
+      "chapadas",
+      "cuestas",
+      "meias-laranjas"
+     ],
+     "answer": "coxilhas",
+     "accept": [],
+     "hint": "É o relevo típico dos pampas gaúchos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fg76qo1y8m4sw",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual destas áreas é considerada uma faixa de transição, e não um domínio morfoclimático?",
+     "options": [
+      "Pantanal",
+      "Cerrado",
+      "Caatinga",
+      "Amazônico"
+     ],
+     "answer": "Pantanal",
+     "accept": [],
+     "hint": "É uma planície que mistura elementos de vários domínios.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rko5gf9jawfw7",
+     "subject": "bss",
+     "type": "mc",
+     "q": "A Mata dos Cocais, com babaçu e carnaúba, é uma faixa de transição entre quais domínios?",
+     "options": [
+      "Amazônico, Caatinga e Cerrado",
+      "Araucárias e Pradarias",
+      "Mares de Morros e Pradarias",
+      "Cerrado e Araucárias"
+     ],
+     "answer": "Amazônico, Caatinga e Cerrado",
+     "accept": [],
+     "hint": "Fica principalmente no Maranhão e no Piauí.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i09wan1lrsah2",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Por que muitas plantas da Caatinga perdem as folhas na estação seca?",
+     "options": [
+      "Para reduzir a perda de água pela transpiração",
+      "Porque o solo é muito úmido",
+      "Para atrair mais animais",
+      "Por causa do frio intenso"
+     ],
+     "answer": "Para reduzir a perda de água pela transpiração",
+     "accept": [],
+     "hint": "Pense em economia de água.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10775ms260tta",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual domínio morfoclimático foi o mais devastado ao longo da história do Brasil, restando pequena parte de sua vegetação original?",
+     "options": [
+      "Mares de Morros",
+      "Amazônico",
+      "Caatinga",
+      "Pradarias"
+     ],
+     "answer": "Mares de Morros",
+     "accept": [],
+     "hint": "É onde se concentram as maiores cidades do país.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmoel6vsahcw6",
+     "subject": "bss",
+     "type": "open",
+     "q": "Explique a relação entre clima, relevo e vegetação no domínio do Cerrado.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Fale da estação seca, dos chapadões e das raízes profundas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhv27ko87bgly",
+     "subject": "bss",
+     "type": "open",
+     "q": "Por que a ideia de faixas de transição é importante para entender os domínios morfoclimáticos?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense se a natureza muda de forma brusca ou gradual.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus": {
+   "topic": "Environmental concerns: externalities and sustainable development",
+   "questions": [
+    {
+     "id": "r1fys9pw1n0yrmn",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes the costs or benefits of a business activity that affect third parties, not the business or its customers?",
+     "options": [],
+     "answer": "externalities",
+     "accept": [
+      "externality",
+      "external costs and benefits"
+     ],
+     "hint": "They are \"outside\" the transaction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc8myj11kei416",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is an example of an external cost?",
+     "options": [
+      "Noise from a factory disturbing local residents",
+      "The wages a factory pays its workers",
+      "The cost of raw materials",
+      "Rent paid for a warehouse"
+     ],
+     "answer": "Noise from a factory disturbing local residents",
+     "accept": [],
+     "hint": "Who pays the cost? Not the business.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1npy34yjl9zww",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is an example of an external benefit?",
+     "options": [
+      "A new train station reducing traffic jams for local residents",
+      "A firm earning higher profits",
+      "Workers receiving a bonus",
+      "A business paying less tax"
+     ],
+     "answer": "A new train station reducing traffic jams for local residents",
+     "accept": [],
+     "hint": "Look for a benefit to people outside the business.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t3aujq1lw020h",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is a private cost to a business?",
+     "options": [
+      "The cost of buying machinery",
+      "Air pollution in the local area",
+      "Damage to wildlife habitats",
+      "Increased traffic congestion"
+     ],
+     "answer": "The cost of buying machinery",
+     "accept": [],
+     "hint": "Private costs are paid by the business itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxwpit4jc2es9",
+     "subject": "bus",
+     "type": "short",
+     "q": "What is the term for development that meets the needs of the present without reducing the ability of future generations to meet their needs?",
+     "options": [],
+     "answer": "sustainable development",
+     "accept": [
+      "Sustainable development"
+     ],
+     "hint": "It is about the long term.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4o50zqrfr30j",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which action by a business best supports sustainable development?",
+     "options": [
+      "Using renewable energy and recycling waste",
+      "Increasing output by using more fossil fuels",
+      "Dumping waste in a river to reduce costs",
+      "Cutting down forests for cheaper wood"
+     ],
+     "answer": "Using renewable energy and recycling waste",
+     "accept": [],
+     "hint": "Think about future generations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnxzzhh4c5kht",
+     "subject": "bus",
+     "type": "short",
+     "q": "What name is given to groups of people who try to influence business and government decisions, for example on the environment?",
+     "options": [],
+     "answer": "pressure groups",
+     "accept": [
+      "pressure group"
+     ],
+     "hint": "They put \"pressure\" on decision makers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rchgj3r1r9x5gz",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which method might a pressure group use to influence a business?",
+     "options": [
+      "Organising a consumer boycott",
+      "Setting the business's prices",
+      "Paying the business's taxes",
+      "Choosing the business's managers"
+     ],
+     "answer": "Organising a consumer boycott",
+     "accept": [],
+     "hint": "Think about how consumers can harm sales.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzy20cxvnzr1i",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might a pressure group campaign be successful?",
+     "options": [
+      "It gets wide media coverage and hurts the firm's sales and image",
+      "The firm has no competitors",
+      "The campaign has very few supporters",
+      "The product has no substitutes"
+     ],
+     "answer": "It gets wide media coverage and hurts the firm's sales and image",
+     "accept": [],
+     "hint": "Consider reputation and revenue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bd3cst1po8w4r",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which government measure aims to reduce pollution by businesses?",
+     "options": [
+      "Fines for exceeding pollution limits",
+      "Lowering taxes on fuel",
+      "Removing environmental laws",
+      "Subsidising coal power stations"
+     ],
+     "answer": "Fines for exceeding pollution limits",
+     "accept": [],
+     "hint": "Look for a penalty.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9pbk191ar26xa",
+     "subject": "bus",
+     "type": "mc",
+     "q": "How can a tax on pollution reduce external costs?",
+     "options": [
+      "It makes polluting more expensive, so firms have an incentive to pollute less",
+      "It bans all production",
+      "It gives firms more money to spend",
+      "It lowers firms' costs"
+     ],
+     "answer": "It makes polluting more expensive, so firms have an incentive to pollute less",
+     "accept": [],
+     "hint": "Think about incentives.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1thkzdf19fneem",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is a possible disadvantage for a business of becoming more environmentally friendly?",
+     "options": [
+      "Higher costs in the short term",
+      "A better reputation with consumers",
+      "Attracting environmentally aware customers",
+      "Avoiding fines"
+     ],
+     "answer": "Higher costs in the short term",
+     "accept": [],
+     "hint": "Green technology often needs investment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ky7rr719s89z5",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is the social cost of an activity?",
+     "options": [
+      "Private costs plus external costs",
+      "Private costs minus external costs",
+      "External benefits only",
+      "Total revenue minus total costs"
+     ],
+     "answer": "Private costs plus external costs",
+     "accept": [],
+     "hint": "It is the full cost to society.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7glkyusfyp47",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might a business choose to act in an environmentally responsible way even when the law does not require it?",
+     "options": [
+      "To improve its brand image and attract customers",
+      "To increase its external costs",
+      "To reduce its sales",
+      "To avoid paying wages"
+     ],
+     "answer": "To improve its brand image and attract customers",
+     "accept": [],
+     "hint": "Consider marketing and reputation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwu6cql1o7kh0o",
+     "subject": "bus",
+     "type": "open",
+     "q": "A company plans to build a new factory near a town. Explain two external costs and one external benefit of this decision.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about pollution, traffic, jobs and local businesses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7bis98tr77o2",
+     "subject": "bus",
+     "type": "open",
+     "q": "Discuss whether a business should always choose the cheapest method of production even if it causes pollution.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider costs, profits, pressure groups, laws and reputation, then reach a conclusion.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem": {
+   "topic": "Experimental design: apparatus and measurement",
+   "questions": [
+    {
+     "id": "r1u5mcy34301ec",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which apparatus is most suitable for measuring the time taken for a reaction?",
+     "options": [
+      "Stopwatch",
+      "Thermometer",
+      "Balance",
+      "Burette"
+     ],
+     "answer": "Stopwatch",
+     "accept": [],
+     "hint": "Time needs a timer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfu56om1i3x7lt",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which apparatus is used to measure the mass of a solid?",
+     "options": [
+      "Balance",
+      "Measuring cylinder",
+      "Pipette",
+      "Thermometer"
+     ],
+     "answer": "Balance",
+     "accept": [],
+     "hint": "Mass is measured in grams.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rclfypdpehu8q",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which apparatus measures an exact fixed volume of 25.0 cm³ of solution most accurately?",
+     "options": [
+      "Volumetric pipette",
+      "Beaker",
+      "Measuring cylinder",
+      "Conical flask"
+     ],
+     "answer": "Volumetric pipette",
+     "accept": [],
+     "hint": "It is used to transfer a fixed volume in titrations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rczvhmuw4in35",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which apparatus is used to add a variable volume of acid accurately during a titration?",
+     "options": [
+      "Burette",
+      "Beaker",
+      "Test tube",
+      "Funnel"
+     ],
+     "answer": "Burette",
+     "accept": [],
+     "hint": "It has a tap and a scale.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12oy3i6erekju",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which apparatus is best for collecting and measuring the volume of a gas produced in a reaction?",
+     "options": [
+      "Gas syringe",
+      "Pipette",
+      "Burette",
+      "Evaporating basin"
+     ],
+     "answer": "Gas syringe",
+     "accept": [],
+     "hint": "It has a plunger that moves out as gas is produced.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kv0s8l3q5n8n",
+     "subject": "chem",
+     "type": "short",
+     "q": "What apparatus is used to measure temperature?",
+     "options": [],
+     "answer": "thermometer",
+     "accept": [
+      "a thermometer",
+      "Thermometer"
+     ],
+     "hint": "It often contains a liquid that expands.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i773071lqfm1e",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which piece of apparatus gives the least accurate measurement of the volume of a liquid?",
+     "options": [
+      "Beaker",
+      "Burette",
+      "Volumetric pipette",
+      "Measuring cylinder"
+     ],
+     "answer": "Beaker",
+     "accept": [],
+     "hint": "Its markings are only approximate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7213l284avbj",
+     "subject": "chem",
+     "type": "short",
+     "q": "What do we call the variable that is deliberately changed in an experiment?",
+     "options": [],
+     "answer": "independent variable",
+     "accept": [
+      "independent",
+      "the independent variable"
+     ],
+     "hint": "It does not depend on the others.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19awnkx1uc8jvr",
+     "subject": "chem",
+     "type": "short",
+     "q": "What do we call the variable that is measured in an experiment?",
+     "options": [],
+     "answer": "dependent variable",
+     "accept": [
+      "dependent",
+      "the dependent variable"
+     ],
+     "hint": "Its value depends on the changed variable.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xq71cm4hta3b",
+     "subject": "chem",
+     "type": "mc",
+     "q": "A student investigates how temperature affects the rate of a reaction between magnesium and acid. Which must be kept the same?",
+     "options": [
+      "Concentration and volume of acid",
+      "Temperature of the acid",
+      "Time taken for the reaction",
+      "Volume of gas produced"
+     ],
+     "answer": "Concentration and volume of acid",
+     "accept": [],
+     "hint": "These are control variables.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3jp90w8ulikd",
+     "subject": "chem",
+     "type": "num",
+     "q": "A burette reads 1.20 cm³ at the start of a titration and 24.65 cm³ at the end. What volume, in cm³, was added? Give your answer to 2 decimal places.",
+     "options": [],
+     "answer": "23.45",
+     "accept": [],
+     "hint": "Subtract the start reading from the end reading.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzwkdhx12uemui",
+     "subject": "chem",
+     "type": "mc",
+     "q": "To what precision is a burette normally read?",
+     "options": [
+      "0.05 cm³",
+      "1 cm³",
+      "5 cm³",
+      "0.5 cm³"
+     ],
+     "answer": "0.05 cm³",
+     "accept": [],
+     "hint": "Readings end in .00 or .05.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rhu8mmh2zygb",
+     "subject": "chem",
+     "type": "mc",
+     "q": "When reading the volume in a measuring cylinder, where should the eye be positioned?",
+     "options": [
+      "Level with the bottom of the meniscus",
+      "Above the top of the liquid",
+      "Below the base of the cylinder",
+      "Level with the top of the meniscus edge"
+     ],
+     "answer": "Level with the bottom of the meniscus",
+     "accept": [],
+     "hint": "This avoids parallax error.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxyvw2zbehw27",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is it better to repeat a titration until concordant results are obtained?",
+     "options": [
+      "To check results are reliable and calculate a mean",
+      "To use up all the acid",
+      "To make the reaction faster",
+      "To change the independent variable"
+     ],
+     "answer": "To check results are reliable and calculate a mean",
+     "accept": [],
+     "hint": "Concordant means close together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g4q1fm5ox696",
+     "subject": "chem",
+     "type": "open",
+     "q": "A student measures the time for a marble chip to react with acid by watching when bubbles stop. Suggest two improvements to make the method more accurate.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about measuring the gas or mass instead, and repeating.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri9xc824w9kox",
+     "subject": "chem",
+     "type": "open",
+     "q": "Describe how you would use a balance to follow the rate of reaction between calcium carbonate and hydrochloric acid.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention mass loss, a cotton wool plug, readings at regular time intervals and a stopwatch.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
