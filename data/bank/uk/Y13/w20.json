@@ -5790,6 +5790,2610 @@
      "errors": []
     }
    ]
+  },
+  "phys-sl": {
+   "topic": "Synthesis: fields (theme D)",
+   "questions": [
+    {
+     "id": "r105zhog2qpesy",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Gravitational field strength at a point is defined as the…",
+     "options": [
+      "force per unit mass on a small test mass",
+      "force per unit charge on a test charge",
+      "energy per unit mass",
+      "mass per unit volume"
+     ],
+     "answer": "force per unit mass on a small test mass",
+     "accept": [],
+     "hint": "Think about what g measures: what is the force acting on, per what?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnr2bl6a1psta",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which is the SI unit of electric field strength?",
+     "options": [
+      "N C⁻¹",
+      "N kg⁻¹",
+      "C N⁻¹",
+      "J kg⁻¹"
+     ],
+     "answer": "N C⁻¹",
+     "accept": [],
+     "hint": "Electric field strength is force divided by charge.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1en2dml16k06lk",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Newton's law of gravitation and Coulomb's law are both examples of which kind of relationship?",
+     "options": [
+      "Inverse-square law",
+      "Linear law",
+      "Exponential decay",
+      "Inverse law"
+     ],
+     "answer": "Inverse-square law",
+     "accept": [],
+     "hint": "Look at how the force depends on the separation r.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tka6f51rpxufz",
+     "subject": "phys",
+     "type": "mc",
+     "q": "State one key difference between gravitational and electric forces.",
+     "options": [
+      "Gravitational forces are only attractive; electric forces can attract or repel",
+      "Electric forces are only attractive; gravitational forces can repel",
+      "Only gravitational forces obey an inverse-square law",
+      "Only electric forces act at a distance"
+     ],
+     "answer": "Gravitational forces are only attractive; electric forces can attract or repel",
+     "accept": [],
+     "hint": "Is there such a thing as 'negative mass' in everyday physics?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "res4wtt1u50r04",
+     "subject": "phys",
+     "type": "num",
+     "q": "A planet has mass 6.0 × 10²⁴ kg and radius 6.4 × 10⁶ m. Calculate the gravitational field strength at its surface in N kg⁻¹, to 2 significant figures. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+     "options": [],
+     "answer": "9.8",
+     "accept": [],
+     "hint": "Use g = GM/r² and remember to square the radius.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uqrdzj1q0e1n1",
+     "subject": "phys",
+     "type": "num",
+     "q": "Two point charges of +2.0 μC and +3.0 μC are 0.30 m apart. Calculate the magnitude of the electric force between them in newtons, to 2 significant figures. (k = 8.99 × 10⁹ N m² C⁻²)",
+     "options": [],
+     "answer": "0.60",
+     "accept": [],
+     "hint": "Use F = kq₁q₂/r²; convert μC to C first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xlz310lqb1u",
+     "subject": "phys",
+     "type": "num",
+     "q": "A satellite moves in a circular orbit of radius 7.0 × 10⁶ m around a planet of mass 6.0 × 10²⁴ kg. Calculate its orbital speed in km s⁻¹, to 2 significant figures. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+     "options": [],
+     "answer": "7.6",
+     "accept": [],
+     "hint": "Gravity provides the centripetal force: GMm/r² = mv²/r.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10w5qsrmrx12w",
+     "subject": "phys",
+     "type": "num",
+     "q": "Two parallel plates 0.040 m apart have a potential difference of 200 V between them. Calculate the electric field strength between the plates in V m⁻¹.",
+     "options": [],
+     "answer": "5000",
+     "accept": [],
+     "hint": "For a uniform field, E = V/d.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rain0a52ol1hl",
+     "subject": "phys",
+     "type": "num",
+     "q": "A charge of 1.6 × 10⁻¹⁹ C moves at 2.0 × 10⁶ m s⁻¹ perpendicular to a uniform magnetic field of 0.50 T. Calculate the magnetic force on it. Give your answer as a number of units of 10⁻¹³ N.",
+     "options": [],
+     "answer": "1.6",
+     "accept": [],
+     "hint": "Use F = qvB when the velocity is perpendicular to the field.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rat66s27ieu2t",
+     "subject": "phys",
+     "type": "short",
+     "q": "A charged particle enters a uniform magnetic field moving perpendicular to the field lines. What shape is its path?",
+     "options": [],
+     "answer": "circle",
+     "accept": [
+      "circular",
+      "a circle",
+      "circular path",
+      "circular motion"
+     ],
+     "hint": "The force is always perpendicular to the velocity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yk1ow01kxjwui",
+     "subject": "phys",
+     "type": "mc",
+     "q": "For a charged particle moving in a circle in a uniform magnetic field, r = mv/(qB). If B is doubled and everything else stays the same, the radius…",
+     "options": [
+      "halves",
+      "doubles",
+      "stays the same",
+      "quadruples"
+     ],
+     "answer": "halves",
+     "accept": [],
+     "hint": "Look at where B appears in the equation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roljj2fvxh4f8",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why does a magnetic field do no work on a moving charged particle?",
+     "options": [
+      "The magnetic force is always perpendicular to the velocity",
+      "The magnetic force is always zero",
+      "The particle's charge is too small",
+      "The field is uniform"
+     ],
+     "answer": "The magnetic force is always perpendicular to the velocity",
+     "accept": [],
+     "hint": "Work = Fs cos θ. What is θ here?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r41hcyr1l6muc3",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A satellite is moved from a lower circular orbit to a higher circular orbit. What happens to its total energy?",
+     "options": [
+      "It increases (becomes less negative)",
+      "It decreases (becomes more negative)",
+      "It stays the same",
+      "It becomes zero"
+     ],
+     "answer": "It increases (becomes less negative)",
+     "accept": [],
+     "hint": "Energy must be supplied to move it further from the planet.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bydsv3fther6",
+     "subject": "phys",
+     "type": "short",
+     "q": "What is the name of the minimum speed an object needs at a planet's surface to escape its gravitational field without further propulsion?",
+     "options": [],
+     "answer": "escape speed",
+     "accept": [
+      "escape velocity"
+     ],
+     "hint": "It comes from setting kinetic energy equal to the magnitude of gravitational potential energy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj3yu6h1ok7kkt",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain why both a satellite in a circular orbit and a charged particle in a uniform magnetic field move at constant speed.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare the direction of the force with the direction of motion in each case.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ddi2ky7sznmt",
+     "subject": "phys",
+     "type": "open",
+     "q": "Outline one similarity and one difference between the field lines around a planet and the field lines around a negative point charge.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the shape and direction of the lines, and what creates each field.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-hl": {
+   "topic": "Evaluating quantitative studies — HL: inferential statistics and significance",
+   "questions": [
+    {
+     "id": "r18kdklg1m75l0x",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which of these is a threat to internal validity in an experiment?",
+     "options": [
+      "Confounding variables",
+      "A large sample",
+      "Random allocation",
+      "Standardised instructions"
+     ],
+     "answer": "Confounding variables",
+     "accept": [],
+     "hint": "Internal validity is about whether the IV really caused the change in the DV.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1czt2m71hmge5i",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Ecological validity refers to…",
+     "options": [
+      "the extent to which findings apply to real-life settings",
+      "whether a test gives consistent results",
+      "whether the sample represents the population",
+      "whether the IV caused the change in the DV"
+     ],
+     "answer": "the extent to which findings apply to real-life settings",
+     "accept": [],
+     "hint": "Think about the 'environment' of the study.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ne9j7883s9ja",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A study finds a strong positive correlation between two variables. What can it NOT establish?",
+     "options": [
+      "Cause and effect",
+      "That a relationship exists",
+      "The direction of the relationship",
+      "The strength of the relationship"
+     ],
+     "answer": "Cause and effect",
+     "accept": [],
+     "hint": "A third variable could explain both.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vu6dtqlirrvm",
+     "subject": "psych",
+     "type": "short",
+     "q": "What is the name of the hypothesis that predicts no difference or no relationship?",
+     "options": [],
+     "answer": "null hypothesis",
+     "accept": [
+      "null",
+      "H0",
+      "H₀",
+      "the null hypothesis"
+     ],
+     "hint": "It is the hypothesis a significance test tries to reject.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y94nc31zlyzt",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A result is reported as p < 0.05. What does this mean?",
+     "options": [
+      "There is less than a 5% probability of getting results like these if the null hypothesis were true",
+      "There is a 95% chance the hypothesis is true",
+      "5% of participants showed the effect",
+      "The effect size is small"
+     ],
+     "answer": "There is less than a 5% probability of getting results like these if the null hypothesis were true",
+     "accept": [],
+     "hint": "The p-value is a probability calculated assuming no real effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tpn8jt1lk7ad7",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A Type I error happens when a researcher…",
+     "options": [
+      "rejects a null hypothesis that is actually true",
+      "accepts a null hypothesis that is actually false",
+      "uses the wrong sample size",
+      "miscalculates the mean"
+     ],
+     "answer": "rejects a null hypothesis that is actually true",
+     "accept": [],
+     "hint": "It is sometimes called a 'false positive'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf92jp811s096v",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A Type II error happens when a researcher…",
+     "options": [
+      "fails to reject a null hypothesis that is actually false",
+      "rejects a null hypothesis that is actually true",
+      "uses a one-tailed test",
+      "reports an effect size"
+     ],
+     "answer": "fails to reject a null hypothesis that is actually false",
+     "accept": [],
+     "hint": "It is sometimes called a 'false negative'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1koh3o31rjlvfh",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which danger increases if a researcher uses a stricter significance level such as p < 0.01 instead of p < 0.05?",
+     "options": [
+      "Type II error",
+      "Type I error",
+      "Demand characteristics",
+      "Order effects"
+     ],
+     "answer": "Type II error",
+     "accept": [],
+     "hint": "A stricter level makes it harder to reject the null hypothesis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcl08yo1vxijd9",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does an effect size tell a researcher?",
+     "options": [
+      "How large the difference or relationship is",
+      "Whether the result is due to chance",
+      "How many participants were used",
+      "Whether the study was ethical"
+     ],
+     "answer": "How large the difference or relationship is",
+     "accept": [],
+     "hint": "Significance and size are not the same thing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re8kb0e1ciivty",
+     "subject": "psych",
+     "type": "mc",
+     "q": "By common convention, a Cohen's d of 0.8 is considered…",
+     "options": [
+      "large",
+      "small",
+      "medium",
+      "negligible"
+     ],
+     "answer": "large",
+     "accept": [],
+     "hint": "The usual benchmarks are 0.2, 0.5 and 0.8.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruc21mf1869hj1",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which test is suitable for comparing two independent groups when the data are ordinal?",
+     "options": [
+      "Mann-Whitney U test",
+      "Wilcoxon signed-rank test",
+      "Pearson's r",
+      "Chi-squared test"
+     ],
+     "answer": "Mann-Whitney U test",
+     "accept": [],
+     "hint": "Look for the test designed for independent samples, not related ones.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4o6j9u1rc4uvy",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which test is suitable for a repeated measures design with ordinal data?",
+     "options": [
+      "Wilcoxon signed-rank test",
+      "Mann-Whitney U test",
+      "Chi-squared test",
+      "Spearman's rho"
+     ],
+     "answer": "Wilcoxon signed-rank test",
+     "accept": [],
+     "hint": "The same participants do both conditions, so the data are related.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6sde9jnx9pyd",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes participants changing their behaviour because they guess the aim of a study?",
+     "options": [],
+     "answer": "demand characteristics",
+     "accept": [
+      "demand characteristic"
+     ],
+     "hint": "The participants respond to cues about what the researcher 'demands'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r197hysbacer8r",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A study with 10,000 participants finds a statistically significant difference with d = 0.05. What is the best evaluation?",
+     "options": [
+      "The result is significant but the effect is too small to matter much in practice",
+      "The result is both significant and very important",
+      "The result must be a Type I error",
+      "The sample is too small to draw conclusions"
+     ],
+     "answer": "The result is significant but the effect is too small to matter much in practice",
+     "accept": [],
+     "hint": "Very large samples can make tiny effects significant.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9nmydz4ek3pu",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain why a statistically significant result does not necessarily mean that a finding is important.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Bring in effect size and sample size in your explanation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8o4x4nvjqw2s",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate the use of a laboratory experiment to study memory, with reference to validity.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider both internal and ecological validity, and give a balanced judgement.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-sl": {
+   "topic": "Research methods revisited: evaluating quantitative studies",
+   "questions": [
+    {
+     "id": "r15u1u1wkd5hv2",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In an experiment, the independent variable (IV) is the variable that is…",
+     "options": [
+      "manipulated by the researcher",
+      "measured by the researcher",
+      "kept constant",
+      "caused by the DV"
+     ],
+     "answer": "manipulated by the researcher",
+     "accept": [],
+     "hint": "Think about what the researcher changes on purpose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rre3wc21pud1bp",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In an experiment, the dependent variable (DV) is the variable that is…",
+     "options": [
+      "measured",
+      "manipulated",
+      "ignored",
+      "randomly allocated"
+     ],
+     "answer": "measured",
+     "accept": [],
+     "hint": "It 'depends' on the IV.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g9mlqeaa4atl",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Random allocation to conditions mainly helps to reduce…",
+     "options": [
+      "the effect of participant variables",
+      "order effects",
+      "demand characteristics",
+      "the cost of the study"
+     ],
+     "answer": "the effect of participant variables",
+     "accept": [],
+     "hint": "It spreads individual differences evenly across groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrt318n1fv5d3s",
+     "subject": "psych",
+     "type": "short",
+     "q": "In an independent samples design, how many conditions does each participant take part in?",
+     "options": [],
+     "answer": "one",
+     "accept": [
+      "1"
+     ],
+     "hint": "Each group experiences something different.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1paj78afnfhhj",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Order effects such as practice and fatigue are a problem in which design?",
+     "options": [
+      "Repeated measures",
+      "Independent samples",
+      "Matched pairs",
+      "Naturalistic observation"
+     ],
+     "answer": "Repeated measures",
+     "accept": [],
+     "hint": "Which design asks the same people to do all conditions?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8h17n1iju09s",
+     "subject": "psych",
+     "type": "short",
+     "q": "What technique varies the order of conditions between participants to reduce order effects?",
+     "options": [],
+     "answer": "counterbalancing",
+     "accept": [
+      "counter-balancing",
+      "counterbalance"
+     ],
+     "hint": "Half do A then B; half do B then A.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rkslor1asyuxm",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A correlation coefficient of −0.85 shows…",
+     "options": [
+      "a strong negative correlation",
+      "a weak negative correlation",
+      "a strong positive correlation",
+      "no correlation"
+     ],
+     "answer": "a strong negative correlation",
+     "accept": [],
+     "hint": "Look at the sign and how close the number is to 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16kzph0nr64f8",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which measure of central tendency is most affected by extreme scores?",
+     "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+     ],
+     "answer": "Mean",
+     "accept": [],
+     "hint": "Which one uses every value in its calculation?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3epyn5121f7tm",
+     "subject": "psych",
+     "type": "num",
+     "q": "Calculate the mean of these scores: 4, 6, 8, 10, 12.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Add the scores and divide by how many there are.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14o12otp2l3u2",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does the standard deviation show?",
+     "options": [
+      "How spread out scores are around the mean",
+      "The most common score",
+      "The middle score",
+      "Whether the result is significant"
+     ],
+     "answer": "How spread out scores are around the mean",
+     "accept": [],
+     "hint": "It is a measure of dispersion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u0cm3bxozzpx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "To operationalise a variable means to…",
+     "options": [
+      "define it in a way that can be measured",
+      "remove it from the study",
+      "choose participants randomly",
+      "publish the results"
+     ],
+     "answer": "define it in a way that can be measured",
+     "accept": [],
+     "hint": "Think about how 'stress' could become a number.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c5o1pzrs0k3",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which procedure best reduces both researcher bias and participant expectations?",
+     "options": [
+      "Double-blind procedure",
+      "Single-blind procedure",
+      "Opportunity sampling",
+      "Repeated measures design"
+     ],
+     "answer": "Double-blind procedure",
+     "accept": [],
+     "hint": "Neither the participants nor the person collecting data knows the condition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqerdqrg1o33c",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A study used only university students from one city. Which limitation is most likely?",
+     "options": [
+      "Limited generalisation from the sample to the wider population",
+      "Low internal validity",
+      "Order effects",
+      "Too many confounding variables controlled"
+     ],
+     "answer": "Limited generalisation from the sample to the wider population",
+     "accept": [],
+     "hint": "Ask who the results can be applied to.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mwuzdw1xtdrjz",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A correlational study finds that teenagers with more evening screen time tend to sleep less. Which conclusion is appropriate?",
+     "options": [
+      "Teenagers with more evening screen time tend to sleep less",
+      "Screen time causes teenagers to sleep less",
+      "Sleeping less causes more screen time",
+      "Screens have no effect on sleep"
+     ],
+     "answer": "Teenagers with more evening screen time tend to sleep less",
+     "accept": [],
+     "hint": "Correlation describes a relationship, not a cause.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwx6z7019ghida",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain one strength and one limitation of using a field experiment in psychology.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about realism and control.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iw1bc513a3uj0",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain why correlational studies cannot show cause and effect, using an example.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider direction and third variables.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Discurso direto, indireto e indireto livre",
+   "questions": [
+    {
+     "id": "r1ovej261ivvjpw",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em qual frase há discurso direto?",
+     "options": [
+      "— Estou cansada — disse Ana.",
+      "Ana disse que estava cansada.",
+      "Ana estava cansada naquele dia.",
+      "Cansada, Ana foi dormir cedo."
+     ],
+     "answer": "— Estou cansada — disse Ana.",
+     "accept": [],
+     "hint": "Procure a fala reproduzida exatamente como o personagem a disse.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8pza0e1gxjx68",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que caracteriza o discurso indireto?",
+     "options": [
+      "O narrador reproduz a fala com suas próprias palavras, geralmente com verbo de elocução e “que”",
+      "A fala aparece entre travessões, com as palavras exatas do personagem",
+      "A voz do narrador se mistura à do personagem sem marcas",
+      "O personagem conversa diretamente com o leitor"
+     ],
+     "answer": "O narrador reproduz a fala com suas próprias palavras, geralmente com verbo de elocução e “que”",
+     "accept": [],
+     "hint": "Pense em “Ele disse que…”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yku0rnpm2klx",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chamam verbos como “dizer”, “perguntar” e “responder”, que introduzem falas?",
+     "options": [],
+     "answer": "verbos dicendi",
+     "accept": [
+      "verbos de elocução",
+      "dicendi",
+      "verbo dicendi",
+      "verbo de elocução",
+      "verbos de dizer"
+     ],
+     "hint": "O nome vem do latim e significa “de dizer”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10h25gx68a2p4",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a transposição correta para o discurso indireto? “— Estou com fome — disse o menino.”",
+     "options": [
+      "O menino disse que estava com fome.",
+      "O menino disse que estou com fome.",
+      "O menino disse: estava com fome.",
+      "O menino disse que esteve com fome amanhã."
+     ],
+     "answer": "O menino disse que estava com fome.",
+     "accept": [],
+     "hint": "O presente do indicativo costuma passar para o pretérito imperfeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvoifqq91z1cy",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a transposição correta? “— Eu vou amanhã — disse Caio.”",
+     "options": [
+      "Caio disse que iria no dia seguinte.",
+      "Caio disse que eu vou amanhã.",
+      "Caio disse que vai ir amanhã.",
+      "Caio disse que foi no dia anterior."
+     ],
+     "answer": "Caio disse que iria no dia seguinte.",
+     "accept": [],
+     "hint": "Mude a pessoa, o tempo verbal e a expressão de tempo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16m9bza51tsnj",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na passagem do discurso direto para o indireto, o advérbio “hoje” costuma virar…",
+     "options": [
+      "naquele dia",
+      "amanhã",
+      "agora",
+      "hoje mesmo"
+     ],
+     "answer": "naquele dia",
+     "accept": [],
+     "hint": "O ponto de referência deixa de ser o momento da fala.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ricpb4s1ddp82y",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na passagem do discurso direto para o indireto, o advérbio “aqui” costuma virar…",
+     "options": [
+      "lá",
+      "cá",
+      "aqui",
+      "agora"
+     ],
+     "answer": "lá",
+     "accept": [],
+     "hint": "O lugar passa a ser visto de longe, pelo narrador.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vzqiqj4ancag",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a transposição correta? “— Você vem à festa? — perguntou Lia a Rui.”",
+     "options": [
+      "Lia perguntou a Rui se ele iria à festa.",
+      "Lia perguntou a Rui que você vem à festa.",
+      "Lia perguntou a Rui: se ele vem à festa.",
+      "Lia perguntou a Rui se eu iria à festa."
+     ],
+     "answer": "Lia perguntou a Rui se ele iria à festa.",
+     "accept": [],
+     "hint": "Perguntas sem pronome interrogativo são introduzidas por “se”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhngpow1576qg2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a transposição correta? “— Feche a porta! — pediu a avó ao neto.”",
+     "options": [
+      "A avó pediu ao neto que fechasse a porta.",
+      "A avó pediu ao neto que feche a porta.",
+      "A avó pediu ao neto que fechava a porta.",
+      "A avó pediu: feche a porta."
+     ],
+     "answer": "A avó pediu ao neto que fechasse a porta.",
+     "accept": [],
+     "hint": "O imperativo passa para o pretérito imperfeito do subjuntivo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rub5yucr4e549",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que caracteriza o discurso indireto livre?",
+     "options": [
+      "A fala ou o pensamento do personagem se mistura à narração, sem verbo de elocução nem travessão",
+      "A fala aparece entre aspas, com verbo de elocução",
+      "O narrador reproduz a fala usando “que” ou “se”",
+      "O personagem narra a própria história em primeira pessoa"
+     ],
+     "answer": "A fala ou o pensamento do personagem se mistura à narração, sem verbo de elocução nem travessão",
+     "accept": [],
+     "hint": "As vozes do narrador e do personagem se fundem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr58rh310rubot",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Que tipo de discurso aparece no trecho? “Marta olhou o relógio. Meu Deus, atrasada de novo! Pegou a bolsa e saiu correndo.”",
+     "options": [
+      "Indireto livre",
+      "Direto",
+      "Indireto",
+      "Nenhum"
+     ],
+     "answer": "Indireto livre",
+     "accept": [],
+     "hint": "A exclamação é de quem: do narrador ou da personagem? Há marcas de fala?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17vvyd9xigul4",
+     "subject": "pt",
+     "type": "short",
+     "q": "Que sinal de pontuação costuma marcar o início da fala no discurso direto em narrativas brasileiras?",
+     "options": [],
+     "answer": "travessão",
+     "accept": [
+      "o travessão"
+     ],
+     "hint": "É um traço mais longo que o hífen.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rfu43zfr00xd",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é um efeito típico do discurso direto na narrativa?",
+     "options": [
+      "Dar vivacidade e mostrar a fala do personagem como teria sido dita",
+      "Esconder o que o personagem disse",
+      "Acelerar a narrativa resumindo conversas",
+      "Eliminar a presença do narrador"
+     ],
+     "answer": "Dar vivacidade e mostrar a fala do personagem como teria sido dita",
+     "accept": [],
+     "hint": "Pense no efeito de “ouvir” o personagem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1anplee1jkzq8",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é um efeito típico do discurso indireto livre?",
+     "options": [
+      "Aproximar o leitor dos pensamentos e emoções do personagem",
+      "Tornar a narrativa mais distante e objetiva",
+      "Marcar claramente quem está falando",
+      "Substituir o narrador por um diálogo teatral"
+     ],
+     "answer": "Aproximar o leitor dos pensamentos e emoções do personagem",
+     "accept": [],
+     "hint": "O leitor entra na “cabeça” do personagem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbdvcvi131b93q",
+     "subject": "pt",
+     "type": "open",
+     "q": "Transforme em discurso indireto: “— Nós chegamos ontem — explicaram os primos.”",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Atenção à pessoa do verbo, ao tempo verbal e à palavra “ontem”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r172h4ltpkkge0",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique por que um autor pode preferir o discurso indireto livre ao discurso direto para revelar os pensamentos de um personagem.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no ritmo da narrativa e na proximidade com o personagem.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-hl": {
+   "topic": "Prova 2 com tempo marcado",
+   "questions": [
+    {
+     "id": "r71sb5lhsdv1f",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Na Prova 2 de Língua A: Literatura, quantas obras o aluno deve comparar na resposta?",
+     "options": [
+      "Duas",
+      "Uma",
+      "Três",
+      "Quatro"
+     ],
+     "answer": "Duas",
+     "accept": [],
+     "hint": "É uma redação comparativa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rszt2m0puhnli",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a duração da Prova 2?",
+     "options": [
+      "1 hora e 45 minutos",
+      "1 hora",
+      "2 horas e 15 minutos",
+      "3 horas"
+     ],
+     "answer": "1 hora e 45 minutos",
+     "accept": [],
+     "hint": "É a mesma duração no NS e no NM.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k6zhda18hx5j8",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Quantas perguntas a Prova 2 oferece para o aluno escolher?",
+     "options": [
+      "Quatro",
+      "Duas",
+      "Seis",
+      "Uma"
+     ],
+     "answer": "Quatro",
+     "accept": [],
+     "hint": "O aluno responde a apenas uma delas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11wea234gqf19",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a pontuação máxima da Prova 2?",
+     "options": [
+      "30",
+      "20",
+      "40",
+      "25"
+     ],
+     "answer": "30",
+     "accept": [],
+     "hint": "Some os critérios: 10 + 10 + 5 + 5.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlew0jg1u7sai1",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O critério B da Prova 2 avalia…",
+     "options": [
+      "análise e avaliação",
+      "linguagem",
+      "foco e organização",
+      "conhecimento do contexto histórico apenas"
+     ],
+     "answer": "análise e avaliação",
+     "accept": [],
+     "hint": "É o critério sobre como as escolhas dos autores constroem sentido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mp8sn61pgaj85",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual critério avalia a estrutura, a coerência e o desenvolvimento das ideias? Escreva o nome do critério.",
+     "options": [],
+     "answer": "foco e organização",
+     "accept": [
+      "critério C",
+      "C",
+      "foco e organizacao"
+     ],
+     "hint": "É o critério C.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mxk8fy1cydrmi",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O aluno pode consultar as obras durante a Prova 2?",
+     "options": [
+      "Não, a prova é feita sem as obras",
+      "Sim, com anotações",
+      "Sim, sem anotações",
+      "Só a obra traduzida"
+     ],
+     "answer": "Não, a prova é feita sem as obras",
+     "accept": [],
+     "hint": "Por isso é importante memorizar citações curtas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkvgjua10xkpg9",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual divisão de tempo é mais equilibrada para a Prova 2?",
+     "options": [
+      "Cerca de 15 min de planejamento, 80 min de escrita e 10 min de revisão",
+      "5 min de planejamento e 100 min de escrita",
+      "40 min de planejamento e 65 min de escrita",
+      "Escrever direto, sem planejar nem revisar"
+     ],
+     "answer": "Cerca de 15 min de planejamento, 80 min de escrita e 10 min de revisão",
+     "accept": [],
+     "hint": "Some os tempos e confira se chegam a 105 minutos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1na9qlu10fon87",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual tese é mais adequada para uma redação comparativa?",
+     "options": [
+      "Ambas as obras retratam o isolamento, mas enquanto uma o apresenta como escolha libertadora, a outra o mostra como punição social.",
+      "As duas obras são muito interessantes e falam de muitas coisas.",
+      "A primeira obra é sobre uma família e a segunda é sobre uma viagem.",
+      "Neste texto vou falar das duas obras que li."
+     ],
+     "answer": "Ambas as obras retratam o isolamento, mas enquanto uma o apresenta como escolha libertadora, a outra o mostra como punição social.",
+     "accept": [],
+     "hint": "Uma boa tese responde à pergunta e já mostra semelhança e diferença.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re5fur4dbnbsv",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual estrutura costuma produzir a comparação mais eficaz?",
+     "options": [
+      "Organizar os parágrafos por aspectos, comparando as duas obras em cada um",
+      "Analisar toda a primeira obra e depois toda a segunda",
+      "Resumir os enredos antes de comparar",
+      "Comparar só na conclusão"
+     ],
+     "answer": "Organizar os parágrafos por aspectos, comparando as duas obras em cada um",
+     "accept": [],
+     "hint": "A comparação deve aparecer ao longo de toda a redação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryy7bvq1hja8sf",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual conector indica contraste entre as obras?",
+     "options": [
+      "ao passo que",
+      "da mesma forma",
+      "além disso",
+      "assim como"
+     ],
+     "answer": "ao passo que",
+     "accept": [],
+     "hint": "Procure o que opõe duas ideias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r39e478wj3m63",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual conector indica semelhança entre as obras?",
+     "options": [
+      "da mesma forma",
+      "no entanto",
+      "por outro lado",
+      "em contrapartida"
+     ],
+     "answer": "da mesma forma",
+     "accept": [],
+     "hint": "Procure o que aproxima duas ideias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o05dsz4om61f",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a afirmação central que a redação defende do início ao fim?",
+     "options": [],
+     "answer": "tese",
+     "accept": [
+      "a tese"
+     ],
+     "hint": "Costuma aparecer no final da introdução.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3jm6lseen4u7",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Na autoavaliação, qual característica indica nível alto no critério A?",
+     "options": [
+      "Interpretação perspicaz, sustentada por referências pertinentes às obras",
+      "Resumo detalhado do enredo das duas obras",
+      "Uso de muitas palavras difíceis",
+      "Biografia completa dos autores"
+     ],
+     "answer": "Interpretação perspicaz, sustentada por referências pertinentes às obras",
+     "accept": [],
+     "hint": "O critério A trata de conhecimento, compreensão e interpretação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r22j29u1xwupis",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Escreva uma tese comparativa para a pergunta “De que modo duas obras estudadas exploram o conflito entre indivíduo e sociedade?”, usando duas obras que você estudou.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mostre uma semelhança e uma diferença na mesma frase.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rtdaq513oag83",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Depois de uma Prova 2 com tempo marcado, descreva duas estratégias concretas para melhorar a comparação na próxima tentativa.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em estrutura, conectores e referências às obras.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-sl": {
+   "topic": "Prova 2 com tempo marcado",
+   "questions": [
+    {
+     "id": "r8qcbal1lp3f49",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que a Prova 2 de Língua A: Literatura pede ao aluno?",
+     "options": [
+      "Uma redação comparativa sobre duas obras estudadas",
+      "Um comentário de um trecho inédito",
+      "Uma apresentação oral",
+      "Um resumo de uma obra"
+     ],
+     "answer": "Uma redação comparativa sobre duas obras estudadas",
+     "accept": [],
+     "hint": "A palavra-chave é “comparar”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbtscym1ityebw",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "No Nível Médio (NM), qual é o peso da Prova 2 na nota final?",
+     "options": [
+      "35%",
+      "20%",
+      "25%",
+      "50%"
+     ],
+     "answer": "35%",
+     "accept": [],
+     "hint": "No NM, há três componentes de avaliação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qdslhyrvgei8",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o nome do critério A da Prova 2?",
+     "options": [
+      "Conhecimento, compreensão e interpretação",
+      "Análise e avaliação",
+      "Foco e organização",
+      "Linguagem"
+     ],
+     "answer": "Conhecimento, compreensão e interpretação",
+     "accept": [],
+     "hint": "É o critério que mostra o quanto você conhece as obras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgqfn3o1oi1iys",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O critério D da Prova 2 avalia…",
+     "options": [
+      "a linguagem: clareza, precisão e registro",
+      "a escolha das obras",
+      "o número de citações",
+      "a extensão do texto"
+     ],
+     "answer": "a linguagem: clareza, precisão e registro",
+     "accept": [],
+     "hint": "Pense em vocabulário, gramática e adequação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rf0sq9a079ae",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "A quantas perguntas o aluno responde na Prova 2?",
+     "options": [],
+     "answer": "uma",
+     "accept": [
+      "1",
+      "apenas uma",
+      "só uma"
+     ],
+     "hint": "Ele escolhe entre as opções oferecidas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8a3v911iv1s",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual deve ser o primeiro passo ao receber a Prova 2?",
+     "options": [
+      "Ler todas as perguntas e escolher a que melhor se aplica às duas obras",
+      "Começar a escrever pela primeira pergunta",
+      "Escrever a conclusão",
+      "Copiar citações que lembrar"
+     ],
+     "answer": "Ler todas as perguntas e escolher a que melhor se aplica às duas obras",
+     "accept": [],
+     "hint": "Uma boa escolha de pergunta economiza tempo depois.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lntb5e1lxqn9t",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas frases é mais comparativa?",
+     "options": [
+      "Enquanto na primeira obra o narrador ironiza a elite, na segunda a crítica surge pelo silêncio dos personagens.",
+      "A primeira obra tem um narrador irônico.",
+      "A segunda obra tem personagens silenciosos.",
+      "As obras foram escritas em épocas diferentes."
+     ],
+     "answer": "Enquanto na primeira obra o narrador ironiza a elite, na segunda a crítica surge pelo silêncio dos personagens.",
+     "accept": [],
+     "hint": "Procure a frase que fala das duas obras e relaciona as duas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnpc1a81rvc9v2",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é um erro comum que baixa a nota nos critérios A e B?",
+     "options": [
+      "Contar o enredo em vez de analisar",
+      "Usar conectores de comparação",
+      "Citar trechos curtos",
+      "Retomar a tese na conclusão"
+     ],
+     "answer": "Contar o enredo em vez de analisar",
+     "accept": [],
+     "hint": "O examinador já conhece as obras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r182er1n5qj8f7",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Como fazer referências às obras numa prova sem consulta?",
+     "options": [
+      "Usar citações curtas memorizadas ou referências precisas a episódios",
+      "Inventar citações longas",
+      "Evitar qualquer referência",
+      "Copiar a pergunta várias vezes"
+     ],
+     "answer": "Usar citações curtas memorizadas ou referências precisas a episódios",
+     "accept": [],
+     "hint": "Precisão vale mais que tamanho.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzcqyal189sxz",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual conector expressa concessão?",
+     "options": [
+      "embora",
+      "portanto",
+      "porque",
+      "logo"
+     ],
+     "answer": "embora",
+     "accept": [],
+     "hint": "Concessão admite uma ideia contrária sem anulá-la.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rff6kxi1bsfase",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a parte final da redação, que retoma a tese e fecha a comparação?",
+     "options": [],
+     "answer": "conclusão",
+     "accept": [
+      "a conclusão",
+      "conclusao"
+     ],
+     "hint": "É o último parágrafo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jxn5p01gqqu50",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que um bom plano de 10 a 15 minutos deve incluir?",
+     "options": [
+      "Tese, aspectos de comparação e exemplos de cada obra",
+      "Só a lista de personagens",
+      "O texto completo em rascunho",
+      "Apenas a conclusão"
+     ],
+     "answer": "Tese, aspectos de comparação e exemplos de cada obra",
+     "accept": [],
+     "hint": "Planeje o esqueleto da redação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "reseml21barqq5",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Faltam 10 minutos e a redação ainda não tem conclusão. O que fazer?",
+     "options": [
+      "Escrever uma conclusão breve que retome a tese",
+      "Começar um novo parágrafo de desenvolvimento",
+      "Reescrever a introdução",
+      "Deixar sem conclusão"
+     ],
+     "answer": "Escrever uma conclusão breve que retome a tese",
+     "accept": [],
+     "hint": "Uma redação fechada mostra foco e organização.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1le8fp9m4tny4",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a forma mais útil de se autoavaliar depois de uma prova com tempo marcado?",
+     "options": [
+      "Reler a redação comparando-a com os descritores de cada critério",
+      "Contar o número de palavras",
+      "Ver só se a letra está bonita",
+      "Comparar com a nota de um colega"
+     ],
+     "answer": "Reler a redação comparando-a com os descritores de cada critério",
+     "accept": [],
+     "hint": "Os descritores mostram o que cada nível exige.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5e5na31d41rjt",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Identifique o critério em que você foi mais fraco na sua última prova de treino e explique um plano para melhorar.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Seja concreto: o que você fará diferente na próxima vez?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8bwvx61xuc0zc",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique por que comparar as obras ao longo de toda a redação é mais eficaz do que analisar uma obra e depois a outra.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como o leitor percebe as relações entre as obras.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Eixo temático: inteligência artificial e trabalho",
+   "questions": [
+    {
+     "id": "rrlc8651y0fk55",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Que tipo de texto é exigido na redação do ENEM?",
+     "options": [
+      "Dissertativo-argumentativo",
+      "Narrativo",
+      "Poema",
+      "Carta pessoal"
+     ],
+     "answer": "Dissertativo-argumentativo",
+     "accept": [],
+     "hint": "É um texto que defende um ponto de vista com argumentos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b87ggza9e1tx",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Quantas competências são avaliadas na redação do ENEM?",
+     "options": [],
+     "answer": "cinco",
+     "accept": [
+      "5"
+     ],
+     "hint": "Cada uma vale até 200 pontos, e o total é 1000.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10so6vu14ut436",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "No contexto do trabalho, “automação” significa…",
+     "options": [
+      "usar máquinas e sistemas para executar tarefas antes feitas por pessoas",
+      "contratar mais trabalhadores",
+      "trabalhar sem salário",
+      "reduzir a jornada por lei"
+     ],
+     "answer": "usar máquinas e sistemas para executar tarefas antes feitas por pessoas",
+     "accept": [],
+     "hint": "Pense em um caixa de autoatendimento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1shf75a1kemle9",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que é “requalificação profissional”?",
+     "options": [
+      "Aprender novas habilidades para exercer outras funções",
+      "Trocar de empresa sem mudar de função",
+      "Aposentar-se mais cedo",
+      "Receber uma promoção automática"
+     ],
+     "answer": "Aprender novas habilidades para exercer outras funções",
+     "accept": [],
+     "hint": "Ligue a palavra a “qualificar de novo”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wr9pj518s4l00",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que é “viés algorítmico”?",
+     "options": [
+      "Quando um sistema reproduz preconceitos presentes nos dados usados para treiná-lo",
+      "Quando um computador fica lento",
+      "Quando um programa tem erro de digitação",
+      "Quando a internet cai"
+     ],
+     "answer": "Quando um sistema reproduz preconceitos presentes nos dados usados para treiná-lo",
+     "accept": [],
+     "hint": "Os dados carregam as escolhas e desigualdades do passado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg9f7yk1jmaepg",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual tese é mais adequada para o tema “Desafios da inteligência artificial no mercado de trabalho brasileiro”?",
+     "options": [
+      "A expansão da inteligência artificial exige políticas de requalificação para que a automação não aprofunde as desigualdades no trabalho.",
+      "A inteligência artificial é um assunto muito falado hoje em dia.",
+      "Eu gosto de usar aplicativos com inteligência artificial.",
+      "Os robôs dos filmes são assustadores."
+     ],
+     "answer": "A expansão da inteligência artificial exige políticas de requalificação para que a automação não aprofunde as desigualdades no trabalho.",
+     "accept": [],
+     "hint": "Uma tese toma posição sobre o problema do tema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7d2fgrypij8u",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual repertório sociocultural é pertinente para discutir IA e trabalho?",
+     "options": [
+      "A Revolução Industrial, quando máquinas substituíram parte do trabalho manual",
+      "A receita de um bolo de cenoura",
+      "As regras do futebol",
+      "O calendário escolar"
+     ],
+     "answer": "A Revolução Industrial, quando máquinas substituíram parte do trabalho manual",
+     "accept": [],
+     "hint": "Procure um fato histórico que dialogue com o tema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1afkpz719iwo1x",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual elemento NÃO faz parte de uma proposta de intervenção completa?",
+     "options": [
+      "Título",
+      "Agente",
+      "Ação",
+      "Finalidade"
+     ],
+     "answer": "Título",
+     "accept": [],
+     "hint": "Os elementos são: agente, ação, meio/modo, finalidade e detalhamento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrbtuez4d389m",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual agente é mais adequado para uma proposta sobre requalificação de trabalhadores?",
+     "options": [
+      "O Estado, em parceria com empresas e instituições de ensino",
+      "Os próprios robôs",
+      "Apenas os alunos do ensino fundamental",
+      "Ninguém, pois o mercado resolve sozinho"
+     ],
+     "answer": "O Estado, em parceria com empresas e instituições de ensino",
+     "accept": [],
+     "hint": "O agente precisa ter poder de realizar a ação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r119oz993c60ar",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual conectivo introduz uma conclusão ou consequência?",
+     "options": [
+      "portanto",
+      "embora",
+      "porque",
+      "além disso"
+     ],
+     "answer": "portanto",
+     "accept": [],
+     "hint": "Pense em “logo”, “assim”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rppj212gf7le1",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Como se chama o parágrafo que apresenta o tema e a tese da redação?",
+     "options": [],
+     "answer": "introdução",
+     "accept": [
+      "a introdução",
+      "introducao"
+     ],
+     "hint": "É o primeiro parágrafo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uxalicuosy0r",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual destas é uma questão ética ligada ao uso de IA em processos de contratação?",
+     "options": [
+      "A falta de transparência sobre como o sistema decide quem é aprovado",
+      "A cor do logotipo da empresa",
+      "O horário do almoço",
+      "O tamanho da sala de reuniões"
+     ],
+     "answer": "A falta de transparência sobre como o sistema decide quem é aprovado",
+     "accept": [],
+     "hint": "Pense em justiça e no direito de entender uma decisão.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yy2qswn9ktgi",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual afirmação é uma generalização indevida que enfraquece a argumentação?",
+     "options": [
+      "A inteligência artificial vai acabar com todos os empregos.",
+      "Algumas funções repetitivas tendem a ser automatizadas.",
+      "Novas profissões podem surgir com a tecnologia.",
+      "A requalificação pode reduzir os impactos da automação."
+     ],
+     "answer": "A inteligência artificial vai acabar com todos os empregos.",
+     "accept": [],
+     "hint": "Desconfie de palavras como “todos” e “nunca”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry8gwibktvmpt",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Na redação do ENEM, a proposta de intervenção deve obrigatoriamente…",
+     "options": [
+      "respeitar os direitos humanos",
+      "ser escrita em forma de lista",
+      "citar uma lei com número",
+      "ter mais de um parágrafo"
+     ],
+     "answer": "respeitar os direitos humanos",
+     "accept": [],
+     "hint": "Propostas que os violam são penalizadas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m832vo1gghfcj",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva uma introdução de 3 a 4 frases para o tema “Desafios da inteligência artificial no mercado de trabalho brasileiro”, com repertório e tese.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Contextualize, apresente o problema e anuncie sua posição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f6skjc184tw9l",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva uma proposta de intervenção completa (agente, ação, meio, finalidade e detalhamento) para reduzir o desemprego causado pela automação.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Confira se cada um dos cinco elementos aparece.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-hl": {
+   "topic": "Timed practice: Paper 1 — HL: HL Paper 1 length and complexity",
+   "questions": [
+    {
+     "id": "r1h2xvo1wp89j",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In IB Spanish B HL Paper 1, what is the recommended length of the response?",
+     "options": [
+      "450–600 words",
+      "250–400 words",
+      "150–250 words",
+      "800–1000 words"
+     ],
+     "answer": "450–600 words",
+     "accept": [],
+     "hint": "HL asks for a longer response than SL.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13y0d87czc8kt",
+     "subject": "spa",
+     "type": "mc",
+     "q": "How long is Paper 1 in Spanish B?",
+     "options": [
+      "1 hour 15 minutes",
+      "45 minutes",
+      "2 hours",
+      "1 hour 45 minutes"
+     ],
+     "answer": "1 hour 15 minutes",
+     "accept": [],
+     "hint": "Plan so you leave time to check your work.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hftwtk1gqrk9a",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which Paper 1 criterion assesses whether the text type, register and audience are appropriate?",
+     "options": [
+      "Criterion C: Conceptual understanding",
+      "Criterion A: Language",
+      "Criterion B: Message",
+      "There is no such criterion"
+     ],
+     "answer": "Criterion C: Conceptual understanding",
+     "accept": [],
+     "hint": "Think about the 'concepts' of audience, context and purpose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rde8alr9t6oo7",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the most appropriate opening for a formal letter to a newspaper editor.",
+     "options": [
+      "Estimado señor director:",
+      "¡Hola, tío!",
+      "¿Qué tal, amigo?",
+      "Querido diario:"
+     ],
+     "answer": "Estimado señor director:",
+     "accept": [],
+     "hint": "Formal register avoids informal greetings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq94mc22z8zyh",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the most appropriate closing for a formal letter.",
+     "options": [
+      "Atentamente,",
+      "¡Un besazo!",
+      "¡Chao!",
+      "Hasta lueguito,"
+     ],
+     "answer": "Atentamente,",
+     "accept": [],
+     "hint": "Which one would you write to someone you do not know personally?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmcdpdp154lkab",
+     "subject": "spa",
+     "type": "short",
+     "q": "Write the Spanish connector that means 'however'.",
+     "options": [],
+     "answer": "sin embargo",
+     "accept": [
+      "no obstante"
+     ],
+     "hint": "It introduces a contrast and is often followed by a comma.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xebkb417172y6",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete the sentence: '___ llovía mucho, salimos a correr.'",
+     "options": [
+      "Aunque",
+      "Porque",
+      "Por eso",
+      "Así que"
+     ],
+     "answer": "Aunque",
+     "accept": [],
+     "hint": "You need a connector of concession.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2b36ucbxoarg",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete with the correct form: 'Es importante que los jóvenes ___ (participar) en el voluntariado.'",
+     "options": [
+      "participen",
+      "participan",
+      "participar",
+      "participaron"
+     ],
+     "answer": "participen",
+     "accept": [],
+     "hint": "'Es importante que…' triggers the subjunctive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5zld0ilnvo5o",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete with the correct form: 'Si tuviera más tiempo, ___ (aprender) otro idioma.'",
+     "options": [
+      "aprendería",
+      "aprendo",
+      "aprenderé",
+      "aprendía"
+     ],
+     "answer": "aprendería",
+     "accept": [],
+     "hint": "An imperfect subjunctive 'si' clause pairs with the conditional.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhceco71fbi5o0",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which text type typically has a headline, is written for the public and presents information or opinions in a newspaper or magazine?",
+     "options": [
+      "Artículo",
+      "Diario personal",
+      "Correo informal",
+      "Receta"
+     ],
+     "answer": "Artículo",
+     "accept": [],
+     "hint": "Think of what you read in a school magazine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16o5sqr1gpp8s7",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence is grammatically correct?",
+     "options": [
+      "Los estudiantes deberían reciclar más.",
+      "Los estudiantes debería reciclar más.",
+      "Las estudiantes deberían reciclar más los.",
+      "Los estudiante deberían reciclar más."
+     ],
+     "answer": "Los estudiantes deberían reciclar más.",
+     "accept": [],
+     "hint": "Check subject–verb and noun–article agreement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r99zbq57hs738",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which phrase best introduces the conclusion of an opinion article?",
+     "options": [
+      "En conclusión,",
+      "Érase una vez,",
+      "Querido amigo,",
+      "Para empezar,"
+     ],
+     "answer": "En conclusión,",
+     "accept": [],
+     "hint": "You are closing the argument, not starting it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzjcus91oory05",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does Criterion B (Message) mainly reward?",
+     "options": [
+      "Relevant ideas that are well developed and clearly organised",
+      "Perfect spelling only",
+      "Using as many tenses as possible",
+      "Writing more than the word limit"
+     ],
+     "answer": "Relevant ideas that are well developed and clearly organised",
+     "accept": [],
+     "hint": "It is about what you say and how you structure it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16fou4oq7py60",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence shows the most complex structure for HL?",
+     "options": [
+      "Aunque muchos creen que el móvil distrae, es posible que, bien usado, mejore el aprendizaje.",
+      "El móvil distrae.",
+      "Me gusta el móvil.",
+      "El móvil es útil y bueno."
+     ],
+     "answer": "Aunque muchos creen que el móvil distrae, es posible que, bien usado, mejore el aprendizaje.",
+     "accept": [],
+     "hint": "Look for subordinate clauses and the subjunctive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yy093v16wif2n",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write, in Spanish, a 2–3 sentence opening for an article in a school magazine about using mobile phones in class.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Hook the reader, then state your position.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryn7a51vyjxym",
+     "subject": "spa",
+     "type": "open",
+     "q": "After a timed Paper 1 practice, describe in English two weaknesses you noticed and a concrete step to improve each one.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about language accuracy, organisation and text-type features.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-sl": {
+   "topic": "Timed practice: Paper 1",
+   "questions": [
+    {
+     "id": "rtpre941he1js7",
+     "subject": "spa",
+     "type": "mc",
+     "q": "In IB Spanish B SL Paper 1, what is the recommended length of the response?",
+     "options": [
+      "250–400 words",
+      "450–600 words",
+      "100–150 words",
+      "700–900 words"
+     ],
+     "answer": "250–400 words",
+     "accept": [],
+     "hint": "SL is shorter than HL.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tm57921r1i5xr",
+     "subject": "spa",
+     "type": "short",
+     "q": "In Paper 1 you choose from three tasks. How many tasks do you complete?",
+     "options": [],
+     "answer": "one",
+     "accept": [
+      "1"
+     ],
+     "hint": "You only answer the task you choose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl8bjnw934e1l",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the most appropriate greeting for an informal blog post.",
+     "options": [
+      "¡Hola a todos!",
+      "Estimado señor:",
+      "Muy señora mía:",
+      "A quien corresponda:"
+     ],
+     "answer": "¡Hola a todos!",
+     "accept": [],
+     "hint": "A blog for friends or classmates is informal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tl69ua5xl0ec",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: 'Ayer yo ___ (ir) al museo con mi clase.'",
+     "options": [
+      "fui",
+      "iba",
+      "voy",
+      "iré"
+     ],
+     "answer": "fui",
+     "accept": [],
+     "hint": "'Ayer' signals a completed action in the past.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gz0zyr1xhmj8h",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: 'La sopa ___ deliciosa hoy.'",
+     "options": [
+      "está",
+      "es",
+      "son",
+      "están"
+     ],
+     "answer": "está",
+     "accept": [],
+     "hint": "It describes a state at a particular moment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19owv6uc6ic6f",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which connector expresses a cause?",
+     "options": [
+      "porque",
+      "sin embargo",
+      "aunque",
+      "por último"
+     ],
+     "answer": "porque",
+     "accept": [],
+     "hint": "It answers the question '¿por qué?'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n8geu092stbp",
+     "subject": "spa",
+     "type": "short",
+     "q": "Write the Spanish phrase that means 'first of all' or 'in the first place'.",
+     "options": [],
+     "answer": "en primer lugar",
+     "accept": [
+      "primero",
+      "primero de todo",
+      "antes que nada"
+     ],
+     "hint": "It is often used to start a list of arguments.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ljk9o1yxkhy6",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: 'Las playas de mi ciudad están muy ___.'",
+     "options": [
+      "limpias",
+      "limpio",
+      "limpios",
+      "limpia"
+     ],
+     "answer": "limpias",
+     "accept": [],
+     "hint": "Adjectives agree in gender and number with the noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr967gy1d3zhv6",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: 'Te recomiendo que ___ (visitar) el centro histórico.'",
+     "options": [
+      "visites",
+      "visitas",
+      "visitar",
+      "visitaste"
+     ],
+     "answer": "visites",
+     "accept": [],
+     "hint": "'Te recomiendo que…' triggers the subjunctive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbbl9qj1biwqri",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: 'Cuando era niño, ___ al parque todos los días.'",
+     "options": [
+      "iba",
+      "fui",
+      "voy",
+      "iré"
+     ],
+     "answer": "iba",
+     "accept": [],
+     "hint": "Habitual actions in the past use the imperfect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7ro7q3qvdb8s",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which text type usually includes a date, a personal tone and the writer's feelings about their day?",
+     "options": [
+      "Diario",
+      "Folleto",
+      "Artículo",
+      "Informe"
+     ],
+     "answer": "Diario",
+     "accept": [],
+     "hint": "It is private writing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1phquz1ua2u7w",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does Criterion A (Language) assess?",
+     "options": [
+      "The accuracy and range of vocabulary and grammar",
+      "Whether ideas are relevant",
+      "Whether the text type is correct",
+      "The length of the text only"
+     ],
+     "answer": "The accuracy and range of vocabulary and grammar",
+     "accept": [],
+     "hint": "The name of the criterion gives a clue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dj2c6m7gld48",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which word should be corrected in 'Mi hermana es muy alto'?",
+     "options": [
+      "alto",
+      "hermana",
+      "es",
+      "muy"
+     ],
+     "answer": "alto",
+     "accept": [],
+     "hint": "Check gender agreement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfcla00monh0t",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which is the most balanced plan for a 1 hour 15 minute Paper 1?",
+     "options": [
+      "About 10 minutes planning, 55 minutes writing and 10 minutes checking",
+      "70 minutes writing and 5 minutes checking",
+      "30 minutes planning and 45 minutes writing",
+      "Writing straight away with no checking"
+     ],
+     "answer": "About 10 minutes planning, 55 minutes writing and 10 minutes checking",
+     "accept": [],
+     "hint": "Make sure the times add up to 75 minutes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14i95oj3nsu0f",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write, in Spanish, 2–3 sentences for a blog post about what you did last weekend.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the preterite and include at least one connector.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnuktvqzpithv",
+     "subject": "spa",
+     "type": "open",
+     "q": "After a timed Paper 1 practice, explain in English which criterion was your weakest and one concrete way to improve it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the criteria descriptors to guide you.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "tok": {
+   "topic": "Knowledge and language: misinformation and verification in the media",
+   "questions": [
+    {
+     "id": "r9tteihxxogrq",
+     "subject": "tok",
+     "type": "mc",
+     "q": "What is the difference between misinformation and disinformation?",
+     "options": [
+      "Disinformation is deliberately false; misinformation is false but shared without intent to deceive",
+      "Misinformation is always deliberate; disinformation is accidental",
+      "They are exactly the same",
+      "Disinformation is always true"
+     ],
+     "answer": "Disinformation is deliberately false; misinformation is false but shared without intent to deceive",
+     "accept": [],
+     "hint": "Focus on the intention of the person sharing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg8g7tu101noej",
+     "subject": "tok",
+     "type": "short",
+     "q": "What name is given to the verification strategy of leaving a website to see what other sources say about it?",
+     "options": [],
+     "answer": "lateral reading",
+     "accept": [
+      "reading laterally"
+     ],
+     "hint": "You read 'sideways' across tabs instead of only down the page.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruym4646ko3p0",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Confirmation bias is the tendency to…",
+     "options": [
+      "favour information that supports what we already believe",
+      "trust only experts",
+      "doubt every source equally",
+      "forget information quickly"
+     ],
+     "answer": "favour information that supports what we already believe",
+     "accept": [],
+     "hint": "Think about which news we are most willing to accept.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r51txxvvgyciq",
+     "subject": "tok",
+     "type": "mc",
+     "q": "An 'echo chamber' is an environment where…",
+     "options": [
+      "people mainly encounter views that repeat and reinforce their own",
+      "sound is recorded for podcasts",
+      "all opinions are equally represented",
+      "facts are always checked"
+     ],
+     "answer": "people mainly encounter views that repeat and reinforce their own",
+     "accept": [],
+     "hint": "Imagine hearing your own voice repeated back.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsmbc0m15h4g3i",
+     "subject": "tok",
+     "type": "mc",
+     "q": "What is the best first step before sharing a surprising headline?",
+     "options": [
+      "Check the source and look for independent corroboration",
+      "Share it quickly before it disappears",
+      "Check how many likes it has",
+      "Read only the headline again"
+     ],
+     "answer": "Check the source and look for independent corroboration",
+     "accept": [],
+     "hint": "Ask: who says this, and does anyone else independently confirm it?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11397x7gcm34h",
+     "subject": "tok",
+     "type": "mc",
+     "q": "A 'deepfake' is…",
+     "options": [
+      "media generated or altered with AI to make someone appear to say or do something they did not",
+      "a very detailed news report",
+      "an old photograph",
+      "a type of encryption"
+     ],
+     "answer": "media generated or altered with AI to make someone appear to say or do something they did not",
+     "accept": [],
+     "hint": "Seeing is not always believing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iwc6ho1bnurxq",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Why does emotionally charged content often spread faster online?",
+     "options": [
+      "It provokes strong reactions, which increases engagement and sharing",
+      "It is always more accurate",
+      "It is shorter",
+      "Platforms ban calm content"
+     ],
+     "answer": "It provokes strong reactions, which increases engagement and sharing",
+     "accept": [],
+     "hint": "Think about what makes you want to react immediately.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsohh4opruvce",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which of these is a knowledge question in ToK style?",
+     "options": [
+      "To what extent can we rely on the media as a source of knowledge?",
+      "What time does the evening news start?",
+      "Which newspaper sells the most copies?",
+      "How many articles were published yesterday?"
+     ],
+     "answer": "To what extent can we rely on the media as a source of knowledge?",
+     "accept": [],
+     "hint": "Knowledge questions are about knowledge itself and are open and contestable.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uvemy81f0epm8",
+     "subject": "tok",
+     "type": "mc",
+     "q": "What is a reverse image search mainly used for?",
+     "options": [
+      "Finding where else an image has appeared and its possible original context",
+      "Making an image higher quality",
+      "Adding filters to a photo",
+      "Translating text in an image"
+     ],
+     "answer": "Finding where else an image has appeared and its possible original context",
+     "accept": [],
+     "hint": "An old photo can be reused with a new, false caption.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r121in841ntc1l8",
+     "subject": "tok",
+     "type": "short",
+     "q": "What name is given to the tendency to believe something because many other people seem to believe it?",
+     "options": [],
+     "answer": "bandwagon effect",
+     "accept": [
+      "bandwagon",
+      "appeal to popularity",
+      "the bandwagon effect"
+     ],
+     "hint": "Imagine jumping onto a moving parade wagon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r67w6f89hikec",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which headline uses the most loaded language?",
+     "options": [
+      "Reckless officials wreck local park",
+      "Council approves changes to local park",
+      "Local park to close for repairs in March",
+      "Survey asks residents about park plans"
+     ],
+     "answer": "Reckless officials wreck local park",
+     "accept": [],
+     "hint": "Look for words that carry strong judgement or emotion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18xv5fy15iw9n0",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which source is closest to a primary source about a local flood?",
+     "options": [
+      "Photos and statements recorded by residents during the flood",
+      "A social media post summarising other posts",
+      "An opinion column written a year later",
+      "A meme about the weather"
+     ],
+     "answer": "Photos and statements recorded by residents during the flood",
+     "accept": [],
+     "hint": "Primary sources come directly from the event.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eqz9k9nsynp4",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which is an ethical consideration when sharing information online?",
+     "options": [
+      "Whether sharing an unverified claim could harm others",
+      "Whether the font is attractive",
+      "Whether the post is long enough",
+      "Whether it was posted in the morning"
+     ],
+     "answer": "Whether sharing an unverified claim could harm others",
+     "accept": [],
+     "hint": "Ethics is about responsibility for consequences.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rggo3ht10ckghe",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Fact-checking organisations usually rate a claim by…",
+     "options": [
+      "comparing it with reliable evidence and explaining their reasoning",
+      "counting how many people shared it",
+      "asking the person who posted it to rate it",
+      "checking only the headline"
+     ],
+     "answer": "comparing it with reliable evidence and explaining their reasoning",
+     "accept": [],
+     "hint": "Transparency about evidence is key.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru5h17h12idwo7",
+     "subject": "tok",
+     "type": "open",
+     "q": "To what extent does the language used in a news report shape how we judge its reliability? Develop your answer with an example.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider emotive words, framing and tone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1518ouryixasd",
+     "subject": "tok",
+     "type": "open",
+     "q": "Is it ever ethically justified to share information you have not verified? Present a balanced argument.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider urgency, possible harm and responsibility.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
