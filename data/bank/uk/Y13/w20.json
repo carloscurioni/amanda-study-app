@@ -1,0 +1,802 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y13",
+ "academic_week": 20,
+ "subjects": {
+  "bio-hl": {
+   "topic": "Paper 1A: multiple-choice strategies",
+   "questions": [
+    {
+     "id": "ry8wg1w158k68a",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In a question with four options, you have confidently eliminated two. What should you do?",
+     "options": [
+      "Compare the remaining two with the exact wording of the stem and always choose one, as wrong answers are not penalised",
+      "Leave the question blank",
+      "Choose an eliminated option",
+      "Spend ten minutes on it"
+     ],
+     "answer": "Compare the remaining two with the exact wording of the stem and always choose one, as wrong answers are not penalised",
+     "accept": [],
+     "hint": "Is there a penalty for guessing?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4dsj25mbw6pv",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where does the Krebs cycle take place?",
+     "options": [
+      "Mitochondrial matrix",
+      "Cristae",
+      "Cytoplasm",
+      "Intermembrane space"
+     ],
+     "answer": "Mitochondrial matrix",
+     "accept": [],
+     "hint": "Inside the inner membrane.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vrqe6m1u15476",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is the role of the proton gradient across the inner mitochondrial membrane?",
+     "options": [
+      "It drives ATP synthesis through ATP synthase (chemiosmosis)",
+      "It splits glucose",
+      "It produces carbon dioxide",
+      "It transports oxygen into the cell"
+     ],
+     "answer": "It drives ATP synthesis through ATP synthase (chemiosmosis)",
+     "accept": [],
+     "hint": "Protons flow back through an enzyme.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpp64ie1apw3nm",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In the light-dependent reactions, photolysis of water provides:",
+     "options": [
+      "electrons to replace those lost from photosystem II",
+      "carbon dioxide for the Calvin cycle",
+      "glucose",
+      "ATP directly"
+     ],
+     "answer": "electrons to replace those lost from photosystem II",
+     "accept": [],
+     "hint": "Which photosystem loses electrons first?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnl2p9qfk4na1",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which enzyme unwinds the DNA double helix during replication?",
+     "options": [
+      "Helicase",
+      "DNA ligase",
+      "Primase",
+      "DNA polymerase I"
+     ],
+     "answer": "Helicase",
+     "accept": [],
+     "hint": "It breaks hydrogen bonds between bases.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r622xvv1cn4g2z",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Okazaki fragments are formed on the:",
+     "options": [
+      "lagging strand",
+      "leading strand",
+      "mRNA",
+      "tRNA"
+     ],
+     "answer": "lagging strand",
+     "accept": [],
+     "hint": "Synthesis here is discontinuous.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxtao02cbqxjs",
+     "subject": "bio",
+     "type": "num",
+     "q": "On a micrograph, a scale bar 20 mm long represents 4 µm. Calculate the magnification.",
+     "options": [],
+     "answer": "5000",
+     "accept": [],
+     "hint": "Convert the image length to µm, then divide by the actual length.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdybp551iw42jr",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A non-competitive inhibitor:",
+     "options": [
+      "binds away from the active site and changes its shape, so extra substrate does not restore the maximum rate",
+      "binds to the active site and can be outcompeted by substrate",
+      "increases the maximum rate",
+      "is always irreversible"
+     ],
+     "answer": "binds away from the active site and changes its shape, so extra substrate does not restore the maximum rate",
+     "accept": [],
+     "hint": "Where does it bind?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12fhldcohdead",
+     "subject": "bio",
+     "type": "mc",
+     "q": "On a graph of rate against substrate concentration, adding a competitive inhibitor:",
+     "options": [
+      "means more substrate is needed for a given rate, but the maximum rate can still be reached",
+      "lowers the maximum rate permanently",
+      "has no effect",
+      "doubles the maximum rate"
+     ],
+     "answer": "means more substrate is needed for a given rate, but the maximum rate can still be reached",
+     "accept": [],
+     "hint": "High substrate can outcompete it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10qq0bh10ge6gg",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In which stage of meiosis does crossing over occur?",
+     "options": [
+      "Prophase I",
+      "Metaphase II",
+      "Anaphase I",
+      "Telophase II"
+     ],
+     "answer": "Prophase I",
+     "accept": [],
+     "hint": "Homologous chromosomes pair up early.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryx20g9aj27nr",
+     "subject": "bio",
+     "type": "mc",
+     "q": "For a dihybrid cross AaBb × AaBb with unlinked genes, the expected phenotypic ratio is:",
+     "options": [
+      "9:3:3:1",
+      "3:1",
+      "1:1:1:1",
+      "1:2:1"
+     ],
+     "answer": "9:3:3:1",
+     "accept": [],
+     "hint": "Two independent 3:1 ratios combined.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d8ugp610hjno",
+     "subject": "bio",
+     "type": "mc",
+     "q": "For questions with long data tables, the most efficient strategy is to:",
+     "options": [
+      "read the question first, then look only for the data needed",
+      "read every number in the table first",
+      "skip all data questions",
+      "copy the table onto paper"
+     ],
+     "answer": "read the question first, then look only for the data needed",
+     "accept": [],
+     "hint": "Know what you are looking for.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cezn3s1rfkxod",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which hormone surge triggers ovulation?",
+     "options": [
+      "LH",
+      "FSH",
+      "Progesterone",
+      "Oestrogen"
+     ],
+     "answer": "LH",
+     "accept": [],
+     "hint": "It peaks around the middle of the cycle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rao4bpg1mvikwl",
+     "subject": "bio",
+     "type": "mc",
+     "q": "During an action potential, depolarisation is caused by:",
+     "options": [
+      "Na⁺ ions diffusing into the axon",
+      "K⁺ ions diffusing out of the axon",
+      "Cl⁻ ions being pumped out",
+      "Ca²⁺ ions leaving the synapse"
+     ],
+     "answer": "Na⁺ ions diffusing into the axon",
+     "accept": [],
+     "hint": "Voltage-gated channels for which ion open first?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q0hy571xb6fbb",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Distractors in IB multiple-choice questions are often:",
+     "options": [
+      "true statements that do not answer the question asked",
+      "obviously silly options",
+      "always the longest option",
+      "always option D"
+     ],
+     "answer": "true statements that do not answer the question asked",
+     "accept": [],
+     "hint": "Being true is not enough.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oq5e0pfg112r",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain how you would approach a multiple-choice question based on an unfamiliar electron micrograph.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Identify familiar structures, scale and what the question actually asks.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bio-sl": {
+   "topic": "Paper 1A: multiple-choice strategies",
+   "questions": [
+    {
+     "id": "rsjz0i51ttj630",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In multiple-choice questions, what is the first step of the elimination strategy?",
+     "options": [
+      "Cross out options that are clearly wrong",
+      "Choose the longest option",
+      "Choose the option you saw most recently",
+      "Skip the question"
+     ],
+     "answer": "Cross out options that are clearly wrong",
+     "accept": [],
+     "hint": "Reduce the number of options.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3eazda4whvn7",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which organelle is the main site of aerobic respiration in eukaryotic cells?",
+     "options": [
+      "Mitochondrion",
+      "Ribosome",
+      "Nucleus",
+      "Golgi apparatus"
+     ],
+     "answer": "Mitochondrion",
+     "accept": [],
+     "hint": "Think about ATP production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8529h9hjfzzv",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which molecule carries amino acids to the ribosome?",
+     "options": [
+      "tRNA",
+      "mRNA",
+      "DNA",
+      "rRNA"
+     ],
+     "answer": "tRNA",
+     "accept": [],
+     "hint": "It has an anticodon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm7k7othjkm7y",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A micrograph shows a cell with a cell wall, chloroplasts and a large central vacuole. What type of cell is it?",
+     "options": [
+      "Plant cell",
+      "Animal cell",
+      "Prokaryotic cell",
+      "Fungal cell"
+     ],
+     "answer": "Plant cell",
+     "accept": [],
+     "hint": "Which cells photosynthesise and have a wall?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11iaimi2q3961",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which feature would identify a cell in a micrograph as prokaryotic?",
+     "options": [
+      "DNA in a nucleoid, with no nucleus",
+      "Presence of ribosomes",
+      "Presence of a plasma membrane",
+      "Presence of cytoplasm"
+     ],
+     "answer": "DNA in a nucleoid, with no nucleus",
+     "accept": [],
+     "hint": "Choose a feature eukaryotes do not share.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dzc3zh1nzyoy3",
+     "subject": "bio",
+     "type": "num",
+     "q": "An image of a cell is 50 mm long. Its actual length is 25 µm. Calculate the magnification.",
+     "options": [],
+     "answer": "2000",
+     "accept": [],
+     "hint": "Convert mm to µm first (1 mm = 1000 µm).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wfkvtuf0ypd8",
+     "subject": "bio",
+     "type": "mc",
+     "q": "When a question contains 'NOT' or 'EXCEPT', what is the best strategy?",
+     "options": [
+      "Highlight the word and decide if each option is true or false",
+      "Ignore the word",
+      "Choose the first option",
+      "Choose the option with most words"
+     ],
+     "answer": "Highlight the word and decide if each option is true or false",
+     "accept": [],
+     "hint": "You are looking for the odd one out.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c673a7abtr8n",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which bases pair together in DNA?",
+     "options": [
+      "A with T, and C with G",
+      "A with U, and C with G",
+      "A with C, and T with G",
+      "A with G, and C with T"
+     ],
+     "answer": "A with T, and C with G",
+     "accept": [],
+     "hint": "DNA contains thymine, not uracil.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fnis6x1g4zd5m",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Above its optimum temperature, an enzyme's rate of reaction falls mainly because:",
+     "options": [
+      "the active site changes shape (denaturation)",
+      "the substrate runs out",
+      "more collisions occur",
+      "the enzyme multiplies"
+     ],
+     "answer": "the active site changes shape (denaturation)",
+     "accept": [],
+     "hint": "Think about bonds holding the protein structure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rio7f21gqx9ws",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which process produces genetically different haploid cells?",
+     "options": [
+      "Meiosis",
+      "Mitosis",
+      "Binary fission",
+      "Cytokinesis"
+     ],
+     "answer": "Meiosis",
+     "accept": [],
+     "hint": "Think about gamete formation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uldh77sq2h5q",
+     "subject": "bio",
+     "type": "mc",
+     "q": "If a question is taking much longer than the others, you should:",
+     "options": [
+      "mark it, move on and return later",
+      "keep working on it until you get it",
+      "leave the exam",
+      "change all your previous answers"
+     ],
+     "answer": "mark it, move on and return later",
+     "accept": [],
+     "hint": "Protect time for the rest of the paper.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ndv1q314nj8gw",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In osmosis, water moves across a partially permeable membrane:",
+     "options": [
+      "from lower solute concentration to higher solute concentration",
+      "from higher solute concentration to lower solute concentration",
+      "only with ATP",
+      "only in animal cells"
+     ],
+     "answer": "from lower solute concentration to higher solute concentration",
+     "accept": [],
+     "hint": "Water moves towards where there is more dissolved solute.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkqoqic16szm99",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which blood vessel carries blood away from the heart at high pressure?",
+     "options": [
+      "Artery",
+      "Vein",
+      "Capillary",
+      "Venule"
+     ],
+     "answer": "Artery",
+     "accept": [],
+     "hint": "It has a thick muscular wall.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q64vrrshj7f0",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Two options both look correct. What is the best approach?",
+     "options": [
+      "Re-read the stem for qualifiers such as 'most likely' and choose the most precise option",
+      "Choose either one at random",
+      "Leave it blank",
+      "Pick the shorter option"
+     ],
+     "answer": "Re-read the stem for qualifiers such as 'most likely' and choose the most precise option",
+     "accept": [],
+     "hint": "Small words in the question matter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rboyqxik18yey",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which gas is released as a by-product of photosynthesis?",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Methane"
+     ],
+     "answer": "Oxygen",
+     "accept": [],
+     "hint": "It comes from splitting water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d076w51qmcgzg",
+     "subject": "bio",
+     "type": "open",
+     "q": "Describe two strategies you would use to answer a multiple-choice question based on a graph quickly and accurately.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about axes, units and reading the question first.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus-hl": {
+   "topic": "Revisiting human resources through case studies",
+   "questions": [
+    {
+     "id": "r1jslxiavrhot",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In the two-factor theory of motivation, which is a hygiene factor?",
+     "options": [
+      "Working conditions",
+      "Recognition",
+      "Achievement",
+      "Responsibility"
+     ],
+     "answer": "Working conditions",
+     "accept": [],
+     "hint": "Hygiene factors prevent dissatisfaction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzswhu41hmzkb8",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In the two-factor theory, which is a motivator?",
+     "options": [
+      "Recognition",
+      "Salary",
+      "Company policy",
+      "Job security"
+     ],
+     "answer": "Recognition",
+     "accept": [],
+     "hint": "Motivators come from the work itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzk9l7w1uzg7ex",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A flat organisational structure has:",
+     "options": [
+      "few levels of hierarchy and wide spans of control",
+      "many levels of hierarchy",
+      "narrow spans of control",
+      "no managers at all"
+     ],
+     "answer": "few levels of hierarchy and wide spans of control",
+     "accept": [],
+     "hint": "Picture its shape.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrwp5imlmbtgn",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes the number of subordinates directly managed by one manager?",
+     "options": [],
+     "answer": "span of control",
+     "accept": [
+      "spans of control"
+     ],
+     "hint": "It is about how far a manager's authority 'reaches'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xcg37l8pstod",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which leadership style involves employees in decision-making?",
+     "options": [
+      "Democratic",
+      "Autocratic",
+      "Paternalistic",
+      "Situational"
+     ],
+     "answer": "Democratic",
+     "accept": [],
+     "hint": "Think of voting and consultation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dezgkk13ixq1x",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Autocratic leadership is most appropriate when:",
+     "options": [
+      "quick decisions are needed in a crisis",
+      "staff are highly skilled creatives",
+      "the business wants more ideas from staff",
+      "there is no time pressure"
+     ],
+     "answer": "quick decisions are needed in a crisis",
+     "accept": [],
+     "hint": "Speed over consultation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17dw6km1cnv9bc",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Laissez-faire leadership is most suitable for:",
+     "options": [
+      "highly skilled, self-motivated teams",
+      "new trainees",
+      "staff in an emergency",
+      "teams that need close supervision"
+     ],
+     "answer": "highly skilled, self-motivated teams",
+     "accept": [],
+     "hint": "Minimal interference works when staff can manage themselves.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr11uuvu88ocf",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is a financial reward?",
+     "options": [
+      "Profit-related pay",
+      "Job enrichment",
+      "Empowerment",
+      "Teamworking"
+     ],
+     "answer": "Profit-related pay",
+     "accept": [],
+     "hint": "It involves money.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r73vn3naapc4d",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Job enrichment means:",
+     "options": [
+      "giving employees more challenging tasks and responsibility",
+      "giving more tasks of the same difficulty",
+      "reducing pay",
+      "removing responsibilities"
+     ],
+     "answer": "giving employees more challenging tasks and responsibility",
+     "accept": [],
+     "hint": "It is a vertical change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v82rmb11uov8w",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In the hierarchy of needs, which level comes directly after safety needs?",
+     "options": [
+      "Social (love and belonging)",
+      "Esteem",
+      "Self-actualisation",
+      "Physiological"
+     ],
+     "answer": "Social (love and belonging)",
+     "accept": [],
+     "hint": "Think about friendship and teams.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhtpoec1mherp4",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Case: 'Pixelmoor', a tech start-up, has high labour turnover among young developers who complain of no career progression. Which HR strategy best addresses this?",
+     "options": [
+      "Clear training and promotion pathways",
+      "Cutting salaries",
+      "Closer supervision",
+      "Recruiting only part-time staff"
+     ],
+     "answer": "Clear training and promotion pathways",
+     "accept": [],
+     "hint": "Match the solution to the cause.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwmdf8eg8jiaa",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In a matrix structure, employees:",
+     "options": [
+      "report to both a functional manager and a project manager",
+      "report to no one",
+      "only work alone",
+      "report only to the CEO"
+     ],
+     "answer": "report to both a functional manager and a project manager",
+     "accept": [],
+     "hint": "Two lines of authority.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d2xw5svyzaps",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Delayering is likely to lead to:",
+     "options": [
+      "lower costs but heavier workloads and wider spans of control for remaining managers",
+      "more hierarchical levels",
+      "narrower spans of control",
+      "slower communication"
+     ],
+     "answer": "lower costs but heavier workloads and wider spans of control for remaining managers",
+     "accept": [],
+     "hint": "Removing layers affects those who stay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt0h4opsio710",
+     "subject": "bus",
+     "type": "open",
+     "q": "Case: 'Verdeluz Cafés', a chain of 12 cafés, is moving from autocratic to democratic leadership. Analyse two advantages of this change for the business. [4 marks]",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Link each advantage to motivation or decision quality.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y5xkx31b3d66n",
+     "subject": "bus",
+     "type": "open",
+     "q": "Case: 'Kestrel Logistics' plans to introduce performance-related pay for its delivery drivers. Evaluate this decision. [10 marks]",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider benefits, risks (e.g. safety) and reach a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10vrcdp17n4yh2",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one way that organisational structure can affect employee motivation, using an example.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about hierarchy levels, communication and autonomy.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
