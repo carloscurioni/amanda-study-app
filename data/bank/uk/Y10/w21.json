@@ -2055,6 +2055,2530 @@
      "errors": []
     }
    ]
+  },
+  "fmath": {
+   "topic": "Coordinate geometry: lengths, midpoints, perpendicular lines and areas",
+   "questions": [
+    {
+     "id": "r3z12wc1eh77in",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the midpoint of A(2, 5) and B(8, −1). Give your answer as coordinates.",
+     "options": [],
+     "answer": "(5, 2)",
+     "accept": [
+      "(5,2)",
+      "5,2",
+      "5, 2"
+     ],
+     "hint": "Average the x-coordinates, then average the y-coordinates.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9vhfe9mwaee1",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Calculate the length of the line segment joining (1, 2) and (7, 10).",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Use Pythagoras with the differences in x and in y.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r67ke3m1bjt02l",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact distance between (0, 0) and (2, 4), giving your answer as a simplified surd.",
+     "options": [],
+     "answer": "2√5",
+     "accept": [
+      "2 √5",
+      "2root5",
+      "2 root 5",
+      "2sqrt5"
+     ],
+     "hint": "Work out √(2² + 4²), then simplify the surd.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7qmvv31es2mco",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the gradient of the line through (−1, 3) and (3, 11).",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Gradient = change in y ÷ change in x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gcndy611qlr8l",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A line has gradient 2/3. Write down the gradient of a line perpendicular to it.",
+     "options": [],
+     "answer": "-3/2",
+     "accept": [
+      "-1.5"
+     ],
+     "hint": "Perpendicular gradients multiply to −1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mx9b0p9t2ln7",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Which line is perpendicular to y = 4x − 1?",
+     "options": [
+      "y = −x/4 + 3",
+      "y = 4x + 2",
+      "y = −4x + 1",
+      "y = x/4 − 2"
+     ],
+     "answer": "y = −x/4 + 3",
+     "accept": [],
+     "hint": "Take the negative reciprocal of 4.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpbin64enc2n2",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the equation of the line with gradient −1 passing through (2, 3). Give it in the form y = mx + c.",
+     "options": [],
+     "answer": "y = −x + 5",
+     "accept": [
+      "y=-x+5",
+      "y = -x + 5",
+      "y=5-x",
+      "x+y=5",
+      "x + y = 5"
+     ],
+     "hint": "Use y − y₁ = m(x − x₁).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1novmip102xnnq",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the equation of the perpendicular bisector of A(0, 0) and B(4, 2). Give it in the form y = mx + c.",
+     "options": [],
+     "answer": "y = −2x + 5",
+     "accept": [
+      "y=-2x+5",
+      "y = -2x + 5",
+      "y=5-2x",
+      "2x+y=5",
+      "2x + y = 5"
+     ],
+     "hint": "First find the midpoint of AB and the gradient of AB.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jxvkhl168m2au",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the area of the triangle with vertices (0, 0), (6, 0) and (0, 4).",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "The two sides along the axes are perpendicular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1te8fkuhnou71",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the area of the triangle with vertices (1, 1), (5, 1) and (3, 6).",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Two vertices share the same y-coordinate, so use that side as the base.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17b82fx10iqi3y",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Use the shoelace method to find the area of the quadrilateral with vertices (0, 0), (4, 0), (5, 3) and (1, 3), taken in order.",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "Sum x₁y₂ − x₂y₁ for each pair of consecutive vertices, then halve the absolute value.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hbfnul144mgxg",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The midpoint of A(2, k) and B(6, 7) is (4, 5). Find k.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "The y-coordinate of the midpoint is the mean of k and 7.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6iuq2ayebbbn",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "A(0, 0), B(4, 0) and C(4, 3) are the vertices of a triangle. Which statement is true?",
+     "options": [
+      "It is right-angled at B",
+      "It is equilateral",
+      "It is right-angled at A",
+      "AB = AC"
+     ],
+     "answer": "It is right-angled at B",
+     "accept": [],
+     "hint": "Compare the gradients of AB and BC.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1esmkqb2cescn",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The line through P(1, 4) and Q(5, k) is perpendicular to the line y = 2x + 7. Find k.",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "The gradient of PQ must be −1/2.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a52unry39p8",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The point (a, 0), where a > 0, is 5 units from (1, 4). Find a.",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Form the equation (a − 1)² + 4² = 25.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r41bg7gqvu8q1",
+     "subject": "fmath",
+     "type": "open",
+     "q": "A(0, 0), B(4, 2), C(6, 6) and D(2, 4) are the vertices of a quadrilateral. Show that ABCD is a rhombus, explaining your method.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "A rhombus has four equal sides; you may also check the diagonals.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "My town and local services (superlatives)",
+   "questions": [
+    {
+     "id": "r1i77ln81s3eoaj",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does « la mairie » mean?",
+     "options": [
+      "the town hall",
+      "the bakery",
+      "the library",
+      "the market"
+     ],
+     "answer": "the town hall",
+     "accept": [],
+     "hint": "It is where the mayor works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r87ewv41ljgogi",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does « la banque » mean?",
+     "options": [
+      "the bank",
+      "the bench",
+      "the beach",
+      "the bakery"
+     ],
+     "answer": "the bank",
+     "accept": [],
+     "hint": "It is a cognate: it looks like the English word.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcv08ep1g3c476",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: the village",
+     "options": [],
+     "answer": "le village",
+     "accept": [
+      "un village"
+     ],
+     "hint": "It is masculine and spelt the same as in English.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhivh978e7gap",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct word: « C'est le bâtiment ___ ancien de la ville. »",
+     "options": [
+      "le plus",
+      "plus",
+      "la plus",
+      "les plus"
+     ],
+     "answer": "le plus",
+     "accept": [],
+     "hint": "« Le bâtiment » is masculine singular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1an1klr16sm042",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct form: « Paris est la ville la plus ___ de France. » (big)",
+     "options": [
+      "grande",
+      "grand",
+      "grands",
+      "grandes"
+     ],
+     "answer": "grande",
+     "accept": [],
+     "hint": "The adjective must agree with « la ville ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jim9dgqtlrg2",
+     "subject": "fre",
+     "type": "mc",
+     "q": "How do you say “the best restaurant” in French?",
+     "options": [
+      "le meilleur restaurant",
+      "le plus bon restaurant",
+      "la meilleure restaurant",
+      "le bon restaurant"
+     ],
+     "answer": "le meilleur restaurant",
+     "accept": [],
+     "hint": "« Bon » has an irregular superlative, and « restaurant » is masculine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pddn1y7u0dep",
+     "subject": "fre",
+     "type": "mc",
+     "q": "How do you say “the best bakery” in French?",
+     "options": [
+      "la meilleure boulangerie",
+      "le meilleur boulangerie",
+      "la plus bonne boulangerie",
+      "la meilleur boulangerie"
+     ],
+     "answer": "la meilleure boulangerie",
+     "accept": [],
+     "hint": "« Boulangerie » is feminine, so the adjective needs an extra -e.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sdjj9s7al3n2",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: the biggest park",
+     "options": [],
+     "answer": "le plus grand parc",
+     "accept": [
+      "le parc le plus grand"
+     ],
+     "hint": "« Grand » usually goes before the noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ron4gpntqzn7",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct word: « C'est le plus grand parc ___ la ville. »",
+     "options": [
+      "de",
+      "dans",
+      "en",
+      "à"
+     ],
+     "answer": "de",
+     "accept": [],
+     "hint": "After a superlative, French uses a different word from English “in”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdw4qsm19kvmpf",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does « Il n'y a pas de piscine dans mon village » mean?",
+     "options": [
+      "There isn't a swimming pool in my village.",
+      "There is a swimming pool in my village.",
+      "There are lots of pools in my village.",
+      "My village is near a swimming pool."
+     ],
+     "answer": "There isn't a swimming pool in my village.",
+     "accept": [],
+     "hint": "Look at « ne … pas ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r152wnpuxugptf",
+     "subject": "fre",
+     "type": "short",
+     "q": "Write in French: There is a cinema.",
+     "options": [],
+     "answer": "Il y a un cinéma.",
+     "accept": [
+      "il y a un cinema",
+      "il y a un cinéma"
+     ],
+     "hint": "Start with the phrase that means “there is”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxhypnl1qkbjlm",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct word: « C'est le ___ quartier de la ville. » (the worst)",
+     "options": [
+      "pire",
+      "meilleur",
+      "plus",
+      "moins"
+     ],
+     "answer": "pire",
+     "accept": [],
+     "hint": "It is the irregular opposite of « le meilleur ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pwxyo11ggo8tx",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does « le magasin le moins cher » mean?",
+     "options": [
+      "the least expensive shop",
+      "the most expensive shop",
+      "a cheaper shop",
+      "a very expensive shop"
+     ],
+     "answer": "the least expensive shop",
+     "accept": [],
+     "hint": "« Moins » is the opposite of « plus ».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11d1c4ow3tyy1",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which phrase is correct?",
+     "options": [
+      "les magasins les plus modernes",
+      "les magasins le plus modernes",
+      "les magasins les plus moderne",
+      "le magasins les plus modernes"
+     ],
+     "answer": "les magasins les plus modernes",
+     "accept": [],
+     "hint": "Every part must be plural.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2n6mr35fjiku",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does « Ma ville est plus calme que Paris » mean?",
+     "options": [
+      "My town is quieter than Paris.",
+      "My town is the quietest in France.",
+      "My town is as quiet as Paris.",
+      "Paris is quieter than my town."
+     ],
+     "answer": "My town is quieter than Paris.",
+     "accept": [],
+     "hint": "« Plus … que » is a comparative, not a superlative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r23vzwlnwmfa4",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write 2–3 sentences in French describing your town or area. Use at least one superlative (le plus …, la plus … or le/la meilleur(e)).",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Say what there is in your town, then pick the biggest, oldest or best place.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "geog": {
+   "topic": "Managing tropical rainforests sustainably (detailed specific example)",
+   "questions": [
+    {
+     "id": "rp0mw79nkvtu3",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is meant by sustainable forestry?",
+     "options": [
+      "Using forest resources in a way that lets the forest regrow for future generations",
+      "Clearing all the trees at once for farmland",
+      "Banning every human activity in the forest",
+      "Planting only one fast-growing species"
+     ],
+     "answer": "Using forest resources in a way that lets the forest regrow for future generations",
+     "accept": [],
+     "hint": "Think about meeting today's needs without harming the future.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3ssv1cukvsc2",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is an example of selective logging?",
+     "options": [
+      "Cutting down only certain mature trees and leaving the rest",
+      "Clear-felling a whole area",
+      "Burning the forest to create pasture",
+      "Flooding a valley for a dam"
+     ],
+     "answer": "Cutting down only certain mature trees and leaving the rest",
+     "accept": [],
+     "hint": "The word “selective” means choosing carefully.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ro51s5121cvf2",
+     "subject": "geog",
+     "type": "short",
+     "q": "Which UN-backed scheme (an acronym) pays countries to reduce emissions from deforestation and forest degradation?",
+     "options": [],
+     "answer": "REDD+",
+     "accept": [
+      "REDD",
+      "REDD plus"
+     ],
+     "hint": "The letters stand for Reducing Emissions from Deforestation and forest Degradation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17jv9jk1gvsbwc",
+     "subject": "geog",
+     "type": "mc",
+     "q": "How can ecotourism help protect a rainforest?",
+     "options": [
+      "It creates local jobs that depend on the forest staying intact",
+      "It replaces trees with hotels",
+      "It encourages large-scale mining",
+      "It removes local people from the area"
+     ],
+     "answer": "It creates local jobs that depend on the forest staying intact",
+     "accept": [],
+     "hint": "Think about why local people would want to keep the trees.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jbrccsz8jr4e",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is a protected area?",
+     "options": [
+      "An area such as a national park where development is limited by law",
+      "An area cleared for cattle ranching",
+      "A plantation of palm oil trees",
+      "A city park with no trees"
+     ],
+     "answer": "An area such as a national park where development is limited by law",
+     "accept": [],
+     "hint": "The protection comes from government rules.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riwyc40bipgc0",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which country is widely used as an example of rainforest ecotourism, with around a quarter of its land in protected areas?",
+     "options": [
+      "Costa Rica",
+      "Iceland",
+      "Egypt",
+      "Mongolia"
+     ],
+     "answer": "Costa Rica",
+     "accept": [],
+     "hint": "It is a small Central American country between two oceans.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u7ao4k22ce9m",
+     "subject": "geog",
+     "type": "short",
+     "q": "What term describes replanting trees in an area where forest has been cut down?",
+     "options": [],
+     "answer": "reforestation",
+     "accept": [
+      "reafforestation",
+      "re-forestation"
+     ],
+     "hint": "It begins with the prefix that means “again”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ro5klum1fkw4f8",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why can indigenous reserves help reduce deforestation?",
+     "options": [
+      "Indigenous communities often manage the land with traditional, low-impact methods",
+      "They are open to unlimited logging",
+      "They are usually turned into cities",
+      "They allow mining companies free access"
+     ],
+     "answer": "Indigenous communities often manage the land with traditional, low-impact methods",
+     "accept": [],
+     "hint": "Think about who has lived in the forest for generations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r51sej51o67w48",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is a disadvantage of ecotourism?",
+     "options": [
+      "Too many visitors can disturb wildlife and create waste",
+      "It always destroys the whole forest",
+      "It never creates any jobs",
+      "It makes the forest disappear quickly"
+     ],
+     "answer": "Too many visitors can disturb wildlife and create waste",
+     "accept": [],
+     "hint": "Think about what happens when numbers grow too large.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1al6hbu1138cr5",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is a debt-for-nature swap?",
+     "options": [
+      "A country's debt is reduced in exchange for protecting its forests",
+      "A country borrows money to cut down forests",
+      "A country sells its forest to another country",
+      "A trade of timber for oil"
+     ],
+     "answer": "A country's debt is reduced in exchange for protecting its forests",
+     "accept": [],
+     "hint": "The name describes swapping one thing for another.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvhadnrtuw1gt",
+     "subject": "geog",
+     "type": "short",
+     "q": "Which three-letter label on wood and paper products shows they come from responsibly managed forests?",
+     "options": [],
+     "answer": "FSC",
+     "accept": [
+      "Forest Stewardship Council"
+     ],
+     "hint": "It stands for Forest Stewardship ___.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rftzdxd1i6olvm",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why is it difficult to enforce rules in large protected rainforest areas?",
+     "options": [
+      "They are huge and remote, so they are hard to patrol",
+      "They have no trees left",
+      "Nobody lives anywhere near them",
+      "They are all inside cities"
+     ],
+     "answer": "They are huge and remote, so they are hard to patrol",
+     "accept": [],
+     "hint": "Think about distance and access.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rchzu0f1f9bf2i",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is agroforestry?",
+     "options": [
+      "Growing crops among or beneath trees",
+      "Removing all trees to grow crops",
+      "Building roads through the forest",
+      "Raising cattle on cleared land"
+     ],
+     "answer": "Growing crops among or beneath trees",
+     "accept": [],
+     "hint": "Both farming and trees appear in the word.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt8ykqx1k9lf7q",
+     "subject": "geog",
+     "type": "mc",
+     "q": "How does REDD+ give countries a reason to keep their forests?",
+     "options": [
+      "They receive payments for keeping carbon stored in the trees",
+      "They receive payments for each tree cut down",
+      "They are allowed to sell more timber",
+      "They pay a fine every time they plant a tree"
+     ],
+     "answer": "They receive payments for keeping carbon stored in the trees",
+     "accept": [],
+     "hint": "Forests act as a store of carbon.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rboxktbzbusf",
+     "subject": "geog",
+     "type": "open",
+     "q": "Evaluate ecotourism as a way of managing tropical rainforests sustainably.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Give benefits for people and the environment, then limitations, and reach a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlktrxhoeriuf",
+     "subject": "geog",
+     "type": "open",
+     "q": "Using an example you have studied, assess how successful one strategy has been in managing a tropical rainforest sustainably.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name the place and the strategy, give evidence of success and problems, then make a judgement.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "hist": {
+   "topic": "Stresemann and the recovery of the Weimar Republic, 1924–29",
+   "questions": [
+    {
+     "id": "rgw4yza1en0a0f",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which post did Stresemann hold from late 1923 until his death in 1929?",
+     "options": [
+      "Foreign Minister",
+      "President",
+      "Head of the army",
+      "Mayor of Berlin"
+     ],
+     "answer": "Foreign Minister",
+     "accept": [],
+     "hint": "He was Chancellor only for a few months in 1923.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j7i026bcnlfg",
+     "subject": "hist",
+     "type": "short",
+     "q": "What new temporary currency was introduced in November 1923 to end hyperinflation?",
+     "options": [],
+     "answer": "Rentenmark",
+     "accept": [
+      "the Rentenmark",
+      "Renten mark"
+     ],
+     "hint": "Its name comes from “Rente”, linked to the land and property backing it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11p84tb1yd61u4",
+     "subject": "hist",
+     "type": "num",
+     "q": "In which year was the Dawes Plan agreed?",
+     "options": [],
+     "answer": "1924",
+     "accept": [],
+     "hint": "It came the year after the hyperinflation crisis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re07ty15tqm4x",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What did the Dawes Plan do?",
+     "options": [
+      "Reduced annual reparations payments for a time and arranged American loans",
+      "Cancelled reparations completely",
+      "Gave Germany back its colonies",
+      "Allowed Germany to rebuild its army"
+     ],
+     "answer": "Reduced annual reparations payments for a time and arranged American loans",
+     "accept": [],
+     "hint": "It made payments more manageable and brought in foreign money.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kywyg11v75jo",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which country lent large sums of money to Germany under the Dawes Plan?",
+     "options": [
+      "The USA",
+      "France",
+      "Britain",
+      "Russia"
+     ],
+     "answer": "The USA",
+     "accept": [],
+     "hint": "This country became the main source of loans in the 1920s.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhny56c10omiy8",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which result of the Dawes Plan helped end the crisis of 1923?",
+     "options": [
+      "French and Belgian troops left the Ruhr",
+      "Germany joined the League immediately",
+      "The Treaty of Versailles was cancelled",
+      "The Kaiser returned"
+     ],
+     "answer": "French and Belgian troops left the Ruhr",
+     "accept": [],
+     "hint": "Think about the occupation that began in January 1923.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd4unlvpik9lw",
+     "subject": "hist",
+     "type": "num",
+     "q": "In which year did Germany join the League of Nations?",
+     "options": [],
+     "answer": "1926",
+     "accept": [],
+     "hint": "It was the year after the Locarno Treaties.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnpwrxfvp4aut",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What did the Young Plan (1929) change?",
+     "options": [
+      "It reduced total reparations to about £2 billion, to be paid over 59 years",
+      "It cancelled all reparations",
+      "It doubled reparations",
+      "It ended all American loans"
+     ],
+     "answer": "It reduced total reparations to about £2 billion, to be paid over 59 years",
+     "accept": [],
+     "hint": "The total went down, but payments were spread over a very long time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7943pw1j5ibq8",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What did Germany agree to in the Locarno Treaties of 1925?",
+     "options": [
+      "To accept its western borders with France and Belgium",
+      "To give up the Rhineland to France",
+      "To leave the League of Nations",
+      "To pay reparations in gold only"
+     ],
+     "answer": "To accept its western borders with France and Belgium",
+     "accept": [],
+     "hint": "The treaties improved relations with Germany's western neighbours.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqlqjex1u70qwi",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Why was the recovery of 1924–29 described as fragile?",
+     "options": [
+      "It depended heavily on short-term American loans",
+      "Germany had no industry",
+      "Unemployment was zero",
+      "Reparations had been cancelled"
+     ],
+     "answer": "It depended heavily on short-term American loans",
+     "accept": [],
+     "hint": "Ask what would happen if the lender wanted its money back.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rrqgzr14fln6w",
+     "subject": "hist",
+     "type": "short",
+     "q": "Name the famous school of art, design and architecture associated with the Weimar ‘Golden Age’.",
+     "options": [],
+     "answer": "Bauhaus",
+     "accept": [
+      "the Bauhaus"
+     ],
+     "hint": "Its buildings used simple shapes, glass and steel.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvsi41gazsst7",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Why did nationalists criticise the Young Plan?",
+     "options": [
+      "It still meant Germany would pay reparations for decades",
+      "It gave Germany too much money",
+      "It handed the Ruhr to France",
+      "It banned political parties"
+     ],
+     "answer": "It still meant Germany would pay reparations for decades",
+     "accept": [],
+     "hint": "Think about how long 59 years is.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rywiy9aamb67f",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What did the countries signing the Kellogg–Briand Pact (1928) agree?",
+     "options": [
+      "Not to use war to settle disputes",
+      "To form a single army",
+      "To cancel all debts",
+      "To leave the League of Nations"
+     ],
+     "answer": "Not to use war to settle disputes",
+     "accept": [],
+     "hint": "It was an agreement about peace.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19b7t1fzzx8qc",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which group shared least in the prosperity of the ‘Golden Age’?",
+     "options": [
+      "Farmers",
+      "Big industrialists",
+      "Bankers",
+      "Film-makers"
+     ],
+     "answer": "Farmers",
+     "accept": [],
+     "hint": "Food prices were low throughout the late 1920s.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1acpmv1wfeg5v",
+     "subject": "hist",
+     "type": "open",
+     "q": "Explain why the introduction of the Rentenmark helped Germany recover after 1923.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about confidence in money, prices and savings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r197c6los6oyyz",
+     "subject": "hist",
+     "type": "open",
+     "q": "“The years 1924–29 were a ‘Golden Age’ for the Weimar Republic.” How far do you agree? Explain your answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh economic, political and cultural successes against the weaknesses that remained.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math": {
+   "topic": "Mensuration: surface area and volume of prisms, cylinders, cones and spheres",
+   "questions": [
+    {
+     "id": "rxvff9yyq18nb",
+     "subject": "math",
+     "type": "mc",
+     "q": "A solid has the same cross-section all the way along its length. What is it called?",
+     "options": [
+      "A prism",
+      "A pyramid",
+      "A cone",
+      "A sphere"
+     ],
+     "answer": "A prism",
+     "accept": [],
+     "hint": "Think of a slice cut anywhere along it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r47y3hm1rg2lv0",
+     "subject": "math",
+     "type": "num",
+     "q": "A triangular prism has a cross-section with base 6 cm and height 4 cm. Its length is 10 cm. Find its volume in cm³.",
+     "options": [],
+     "answer": "120",
+     "accept": [],
+     "hint": "Volume = area of cross-section × length.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr94bjxlkzdiw",
+     "subject": "math",
+     "type": "num",
+     "q": "Find the volume of a cylinder with radius 3 cm and height 10 cm. Give your answer in cm³ to 1 decimal place.",
+     "options": [],
+     "answer": "282.7",
+     "accept": [],
+     "hint": "V = πr²h.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jt59u41dju44n",
+     "subject": "math",
+     "type": "short",
+     "q": "Find the volume of a cylinder with radius 2 cm and height 5 cm. Give your answer in terms of π.",
+     "options": [],
+     "answer": "20π",
+     "accept": [
+      "20pi",
+      "20 π",
+      "20 pi"
+     ],
+     "hint": "V = πr²h; keep π as a symbol.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfest42c8r0qm",
+     "subject": "math",
+     "type": "short",
+     "q": "Find the volume of a sphere with radius 3 cm. Give your answer in terms of π.",
+     "options": [],
+     "answer": "36π",
+     "accept": [
+      "36pi",
+      "36 π",
+      "36 pi"
+     ],
+     "hint": "V = (4/3)πr³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nvzfhn1jb0gfs",
+     "subject": "math",
+     "type": "num",
+     "q": "Find the surface area of a sphere with radius 5 cm. Give your answer in cm² to 1 decimal place.",
+     "options": [],
+     "answer": "314.2",
+     "accept": [],
+     "hint": "Surface area = 4πr².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5nr84budnth3",
+     "subject": "math",
+     "type": "num",
+     "q": "Find the volume of a cone with radius 6 cm and perpendicular height 8 cm. Give your answer in cm³ to 1 decimal place.",
+     "options": [],
+     "answer": "301.6",
+     "accept": [],
+     "hint": "V = (1/3)πr²h.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhdgq9k8uw2lz",
+     "subject": "math",
+     "type": "num",
+     "q": "A cone has radius 6 cm and perpendicular height 8 cm. Find its slant height in cm.",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Use Pythagoras with the radius and the height.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ls0htku4pora",
+     "subject": "math",
+     "type": "short",
+     "q": "A cone has radius 6 cm and slant height 10 cm. Find its curved surface area in terms of π.",
+     "options": [],
+     "answer": "60π",
+     "accept": [
+      "60pi",
+      "60 π",
+      "60 pi"
+     ],
+     "hint": "Curved surface area = πrl.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jkhaeq1593rr3",
+     "subject": "math",
+     "type": "num",
+     "q": "Find the total surface area of a closed cylinder with radius 4 cm and height 10 cm. Give your answer in cm² to 1 decimal place.",
+     "options": [],
+     "answer": "351.9",
+     "accept": [],
+     "hint": "Add the two circular ends to the curved surface 2πrh.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzjrrzy1ylaw05",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which formula gives the volume of a cone with radius r and height h?",
+     "options": [
+      "(1/3)πr²h",
+      "πr²h",
+      "(4/3)πr³",
+      "2πrh"
+     ],
+     "answer": "(1/3)πr²h",
+     "accept": [],
+     "hint": "A cone holds a fraction of the cylinder with the same base and height.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rl52ww3j10ez",
+     "subject": "math",
+     "type": "num",
+     "q": "A cube has a volume of 64 cm³. Find its total surface area in cm².",
+     "options": [],
+     "answer": "96",
+     "accept": [],
+     "hint": "First find the length of one edge.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17256wn4hunve",
+     "subject": "math",
+     "type": "short",
+     "q": "Find the volume of a solid hemisphere with radius 6 cm. Give your answer in terms of π.",
+     "options": [],
+     "answer": "144π",
+     "accept": [
+      "144pi",
+      "144 π",
+      "144 pi"
+     ],
+     "hint": "A hemisphere is half a sphere.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19lbn0hv56voj",
+     "subject": "math",
+     "type": "short",
+     "q": "A solid is made of a cylinder (radius 3 cm, height 10 cm) with a cone (radius 3 cm, height 4 cm) on top. Find its total volume in terms of π.",
+     "options": [],
+     "answer": "102π",
+     "accept": [
+      "102pi",
+      "102 π",
+      "102 pi"
+     ],
+     "hint": "Find each volume separately, then add.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r183qmk41ef90gw",
+     "subject": "math",
+     "type": "num",
+     "q": "A cylinder has volume 500 cm³ and radius 5 cm. Find its height in cm to 1 decimal place.",
+     "options": [],
+     "answer": "6.4",
+     "accept": [],
+     "hint": "Rearrange V = πr²h to make h the subject.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18ndnlfo37my",
+     "subject": "math",
+     "type": "num",
+     "q": "A sphere has volume 288π cm³. Find its radius in cm.",
+     "options": [],
+     "answer": "6",
+     "accept": [],
+     "hint": "Set (4/3)r³ equal to 288 and solve for r.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys": {
+   "topic": "Melting, boiling and evaporation; specific latent heat",
+   "questions": [
+    {
+     "id": "r9d4l8hmuwtqu",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What happens to the temperature of a pure substance while it is melting?",
+     "options": [
+      "It stays constant",
+      "It rises steadily",
+      "It falls steadily",
+      "It rises then falls"
+     ],
+     "answer": "It stays constant",
+     "accept": [],
+     "hint": "Energy is being used for something other than raising temperature.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlog3gm1vvbdzo",
+     "subject": "phys",
+     "type": "num",
+     "q": "What is the melting point of pure ice at standard atmospheric pressure, in °C?",
+     "options": [],
+     "answer": "0",
+     "accept": [],
+     "hint": "It is the same as the freezing point of water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13cokjtolsyj5",
+     "subject": "phys",
+     "type": "num",
+     "q": "What is the boiling point of pure water at standard atmospheric pressure, in °C?",
+     "options": [],
+     "answer": "100",
+     "accept": [],
+     "hint": "It is the upper fixed point of the Celsius scale.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dpfxgc1kcu9i7",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why does the temperature of boiling water stay constant even though it is still heated?",
+     "options": [
+      "The energy is used to overcome the forces between particles",
+      "The particles stop moving",
+      "The heater stops transferring energy",
+      "Energy is destroyed"
+     ],
+     "answer": "The energy is used to overcome the forces between particles",
+     "accept": [],
+     "hint": "Think about what the particles must do to escape as gas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x6vbi813myr0w",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which statement describes evaporation but not boiling?",
+     "options": [
+      "It happens only at the surface and at any temperature",
+      "It happens throughout the liquid",
+      "It happens only at one fixed temperature",
+      "It produces bubbles inside the liquid"
+     ],
+     "answer": "It happens only at the surface and at any temperature",
+     "accept": [],
+     "hint": "Puddles dry up on days that are not hot at all.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xysq011v9vb7q",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why does evaporation cool the liquid that is left behind?",
+     "options": [
+      "The most energetic particles escape, so the average kinetic energy of the rest falls",
+      "Cold particles are added to the liquid",
+      "The liquid gains energy from the air",
+      "Particles stop moving at the surface"
+     ],
+     "answer": "The most energetic particles escape, so the average kinetic energy of the rest falls",
+     "accept": [],
+     "hint": "Temperature is linked to the average energy of the particles.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r85o2grq1pndo",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which change would increase the rate of evaporation of a puddle?",
+     "options": [
+      "Blowing air across its surface",
+      "Covering it with a lid",
+      "Making it deeper but narrower",
+      "Cooling it down"
+     ],
+     "answer": "Blowing air across its surface",
+     "accept": [],
+     "hint": "Think about removing vapour from just above the surface.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl7dvki1w50gd9",
+     "subject": "phys",
+     "type": "short",
+     "q": "What is the name of the change of state from gas to liquid?",
+     "options": [],
+     "answer": "condensation",
+     "accept": [
+      "condensing"
+     ],
+     "hint": "It is what happens on a cold window in the bathroom.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rom39c67zonh2",
+     "subject": "phys",
+     "type": "short",
+     "q": "What name is given to the energy needed to change the state of 1 kg of a substance without changing its temperature?",
+     "options": [],
+     "answer": "specific latent heat",
+     "accept": [
+      "latent heat"
+     ],
+     "hint": "“Latent” means hidden.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14jgndfei6vp7",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which equation links energy E, mass m and specific latent heat L?",
+     "options": [
+      "E = mL",
+      "E = m/L",
+      "E = L/m",
+      "E = mL²"
+     ],
+     "answer": "E = mL",
+     "accept": [],
+     "hint": "Energy depends on both how much substance there is and its latent heat.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dr2m6t1m5yy12",
+     "subject": "phys",
+     "type": "num",
+     "q": "The specific latent heat of fusion of ice is 334 000 J/kg. How much energy, in kJ, is needed to melt 2 kg of ice at 0 °C?",
+     "options": [],
+     "answer": "668",
+     "accept": [],
+     "hint": "Use E = mL, then convert J to kJ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqynkre1xqzfy5",
+     "subject": "phys",
+     "type": "num",
+     "q": "The specific latent heat of vaporisation of water is 2 260 000 J/kg. How much energy, in kJ, is needed to turn 0.5 kg of water at 100 °C into steam?",
+     "options": [],
+     "answer": "1130",
+     "accept": [],
+     "hint": "Use E = mL, then divide by 1000.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ky9tlz9rhyya",
+     "subject": "phys",
+     "type": "num",
+     "q": "45 000 J of energy melts 0.15 kg of a solid at its melting point. Calculate its specific latent heat of fusion in J/kg.",
+     "options": [],
+     "answer": "300000",
+     "accept": [
+      "300 000"
+     ],
+     "hint": "Rearrange E = mL to make L the subject.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r113e08etlfafz",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why does sweating help to cool the body?",
+     "options": [
+      "Sweat evaporates, taking energy from the skin",
+      "Sweat is colder than the air",
+      "Sweat reflects sunlight",
+      "Sweat stops the blood moving"
+     ],
+     "answer": "Sweat evaporates, taking energy from the skin",
+     "accept": [],
+     "hint": "Link this to cooling by evaporation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e02ls1uipt6s",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why can a burn from steam at 100 °C be worse than one from water at 100 °C?",
+     "options": [
+      "Steam releases extra energy (latent heat) when it condenses on the skin",
+      "Steam is always hotter than 100 °C",
+      "Water does not transfer energy",
+      "Steam particles are larger"
+     ],
+     "answer": "Steam releases extra energy (latent heat) when it condenses on the skin",
+     "accept": [],
+     "hint": "What happens to steam when it touches a cooler surface?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nkf3zv13h8rcu",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain, in terms of particles, why water stays at 100 °C while it is boiling even though it is still being heated.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention kinetic energy, forces between particles and what the energy is used for.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych": {
+   "topic": "Psychodynamic theory of dreaming: Freud",
+   "questions": [
+    {
+     "id": "rjbl1ja1bi2ik5",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What did Freud call dreams?",
+     "options": [
+      "The royal road to the unconscious",
+      "A random signal from the brainstem",
+      "A way to store memories",
+      "A sign of illness"
+     ],
+     "answer": "The royal road to the unconscious",
+     "accept": [],
+     "hint": "He thought dreams gave a direct route to hidden parts of the mind.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u8ell3xkcjht",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes the part of a dream that the dreamer remembers and can describe?",
+     "options": [],
+     "answer": "manifest content",
+     "accept": [
+      "manifest"
+     ],
+     "hint": "It is the obvious, surface storyline.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1etm63818cquyx",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes the hidden, symbolic meaning of a dream?",
+     "options": [],
+     "answer": "latent content",
+     "accept": [
+      "latent"
+     ],
+     "hint": "“Latent” means hidden or not yet visible.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gsu8yrrc6pci",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What did Freud mean by wish fulfilment?",
+     "options": [
+      "Dreams express unconscious desires in a disguised form",
+      "Dreams predict the future",
+      "Dreams always come true",
+      "Dreams are about the day's events only"
+     ],
+     "answer": "Dreams express unconscious desires in a disguised form",
+     "accept": [],
+     "hint": "Think about what the unconscious mind wants.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rexn2kn1fqbp9",
+     "subject": "psych",
+     "type": "mc",
+     "q": "According to Freud, what is the main purpose of dream work?",
+     "options": [
+      "To disguise unacceptable wishes so the dreamer stays asleep",
+      "To help the body repair muscles",
+      "To delete unwanted memories",
+      "To practise physical skills"
+     ],
+     "answer": "To disguise unacceptable wishes so the dreamer stays asleep",
+     "accept": [],
+     "hint": "If the wishes were shown openly, they might wake the dreamer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqkfs401um3pnl",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In dream work, what is condensation?",
+     "options": [
+      "Several ideas are combined into one image",
+      "An emotion is moved onto a less important object",
+      "An object represents something else",
+      "The dream is turned into a logical story"
+     ],
+     "answer": "Several ideas are combined into one image",
+     "accept": [],
+     "hint": "The word suggests squeezing things together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc1o0wy16b98yv",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In dream work, what is displacement?",
+     "options": [
+      "Feelings about something important are shifted onto something unimportant",
+      "Several ideas are merged into one",
+      "The dreamer moves while asleep",
+      "The dream is forgotten on waking"
+     ],
+     "answer": "Feelings about something important are shifted onto something unimportant",
+     "accept": [],
+     "hint": "Something is moved from its real target.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcj2w3tis805i",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In dream work, what is symbolisation?",
+     "options": [
+      "An object or action stands for a hidden idea",
+      "Remembering the dream word for word",
+      "Combining several people into one",
+      "Waking up during a dream"
+     ],
+     "answer": "An object or action stands for a hidden idea",
+     "accept": [],
+     "hint": "Think of a symbol on a sign.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzx57b1cm6xas",
+     "subject": "psych",
+     "type": "short",
+     "q": "What did Freud call the process in which a therapist uncovers the latent content of a dream?",
+     "options": [],
+     "answer": "dream analysis",
+     "accept": [
+      "dream interpretation",
+      "interpretation of dreams"
+     ],
+     "hint": "It involves interpreting what the patient reports.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r31ajgs16ibrfm",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Tomas dreams he is running to catch a train but keeps missing it. In Freud's terms, the train journey is part of which content?",
+     "options": [
+      "Manifest content",
+      "Latent content",
+      "Secondary content",
+      "Biological content"
+     ],
+     "answer": "Manifest content",
+     "accept": [],
+     "hint": "It is the storyline Tomas can actually describe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh2wsbbv4i0i2",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a strength of Freud's theory of dreaming?",
+     "options": [
+      "It explains why dreams often seem strange or illogical",
+      "It can be tested easily in a laboratory",
+      "It is based on brain scans",
+      "It was tested on thousands of people"
+     ],
+     "answer": "It explains why dreams often seem strange or illogical",
+     "accept": [],
+     "hint": "Think about the effect of dream work disguising wishes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16n7148xv85yl",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why is Freud's theory criticised as unfalsifiable?",
+     "options": [
+      "The latent content cannot be measured, so the theory cannot be proved wrong",
+      "It was disproved in one experiment",
+      "It uses too many statistics",
+      "It only studies animals"
+     ],
+     "answer": "The latent content cannot be measured, so the theory cannot be proved wrong",
+     "accept": [],
+     "hint": "Ask how a scientist could test a hidden meaning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri5ak93yoe77k",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why might Freud's evidence be hard to generalise?",
+     "options": [
+      "It came from case studies of a small, unrepresentative group of patients",
+      "It came from a huge random sample",
+      "It used only children from many countries",
+      "It was based on experiments with rats"
+     ],
+     "answer": "It came from case studies of a small, unrepresentative group of patients",
+     "accept": [],
+     "hint": "Think about who his patients were.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r167k21mfoym7r",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which alternative theory says dreams are the brain's attempt to make sense of random neural activity during REM sleep?",
+     "options": [
+      "Activation-synthesis theory",
+      "Psychodynamic theory",
+      "Social learning theory",
+      "Wish fulfilment theory"
+     ],
+     "answer": "Activation-synthesis theory",
+     "accept": [],
+     "hint": "It is a biological explanation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riwq9fdljlw71",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain the difference between manifest and latent content, using an example of a dream.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Describe what happens in the dream, then suggest what it might hide.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cjb6w2z2d0f",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate Freud's psychodynamic theory of dreaming.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Include at least one strength, one weakness and a comparison with another explanation.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Colocação pronominal: próclise, mesóclise e ênclise (9º ano)",
+   "questions": [
+    {
+     "id": "r5ue2spluwfq7",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é próclise?",
+     "options": [
+      "O pronome oblíquo vem antes do verbo",
+      "O pronome vem depois do verbo",
+      "O pronome vem no meio do verbo",
+      "O pronome é omitido"
+     ],
+     "answer": "O pronome oblíquo vem antes do verbo",
+     "accept": [],
+     "hint": "O prefixo pró- significa “antes”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wicf9vcbd7nu",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é ênclise?",
+     "options": [
+      "O pronome vem depois do verbo, ligado por hífen",
+      "O pronome vem antes do verbo",
+      "O pronome fica no meio do verbo",
+      "O pronome vem no fim da frase"
+     ],
+     "answer": "O pronome vem depois do verbo, ligado por hífen",
+     "accept": [],
+     "hint": "Pense em “Diga-me”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10bpru8bikb74",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é mesóclise?",
+     "options": [
+      "O pronome fica no meio do verbo",
+      "O pronome vem antes do verbo",
+      "O pronome vem depois do verbo",
+      "O verbo fica entre dois pronomes"
+     ],
+     "answer": "O pronome fica no meio do verbo",
+     "accept": [],
+     "hint": "Meso- significa “meio”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx7x46j11wuklk",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase segue a norma-padrão?",
+     "options": [
+      "Não me esqueça.",
+      "Não esqueça-me.",
+      "Esqueça-me não.",
+      "Me não esqueça."
+     ],
+     "answer": "Não me esqueça.",
+     "accept": [],
+     "hint": "Palavras negativas atraem o pronome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzquo7u1r5b21j",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Pela norma-padrão escrita, qual frase está correta?",
+     "options": [
+      "Empresta-me o livro?",
+      "Me empresta o livro?",
+      "Empresta o livro me?",
+      "O livro me empresta?"
+     ],
+     "answer": "Empresta-me o livro?",
+     "accept": [],
+     "hint": "A norma-padrão não começa frase com pronome oblíquo átono.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15fbpxh1hmygkg",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva com mesóclise: convidarei + te.",
+     "options": [],
+     "answer": "convidar-te-ei",
+     "accept": [
+      "convidar-te-ei."
+     ],
+     "hint": "Separe o verbo antes da terminação do futuro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2t6q5zx0k5lg",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva com mesóclise: daria + lhe.",
+     "options": [],
+     "answer": "dar-lhe-ia",
+     "accept": [
+      "dar-lhe-ia."
+     ],
+     "hint": "O pronome entra entre “dar” e a terminação “-ia”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dr6s9avce251",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase está de acordo com a norma-padrão?",
+     "options": [
+      "Ninguém me avisou.",
+      "Ninguém avisou-me.",
+      "Avisou-me ninguém.",
+      "Me ninguém avisou."
+     ],
+     "answer": "Ninguém me avisou.",
+     "accept": [],
+     "hint": "Pronomes indefinidos atraem o pronome oblíquo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g930g1fdlyx1",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em “Quem te contou isso?”, qual é a colocação pronominal?",
+     "options": [
+      "Próclise",
+      "Ênclise",
+      "Mesóclise",
+      "Nenhuma"
+     ],
+     "answer": "Próclise",
+     "accept": [],
+     "hint": "Veja se o pronome está antes ou depois do verbo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbc9l0yd1fsio",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em “Contaram-me tudo.”, qual é a colocação pronominal?",
+     "options": [
+      "Ênclise",
+      "Próclise",
+      "Mesóclise",
+      "Nenhuma"
+     ],
+     "answer": "Ênclise",
+     "accept": [],
+     "hint": "Observe o hífen depois do verbo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10v6aa212dpkfj",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em “Far-se-á uma reunião.”, qual é a colocação pronominal?",
+     "options": [
+      "Mesóclise",
+      "Próclise",
+      "Ênclise",
+      "Nenhuma"
+     ],
+     "answer": "Mesóclise",
+     "accept": [],
+     "hint": "Onde está o pronome “se”?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gxlpac837m4j",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Por que se usa próclise em “Espero que você me ligue”?",
+     "options": [
+      "A conjunção “que” atrai o pronome",
+      "O verbo está no futuro",
+      "A frase começa com verbo",
+      "O verbo está no imperativo afirmativo"
+     ],
+     "answer": "A conjunção “que” atrai o pronome",
+     "accept": [],
+     "hint": "Conjunções subordinativas são palavras atrativas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ppuely1jd14kq",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na fala do português brasileiro, qual colocação é a mais comum?",
+     "options": [
+      "Próclise, como em “Me chama depois”",
+      "Mesóclise, como em “Chamar-me-á”",
+      "Ênclise sempre",
+      "Nenhum pronome é usado"
+     ],
+     "answer": "Próclise, como em “Me chama depois”",
+     "accept": [],
+     "hint": "Pense em como as pessoas falam no dia a dia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3pa3tn34y03",
+     "subject": "pt",
+     "type": "short",
+     "q": "Escreva com ênclise: ver + o (como em “Ela quer ___ amanhã”).",
+     "options": [],
+     "answer": "vê-lo",
+     "accept": [
+      "ve-lo",
+      "vê-lo."
+     ],
+     "hint": "Com infinitivo terminado em -r, o pronome “o” vira “lo”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnb5v6g18h4kfj",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique por que “Me dá um copo d'água?” é comum na fala brasileira, mas não segue a norma-padrão escrita.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare o uso falado com a regra sobre o início de frase.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13qjok91da2zm6",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Com palavra atrativa e verbo no futuro, qual frase segue a norma-padrão?",
+     "options": [
+      "Não te direi a resposta.",
+      "Não dir-te-ei a resposta.",
+      "Não direi-te a resposta.",
+      "Dir-te-ei não a resposta."
+     ],
+     "answer": "Não te direi a resposta.",
+     "accept": [],
+     "hint": "A palavra negativa tem preferência sobre a mesóclise.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit": {
+   "topic": "Literatura e cinema: adaptações de obras brasileiras",
+   "questions": [
+    {
+     "id": "r1odx88d10srl9d",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que é uma adaptação de uma obra literária para o cinema?",
+     "options": [
+      "A recriação da história em outra linguagem, com imagem e som",
+      "Uma cópia exata de todas as frases do livro",
+      "Um resumo escrito do livro",
+      "Uma crítica publicada no jornal"
+     ],
+     "answer": "A recriação da história em outra linguagem, com imagem e som",
+     "accept": [],
+     "hint": "Pense na mudança de uma linguagem para outra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rms91a2lfxnbx",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Um livro narrado em primeira pessoa foi adaptado para o cinema. Qual recurso o filme pode usar para manter a voz do narrador?",
+     "options": [
+      "Voz em off",
+      "Plano geral",
+      "Legenda em outra língua",
+      "Câmera lenta"
+     ],
+     "answer": "Voz em off",
+     "accept": [],
+     "hint": "É uma voz que se ouve, mas não sai de alguém em cena.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ta6y2k2wvx2t",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama o texto escrito que orienta as filmagens, com cenas e diálogos?",
+     "options": [],
+     "answer": "roteiro",
+     "accept": [
+      "o roteiro",
+      "script"
+     ],
+     "hint": "É o “mapa” do filme.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz6gv06h0bc3z",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Para que serve, em geral, o close (primeiro plano) no rosto de um personagem?",
+     "options": [
+      "Mostrar emoções e detalhes da expressão",
+      "Mostrar uma paisagem inteira",
+      "Indicar a passagem de anos",
+      "Apresentar todos os personagens juntos"
+     ],
+     "answer": "Mostrar emoções e detalhes da expressão",
+     "accept": [],
+     "hint": "A câmera fica bem perto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtv4ttqx1xc1c",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que mostra um plano geral?",
+     "options": [
+      "Um cenário amplo, com o ambiente em volta dos personagens",
+      "Só os olhos de um personagem",
+      "Um objeto muito de perto",
+      "Apenas o texto da legenda"
+     ],
+     "answer": "Um cenário amplo, com o ambiente em volta dos personagens",
+     "accept": [],
+     "hint": "A câmera fica longe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwytq381angboi",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Por que muitas adaptações cortam personagens ou episódios do livro?",
+     "options": [
+      "O filme tem tempo limitado",
+      "O cinema não pode mostrar pessoas",
+      "Os livros são sempre curtos",
+      "A lei proíbe adaptações completas"
+     ],
+     "answer": "O filme tem tempo limitado",
+     "accept": [],
+     "hint": "Compare as horas de leitura com a duração de um filme.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4u109axa6vhk",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é uma função importante da trilha sonora num filme?",
+     "options": [
+      "Criar clima e reforçar emoções",
+      "Substituir os diálogos",
+      "Mostrar o nome do autor",
+      "Explicar o enredo por escrito"
+     ],
+     "answer": "Criar clima e reforçar emoções",
+     "accept": [],
+     "hint": "Imagine uma cena de suspense sem música.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w937nj16zv4ka",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Muitos críticos dizem que uma adaptação não precisa ser totalmente fiel ao livro. Por quê?",
+     "options": [
+      "Ela é uma nova leitura da obra, em outra linguagem",
+      "Os livros são sempre piores que os filmes",
+      "O público não lê livros",
+      "Os autores não gostam de adaptações"
+     ],
+     "answer": "Ela é uma nova leitura da obra, em outra linguagem",
+     "accept": [],
+     "hint": "Pense na adaptação como interpretação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ovbm3h6q2y2k",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "No livro, o leitor conhece os pensamentos de uma personagem. Qual recurso NÃO serve para mostrar isso no filme?",
+     "options": [
+      "Plano geral de uma cidade vazia sem a personagem",
+      "Voz em off",
+      "Expressão do ator em close",
+      "Flashback de uma lembrança"
+     ],
+     "answer": "Plano geral de uma cidade vazia sem a personagem",
+     "accept": [],
+     "hint": "Qual opção não mostra nada da personagem?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnmcmou1jk470n",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama o recurso que interrompe a sequência para mostrar uma cena do passado?",
+     "options": [],
+     "answer": "flashback",
+     "accept": [
+      "flash-back",
+      "analepse"
+     ],
+     "hint": "É uma palavra em inglês muito usada no cinema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt431m9bhn3w3",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que é a montagem (ou edição) de um filme?",
+     "options": [
+      "A seleção e a ordem dos planos filmados",
+      "A escolha do figurino",
+      "A escrita dos diálogos",
+      "A construção do cenário"
+     ],
+     "answer": "A seleção e a ordem dos planos filmados",
+     "accept": [],
+     "hint": "Acontece depois das filmagens.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k6vs0ywm3s3",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Num conto, a cidade é descrita em três parágrafos; no filme, aparece em cinco segundos de imagem aérea. O que isso mostra?",
+     "options": [
+      "O cinema troca a descrição verbal pela imagem",
+      "O filme ignorou o cenário",
+      "O conto não tem cenário",
+      "A imagem aérea é sempre um erro"
+     ],
+     "answer": "O cinema troca a descrição verbal pela imagem",
+     "accept": [],
+     "hint": "Cada linguagem tem seus próprios recursos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mce826y68346",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Que efeito costuma ter a câmera filmando um personagem de cima para baixo (plongée)?",
+     "options": [
+      "O personagem parece pequeno ou frágil",
+      "O personagem parece gigante e poderoso",
+      "A cena fica mais rápida",
+      "O som fica mais alto"
+     ],
+     "answer": "O personagem parece pequeno ou frágil",
+     "accept": [],
+     "hint": "Pense em como vemos algo quando olhamos de cima.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpqofqs1nsbf7l",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Uma série adapta um romance e muda a época da história para os dias de hoje. Como se chama essa escolha?",
+     "options": [
+      "Atualização",
+      "Tradução literal",
+      "Resumo",
+      "Paráfrase"
+     ],
+     "answer": "Atualização",
+     "accept": [],
+     "hint": "A história é trazida para o presente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx3zkkd1ers5p9",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Compare livro e filme: cite uma vantagem da linguagem literária e uma vantagem da linguagem do cinema para contar uma história.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no que as palavras fazem bem e no que imagem e som fazem bem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14ml36gr57c4u",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Uma adaptação troca o final triste de um romance por um final feliz. Essa escolha é válida? Justifique sua opinião.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Considere a intenção da obra original e o público do filme.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Introdução e conclusão em textos argumentativos",
+   "questions": [
+    {
+     "id": "r4rlfph1g4z5za",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a função principal da introdução num texto dissertativo-argumentativo?",
+     "options": [
+      "Apresentar o tema e a tese",
+      "Trazer a proposta de intervenção",
+      "Contar uma história longa",
+      "Repetir todos os argumentos em detalhe"
+     ],
+     "answer": "Apresentar o tema e a tese",
+     "accept": [],
+     "hint": "É o primeiro contato do leitor com o ponto de vista.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7fg7lr1q4h5or",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Como se chama a opinião central que o autor defende ao longo do texto?",
+     "options": [],
+     "answer": "tese",
+     "accept": [
+      "a tese",
+      "ponto de vista"
+     ],
+     "hint": "É o que os argumentos vão comprovar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1chi4c51fnprgc",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase funciona melhor como tese?",
+     "options": [
+      "A leitura deve ser incentivada desde cedo, pois amplia o vocabulário e o senso crítico.",
+      "Existem muitos livros no mundo.",
+      "Hoje vou falar sobre leitura.",
+      "Será que a leitura é importante?"
+     ],
+     "answer": "A leitura deve ser incentivada desde cedo, pois amplia o vocabulário e o senso crítico.",
+     "accept": [],
+     "hint": "Uma tese mostra uma posição clara.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i1a4cn1p57x5z",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a estratégia MENOS adequada para começar uma introdução?",
+     "options": [
+      "“Neste texto, eu vou falar sobre…”",
+      "Apresentar um dado estatístico",
+      "Fazer uma contextualização histórica",
+      "Fazer uma alusão a um fato conhecido"
+     ],
+     "answer": "“Neste texto, eu vou falar sobre…”",
+     "accept": [],
+     "hint": "Evite falar do próprio texto em vez do tema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "redmc57syzj1g",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a função principal da conclusão?",
+     "options": [
+      "Retomar a tese e fechar o raciocínio",
+      "Apresentar um argumento totalmente novo",
+      "Mudar de opinião",
+      "Começar outro tema"
+     ],
+     "answer": "Retomar a tese e fechar o raciocínio",
+     "accept": [],
+     "hint": "A conclusão “amarra” o que foi discutido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14u5lsa1wnowxb",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Na redação do ENEM, a conclusão deve apresentar uma proposta de ___. Complete com uma palavra.",
+     "options": [],
+     "answer": "intervenção",
+     "accept": [
+      "intervencao"
+     ],
+     "hint": "É uma ação para resolver o problema discutido.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w26mga13sgcp6",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Numa proposta de intervenção, qual elemento responde à pergunta “quem vai executar a ação?”",
+     "options": [
+      "Agente",
+      "Finalidade",
+      "Meio",
+      "Detalhamento"
+     ],
+     "answer": "Agente",
+     "accept": [],
+     "hint": "É quem age.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nm3e8r1fr7gjn",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual conectivo é mais adequado para iniciar a conclusão?",
+     "options": [
+      "Portanto,",
+      "Além disso,",
+      "Por exemplo,",
+      "Em primeiro lugar,"
+     ],
+     "answer": "Portanto,",
+     "accept": [],
+     "hint": "Procure um conectivo de conclusão.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ju9qxt17d9ugo",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é um erro comum na conclusão?",
+     "options": [
+      "Introduzir um argumento novo que não foi desenvolvido",
+      "Retomar a tese",
+      "Usar um conectivo conclusivo",
+      "Propor uma solução"
+     ],
+     "answer": "Introduzir um argumento novo que não foi desenvolvido",
+     "accept": [],
+     "hint": "A conclusão não é lugar para começar discussões.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7hwwujr5skzq",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Tese: “A prática de esportes na escola é essencial para a saúde dos jovens.” Qual frase retoma essa tese na conclusão?",
+     "options": [
+      "Dessa forma, fica claro que o esporte escolar é indispensável para o bem-estar dos estudantes.",
+      "Os jogos olímpicos são assistidos por milhões de pessoas.",
+      "Muitos alunos preferem videogames.",
+      "Por exemplo, o futebol tem onze jogadores."
+     ],
+     "answer": "Dessa forma, fica claro que o esporte escolar é indispensável para o bem-estar dos estudantes.",
+     "accept": [],
+     "hint": "A retomada repete a ideia com outras palavras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r65rlqofa1yq",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que é uma pergunta retórica numa introdução?",
+     "options": [
+      "Uma pergunta que não espera resposta e serve para provocar reflexão",
+      "Uma pergunta feita a um entrevistado",
+      "Uma pergunta de prova",
+      "Uma pergunta respondida com um dado"
+     ],
+     "answer": "Uma pergunta que não espera resposta e serve para provocar reflexão",
+     "accept": [],
+     "hint": "O autor quer fazer o leitor pensar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpa40xs16fkytx",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Na estrutura mais comum da redação dissertativa-argumentativa escolar, quantos parágrafos costumam ter a introdução e a conclusão?",
+     "options": [
+      "Um parágrafo cada",
+      "Três parágrafos cada",
+      "Nenhum parágrafo",
+      "Cinco parágrafos cada"
+     ],
+     "answer": "Um parágrafo cada",
+     "accept": [],
+     "hint": "Os argumentos ficam nos parágrafos do meio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1otrqu01bnp53e",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Além do tema e da tese, o que uma boa introdução pode antecipar?",
+     "options": [
+      "Os argumentos que serão desenvolvidos",
+      "A assinatura do autor",
+      "A nota da redação",
+      "Uma lista de referências"
+     ],
+     "answer": "Os argumentos que serão desenvolvidos",
+     "accept": [],
+     "hint": "Isso ajuda o leitor a seguir o texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2zog2lbxc6st",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual introdução apresenta tema e tese?",
+     "options": [
+      "O desperdício de alimentos cresce no país, e combatê-lo exige educação e políticas públicas.",
+      "Comida é algo que todos comem.",
+      "Neste texto falarei de comida.",
+      "Eu gosto muito de arroz e feijão."
+     ],
+     "answer": "O desperdício de alimentos cresce no país, e combatê-lo exige educação e políticas públicas.",
+     "accept": [],
+     "hint": "Procure um tema definido e uma posição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv37teg9q6gpp",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva uma introdução (2 a 3 frases) para o tema “O uso do celular nas escolas”, apresentando uma tese clara.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Contextualize o tema e termine com sua posição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xsqmo51bwg9nc",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva uma conclusão (2 a 3 frases) para um texto que defende que a leitura deve ser incentivada desde a infância, retomando a tese.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use um conectivo conclusivo e retome a ideia principal com outras palavras.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
