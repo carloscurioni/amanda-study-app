@@ -2365,5 +2365,888 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Livro de Instruções da Turma",
+   "premise": "Lara e Bento, do 4º ano, montam receitas e regras de jogo para o Livro de Instruções da turma. Testando cada texto, descobrem as partes de uma receita, a importância da ordem dos passos, dos verbos no imperativo e das quantidades exatas.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O caderno da vó Dirce",
+     "synopsis": "A turma do 4º ano decide criar um Livro de Instruções para a Festa de Inverno. Lara e Bento descobrem, no caderno da avó de Lara, as partes de uma receita.",
+     "text": "Na segunda-feira, a professora Rute escreveu no quadro: \"Livro de Instruções da Turma\".\n— Na Festa de Inverno, cada dupla vai apresentar uma receita ou as regras de um jogo — explicou ela. — Um texto instrucional serve para ensinar alguém a fazer alguma coisa, passo a passo.\nLara e Bento se olharam e sorriram. Seriam dupla, claro.\nÀ tarde, os dois foram para a casa de Lara fazer a lição. A vó Dirce estava na cozinha e, quando ouviu falar em receitas, foi buscar um caderno antigo, de capa azul e páginas amareladas.\n— Aqui estão todas as receitas da família — disse ela, orgulhosa.\nBento abriu numa página qualquer. No alto, com letra caprichada, estava escrito: \"Pão de queijo da vó\".\n— Isso é o título — disse Lara. — Ele conta o que vamos fazer.\nLogo abaixo vinha uma lista com o nome \"Ingredientes\": polvilho, ovos, queijo, leite, óleo e sal. Cada item tinha a quantidade ao lado.\n— E aqui embaixo — continuou a vó, apontando — fica o modo de preparo. É a parte que diz o que fazer, e na ordem certa.\nBento leu em voz alta: \"Coloque o polvilho numa tigela. Junte o leite morno e misture bem. Acrescente os ovos e o queijo. Faça bolinhas e leve ao forno\".\n— Reparou? — perguntou a vó. — Todas as frases começam com uma ordem: coloque, junte, misture, faça. Quem lê sabe exatamente o que tem que fazer.\nLara pegou o caderno da escola e copiou as três partes: título, ingredientes, modo de preparo.\n— Já sei! — disse Bento. — Nosso livro pode ter uma receita e as regras de um jogo.\n— Combinado — respondeu Lara. — Amanhã a gente escolhe a primeira receita.\nA vó Dirce fechou o caderno azul e piscou para os dois:\n— Se precisarem de uma ajudante na cozinha, já sabem onde me encontrar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a turma vai criar para a Festa de Inverno?",
+       "options": [
+        "Um Livro de Instruções",
+        "Um jornal da escola",
+        "Uma peça de teatro",
+        "Um álbum de fotos"
+       ],
+       "answer": "Um Livro de Instruções",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da avó de Lara?",
+       "options": [],
+       "answer": "Dirce",
+       "accept": [
+        "vó Dirce",
+        "Vó Dirce"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual receita Bento encontra no caderno?",
+       "options": [
+        "Pão de queijo",
+        "Bolo de cenoura",
+        "Salada de frutas",
+        "Brigadeiro"
+       ],
+       "answer": "Pão de queijo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, para que serve um texto instrucional?",
+       "options": [
+        "Para ensinar alguém a fazer algo, passo a passo",
+        "Para contar uma aventura",
+        "Para dar notícias do dia",
+        "Para descrever uma pessoa"
+       ],
+       "answer": "Para ensinar alguém a fazer algo, passo a passo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais são as três partes da receita que Lara copia?",
+       "options": [
+        "Título, ingredientes e modo de preparo",
+        "Título, personagens e final",
+        "Começo, meio e fim",
+        "Pergunta, resposta e conclusão"
+       ],
+       "answer": "Título, ingredientes e modo de preparo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas palavras é uma ordem que aparece no modo de preparo?",
+       "options": [
+        "Misture",
+        "Misturou",
+        "Misturava",
+        "Misturando"
+       ],
+       "answer": "Misture",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a vó diz que as frases do modo de preparo começam com uma ordem?",
+       "options": [
+        "Para quem lê saber exatamente o que fazer",
+        "Para a receita ficar mais comprida",
+        "Para parecer um poema",
+        "Para esconder o segredo da receita"
+       ],
+       "answer": "Para quem lê saber exatamente o que fazer",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que é importante a receita trazer a quantidade de cada ingrediente?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A salada de frutas",
+     "synopsis": "Lara e Bento preparam uma salada de frutas seguindo uma receita com a vó Dirce. Eles percebem que seguir a ordem dos passos faz diferença.",
+     "text": "Na quarta-feira, Lara e Bento chegaram à cozinha com uma folha na mão. Era a primeira receita do livro.\n— Escolhemos uma salada de frutas — anunciou Lara. — Não precisa de fogão.\nA vó Dirce colocou o avental e leu a folha em voz alta:\n\"Salada de frutas colorida\nIngredientes: 2 bananas, 1 maçã, 1 manga, 10 morangos, suco de 2 laranjas.\nModo de preparo:\n1. Lave bem as mãos e as frutas.\n2. Peça a um adulto para descascar a manga e cortar as frutas em cubinhos.\n3. Coloque tudo numa tigela grande.\n4. Esprema as laranjas e despeje o suco sobre as frutas.\n5. Misture com cuidado e sirva gelada.\"\n— Muito bem! — disse a vó. — Vamos seguir passo a passo.\nBento, apressado, já ia pegando uma banana para descascar.\n— Ei! — avisou Lara. — O passo 1 é lavar as mãos!\nBento riu, envergonhado, e correu para a pia. Depois, os dois lavaram as frutas enquanto a vó cortava tudo com a faca. Lara espremeu as laranjas, e Bento despejou o suco devagar.\n— Por que o suco vem depois de cortar? — perguntou Bento.\n— Porque, se você jogar o suco na tigela vazia, não vai ter fruta para molhar — respondeu a vó. — Numa receita, a ordem dos passos é muito importante.\nQuando a salada ficou pronta, a vó guardou a tigela na geladeira, como dizia o passo 5. Meia hora depois, os três provaram.\n— Está deliciosa! — exclamou Bento.\nLara pegou o lápis e fez um sinal de \"certo\" ao lado da receita.\n— Primeira instrução testada e aprovada — disse ela.\nBento olhou para a folha e teve uma ideia:\n— Agora a gente precisa de um jogo. E eu conheço um ótimo!",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual receita Lara e Bento escolhem?",
+       "options": [
+        "Salada de frutas",
+        "Pão de queijo",
+        "Bolo de chocolate",
+        "Suco de uva"
+       ],
+       "answer": "Salada de frutas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos morangos a receita pede?",
+       "options": [],
+       "answer": "10",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é o primeiro passo do modo de preparo?",
+       "options": [
+        "Lavar bem as mãos e as frutas",
+        "Cortar as frutas",
+        "Espremer as laranjas",
+        "Colocar na geladeira"
+       ],
+       "answer": "Lavar bem as mãos e as frutas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem corta as frutas com a faca?",
+       "options": [],
+       "answer": "a vó Dirce",
+       "accept": [
+        "vó Dirce",
+        "a avó",
+        "Dirce",
+        "a vó"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lara chama a atenção de Bento?",
+       "options": [
+        "Ele ia pular o primeiro passo",
+        "Ele derrubou a tigela",
+        "Ele comeu os morangos",
+        "Ele esqueceu as laranjas"
+       ],
+       "answer": "Ele ia pular o primeiro passo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o suco é colocado depois de cortar as frutas?",
+       "options": [
+        "Para ter fruta na tigela para molhar",
+        "Porque o suco esfria",
+        "Porque a vó gosta assim",
+        "Para a salada ficar doce"
+       ],
+       "answer": "Para ter fruta na tigela para molhar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa o sinal de \"certo\" que Lara faz ao lado da receita?",
+       "options": [
+        "Que a receita foi testada e funcionou",
+        "Que a receita estava errada",
+        "Que faltava um ingrediente",
+        "Que a vó não gostou"
+       ],
+       "answer": "Que a receita foi testada e funcionou",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a receita pede para um adulto cortar as frutas?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O jogo que ninguém entendeu",
+     "synopsis": "Bento escreve as regras do jogo Pega-Tampinha, mas os colegas ficam confusos. A dupla descobre o que não pode faltar nas regras de um jogo.",
+     "text": "No dia seguinte, Bento chegou à escola com uma folha dobrada no bolso.\n— Escrevi as regras do Pega-Tampinha, o jogo que eu jogo com meus primos — disse ele, orgulhoso.\nNa hora do recreio, Bento entregou a folha para Lara, Caio e Sofia. Estava escrito:\n\"Pega-Tampinha\nJogue a tampinha. Pegue a tampinha. Quem pegar mais ganha.\"\nOs três ficaram olhando para o papel.\n— Jogar a tampinha para onde? — perguntou Sofia.\n— Quantas tampinhas são? — quis saber Caio.\n— Quantas pessoas podem jogar? — completou Lara.\nBento coçou a cabeça. Para ele, tudo era óbvio, porque já conhecia o jogo. Mas quem nunca tinha jogado não entendia nada.\nNa sala, a dupla mostrou a folha para a professora Rute.\n— As regras de um jogo também são um texto instrucional — explicou ela. — E precisam de algumas partes: o objetivo do jogo, o material, o número de jogadores e como jogar, passo a passo.\nBento pegou um lápis e, com a ajuda de Lara, reescreveu tudo:\n\"Pega-Tampinha\nObjetivo: juntar o maior número de tampinhas.\nMaterial: 20 tampinhas de garrafa e um círculo desenhado com giz no chão.\nJogadores: de 2 a 4.\nComo jogar:\n1. Espalhe as tampinhas dentro do círculo.\n2. Na sua vez, dê um peteleco numa tampinha.\n3. Se ela sair do círculo, fique com ela e jogue de novo.\n4. Se não sair, passe a vez.\n5. Quando acabarem as tampinhas, conte as suas. Vence quem tiver mais.\"\nNo recreio seguinte, os quatro testaram as novas regras. Dessa vez, ninguém fez nenhuma pergunta. Sofia ganhou com sete tampinhas.\n— Agora sim! — comemorou Bento, mesmo tendo perdido.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é o nome do jogo que Bento ensina?",
+       "options": [
+        "Pega-Tampinha",
+        "Batata quente",
+        "Pega-Bandeira",
+        "Amarelinha"
+       ],
+       "answer": "Pega-Tampinha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com quem Bento costuma jogar esse jogo?",
+       "options": [
+        "Com os primos",
+        "Com a avó",
+        "Com o professor",
+        "Com o irmão mais velho"
+       ],
+       "answer": "Com os primos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantas tampinhas são usadas no jogo, segundo as novas regras?",
+       "options": [],
+       "answer": "20",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos jogadores podem participar?",
+       "options": [
+        "De 2 a 4",
+        "Só 2",
+        "De 5 a 10",
+        "Qualquer número"
+       ],
+       "answer": "De 2 a 4",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem ganhou o jogo testando as novas regras?",
+       "options": [],
+       "answer": "Sofia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, qual destas partes as regras de um jogo precisam ter?",
+       "options": [
+        "Objetivo do jogo",
+        "Nome do autor",
+        "Final feliz",
+        "Rimas"
+       ],
+       "answer": "Objetivo do jogo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Bento achava que suas primeiras regras estavam boas?",
+       "options": [
+        "Porque ele já conhecia o jogo",
+        "Porque a professora aprovou",
+        "Porque eram muito longas",
+        "Porque tinham desenhos"
+       ],
+       "answer": "Porque ele já conhecia o jogo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que, com as novas regras, ninguém fez perguntas?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O sanduíche de trás para a frente",
+     "synopsis": "Lara escreve uma receita de sanduíche com os passos fora de ordem, e o irmão dela, Téo, segue tudo ao pé da letra. A dupla aprende a usar números e palavras de sequência.",
+     "text": "No sábado, Lara resolveu escrever sozinha a receita de sanduíche natural. Escreveu depressa, do jeito que foi lembrando:\n\"Coloque a outra fatia por cima. Passe o requeijão no pão. Corte ao meio. Pegue duas fatias de pão. Coloque a cenoura ralada e a alface.\"\nSeu irmão menor, Téo, de sete anos, pediu para testar.\n— Vou fazer exatamente o que está escrito — disse ele, sério.\nTéo leu a primeira frase: \"Coloque a outra fatia por cima\".\n— Por cima de quê? — perguntou. — Ainda não tem nada no prato!\nMesmo assim, colocou uma fatia de pão no prato. Depois, passou requeijão. Em seguida, cortou o pão ao meio, antes de colocar o recheio. Só então pegou mais duas fatias, como dizia a receita. No final, jogou a cenoura e a alface por cima de tudo.\nO resultado foi uma montanha esquisita de pão, com a alface escorregando para fora do prato.\nBento, que tinha chegado para brincar, não aguentou e caiu na risada. Lara ficou vermelha, mas acabou rindo também.\n— Tá bom, eu entendi — disse ela. — A ordem estava toda errada.\nA vó Dirce trouxe um papel novo.\n— Que tal numerar os passos? E usar palavras que mostram a sequência, como primeiro, depois, em seguida e por fim.\nLara reescreveu:\n\"1. Primeiro, pegue duas fatias de pão.\n2. Depois, passe o requeijão em uma delas.\n3. Em seguida, coloque a cenoura ralada e a alface.\n4. Coloque a outra fatia por cima.\n5. Por fim, corte ao meio.\"\nTéo seguiu as instruções outra vez. Agora, o sanduíche ficou perfeito.\n— Hum, este eu como! — disse ele, de boca cheia.\nBento anotou no caderno: \"Dica do livro: escreva os passos na ordem em que eles acontecem\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que receita Lara escreve?",
+       "options": [
+        "Sanduíche natural",
+        "Salada de frutas",
+        "Pão de queijo",
+        "Vitamina de banana"
+       ],
+       "answer": "Sanduíche natural",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do irmão menor de Lara?",
+       "options": [],
+       "answer": "Téo",
+       "accept": [
+        "Teo"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos anos tem o irmão de Lara?",
+       "options": [],
+       "answer": "7",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema da primeira receita de Lara?",
+       "options": [
+        "Os passos estavam fora de ordem",
+        "Faltava o título",
+        "Não tinha ingredientes",
+        "Era em outra língua"
+       ],
+       "answer": "Os passos estavam fora de ordem",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem sugere numerar os passos?",
+       "options": [
+        "A vó Dirce",
+        "Bento",
+        "A professora Rute",
+        "Téo"
+       ],
+       "answer": "A vó Dirce",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas palavras mostra sequência na nova receita?",
+       "options": [
+        "Em seguida",
+        "Porém",
+        "Talvez",
+        "Apesar"
+       ],
+       "answer": "Em seguida",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Téo diz que vai fazer \"exatamente o que está escrito\"?",
+       "options": [
+        "Para testar se a receita funciona sozinha",
+        "Porque estava com pressa",
+        "Porque não gostava de sanduíche",
+        "Porque queria ajudar Bento"
+       ],
+       "answer": "Para testar se a receita funciona sozinha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lara escreveu a primeira receita fora de ordem?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A caça aos verbos mandões",
+     "synopsis": "Na aula, a professora Rute apresenta o imperativo, e a turma brinca de transformar frases em ordens. Lara e Bento usam o que aprenderam para melhorar seu texto.",
+     "text": "Na terça-feira, a professora Rute desenhou um megafone no quadro.\n— Hoje vamos caçar os verbos mandões — disse ela. — Nos textos instrucionais, os verbos costumam aparecer no modo imperativo. Eles dão ordens, conselhos ou pedidos: lave, misture, corte, jogue, espere.\nEla distribuiu tiras de papel com frases para cada dupla. Lara e Bento receberam esta: \"Você vai pegar uma xícara de farinha e vai colocar na tigela\".\n— Como fica com o verbo mandão? — perguntou a professora.\nBento pensou um pouco e falou:\n— Pegue uma xícara de farinha e coloque na tigela.\n— Exato! Ficou mais curto e mais claro.\nDepois, a turma brincou de \"O mestre mandou\". Quem era o mestre só podia usar verbos no imperativo. Sofia gritou:\n— Pule num pé só! Bata palmas três vezes! Sente no chão!\nTodos obedeceram, rindo.\nDe volta à carteira, Lara abriu a folha das regras do Pega-Tampinha e começou a procurar os verbos.\n— Espalhe, dê, fique, jogue, passe, conte… Todos mandões! — comemorou ela.\nMas, na receita da salada de frutas, Bento encontrou uma frase diferente: \"Depois as frutas são colocadas na tigela\".\n— Essa frase não diz quem faz nem manda fazer — observou ele.\n— Então vamos trocar por \"Coloque tudo numa tigela grande\" — sugeriu Lara.\nA professora passou pela carteira deles e leu o texto novo.\n— Muito bom. Lembrem que o imperativo não precisa ser grosseiro. Numa receita, ele só ajuda o leitor a saber o que fazer. E vocês podem usar \"por favor\" ou \"com cuidado\" para deixar as instruções mais gentis.\nBento escreveu na margem da folha: \"Peça ajuda a um adulto, por favor\".\n— Mandão, mas educado — disse ele, e a dupla riu.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que desenho a professora faz no quadro?",
+       "options": [
+        "Um megafone",
+        "Uma panela",
+        "Uma bola",
+        "Um livro"
+       ],
+       "answer": "Um megafone",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como a professora chama os verbos que dão ordens?",
+       "options": [],
+       "answer": "verbos mandões",
+       "accept": [
+        "mandões",
+        "verbos mandoes"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Bento reescreve a frase da farinha?",
+       "options": [
+        "Pegue uma xícara de farinha e coloque na tigela",
+        "Você pegou a farinha",
+        "A farinha é colocada na tigela",
+        "Pegaria a farinha e colocaria na tigela"
+       ],
+       "answer": "Pegue uma xícara de farinha e coloque na tigela",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual brincadeira a turma faz?",
+       "options": [
+        "O mestre mandou",
+        "Esconde-esconde",
+        "Pega-pega",
+        "Batata quente"
+       ],
+       "answer": "O mestre mandou",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destes verbos aparece no imperativo nas regras do Pega-Tampinha?",
+       "options": [
+        "Espalhe",
+        "Espalhou",
+        "Espalhava",
+        "Espalhar"
+       ],
+       "answer": "Espalhe",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Bento quer mudar a frase \"Depois as frutas são colocadas na tigela\"?",
+       "options": [
+        "Porque ela não manda o leitor fazer nada",
+        "Porque tem palavras difíceis",
+        "Porque está muito curta",
+        "Porque fala de frutas erradas"
+       ],
+       "answer": "Porque ela não manda o leitor fazer nada",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora quer dizer com \"o imperativo não precisa ser grosseiro\"?",
+       "options": [
+        "Que dá para dar instruções de forma gentil",
+        "Que não se deve usar ordens",
+        "Que receitas não têm verbos",
+        "Que só adultos podem dar ordens"
+       ],
+       "answer": "Que dá para dar instruções de forma gentil",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que os textos instrucionais usam frases curtas, com verbos no imperativo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Um pouco de quê?",
+     "synopsis": "Os colegas testam a receita de limonada da dupla, e cada um faz de um jeito diferente. Lara e Bento descobrem que as quantidades precisam ser exatas.",
+     "text": "Faltava uma semana para a festa. A professora Rute propôs um teste: cada dupla trocaria seus textos com outra e seguiria as instruções sem perguntar nada.\nLara e Bento entregaram a receita de limonada que tinham acabado de escrever:\n\"Limonada\nIngredientes: limões, água, açúcar e gelo.\nModo de preparo:\n1. Esprema um pouco de limão numa jarra.\n2. Coloque água.\n3. Adoce a gosto e junte gelo.\"\nCaio e Sofia foram testar na cozinha da escola, com a merendeira, dona Neusa, ajudando. Quando voltaram, trouxeram duas jarras.\nBento provou a primeira e fez uma careta.\n— Está azeda demais!\nLara provou a segunda.\n— Esta parece água com açúcar!\n— A gente fez o que estava escrito — disse Sofia. — Mas \"um pouco de limão\" é quanto?\n— E \"adoce a gosto\"? — completou Caio. — Cada um tem um gosto diferente.\nLara e Bento perceberam o problema. Para eles, \"um pouco\" era óbvio, mas cada leitor entendeu de um jeito.\n— Vamos medir — disse Lara.\nCom a ajuda de dona Neusa, os dois testaram várias vezes até acertar o sabor. Depois, reescreveram:\n\"Ingredientes: 3 limões, 1 litro de água, 4 colheres de sopa de açúcar e 10 pedras de gelo.\nModo de preparo:\n1. Peça a um adulto para cortar os limões ao meio.\n2. Esprema os 3 limões numa jarra.\n3. Acrescente 1 litro de água e as 4 colheres de açúcar.\n4. Mexa até o açúcar dissolver.\n5. Junte o gelo e sirva.\"\nDessa vez, Caio e Sofia fizeram a limonada de novo. As duas jarras ficaram com o mesmo sabor.\n— Agora, qualquer pessoa consegue fazer igual — disse dona Neusa, servindo um copo para cada um.\nBento anotou mais uma dica no caderno: \"Quantidades exatas: nada de um pouco\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a receita testada pelos colegas?",
+       "options": [
+        "Limonada",
+        "Salada de frutas",
+        "Sanduíche natural",
+        "Pão de queijo"
+       ],
+       "answer": "Limonada",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da merendeira que ajuda as crianças?",
+       "options": [],
+       "answer": "dona Neusa",
+       "accept": [
+        "Neusa",
+        "Dona Neusa"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Bento achou da primeira jarra de limonada?",
+       "options": [
+        "Azeda demais",
+        "Doce demais",
+        "Gelada demais",
+        "Perfeita"
+       ],
+       "answer": "Azeda demais",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantas colheres de sopa de açúcar a nova receita pede?",
+       "options": [],
+       "answer": "4",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual expressão da primeira receita causou confusão?",
+       "options": [
+        "Um pouco de limão",
+        "Sirva gelada",
+        "Lave as mãos",
+        "Corte ao meio"
+       ],
+       "answer": "Um pouco de limão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as duas jarras ficaram diferentes no primeiro teste?",
+       "options": [
+        "Porque as quantidades não eram exatas",
+        "Porque usaram limões estragados",
+        "Porque esqueceram a água",
+        "Porque a jarra quebrou"
+       ],
+       "answer": "Porque as quantidades não eram exatas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que a nova receita funcionou?",
+       "options": [
+        "As duas jarras ficaram com o mesmo sabor",
+        "Bento fez uma careta",
+        "Sofia fez muitas perguntas",
+        "Faltou gelo"
+       ],
+       "answer": "As duas jarras ficaram com o mesmo sabor",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a professora pediu para os colegas seguirem as instruções sem perguntar nada?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A Festa de Inverno",
+     "synopsis": "Chega o dia da festa, e o Livro de Instruções da turma faz sucesso. Lara e Bento veem pessoas que nunca tinham jogado ou cozinhado seguindo seus textos sozinhas.",
+     "text": "O pátio da escola amanheceu enfeitado com bandeirinhas. No centro, numa mesa coberta com toalha xadrez, estava o Livro de Instruções da Turma, com capa de papelão pintada por todos.\nLara e Bento tinham preparado duas páginas: a receita de limonada e as regras do Pega-Tampinha. Ao lado da mesa, havia limões, uma jarra, açúcar e um círculo de giz no chão com vinte tampinhas.\nA primeira visitante foi uma senhora, avó de outro aluno. Ela leu a receita com atenção e começou a seguir os passos, com uma colher na mão.\n— Quatro colheres de açúcar… mexa até dissolver… — murmurava ela.\nNo fim, provou e sorriu.\n— Igualzinha à que eu faço em casa!\nDo outro lado, um grupo de crianças do 1º ano descobriu o círculo de giz. Uma menina leu as regras devagar para os amigos: objetivo, material, jogadores, como jogar. Em poucos minutos, os quatro estavam dando petelecos nas tampinhas, sem precisar perguntar nada.\nBento cutucou Lara.\n— Olha! Eles estão jogando sozinhos!\n— É porque as instruções estão claras — respondeu ela, orgulhosa.\nA vó Dirce também apareceu, de braço dado com Téo. Ela folheou o livro e parou numa página: era a receita de pão de queijo, copiada do seu caderno azul.\n— Vocês colocaram a minha receita! — disse ela, emocionada.\n— Com título, ingredientes e modo de preparo — lembrou Lara.\n— E todos os verbos mandões — completou Bento.\nNo fim da festa, a professora Rute anunciou que o livro ficaria na biblioteca, para outras turmas usarem.\nNaquela noite, Lara escreveu na última página do caderno: \"Um bom texto instrucional é aquele que funciona mesmo quando quem escreveu não está por perto\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estava o Livro de Instruções durante a festa?",
+       "options": [
+        "Numa mesa no centro do pátio",
+        "Na sala da diretora",
+        "Na cozinha da escola",
+        "Na casa de Lara"
+       ],
+       "answer": "Numa mesa no centro do pátio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais páginas Lara e Bento prepararam?",
+       "options": [
+        "A receita de limonada e as regras do Pega-Tampinha",
+        "A salada de frutas e o sanduíche",
+        "O pão de queijo e a limonada",
+        "Só as regras do jogo"
+       ],
+       "answer": "A receita de limonada e as regras do Pega-Tampinha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem foi a primeira visitante a seguir a receita?",
+       "options": [
+        "A avó de outro aluno",
+        "A professora Rute",
+        "A vó Dirce",
+        "Dona Neusa"
+       ],
+       "answer": "A avó de outro aluno",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem começou a jogar o Pega-Tampinha?",
+       "options": [
+        "Crianças do 1º ano",
+        "Os professores",
+        "Caio e Sofia",
+        "Téo e a vó"
+       ],
+       "answer": "Crianças do 1º ano",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual receita do caderno azul a vó encontra no livro?",
+       "options": [],
+       "answer": "pão de queijo",
+       "accept": [
+        "Pão de queijo"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que vai acontecer com o livro depois da festa?",
+       "options": [
+        "Vai ficar na biblioteca",
+        "Vai ser vendido",
+        "Vai para a casa da vó",
+        "Vai ser jogado fora"
+       ],
+       "answer": "Vai ficar na biblioteca",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as crianças do 1º ano conseguiram jogar sem perguntar nada?",
+       "options": [
+        "Porque as regras estavam claras e completas",
+        "Porque já conheciam o jogo",
+        "Porque Bento explicou",
+        "Porque o jogo não tinha regras"
+       ],
+       "answer": "Porque as regras estavam claras e completas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a vó Dirce ficou emocionada ao ver a receita dela no livro?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
