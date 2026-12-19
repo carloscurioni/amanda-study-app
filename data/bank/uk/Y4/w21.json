@@ -2335,5 +2335,868 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "A Caixinha de Guardar Vontades",
+   "premise": "Lia, uma menina de nove anos que se sente invisível entre um irmão mais velho e uma irmã caçula, guarda três vontades secretas numa caixinha de lata. A cada episódio, um desejo encontra um conflito, e a caixinha vai mostrando o que Lia realmente quer.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A caixinha de lata",
+     "synopsis": "Lia ganha da avó uma caixinha de lata e decide guardar nela, em papeizinhos, as três vontades mais secretas que tem.",
+     "text": "Lia tinha nove anos e uma sensação estranha: parecia que ninguém em casa escutava o que ela dizia. O irmão mais velho, Caio, sempre falava mais alto. A irmãzinha, Nina, sempre chorava mais alto. E Lia ficava no meio, como o recheio de um sanduíche que ninguém nota.\nNum domingo, a avó Dirce apareceu com um presente embrulhado em papel de pão. Era uma caixinha de lata, azul, com uma tampa que fazia clique.\n— Serve para guardar coisas importantes — disse a avó. — Coisas que a gente ainda não tem coragem de mostrar.\nNaquela noite, Lia pegou três papeizinhos e escreveu uma vontade em cada um.\nNo primeiro: \"Quero crescer logo, para decidir as coisas sozinha.\"\nNo segundo: \"Quero um cachorro só meu.\"\nNo terceiro, ela demorou mais. Mordeu o lápis, apagou duas vezes e, por fim, escreveu bem pequeno: \"Quero que me escutem.\"\nDobrou os papéis, colocou dentro da caixinha e fechou. Clique.\nA caixinha ficou pesada, mesmo tendo só três papéis. Lia achou engraçado. Parecia que as vontades tinham peso de verdade.\nEla escondeu a lata embaixo da cama, atrás da caixa de sapatos velhos. Ninguém podia saber o que havia ali. Se Caio descobrisse, ia rir. Se a mãe descobrisse, ia fazer perguntas. E Lia ainda não sabia responder.\nAntes de dormir, ela encostou a orelha no chão, perto da cama, como se a caixinha pudesse falar.\n— Um dia eu tiro vocês daí — sussurrou.\nPela primeira vez em muito tempo, Lia dormiu sentindo que tinha um segredo só dela. E um segredo, ela descobriu, também é uma forma de ter voz.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos anos Lia tinha?",
+       "options": [
+        "nove",
+        "sete",
+        "doze"
+       ],
+       "answer": "nove",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem deu a caixinha de lata para Lia?",
+       "options": [
+        "a avó Dirce",
+        "a mãe",
+        "o irmão Caio"
+       ],
+       "answer": "a avó Dirce",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor era a caixinha?",
+       "options": [
+        "azul",
+        "amarela",
+        "vermelha"
+       ],
+       "answer": "azul",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos papeizinhos Lia colocou na caixinha?",
+       "options": [],
+       "answer": "três",
+       "accept": [
+        "3",
+        "tres"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual vontade Lia demorou mais para escrever?",
+       "options": [
+        "que a escutassem",
+        "ter um cachorro",
+        "crescer logo"
+       ],
+       "answer": "que a escutassem",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia se sentia 'como o recheio de um sanduíche'?",
+       "options": [
+        "porque ficava no meio e ninguém a notava",
+        "porque gostava muito de comer",
+        "porque era a mais nova da família"
+       ],
+       "answer": "porque ficava no meio e ninguém a notava",
+       "accept": [],
+       "hint": "Pense em quem fala alto na casa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a caixinha parecia pesada, mesmo com só três papéis?",
+       "options": [
+        "porque as vontades eram importantes para Lia",
+        "porque a lata era de ferro grosso",
+        "porque havia moedas dentro"
+       ],
+       "answer": "porque as vontades eram importantes para Lia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia escreveu a terceira vontade 'bem pequeno'?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A pressa de crescer",
+     "synopsis": "Lia tenta agir como adulta para ganhar mais liberdade, mas descobre que crescer não acontece de uma vez.",
+     "text": "Na segunda-feira, Lia abriu a caixinha e tirou o primeiro papel: \"Quero crescer logo, para decidir as coisas sozinha.\"\n— Hoje eu vou ser adulta — anunciou para o espelho.\nPrendeu o cabelo num coque igual ao da mãe, pegou uma bolsa velha da tia e colocou dentro uma agenda sem nada escrito. No café da manhã, recusou o leite com chocolate.\n— Adultos tomam café puro — disse, séria.\nO pai serviu um golinho. Lia provou e fez uma careta tão grande que Nina começou a rir. Caio quase engasgou.\nNa escola, ela tentou continuar sendo adulta. Não brincou de pega-pega no recreio. Ficou sentada no banco, folheando a agenda vazia. Mas as amigas corriam, gritavam, e o sol estava tão bonito que as pernas dela formigavam de vontade de correr também.\nÀ tarde, Lia pediu à mãe:\n— Posso ir sozinha até a padaria? Já sou grande.\nA mãe pensou um pouco.\n— Você pode ir até a esquina, e eu fico olhando do portão. Combinado?\nLia ficou com raiva. Até a esquina! Isso não era decidir nada. Mas foi. E, no caminho, percebeu uma coisa: atravessar a rua sozinha, mesmo com a mãe olhando, dava um friozinho na barriga. Era bom e assustador ao mesmo tempo.\nQuando voltou, a mãe disse:\n— Semana que vem, quem sabe, até a padaria.\nÀ noite, Lia olhou para o papel do primeiro desejo e pensou muito. Crescer não era como apertar um botão. Era mais como subir uma escada, um degrau de cada vez.\nEla não jogou o papel fora. Escreveu embaixo, com letra miúda: \"Devagar também vale.\" E guardou de novo na caixinha. Clique.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual papel Lia tirou da caixinha primeiro?",
+       "options": [
+        "o da vontade de crescer logo",
+        "o da vontade de ter um cachorro",
+        "o da vontade de ser escutada"
+       ],
+       "answer": "o da vontade de crescer logo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia recusou no café da manhã?",
+       "options": [
+        "leite com chocolate",
+        "pão de queijo",
+        "suco de laranja"
+       ],
+       "answer": "leite com chocolate",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que bebida Lia provou para parecer adulta?",
+       "options": [],
+       "answer": "café",
+       "accept": [
+        "café puro",
+        "cafe"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia fez no recreio?",
+       "options": [
+        "ficou sentada folheando a agenda",
+        "brincou de pega-pega",
+        "jogou bola"
+       ],
+       "answer": "ficou sentada folheando a agenda",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, até onde a mãe deixou Lia ir sozinha?",
+       "options": [
+        "até a esquina",
+        "até a padaria",
+        "até a escola"
+       ],
+       "answer": "até a esquina",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que conflito Lia sentiu no recreio?",
+       "options": [
+        "queria parecer adulta, mas tinha vontade de brincar",
+        "queria brincar, mas estava cansada",
+        "queria estudar, mas as amigas não deixavam"
+       ],
+       "answer": "queria parecer adulta, mas tinha vontade de brincar",
+       "accept": [],
+       "hint": "Pense no que as pernas dela sentiam.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia quis dizer com 'Devagar também vale'?",
+       "options": [
+        "que crescer aos poucos também é crescer",
+        "que ela estava atrasada para a escola",
+        "que andar devagar é mais seguro"
+       ],
+       "answer": "que crescer aos poucos também é crescer",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a mãe deixou Lia ir só até a esquina?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O cachorro de mentirinha",
+     "synopsis": "Lia pede um cachorro aos pais, ouve um 'não' e precisa lidar com a frustração.",
+     "text": "O segundo papel dizia: \"Quero um cachorro só meu.\"\nLia preparou um discurso. Escreveu num caderno os motivos: cachorro faz companhia, ensina responsabilidade, protege a casa e, principalmente, escuta sem interromper.\nNo jantar, ela respirou fundo e leu tudo em voz alta. Pela primeira vez, ninguém a interrompeu. Até Nina ficou quieta, com a colher parada no ar.\nQuando terminou, o pai e a mãe se olharam.\n— Lia, foi um ótimo discurso — disse o pai. — Mas o apartamento é pequeno e ninguém fica em casa durante o dia. O cachorro ia ficar sozinho e triste.\n— Não é justo! — Lia empurrou o prato e correu para o quarto.\nEla se jogou na cama e chorou de raiva. Pegou a caixinha, tirou o papel do cachorro e quase rasgou. Mas parou. Lembrou do jantar: todo mundo tinha escutado. A resposta tinha sido \"não\", mas tinham escutado.\nMais tarde, a mãe bateu na porta.\n— Posso entrar?\nLia fungou e fez que sim.\n— Sabe — disse a mãe —, a dona Rosa, do terceiro andar, quebrou o pé. O cachorro dela, o Biscoito, precisa passear todo dia. Ela perguntou se alguém podia ajudar.\nLia levantou a cabeça.\n— Eu?\n— Você. Comigo junto, no começo.\nNo dia seguinte, Lia passeou com Biscoito pela primeira vez. Ele era baixinho, marrom e puxava a guia com tanta força que ela precisou correr. Riu o caminho inteiro.\nBiscoito não era só dela. Mas, durante vinte minutos por dia, era um pouquinho.\nDe volta ao quarto, Lia não rasgou o papel. Escreveu embaixo: \"Por enquanto, emprestado.\" Clique.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia escreveu os motivos para ter um cachorro?",
+       "options": [
+        "num caderno",
+        "num papel de pão",
+        "na lousa"
+       ],
+       "answer": "num caderno",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o motivo PRINCIPAL que Lia deu para ter um cachorro?",
+       "options": [
+        "cachorro escuta sem interromper",
+        "cachorro protege a casa",
+        "cachorro é bonito"
+       ],
+       "answer": "cachorro escuta sem interromper",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que os pais disseram 'não'?",
+       "options": [
+        "o apartamento é pequeno e o cachorro ficaria sozinho",
+        "cachorro custa muito caro",
+        "Nina tem medo de cachorro"
+       ],
+       "answer": "o apartamento é pequeno e o cachorro ficaria sozinho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o nome do cachorro da dona Rosa?",
+       "options": [],
+       "answer": "Biscoito",
+       "accept": [
+        "o Biscoito"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a dona Rosa precisava de ajuda?",
+       "options": [
+        "porque quebrou o pé",
+        "porque ia viajar",
+        "porque estava muito ocupada"
+       ],
+       "answer": "porque quebrou o pé",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia desistiu de rasgar o papel?",
+       "options": [
+        "porque percebeu que todos a tinham escutado",
+        "porque a mãe pediu",
+        "porque o papel era bonito"
+       ],
+       "answer": "porque percebeu que todos a tinham escutado",
+       "accept": [],
+       "hint": "Pense na terceira vontade dela.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa 'Por enquanto, emprestado'?",
+       "options": [
+        "que o desejo foi realizado em parte, por um tempo",
+        "que Lia pegou um livro emprestado",
+        "que Biscoito agora é de Lia para sempre"
+       ],
+       "answer": "que o desejo foi realizado em parte, por um tempo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Você acha que os pais de Lia tomaram a decisão certa? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A caixinha descoberta",
+     "synopsis": "Caio encontra a caixinha de lata e lê os papéis, e Lia precisa enfrentar a vergonha e a raiva.",
+     "text": "Numa quinta-feira, Lia chegou da escola e encontrou Caio sentado no chão do quarto dela. Nas mãos dele, a caixinha azul. Aberta.\n— O que você está fazendo? — gritou Lia.\nCaio levou um susto e deixou os papéis caírem.\n— Eu estava procurando meu carregador e… vi a lata. Desculpa.\nLia sentiu o rosto pegar fogo. Juntou os papéis depressa, mas sabia que era tarde. Ele tinha lido. Tinha lido até o terceiro: \"Quero que me escutem.\"\n— Você não tinha o direito! — disse ela, com a voz tremendo.\n— Eu sei — respondeu Caio, baixinho.\nLia esperou que ele risse. Mas ele não riu. Ficou olhando para o tapete.\n— Esse último papel… é por minha causa? — perguntou ele.\nLia não respondeu. Estava com raiva demais. Mas também estava com outra coisa, que ela não sabia nomear. Talvez alívio. Alguém, finalmente, sabia.\nCaio saiu do quarto sem dizer mais nada. Lia trancou a porta e guardou a caixinha em outro esconderijo: dentro da mochila de natação, no fundo do armário.\nNo jantar, ela não falou com ninguém. Caio também ficou calado, o que era muito raro.\nNa hora de dormir, apareceu um bilhete por baixo da porta. Era a letra torta do irmão:\n\"Desculpa de verdade. Eu falo alto porque às vezes acho que ninguém me escuta também. Amanhã você conta a sua história do recreio primeiro. Prometo não interromper.\"\nLia leu o bilhete três vezes. Depois, colocou-o dentro da caixinha, junto com as vontades.\nAgora eram quatro papéis. E a caixinha, de algum jeito, parecia mais leve. Clique.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia encontrou Caio?",
+       "options": [
+        "no chão do quarto dela",
+        "na cozinha",
+        "na sala"
+       ],
+       "answer": "no chão do quarto dela",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que Caio disse que estava procurando?",
+       "options": [],
+       "answer": "carregador",
+       "accept": [
+        "o carregador",
+        "seu carregador",
+        "o carregador dele"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o novo esconderijo da caixinha?",
+       "options": [
+        "dentro da mochila de natação",
+        "embaixo do travesseiro",
+        "atrás da caixa de sapatos"
+       ],
+       "answer": "dentro da mochila de natação",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Caio pediu desculpas?",
+       "options": [
+        "com um bilhete por baixo da porta",
+        "com um presente",
+        "no jantar, na frente de todos"
+       ],
+       "answer": "com um bilhete por baixo da porta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Caio confessou no bilhete?",
+       "options": [
+        "que fala alto porque também sente que não o escutam",
+        "que já sabia da caixinha havia muito tempo",
+        "que queria um cachorro também"
+       ],
+       "answer": "que fala alto porque também sente que não o escutam",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, além da raiva, que outro sentimento Lia teve?",
+       "options": [
+        "alívio",
+        "medo de escuro",
+        "inveja"
+       ],
+       "answer": "alívio",
+       "accept": [],
+       "hint": "O que mudou quando alguém soube do segredo?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a caixinha passou a parecer mais leve?",
+       "options": [
+        "porque Lia já não carregava o segredo sozinha",
+        "porque Lia tirou um papel",
+        "porque a lata amassou"
+       ],
+       "answer": "porque Lia já não carregava o segredo sozinha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Caio ficou calado no jantar, coisa que era muito rara?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A história do recreio",
+     "synopsis": "Caio cumpre a promessa, Lia conta sua história no café da manhã e descobre como é ser escutada.",
+     "text": "Na sexta-feira, Lia desceu para o café sem muita esperança. Promessa de irmão mais velho, pensou, dura até a primeira torrada.\nMas, quando ela sentou, Caio bateu a colher no copo, como fazem nas festas.\n— Atenção, família. A Lia tem uma história para contar. Ninguém interrompe.\nA mãe ergueu as sobrancelhas. O pai baixou o celular. Nina, que não entendia muito bem, imitou o irmão e bateu a colherzinha no prato.\nLia sentiu as bochechas esquentarem. De repente, todos estavam olhando para ela, e ela não sabia por onde começar.\n— Bom… ontem, no recreio, uma pomba entrou na sala de artes…\nEla contou como a pomba tinha pousado em cima do pote de tinta verde, como saiu voando com as patas pintadas e deixou pegadas verdes no chão inteiro, até a porta da diretoria. Contou como a diretora olhou as pegadas e disse: \"Alguém aqui tem pés muito estranhos.\"\nA mãe riu. O pai riu tanto que precisou tirar os óculos. Caio riu e não interrompeu nenhuma vez, mesmo quando claramente queria fazer uma piada.\nQuando Lia terminou, Nina gritou:\n— De novo!\nTodo mundo riu outra vez.\nLia percebeu que estava sorrindo de um jeito diferente. Não era só porque a história era engraçada. Era porque tinha sido ouvida do começo ao fim.\nNa saída para a escola, a mãe a segurou pelo braço.\n— Filha, eu não sabia que você se sentia sem espaço. Por que nunca disse?\nLia deu de ombros.\n— Eu achava que ninguém ia escutar.\nA mãe a abraçou forte.\n— A gente vai aprender a escutar melhor. Todos nós.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia da semana aconteceu o café da manhã?",
+       "options": [
+        "sexta-feira",
+        "segunda-feira",
+        "domingo"
+       ],
+       "answer": "sexta-feira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Caio fez para pedir silêncio?",
+       "options": [
+        "bateu a colher no copo",
+        "bateu palmas",
+        "apagou a luz"
+       ],
+       "answer": "bateu a colher no copo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que animal entrou na sala de artes?",
+       "options": [],
+       "answer": "pomba",
+       "accept": [
+        "uma pomba",
+        "a pomba"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor eram as pegadas no chão?",
+       "options": [
+        "verdes",
+        "azuis",
+        "amarelas"
+       ],
+       "answer": "verdes",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Nina gritou quando Lia terminou?",
+       "options": [
+        "De novo!",
+        "Mais alto!",
+        "Que chato!"
+       ],
+       "answer": "De novo!",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia sorria 'de um jeito diferente'?",
+       "options": [
+        "porque tinha sido ouvida do começo ao fim",
+        "porque ganhou um presente",
+        "porque não precisava ir à escola"
+       ],
+       "answer": "porque tinha sido ouvida do começo ao fim",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que Caio levou a promessa a sério?",
+       "options": [
+        "não interrompeu, mesmo querendo fazer piada",
+        "contou a história no lugar de Lia",
+        "saiu da mesa mais cedo"
+       ],
+       "answer": "não interrompeu, mesmo querendo fazer piada",
+       "accept": [],
+       "hint": "Releia a parte em que todos riem.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia nunca tinha contado à mãe como se sentia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A vontade que mudou",
+     "synopsis": "Lia percebe que suas vontades estão mudando e reescreve um dos papéis da caixinha.",
+     "text": "Passaram-se algumas semanas. Em casa, uma coisa nova tinha surgido: o \"minuto da vez\". No jantar, cada pessoa tinha um minuto para contar algo do dia, sem ninguém interromper. Até Nina tinha o seu minuto, que geralmente era sobre minhocas.\nLia continuava passeando com Biscoito todos os dias. Agora ia sozinha até a portaria, e a dona Rosa, já sem gesso, esperava lá embaixo para buscar o cachorro.\nNum sábado, Lia abriu a caixinha para reler os papéis. Quatro papéis: as três vontades e o bilhete de Caio.\nLeu o primeiro: \"Quero crescer logo, para decidir as coisas sozinha. Devagar também vale.\"\nLeu o segundo: \"Quero um cachorro só meu. Por enquanto, emprestado.\"\nE então leu o terceiro: \"Quero que me escutem.\"\nLia ficou pensando. Era verdade que agora a escutavam mais. Mas, no \"minuto da vez\" de ontem, Caio tinha começado a falar de um problema na escola, e ela tinha olhado para o lado, pensando no Biscoito. Só depois percebeu que ele estava triste.\nEla sentiu uma pontinha de vergonha. Ser escutada era muito bom. Mas escutar também era importante, e ela nem sempre fazia isso.\nPegou um papel novo e escreveu: \"Quero escutar também.\"\nDepois, foi até o quarto de Caio e bateu na porta.\n— Ontem você ia contar uma coisa da escola. Quer contar agora? Eu prometo não interromper.\nCaio olhou para ela, surpreso, e sorriu de lado.\n— Senta aí.\nEle contou sobre um amigo que tinha mudado de turma, e de como o recreio ficou estranho sem ele. Lia ouviu tudo, de verdade, sem pensar em mais nada.\nQuando voltou para o quarto, colocou o papel novo na caixinha. Cinco papéis agora. Clique.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que era o 'minuto da vez'?",
+       "options": [
+        "um minuto para cada um contar algo sem ser interrompido",
+        "um minuto de silêncio antes de dormir",
+        "um jogo de adivinhação"
+       ],
+       "answer": "um minuto para cada um contar algo sem ser interrompido",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que Nina geralmente falava no seu minuto?",
+       "options": [
+        "minhocas",
+        "bonecas",
+        "desenhos animados"
+       ],
+       "answer": "minhocas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, até onde Lia passou a levar Biscoito sozinha?",
+       "options": [
+        "até a portaria",
+        "até a padaria",
+        "até o parque"
+       ],
+       "answer": "até a portaria",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos papéis havia na caixinha no final?",
+       "options": [],
+       "answer": "cinco",
+       "accept": [
+        "5"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que problema Caio contou para Lia?",
+       "options": [
+        "um amigo mudou de turma",
+        "ele tirou nota baixa",
+        "ele perdeu o celular"
+       ],
+       "answer": "um amigo mudou de turma",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia sentiu vergonha?",
+       "options": [
+        "porque não tinha escutado Caio quando ele estava triste",
+        "porque esqueceu de passear com Biscoito",
+        "porque brigou com Nina"
+       ],
+       "answer": "porque não tinha escutado Caio quando ele estava triste",
+       "accept": [],
+       "hint": "O que aconteceu no 'minuto da vez' de ontem?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a nova vontade 'Quero escutar também' mostra sobre Lia?",
+       "options": [
+        "que ela amadureceu e pensa nos outros",
+        "que ela desistiu de ser escutada",
+        "que ela ficou brava com a família"
+       ],
+       "answer": "que ela amadureceu e pensa nos outros",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Você concorda que escutar é tão importante quanto ser escutado? Explique.",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O que cabe numa caixinha",
+     "synopsis": "Lia mostra a caixinha para a avó Dirce e descobre o que as vontades guardadas representavam.",
+     "text": "No domingo, a avó Dirce veio almoçar. Depois da sobremesa, Lia a chamou até o quarto e tirou a caixinha azul do fundo do armário.\n— Vó, quero te mostrar uma coisa.\nAbriu a tampa. Clique. E entregou os papéis, um por um.\nA avó leu tudo devagar, com os óculos na ponta do nariz. Leu as vontades, as frases escritas embaixo, o bilhete de Caio e o papel novo. Quando terminou, ficou um tempo em silêncio.\n— Sabe o que eu acho? — disse finalmente. — Que essa caixinha guardou muito mais do que papel.\n— Como assim?\n— No começo, você guardou aqui o que não tinha coragem de dizer. Agora olha: quase tudo isso já saiu da caixinha. Você falou do cachorro em voz alta. Contou sua história no café. Escutou seu irmão. As vontades não ficaram presas. Elas cresceram junto com você.\nLia olhou para os papéis espalhados na cama. Era verdade. A caixinha tinha sido um esconderijo. Mas também tinha sido um lugar para pensar antes de falar.\n— E agora, vó? Eu jogo os papéis fora?\nA avó sorriu.\n— Isso quem decide é você.\nLia pensou bastante. Depois guardou de volta todos os papéis, um por um. Mas, desta vez, não escondeu a caixinha. Colocou-a em cima da escrivaninha, bem à vista.\n— Vou deixar aqui — explicou. — Se eu tiver uma vontade nova, escrevo. Mas não vou mais esconder.\nNaquela noite, no \"minuto da vez\", Lia contou para todos sobre a caixinha. Ninguém riu. Ninguém interrompeu. Nina perguntou se podia ter uma caixinha também.\nA mãe prometeu procurar uma lata vazia. E Caio, para surpresa de todos, disse que também queria uma.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que dia a avó Dirce veio almoçar?",
+       "options": [
+        "domingo",
+        "sábado",
+        "sexta-feira"
+       ],
+       "answer": "domingo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde estava a caixinha antes de Lia mostrá-la à avó?",
+       "options": [
+        "no fundo do armário",
+        "embaixo da cama",
+        "em cima da escrivaninha"
+       ],
+       "answer": "no fundo do armário",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, onde Lia colocou a caixinha no final?",
+       "options": [],
+       "answer": "em cima da escrivaninha",
+       "accept": [
+        "na escrivaninha",
+        "escrivaninha"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem perguntou se podia ter uma caixinha também?",
+       "options": [
+        "Nina",
+        "a avó",
+        "a mãe"
+       ],
+       "answer": "Nina",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a avó, o que aconteceu com as vontades de Lia?",
+       "options": [
+        "cresceram junto com ela",
+        "foram esquecidas",
+        "ficaram presas na caixinha"
+       ],
+       "answer": "cresceram junto com ela",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia decidiu não esconder mais a caixinha?",
+       "options": [
+        "porque já não tinha vergonha das suas vontades",
+        "porque a avó mandou",
+        "porque o armário estava cheio"
+       ],
+       "answer": "porque já não tinha vergonha das suas vontades",
+       "accept": [],
+       "hint": "Compare com o capítulo 1, quando ninguém podia saber.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a caixinha representava para Lia, ao longo da história?",
+       "options": [
+        "um lugar para guardar e pensar nos seus desejos antes de falar",
+        "um brinquedo para guardar moedas",
+        "um presente que ela não queria"
+       ],
+       "answer": "um lugar para guardar e pensar nos seus desejos antes de falar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Caio também quis ter uma caixinha?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
