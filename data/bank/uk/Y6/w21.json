@@ -2370,5 +2370,915 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Mural do Riso",
+   "premise": "Lia adora desenhar e entra para o jornal mural da escola. Com o editor Tomás e a professora Vânia, ela aprende a diferença entre charge e cartum e descobre que um desenho engraçado também pode fazer as pessoas pensarem.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O bebedouro do deserto",
+     "synopsis": "Lia entra para o jornal mural e faz sua primeira charge, sobre o bebedouro quebrado do pátio.",
+     "text": "Lia vivia com um lápis atrás da orelha. Desenhava nas margens do caderno, nos guardanapos da cantina e até na areia do parquinho. Por isso, quando Tomás, o editor do jornal mural do 6º ano, colou um cartaz pedindo \"desenhistas com coragem\", ela foi a primeira a se inscrever.\n— Coragem para quê? — perguntou ela.\n— Para fazer charges — respondeu Tomás, ajeitando os óculos. — A professora Vânia disse que todo jornal de verdade tem uma.\nNa reunião, a professora Vânia explicou: — A charge é um desenho de humor que comenta um fato que está acontecendo agora. Quem lê precisa conhecer a notícia para entender a crítica.\nLia pensou o dia inteiro. Qual era a notícia mais quente da escola? Na hora do recreio, viu a fila de alunos olhando tristes para o bebedouro do pátio. Ele estava quebrado havia três semanas, e todo mundo precisava subir dois andares para beber água.\nNaquela noite, ela desenhou o pátio como se fosse um deserto, com sol forte e areia. No meio, o bebedouro aparecia com um aviso: \"Volto logo\". Na frente dele, havia uma fila de camelos com mochilas nas costas. O último camelo dizia: \"Pelo menos nós aguentamos três semanas sem água!\".\nNa segunda-feira, a charge foi colada no mural. Em poucos minutos, uma roda de alunos se formou. Uns riam, outros apontavam: \"É o bebedouro do pátio!\". Até a coordenadora parou para olhar e balançou a cabeça, segurando um sorriso.\nDois dias depois, um técnico apareceu com uma caixa de ferramentas. Quando a água voltou a jorrar, Tomás bateu na mesa da sala do jornal: — Viu só? Sua charge funcionou!\nLia sorriu, mas ficou pensando. Ela tinha feito todo mundo rir. Será que também tinha feito todo mundo pensar? Antes de ir embora, notou que alguém tinha escrito, a lápis, embaixo do desenho: \"E a quadra que tem goteira?\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o cartaz de Tomás pedia?",
+       "options": [
+        "Desenhistas com coragem",
+        "Repórteres rápidos",
+        "Leitores atentos",
+        "Fotógrafos experientes"
+       ],
+       "answer": "Desenhistas com coragem",
+       "accept": [],
+       "hint": "Lembre o que estava escrito no cartaz colado por Tomás.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, há quantas semanas o bebedouro do pátio estava quebrado?",
+       "options": [],
+       "answer": "três",
+       "accept": [
+        "3",
+        "três semanas",
+        "3 semanas"
+       ],
+       "hint": "Procure o trecho do recreio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora Vânia, o que a charge comenta?",
+       "options": [
+        "Um fato que está acontecendo agora",
+        "Uma história inventada do passado",
+        "Uma receita de culinária",
+        "Uma lenda antiga"
+       ],
+       "answer": "Um fato que está acontecendo agora",
+       "accept": [],
+       "hint": "Releia a explicação da professora na reunião.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia desenhou o pátio da escola?",
+       "options": [
+        "Como um deserto",
+        "Como uma floresta",
+        "Como uma praia",
+        "Como um castelo"
+       ],
+       "answer": "Como um deserto",
+       "accept": [],
+       "hint": "Pense no lugar onde vivem os camelos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que animais aparecem na fila do bebedouro?",
+       "options": [
+        "Camelos",
+        "Elefantes",
+        "Cavalos",
+        "Pinguins"
+       ],
+       "answer": "Camelos",
+       "accept": [],
+       "hint": "São animais que aguentam muito tempo sem beber água.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que os alunos entenderam logo a charge?",
+       "options": [
+        "Porque todos conheciam o problema do bebedouro",
+        "Porque havia uma explicação longa ao lado",
+        "Porque a professora leu em voz alta",
+        "Porque o desenho tinha fotos"
+       ],
+       "answer": "Porque todos conheciam o problema do bebedouro",
+       "accept": [],
+       "hint": "Lembre o que a charge precisa para ser entendida.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é a crítica da charge de Lia?",
+       "options": [
+        "A demora para consertar o bebedouro",
+        "O calor do verão",
+        "O tamanho das mochilas",
+        "A falta de camelos na escola"
+       ],
+       "answer": "A demora para consertar o bebedouro",
+       "accept": [],
+       "hint": "Pense no que a fala do último camelo destaca.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que alguém escreveu \"E a quadra que tem goteira?\" embaixo do desenho?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que aconteceu com o bebedouro depois da charge.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O homem do poste",
+     "synopsis": "Lia desenha um cartum e a professora Vânia mostra a diferença entre cartum e charge.",
+     "text": "Na semana seguinte, Lia chegou à sala do jornal com um desenho novo. Nele, um homem andava pela calçada olhando o celular, tão distraído que dava de cara com um poste. O poste, com olhos e boca, também segurava um celular e dizia: \"Desculpe, não vi você\".\nTomás riu tanto que derrubou o estojo. — Essa é a melhor charge do ano!\nA professora Vânia pegou o papel e olhou com atenção. — É muito boa, Lia. Mas não é uma charge. É um cartum.\n— Qual é a diferença? — perguntaram os dois ao mesmo tempo.\nA professora puxou duas folhas da pasta. Na primeira, colou a charge do bebedouro. Na segunda, o desenho do poste. — A charge do bebedouro fala de um fato específico, que aconteceu aqui, neste mês. Se um aluno novo chegar daqui a dez anos, talvez não entenda a piada. Já o cartum faz uma crítica mais geral, sobre comportamentos que muita gente tem. Qualquer pessoa, em qualquer época em que existam celulares, entende o homem do poste.\nLia franziu a testa. — Então a charge envelhece e o cartum não?\n— Mais ou menos — sorriu a professora. — O cartum costuma durar mais. A charge é como uma notícia desenhada: é forte no dia em que sai.\nTomás anotou tudo no caderno do jornal. Depois teve uma ideia: — Vamos ter duas seções! \"Charge da Semana\" e \"Cartum do Mês\".\nPara testar, eles mostraram o cartum para o porteiro, seu Arlindo, que não sabia nada sobre a escola por dentro. Ele deu uma gargalhada: — Esse sou eu ontem, na padaria! Depois mostraram a charge do bebedouro. Seu Arlindo coçou a cabeça: — Camelo na escola? Não entendi.\nLia e Tomás se olharam. A professora tinha razão. No caminho de volta, Lia já pensava no próximo desenho. A goteira da quadra continuava pingando, e aquela era, sem dúvida, a notícia da semana.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que o homem do desenho dá de cara?",
+       "options": [
+        "Com um poste",
+        "Com uma árvore",
+        "Com uma porta",
+        "Com um carro"
+       ],
+       "answer": "Com um poste",
+       "accept": [],
+       "hint": "Volte ao começo do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o homem estava fazendo enquanto andava?",
+       "options": [
+        "Olhando o celular",
+        "Lendo um livro",
+        "Comendo um lanche",
+        "Falando com um amigo"
+       ],
+       "answer": "Olhando o celular",
+       "accept": [],
+       "hint": "Pense no motivo da distração dele.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, o desenho do poste é um…",
+       "options": [
+        "cartum",
+        "mapa",
+        "gráfico",
+        "retrato"
+       ],
+       "answer": "cartum",
+       "accept": [],
+       "hint": "A professora disse que não era uma charge.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que nomes Tomás dá às duas novas seções?",
+       "options": [
+        "\"Charge da Semana\" e \"Cartum do Mês\"",
+        "\"Notícia do Dia\" e \"Piada do Ano\"",
+        "\"Desenho Livre\" e \"Foto da Turma\"",
+        "\"Recado\" e \"Classificados\""
+       ],
+       "answer": "\"Charge da Semana\" e \"Cartum do Mês\"",
+       "accept": [],
+       "hint": "Releia a ideia que Tomás anotou.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do porteiro que ajuda no teste?",
+       "options": [],
+       "answer": "seu Arlindo",
+       "accept": [
+        "Arlindo"
+       ],
+       "hint": "Procure quem estava na portaria.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que seu Arlindo não entendeu a charge do bebedouro?",
+       "options": [
+        "Porque não conhecia o fato da escola",
+        "Porque não gosta de camelos",
+        "Porque estava sem óculos",
+        "Porque o desenho estava apagado"
+       ],
+       "answer": "Porque não conhecia o fato da escola",
+       "accept": [],
+       "hint": "Lembre o que é preciso saber para entender uma charge.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o cartum do poste \"dura mais\" que a charge?",
+       "options": [
+        "Porque critica um comportamento comum, não um fato específico",
+        "Porque foi feito com tinta mais forte",
+        "Porque é maior que a charge",
+        "Porque tem mais personagens"
+       ],
+       "answer": "Porque critica um comportamento comum, não um fato específico",
+       "accept": [],
+       "hint": "Compare o tipo de crítica de cada desenho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que seu Arlindo disse \"Esse sou eu ontem, na padaria!\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que o homem do desenho faz e no que muita gente faz no dia a dia.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: Guarda-chuva na quadra",
+     "synopsis": "Lia faz uma charge sobre a goteira da quadra e aprende que a crítica deve mirar o problema, não humilhar uma pessoa.",
+     "text": "Havia um mês que chovia quase todo dia na cidade, e o jornal do bairro falava em recorde de chuva. Na escola, a notícia tinha outro nome: a goteira da quadra. Bem no meio do campo de futsal, uma poça aparecia a cada aula de educação física.\nLia fez o primeiro rascunho em casa. Desenhou o zelador, seu Válter, dormindo numa cadeira enquanto a água caía no teto da quadra. Achou engraçado e levou para a reunião.\nTomás riu, mas a professora Vânia ficou séria. — Lia, quem é o responsável por consertar o telhado?\nLia pensou. — Acho que precisa de uma empresa e de dinheiro da escola…\n— Exatamente. O seu Válter não tem culpa da goteira. Ele seca a quadra todo dia, antes da primeira aula. A charge pode criticar, e deve, mas precisa mirar o problema certo. Humilhar uma pessoa não é humor, é injustiça.\nLia ficou vermelha. Rasgou o rascunho devagar e começou de novo.\nNo novo desenho, os alunos jogavam futsal de capa de chuva e guarda-chuva aberto. O goleiro usava boia de patinho. No meio da quadra, um pato de apito no bico fazia o papel de juiz. Na parede, uma placa dizia: \"Quadra coberta. Só que não\". Lá no alto, uma gota gigante sorria.\nA nova charge foi colada no mural na segunda-feira, junto com uma pequena reportagem de Tomás contando há quantas semanas a goteira existia. Os alunos riram do pato juiz, e os professores comentaram a placa.\nNo fim da tarde, seu Válter passou pela sala do jornal com o balde na mão. Parou diante do desenho e deu uma risada curta. — Ainda bem que não me desenharam como pato — brincou.\nLia engoliu em seco e sorriu. Na semana seguinte, um caminhão com telhas novas estacionou na frente da escola. A professora Vânia piscou para ela: — Humor certeiro é o que acerta o alvo certo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde ficava a goteira?",
+       "options": [
+        "No meio da quadra",
+        "Na biblioteca",
+        "Na cantina",
+        "Na sala do jornal"
+       ],
+       "answer": "No meio da quadra",
+       "accept": [],
+       "hint": "Pense onde acontecia a aula de educação física.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do zelador?",
+       "options": [],
+       "answer": "seu Válter",
+       "accept": [
+        "Válter",
+        "Valter",
+        "seu Valter"
+       ],
+       "hint": "Ele aparece no primeiro rascunho de Lia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como seu Válter aparecia no primeiro rascunho?",
+       "options": [
+        "Dormindo numa cadeira",
+        "Consertando o telhado",
+        "Jogando futsal",
+        "Segurando um apito"
+       ],
+       "answer": "Dormindo numa cadeira",
+       "accept": [],
+       "hint": "Releia como era o rascunho feito em casa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que animal faz o papel de juiz na nova charge?",
+       "options": [
+        "Um pato",
+        "Um gato",
+        "Um sapo",
+        "Um peixe"
+       ],
+       "answer": "Um pato",
+       "accept": [],
+       "hint": "É um animal que gosta de água.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que dizia a placa na parede do desenho?",
+       "options": [
+        "\"Quadra coberta. Só que não\"",
+        "\"Proibido jogar bola\"",
+        "\"Cuidado: piso molhado\"",
+        "\"Volto logo\""
+       ],
+       "answer": "\"Quadra coberta. Só que não\"",
+       "accept": [],
+       "hint": "A placa usa ironia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora não gostou do primeiro rascunho?",
+       "options": [
+        "Porque culpava uma pessoa que não tinha culpa",
+        "Porque o desenho estava feio",
+        "Porque não tinha cores",
+        "Porque era grande demais"
+       ],
+       "answer": "Porque culpava uma pessoa que não tinha culpa",
+       "accept": [],
+       "hint": "Lembre o que seu Válter fazia todos os dias.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a frase \"Humor certeiro é o que acerta o alvo certo\" quer dizer?",
+       "options": [
+        "A crítica deve mirar o verdadeiro problema",
+        "É preciso jogar bem no gol",
+        "Desenhos devem ter alvos",
+        "Só se pode rir de esportes"
+       ],
+       "answer": "A crítica deve mirar o verdadeiro problema",
+       "accept": [],
+       "hint": "Pense na mudança entre o primeiro e o segundo desenho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia ficou vermelha ao ouvir a professora?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como ela se sentiu ao perceber o erro.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A charge que ninguém entendeu",
+     "synopsis": "Uma charge de Lia fica sem graça porque fala de um fato que quase ninguém conhecia, e ela aprende a dar pistas ao leitor.",
+     "text": "Depois do sucesso do pato juiz, Lia ficou confiante. Na sexta-feira, viu uma coisa que achou hilária: a nova máquina de lanches da sala dos professores tinha engolido três moedas da professora de Matemática e devolvido um pacote de biscoito vazio.\nEla desenhou a máquina com cara de monstro, mastigando moedas, e uma fila de professores de bolsos virados para fora. Colou no mural na segunda bem cedo e ficou esperando as risadas.\nMas as risadas não vieram. Os alunos olhavam, inclinavam a cabeça e seguiam em frente. Um menino do 5º ano perguntou: — Por que o monstro come dinheiro?\nLia correu para a sala do jornal, desanimada. — Ninguém entendeu! O desenho está ótimo!\nTomás coçou o queixo. — O desenho está ótimo. Mas quem sabia da máquina? Só você e os professores.\nA professora Vânia concordou. — Lembra que a charge depende do fato? Se o leitor não conhece a notícia, a crítica fica escondida. Os jornais costumam colocar a charge perto das notícias do dia, e às vezes o chargista usa um título, uma placa ou um balão de fala para dar uma pista.\nLia pensou um pouco. — E se a gente publicar a notícia junto?\nNaquela tarde, Tomás escreveu uma nota curta: \"Máquina nova da sala dos professores devora moedas e não entrega lanches\". Lia acrescentou ao desenho uma pequena placa na máquina: \"Novidade! Agora com fome de verdade\". E um professor dizendo num balão: \"Era para EU comer o lanche!\".\nNa terça, o mural mostrava a nota e a charge lado a lado. Dessa vez, a roda de alunos se formou e as gargalhadas ecoaram pelo corredor. O menino do 5º ano voltou e disse: — Agora sim! O monstro é a máquina!\nLia guardou a lição no caderno, em letras grandes: \"Charge sem fato é piada sem final\". E, pela primeira vez, ficou feliz por ter errado.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a máquina de lanches fez com as moedas da professora?",
+       "options": [
+        "Engoliu e devolveu um pacote vazio",
+        "Devolveu em dobro",
+        "Trocou por chocolate",
+        "Guardou num cofre"
+       ],
+       "answer": "Engoliu e devolveu um pacote vazio",
+       "accept": [],
+       "hint": "Volte ao primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia desenhou a máquina?",
+       "options": [
+        "Com cara de monstro",
+        "Como um robô dançarino",
+        "Como uma casa",
+        "Como um foguete"
+       ],
+       "answer": "Com cara de monstro",
+       "accept": [],
+       "hint": "Lembre o que a máquina estava \"mastigando\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a reação dos alunos na segunda-feira?",
+       "options": [
+        "Olharam sem entender e seguiram em frente",
+        "Riram muito alto",
+        "Aplaudiram Lia",
+        "Arrancaram o desenho"
+       ],
+       "answer": "Olharam sem entender e seguiram em frente",
+       "accept": [],
+       "hint": "As risadas que Lia esperava vieram?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem sabia do problema da máquina antes da charge?",
+       "options": [
+        "Só Lia e os professores",
+        "Todos os alunos",
+        "O bairro inteiro",
+        "Ninguém"
+       ],
+       "answer": "Só Lia e os professores",
+       "accept": [],
+       "hint": "Releia a fala de Tomás.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Tomás e Lia publicaram junto com a charge?",
+       "options": [
+        "Uma nota sobre a máquina",
+        "Uma receita de biscoito",
+        "Uma foto da turma",
+        "Um mapa da escola"
+       ],
+       "answer": "Uma nota sobre a máquina",
+       "accept": [],
+       "hint": "Pense na ideia de Lia: publicar a notícia junto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, para que servem a placa, o título ou o balão numa charge?",
+       "options": [
+        "Para dar uma pista ao leitor",
+        "Para enfeitar o desenho",
+        "Para ocupar espaço",
+        "Para esconder a crítica"
+       ],
+       "answer": "Para dar uma pista ao leitor",
+       "accept": [],
+       "hint": "Lembre o problema da primeira versão.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa \"Charge sem fato é piada sem final\"?",
+       "options": [
+        "Sem conhecer o fato, o leitor não entende a graça",
+        "Toda charge precisa de um final feliz",
+        "Piadas devem ser curtas",
+        "Fatos não têm graça"
+       ],
+       "answer": "Sem conhecer o fato, o leitor não entende a graça",
+       "accept": [],
+       "hint": "Pense no que mudou da segunda para a terça-feira.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia ficou feliz por ter errado?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que ela aprendeu com o erro.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A fila que deu a volta ao mundo",
+     "synopsis": "Lia usa o exagero numa charge sobre a fila da cantina e descobre que o humor pode ajudar a resolver um problema.",
+     "text": "O assunto da semana era a fila da cantina. Com a escola cheia depois das férias, só havia um caixa funcionando, e o recreio de vinte minutos virava quinze minutos de fila e cinco de lanche engolido às pressas.\nTomás fez uma pesquisa com a turma: dezoito de vinte e cinco alunos disseram que não conseguiam terminar o lanche. Ele escreveu uma reportagem com os números e pediu uma charge para acompanhar.\n— Vou usar o exagero — anunciou Lia. — A professora disse que a charge aumenta as coisas para a gente enxergar melhor.\nEla desenhou o planeta Terra visto do espaço. Uma fila de alunos com bandejas dava a volta inteira no planeta e terminava exatamente na porta da cantina, onde uma única atendente gritava: \"Próximo!\". Um astronauta, flutuando, perguntava pelo rádio: \"Alguém sabe se ainda tem pão de queijo?\".\nQuando a charge foi para o mural, a gargalhada foi geral. Mas Lia ficou preocupada com uma coisa: a dona da cantina, dona Rosa, era muito querida por todos. Será que ela ficaria magoada?\nLia foi até a cantina, com o coração acelerado. Dona Rosa estava lendo uma cópia do jornal mural que um aluno tinha levado. Ela olhou para Lia por cima dos óculos.\n— Foi você que desenhou o astronauta?\n— Fui… Desculpe se a senhora não gostou.\nDona Rosa riu tanto que precisou se apoiar no balcão. — Gostei, sim! E sabe o que mais? Faz meses que eu peço outro caixa para a escola. Agora vou levar este desenho e a reportagem na reunião. Números e risada juntos convencem qualquer um.\nNa semana seguinte, um segundo caixa foi aberto. A fila ficou menor, e o pão de queijo chegou quentinho até para os últimos. No balcão, dona Rosa colou a charge do astronauta, com um bilhete embaixo: \"Problema resolvido. Pode descer, astronauta!\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos caixas funcionavam na cantina no começo?",
+       "options": [
+        "Um",
+        "Dois",
+        "Três",
+        "Nenhum"
+       ],
+       "answer": "Um",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos alunos disseram a Tomás que não conseguiam terminar o lanche?",
+       "options": [],
+       "answer": "18",
+       "accept": [],
+       "hint": "Procure o número da pesquisa de Tomás.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que recurso Lia anuncia que vai usar?",
+       "options": [
+        "O exagero",
+        "A rima",
+        "A fotografia",
+        "O silêncio"
+       ],
+       "answer": "O exagero",
+       "accept": [],
+       "hint": "A professora disse que a charge \"aumenta as coisas\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde termina a fila do desenho?",
+       "options": [
+        "Na porta da cantina",
+        "Na Lua",
+        "Na quadra",
+        "Na casa de Lia"
+       ],
+       "answer": "Na porta da cantina",
+       "accept": [],
+       "hint": "A fila dá a volta no planeta e volta ao começo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o astronauta pergunta?",
+       "options": [
+        "Se ainda tem pão de queijo",
+        "Que horas são",
+        "Onde fica a escola",
+        "Quem é o próximo"
+       ],
+       "answer": "Se ainda tem pão de queijo",
+       "accept": [],
+       "hint": "Releia a fala no rádio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia ficou preocupada depois que a charge foi publicada?",
+       "options": [
+        "Tinha medo de magoar dona Rosa",
+        "Tinha perdido o lápis",
+        "O desenho caiu do mural",
+        "Ninguém riu da charge"
+       ],
+       "answer": "Tinha medo de magoar dona Rosa",
+       "accept": [],
+       "hint": "Pense em quem trabalhava na cantina.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que dona Rosa ficou contente com a charge?",
+       "options": [
+        "Porque ela também queria outro caixa",
+        "Porque queria ser astronauta",
+        "Porque ganhou um prêmio",
+        "Porque a cantina ia fechar"
+       ],
+       "answer": "Porque ela também queria outro caixa",
+       "accept": [],
+       "hint": "Lembre o que ela pedia havia meses.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que dona Rosa disse que \"números e risada juntos convencem qualquer um\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que a reportagem e a charge mostram, cada uma do seu jeito.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: O cartum do vovô",
+     "synopsis": "Em casa, Lia mostra um cartum à família e o avô descobre que a mesma crítica faria sentido em outras épocas.",
+     "text": "No domingo, a família de Lia almoçava na casa do avô Benedito. Antes da sobremesa, ela tirou da mochila o \"Cartum do Mês\" que tinha acabado de desenhar.\nO desenho mostrava uma sala com uma família inteira sentada no sofá. Cada pessoa olhava para a tela do próprio celular. No canto, o cachorro segurava um cartaz na boca: \"Alguém quer passear comigo? Mandem mensagem\".\nA mãe de Lia riu e escondeu o celular embaixo do guardanapo. O irmão mais velho, Rafa, fingiu que não era com ele. Mas o avô ficou olhando o desenho por um bom tempo, em silêncio.\n— Não gostou, vô? — perguntou Lia.\n— Gostei muito. Estou rindo por dentro — respondeu ele. — Sabe por quê? Quando eu era menino, meu pai passava o jantar inteiro atrás do jornal aberto. A gente só via as mãos dele e a manchete. E minha mãe dizia que ia desenhar um jornal com pernas sentado à mesa.\nLia arregalou os olhos. — Então o meu cartum funcionaria naquela época também?\n— Era só trocar o celular pelo jornal — riu o avô. — Ou pela televisão, que foi o que aconteceu quando sua mãe era criança.\n— É verdade! — disse a mãe. — Todo mundo jantava olhando a novela.\nLia pegou o lápis e escreveu no verso do desenho: \"Cartum = crítica que atravessa o tempo\". A professora tinha dito que a charge fala de um fato do momento e o cartum fala de um jeito de ser das pessoas. Agora ela via isso com os próprios olhos: o objeto mudava, mas a distração era a mesma.\nDepois do almoço, aconteceu uma coisa rara. Sem ninguém combinar, todos deixaram os celulares numa cesta na entrada e saíram para passear com o cachorro. O avô foi na frente, de chapéu, contando histórias da infância.\nNa volta, Rafa cochichou para Lia: — Seu desenho é perigoso. Ele faz a gente mudar.\nLia sorriu. Era o melhor elogio que já tinha recebido.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a família de Lia almoça no domingo?",
+       "options": [
+        "Na casa do avô",
+        "Num restaurante",
+        "Na escola",
+        "Na praia"
+       ],
+       "answer": "Na casa do avô",
+       "accept": [],
+       "hint": "Volte ao primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que cada pessoa do cartum está fazendo?",
+       "options": [
+        "Olhando o próprio celular",
+        "Lendo um livro",
+        "Dormindo",
+        "Cozinhando"
+       ],
+       "answer": "Olhando o próprio celular",
+       "accept": [],
+       "hint": "Releia a descrição do desenho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que diz o cartaz do cachorro?",
+       "options": [
+        "\"Alguém quer passear comigo? Mandem mensagem\"",
+        "\"Estou com fome\"",
+        "\"Cuidado com o cão\"",
+        "\"Desliguem a TV\""
+       ],
+       "answer": "\"Alguém quer passear comigo? Mandem mensagem\"",
+       "accept": [],
+       "hint": "O cachorro usa a linguagem do celular.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o pai do avô fazia durante o jantar?",
+       "options": [
+        "Lia o jornal aberto",
+        "Via televisão",
+        "Ouvia rádio",
+        "Jogava cartas"
+       ],
+       "answer": "Lia o jornal aberto",
+       "accept": [],
+       "hint": "Releia a lembrança do avô.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que distraía a família quando a mãe de Lia era criança?",
+       "options": [
+        "A novela na televisão",
+        "O jornal",
+        "O celular",
+        "O rádio"
+       ],
+       "answer": "A novela na televisão",
+       "accept": [],
+       "hint": "Releia a fala da mãe.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a família faz depois do almoço?",
+       "options": [
+        "Deixa os celulares numa cesta e passeia com o cachorro",
+        "Vai ao cinema",
+        "Assiste à novela",
+        "Volta para casa cedo"
+       ],
+       "answer": "Deixa os celulares numa cesta e passeia com o cachorro",
+       "accept": [],
+       "hint": "Pense em quem queria passear no cartum.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o cartum de Lia \"atravessa o tempo\"?",
+       "options": [
+        "Porque critica um comportamento que existe em várias épocas",
+        "Porque foi desenhado há muitos anos",
+        "Porque fala de uma notícia de ontem",
+        "Porque tem uma data escrita"
+       ],
+       "answer": "Porque critica um comportamento que existe em várias épocas",
+       "accept": [],
+       "hint": "Lembre a comparação entre celular, jornal e televisão.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Rafa disse que o desenho de Lia é \"perigoso\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que a família fez depois de ver o cartum.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A exposição do riso",
+     "synopsis": "No fim do semestre, o jornal faz uma exposição e os visitantes precisam descobrir a crítica de cada desenho.",
+     "text": "No último mês do semestre, a professora Vânia propôs uma exposição no saguão: \"O Mural do Riso\". Todas as charges e cartuns do jornal seriam pendurados num varal, e cada visitante receberia uma ficha com uma pergunta: \"Qual é a crítica deste desenho?\".\nLia e Tomás passaram a semana organizando tudo. Tomás teve uma ideia esperta: embaixo de cada charge, colocou a data e um pequeno resumo da notícia que ela comentava. — Assim, quem não estava aqui na época também entende — explicou. Embaixo dos cartuns, não colocou nada. — Esses se explicam sozinhos.\nNo dia da exposição, o saguão ficou cheio de pais, avós e alunos de outras turmas. Seu Arlindo, o porteiro, foi o primeiro a preencher a ficha. Diante do bebedouro do deserto, leu a nota e exclamou: — Ah, agora entendi os camelos! A crítica é a demora no conserto!\nUma menina pequena, do 2º ano, parou diante do homem do poste. — Esse é meu tio! — gritou, e todo mundo riu.\nSeu Válter levou a esposa para ver a charge da quadra. — Olha o pato juiz. E repare: eu não estou no desenho — disse, orgulhoso. Dona Rosa ficou ao lado do astronauta, contando para quem quisesse ouvir como o segundo caixa tinha sido aberto.\nNo fim da tarde, a professora Vânia leu algumas fichas. Quase todos tinham acertado as críticas. Mas uma ficha chamou atenção. Estava escrito: \"A crítica de todos os desenhos é a mesma: a gente precisa prestar atenção nas coisas\". Não estava assinada.\n— Quem será que escreveu? — perguntou Tomás.\nLia reconheceu a letra torta. Era a mesma letra que, no primeiro dia, tinha escrito a lápis: \"E a quadra que tem goteira?\". Ela procurou pelo saguão e viu o avô Benedito, de chapéu, piscando para ela.\n— Vô! Foi você daquela vez também?\n— Eu vim buscar você naquele dia e li o mural enquanto esperava — confessou ele. — Um bom desenho merece uma boa pergunta.\nLia riu, abraçou o avô e já começou a pensar no semestre seguinte. Afinal, sempre haveria uma notícia nova esperando uma charge e um jeito antigo de ser esperando um cartum.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é o nome da exposição?",
+       "options": [
+        "\"O Mural do Riso\"",
+        "\"Desenhos da Turma\"",
+        "\"Arte no Pátio\"",
+        "\"Charge Viva\""
+       ],
+       "answer": "\"O Mural do Riso\"",
+       "accept": [],
+       "hint": "É o mesmo nome deste livro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que pergunta havia na ficha dos visitantes?",
+       "options": [
+        "\"Qual é a crítica deste desenho?\"",
+        "\"Quem desenhou isto?\"",
+        "\"Qual é a cor favorita?\"",
+        "\"Quanto custa este desenho?\""
+       ],
+       "answer": "\"Qual é a crítica deste desenho?\"",
+       "accept": [],
+       "hint": "Releia a proposta da professora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Tomás colocou embaixo de cada charge?",
+       "options": [
+        "A data e um resumo da notícia",
+        "O preço do desenho",
+        "Uma foto de Lia",
+        "Nada"
+       ],
+       "answer": "A data e um resumo da notícia",
+       "accept": [],
+       "hint": "Ele queria que quem não estava na escola entendesse.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Tomás não colocou nada embaixo dos cartuns?",
+       "options": [
+        "Porque os cartuns se entendem sem conhecer um fato específico",
+        "Porque esqueceu",
+        "Porque não havia espaço",
+        "Porque a professora proibiu"
+       ],
+       "answer": "Porque os cartuns se entendem sem conhecer um fato específico",
+       "accept": [],
+       "hint": "Lembre a diferença entre charge e cartum.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem diz \"Esse é meu tio!\" diante do homem do poste?",
+       "options": [
+        "Uma menina do 2º ano",
+        "Seu Arlindo",
+        "Dona Rosa",
+        "A professora Vânia"
+       ],
+       "answer": "Uma menina do 2º ano",
+       "accept": [],
+       "hint": "Releia o trecho sobre o cartum do poste.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que seu Válter fica orgulhoso diante da charge da quadra?",
+       "options": [
+        "Porque não foi ridicularizado no desenho",
+        "Porque desenhou o pato",
+        "Porque ganhou um prêmio",
+        "Porque a quadra ainda pinga"
+       ],
+       "answer": "Porque não foi ridicularizado no desenho",
+       "accept": [],
+       "hint": "Lembre o primeiro rascunho do capítulo 3.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Lia descobre quem escreveu a ficha sem assinatura?",
+       "options": [
+        "Reconhece a letra do avô",
+        "Pergunta à professora",
+        "Vê o nome no verso",
+        "Tomás conta para ela"
+       ],
+       "answer": "Reconhece a letra do avô",
+       "accept": [],
+       "hint": "A letra era a mesma de um bilhete antigo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Você concorda com a ficha que dizia que a crítica de todos os desenhos é \"prestar atenção nas coisas\"? Por quê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Lembre os problemas que cada desenho mostrou.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

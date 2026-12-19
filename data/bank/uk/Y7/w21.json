@@ -267,6 +267,1043 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Spreadsheets: cells and formulae",
+   "questions": [
+    {
+     "id": "r1ordmd6152snb5",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a spreadsheet, what is a cell?",
+     "options": [
+      "The box where a row and a column meet",
+      "A whole row of data",
+      "A type of chart",
+      "The name of the file"
+     ],
+     "answer": "The box where a row and a column meet",
+     "accept": [],
+     "hint": "Think about the grid of boxes on the screen.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rap9l0vll72km",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a spreadsheet, how are columns usually labelled?",
+     "options": [
+      "With letters (A, B, C…)",
+      "With numbers (1, 2, 3…)",
+      "With colours",
+      "With symbols"
+     ],
+     "answer": "With letters (A, B, C…)",
+     "accept": [],
+     "hint": "Look at the labels across the top of the grid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq9hd3olheat7",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a spreadsheet, how are rows usually labelled?",
+     "options": [
+      "With numbers (1, 2, 3…)",
+      "With letters (A, B, C…)",
+      "With colours",
+      "With dates"
+     ],
+     "answer": "With numbers (1, 2, 3…)",
+     "accept": [],
+     "hint": "Look at the labels down the left side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx0htghapno4a",
+     "subject": "comp",
+     "type": "short",
+     "q": "What is the cell reference of the cell in column C, row 4?",
+     "options": [],
+     "answer": "C4",
+     "accept": [
+      "c4"
+     ],
+     "hint": "Write the column letter first, then the row number.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxfsgln1oebhyf",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which symbol must a formula start with in most spreadsheet programs?",
+     "options": [
+      "=",
+      "+",
+      "#",
+      "?"
+     ],
+     "answer": "=",
+     "accept": [],
+     "hint": "It is the same symbol you use for \"equals\" in maths.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl3e3h2118ummp",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is a correct formula to add the values in cells A1 and B1?",
+     "options": [
+      "=A1+B1",
+      "A1+B1=",
+      "=A1 and B1",
+      "ADD A1 B1"
+     ],
+     "answer": "=A1+B1",
+     "accept": [],
+     "hint": "A formula starts with a special symbol and uses cell references.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9mn8crd1ydby",
+     "subject": "comp",
+     "type": "num",
+     "q": "Cell A1 contains 12 and cell A2 contains 8. What value will the formula =A1+A2 show?",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Add the two values together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq5ufhm105z24f",
+     "subject": "comp",
+     "type": "num",
+     "q": "Cell B2 contains 6 and cell C2 contains 7. What value will the formula =B2*C2 show?",
+     "options": [],
+     "answer": "42",
+     "accept": [],
+     "hint": "The * symbol means multiply.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e6jur115symxv",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which symbol is used for division in a spreadsheet formula?",
+     "options": [
+      "/",
+      "÷",
+      "x",
+      "\\"
+     ],
+     "answer": "/",
+     "accept": [],
+     "hint": "It is a slash on the keyboard.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raj6mp21r0bv6p",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which formula adds up all the values from A1 to A5?",
+     "options": [
+      "=SUM(A1:A5)",
+      "=SUM(A1-A5)",
+      "=ADD(A1,A5)",
+      "=TOTAL A1 to A5"
+     ],
+     "answer": "=SUM(A1:A5)",
+     "accept": [],
+     "hint": "The colon shows a range of cells.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9gt7ahiybf4y",
+     "subject": "comp",
+     "type": "num",
+     "q": "Cells A1 to A4 contain 3, 5, 10 and 2. What value will =SUM(A1:A4) show?",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Add all four values.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k2g5up61v3",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why is it better to write =A1+B1 than to type =12+8 when A1 is 12 and B1 is 8?",
+     "options": [
+      "The answer updates automatically if A1 or B1 changes",
+      "It makes the text bold",
+      "It uses less colour",
+      "It stops anyone changing the data"
+     ],
+     "answer": "The answer updates automatically if A1 or B1 changes",
+     "accept": [],
+     "hint": "Think about what happens when the data is edited.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfc9pnx12tmvq1",
+     "subject": "comp",
+     "type": "num",
+     "q": "Cell A1 contains 4. Cell B1 contains =A1*3. If A1 is changed to 10, what will B1 show?",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "The formula uses whatever value is now in A1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6mf8hryaepg7",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A cell shows =A1+B1 as text instead of a number. What is the most likely mistake?",
+     "options": [
+      "The formula was typed without starting it correctly or the cell is formatted as text",
+      "The row is too wide",
+      "The column has the wrong letter",
+      "The spreadsheet has too many rows"
+     ],
+     "answer": "The formula was typed without starting it correctly or the cell is formatted as text",
+     "accept": [],
+     "hint": "Think about how the program knows something is a formula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "royhwe8qvmwns",
+     "subject": "comp",
+     "type": "num",
+     "q": "A shop sells pens for £2 each. Cell B2 contains 2 (the price) and cell C2 contains 15 (the quantity). What value will =B2*C2 show?",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "Multiply the price by the quantity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oqiibgsdd7ca",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why a teacher might use a spreadsheet with formulae to record test scores instead of writing them on paper.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about totals, averages and what happens when a score changes.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Writing a persuasive speech",
+   "questions": [
+    {
+     "id": "r1jgbkjzjydi9c",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main purpose of a persuasive speech?",
+     "options": [
+      "To convince the audience to think or act in a certain way",
+      "To tell a made-up story",
+      "To list facts without an opinion",
+      "To describe a place in detail"
+     ],
+     "answer": "To convince the audience to think or act in a certain way",
+     "accept": [],
+     "hint": "Think about what \"persuade\" means.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rse1hws1x9k4st",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which of these is an example of direct address?",
+     "options": [
+      "\"You can make a difference today.\"",
+      "\"The sky was grey.\"",
+      "\"People often walk to school.\"",
+      "\"It happened last year.\""
+     ],
+     "answer": "\"You can make a difference today.\"",
+     "accept": [],
+     "hint": "Look for a sentence that speaks straight to the listener.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dbes4118c9icd",
+     "subject": "en",
+     "type": "short",
+     "q": "Which pronoun is most often used for direct address to the audience?",
+     "options": [],
+     "answer": "you",
+     "accept": [
+      "You"
+     ],
+     "hint": "It is the word for the person being spoken to.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1avurt271oolq",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a \"call to action\" in a speech?",
+     "options": [
+      "An instruction telling the audience what to do next",
+      "A question with no answer",
+      "A long list of facts",
+      "A joke at the start"
+     ],
+     "answer": "An instruction telling the audience what to do next",
+     "accept": [],
+     "hint": "It asks the audience to act.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14du7ed1l1nrgd",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence is a call to action?",
+     "options": [
+      "\"Sign the petition before you leave today!\"",
+      "\"Plastic is made from oil.\"",
+      "\"Many people like the beach.\"",
+      "\"Last summer was very hot.\""
+     ],
+     "answer": "\"Sign the petition before you leave today!\"",
+     "accept": [],
+     "hint": "Look for an instruction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnz1hdmixex7l",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence uses a triple (the rule of three)?",
+     "options": [
+      "\"Our park should be clean, safe and welcoming.\"",
+      "\"Our park is nice.\"",
+      "\"I like the park because it is near.\"",
+      "\"The park opens at nine.\""
+     ],
+     "answer": "\"Our park should be clean, safe and welcoming.\"",
+     "accept": [],
+     "hint": "Count the ideas grouped together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfodhowenur7b",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a rhetorical question?",
+     "options": [
+      "A question asked for effect, not for an answer",
+      "A question in a maths test",
+      "A question that has two answers",
+      "A question asked at the end of a quiz"
+     ],
+     "answer": "A question asked for effect, not for an answer",
+     "accept": [],
+     "hint": "The speaker does not expect the audience to reply out loud.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9icurq133n78d",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which of these is a rhetorical question?",
+     "options": [
+      "\"Do we really want to live in a world without trees?\"",
+      "\"What time is it?\"",
+      "\"Where is the library?\"",
+      "\"How many pens do you have?\""
+     ],
+     "answer": "\"Do we really want to live in a world without trees?\"",
+     "accept": [],
+     "hint": "Which question makes the listener think rather than reply?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2w9vrr1rh1xui",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which opening would grab an audience's attention best?",
+     "options": [
+      "\"Imagine waking up to find your town under water.\"",
+      "\"Hello, my speech is about the weather.\"",
+      "\"I am going to talk now.\"",
+      "\"This is my speech.\""
+     ],
+     "answer": "\"Imagine waking up to find your town under water.\"",
+     "accept": [],
+     "hint": "Which one creates a strong picture in the mind?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jinw791t0kp5k",
+     "subject": "en",
+     "type": "short",
+     "q": "What word means the art of using language effectively to persuade?",
+     "options": [],
+     "answer": "rhetoric",
+     "accept": [
+      "Rhetoric"
+     ],
+     "hint": "It begins with \"rh\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpfnjhihkvvet",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why do speakers often repeat a key phrase several times?",
+     "options": [
+      "To make the message memorable",
+      "To fill time",
+      "To confuse the audience",
+      "To make the speech shorter"
+     ],
+     "answer": "To make the message memorable",
+     "accept": [],
+     "hint": "Think about what stays in a listener's head.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mh9w4bc469w1",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which word is the most emotive choice to describe animals losing their homes?",
+     "options": [
+      "devastated",
+      "changed",
+      "moved",
+      "affected"
+     ],
+     "answer": "devastated",
+     "accept": [],
+     "hint": "Choose the word with the strongest feeling.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bztroxcl11xg",
+     "subject": "en",
+     "type": "mc",
+     "q": "What should a strong conclusion to a persuasive speech usually do?",
+     "options": [
+      "Sum up the main point and end with a call to action",
+      "Introduce a brand-new topic",
+      "Apologise for speaking",
+      "Stop in the middle of an idea"
+     ],
+     "answer": "Sum up the main point and end with a call to action",
+     "accept": [],
+     "hint": "Think about what the audience should remember and do.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tbrc11mo7tr1",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase best includes the audience as part of the speaker's group?",
+     "options": [
+      "\"Together, we can change this.\"",
+      "\"They should change this.\"",
+      "\"Someone might change this.\"",
+      "\"It could be changed.\""
+     ],
+     "answer": "\"Together, we can change this.\"",
+     "accept": [],
+     "hint": "Look for \"we\" and \"together\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pdvl5vta8wuj",
+     "subject": "en",
+     "type": "open",
+     "q": "Write a strong opening sentence for a speech persuading your school to have a longer break time. Use direct address.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Speak straight to your listeners and make them want to hear more.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjezecig2bdr",
+     "subject": "en",
+     "type": "open",
+     "q": "Write a call to action to end a speech asking people to recycle more. Use a triple.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Tell the audience exactly what to do, grouping three ideas together.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_read": {
+   "topic": "Fables and morals",
+   "questions": [
+    {
+     "id": "r1lvomg21j9xnps",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What is a fable?",
+     "options": [
+      "A short story that teaches a moral",
+      "A true story about a famous person",
+      "A long poem about the sea",
+      "A news report"
+     ],
+     "answer": "A short story that teaches a moral",
+     "accept": [],
+     "hint": "Think about what these stories try to teach.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cb87ix1rhk8v0",
+     "subject": "en_read",
+     "type": "short",
+     "q": "What do we call the lesson that a fable teaches?",
+     "options": [],
+     "answer": "moral",
+     "accept": [
+      "the moral",
+      "a moral"
+     ],
+     "hint": "It often appears at the very end of the story.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtmp9z162noye",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What kind of characters are most common in fables?",
+     "options": [
+      "Animals that talk and act like people",
+      "Robots",
+      "Real historical figures",
+      "Superheroes"
+     ],
+     "answer": "Animals that talk and act like people",
+     "accept": [],
+     "hint": "Think of the hare, the fox and the lion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6u9g621bl1xof",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "The most famous collection of ancient fables is traditionally linked to which country?",
+     "options": [
+      "Greece",
+      "Japan",
+      "Brazil",
+      "Canada"
+     ],
+     "answer": "Greece",
+     "accept": [],
+     "hint": "It is the same country as the first Olympic Games.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb4vxq91aby6uv",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "In \"The Tortoise and the Hare\", who wins the race?",
+     "options": [
+      "The tortoise",
+      "The hare",
+      "Neither",
+      "They tie"
+     ],
+     "answer": "The tortoise",
+     "accept": [],
+     "hint": "The faster animal took a nap.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sp8p09resm6r",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What is the moral of \"The Tortoise and the Hare\"?",
+     "options": [
+      "Slow and steady wins the race",
+      "Always run as fast as you can",
+      "Never take part in races",
+      "Friends should share food"
+     ],
+     "answer": "Slow and steady wins the race",
+     "accept": [],
+     "hint": "Think about why the slower animal won.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r9307b1r2tov3",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "In \"The Boy Who Cried Wolf\", why does nobody help the boy at the end?",
+     "options": [
+      "He had lied too many times before",
+      "The villagers were asleep",
+      "There was no wolf",
+      "He was too far away"
+     ],
+     "answer": "He had lied too many times before",
+     "accept": [],
+     "hint": "Think about what the boy did earlier in the story.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v7o66a1cqg2u6",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Which moral fits \"The Boy Who Cried Wolf\"?",
+     "options": [
+      "Liars are not believed even when they tell the truth",
+      "Hard work brings rewards",
+      "Small friends can be great friends",
+      "Look before you leap"
+     ],
+     "answer": "Liars are not believed even when they tell the truth",
+     "accept": [],
+     "hint": "What did the boy lose by lying?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpvoc20dsez7l",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "In \"The Ant and the Grasshopper\", what does the ant do all summer?",
+     "options": [
+      "Stores food for winter",
+      "Sings and plays",
+      "Sleeps",
+      "Travels"
+     ],
+     "answer": "Stores food for winter",
+     "accept": [],
+     "hint": "The grasshopper did the opposite.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19c1soax5v4ai",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "In \"The Lion and the Mouse\", how does the mouse help the lion?",
+     "options": [
+      "It chews through the net that traps him",
+      "It brings him food",
+      "It scares away a hunter",
+      "It shows him the way home"
+     ],
+     "answer": "It chews through the net that traps him",
+     "accept": [],
+     "hint": "Mice have sharp teeth.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryq6qq2qitufd",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What is the moral of \"The Lion and the Mouse\"?",
+     "options": [
+      "Even the small can help the mighty",
+      "The strongest always wins",
+      "Never trust a mouse",
+      "Lions are kind"
+     ],
+     "answer": "Even the small can help the mighty",
+     "accept": [],
+     "hint": "Compare the size of the two animals.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11hvbc3te811n",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Why do fables often use animal characters instead of people?",
+     "options": [
+      "Animals can stand for human qualities, like a sly fox or a proud lion",
+      "Animals are easier to draw",
+      "People cannot be in stories",
+      "Animals do not need names"
+     ],
+     "answer": "Animals can stand for human qualities, like a sly fox or a proud lion",
+     "accept": [],
+     "hint": "Think about what each animal represents.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12a0ji7ljsjgh",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "In fables, which quality is the fox usually given?",
+     "options": [
+      "Cunning",
+      "Laziness",
+      "Shyness",
+      "Clumsiness"
+     ],
+     "answer": "Cunning",
+     "accept": [],
+     "hint": "The fox often tricks other animals.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "royjwul9wgm9m",
+     "subject": "en_read",
+     "type": "short",
+     "q": "What word means a story in which characters and events stand for deeper ideas, such as good and evil?",
+     "options": [],
+     "answer": "allegory",
+     "accept": [
+      "an allegory",
+      "Allegory"
+     ],
+     "hint": "It begins with \"all\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17fll3x144cuwn",
+     "subject": "en_read",
+     "type": "open",
+     "q": "In \"The Fox and the Grapes\", the fox cannot reach the grapes and says they are probably sour anyway. What human behaviour does this fable show?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how people sometimes act when they cannot get what they want.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r753gk0l5pcwa",
+     "subject": "en_read",
+     "type": "open",
+     "q": "Why do you think fables are still told to children today, even though they are very old?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about whether their lessons still apply to modern life.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "My bedroom and prepositions",
+   "questions": [
+    {
+     "id": "rtrktrbaqzc1",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does \"ma chambre\" mean in English?",
+     "options": [
+      "my bedroom",
+      "my kitchen",
+      "my house",
+      "my garden"
+     ],
+     "answer": "my bedroom",
+     "accept": [],
+     "hint": "It is the room where you sleep.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9cok5v1cvalt2",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is \"le lit\" in English?",
+     "options": [
+      "the bed",
+      "the lamp",
+      "the desk",
+      "the chair"
+     ],
+     "answer": "the bed",
+     "accept": [],
+     "hint": "You sleep in it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc871ral2ao6n",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does the preposition \"sur\" mean?",
+     "options": [
+      "on",
+      "under",
+      "next to",
+      "behind"
+     ],
+     "answer": "on",
+     "accept": [],
+     "hint": "The book is ___ the table.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzcpbfj1fhnlw4",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does the preposition \"sous\" mean?",
+     "options": [
+      "under",
+      "on",
+      "in front of",
+      "between"
+     ],
+     "answer": "under",
+     "accept": [],
+     "hint": "The cat is hiding ___ the bed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re2fpmd19ptu47",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does \"à côté de\" mean?",
+     "options": [
+      "next to",
+      "behind",
+      "inside",
+      "above"
+     ],
+     "answer": "next to",
+     "accept": [],
+     "hint": "It describes something beside something else.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "radmclf1vbmvx8",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does \"derrière\" mean?",
+     "options": [
+      "behind",
+      "in front of",
+      "on",
+      "under"
+     ],
+     "answer": "behind",
+     "accept": [],
+     "hint": "It is the opposite of \"devant\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfhzmyp9d4zhu",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does \"devant\" mean?",
+     "options": [
+      "in front of",
+      "behind",
+      "between",
+      "under"
+     ],
+     "answer": "in front of",
+     "accept": [],
+     "hint": "It is the opposite of \"derrière\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qco8b2fs0ibv",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Translate into French: \"the wardrobe\".",
+     "options": [
+      "l'armoire",
+      "la fenêtre",
+      "le tapis",
+      "la porte"
+     ],
+     "answer": "l'armoire",
+     "accept": [],
+     "hint": "It is where you hang your clothes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rma9s9v7al3f8",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: \"the window\" (include the article).",
+     "options": [],
+     "answer": "la fenêtre",
+     "accept": [
+      "la fenetre"
+     ],
+     "hint": "It is a feminine noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18alqvx1rqbh3",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct translation: \"The lamp is on the desk.\"",
+     "options": [
+      "La lampe est sur le bureau.",
+      "La lampe est sous le bureau.",
+      "La lampe est derrière le bureau.",
+      "La lampe est dans le bureau."
+     ],
+     "answer": "La lampe est sur le bureau.",
+     "accept": [],
+     "hint": "Which preposition means \"on\"?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rveodhb8laa03",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct translation: \"The shoes are under the bed.\"",
+     "options": [
+      "Les chaussures sont sous le lit.",
+      "Les chaussures sont sur le lit.",
+      "Les chaussures sont devant le lit.",
+      "Les chaussures est sous le lit."
+     ],
+     "answer": "Les chaussures sont sous le lit.",
+     "accept": [],
+     "hint": "Check the preposition and the verb for a plural subject.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fmelp91oxd232",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete the sentence: \"La chaise est à côté ___ lit.\"",
+     "options": [
+      "du",
+      "de la",
+      "des",
+      "de le"
+     ],
+     "answer": "du",
+     "accept": [],
+     "hint": "\"de\" + \"le\" joins together into one word.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnbhvqk1749j9u",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does \"Dans ma chambre, il y a un lit\" mean?",
+     "options": [
+      "In my bedroom, there is a bed",
+      "My bedroom is a bed",
+      "In my bedroom, I have no bed",
+      "My bed is in the kitchen"
+     ],
+     "answer": "In my bedroom, there is a bed",
+     "accept": [],
+     "hint": "\"Il y a\" means \"there is\" or \"there are\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iiwh1o14dwa3v",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does \"Le tapis est entre le lit et l'armoire\" mean?",
+     "options": [
+      "The rug is between the bed and the wardrobe",
+      "The rug is under the bed",
+      "The rug is next to the window",
+      "The rug is behind the wardrobe"
+     ],
+     "answer": "The rug is between the bed and the wardrobe",
+     "accept": [],
+     "hint": "\"Entre\" links two places.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwtzjjb91ovfn",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct translation: \"The book is in the bag.\"",
+     "options": [
+      "Le livre est dans le sac.",
+      "Le livre est sur le sac.",
+      "Le livre est devant le sac.",
+      "Le livre est sous le sac."
+     ],
+     "answer": "Le livre est dans le sac.",
+     "accept": [],
+     "hint": "Which preposition means \"in\"?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rm7jx6pzh25t",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two sentences in French describing where things are in your bedroom. Use two different prepositions.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Try \"Il y a…\" and prepositions like sur, sous, à côté de.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
