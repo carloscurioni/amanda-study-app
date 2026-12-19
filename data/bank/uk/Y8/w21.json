@@ -266,6 +266,1035 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Memory and storage",
+   "questions": [
+    {
+     "id": "rhxxcgv1kb4xl0",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is an example of primary storage?",
+     "options": [
+      "RAM",
+      "Hard disk drive",
+      "USB flash drive",
+      "DVD"
+     ],
+     "answer": "RAM",
+     "accept": [],
+     "hint": "Primary storage is accessed directly by the CPU.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ownqqys59mrw",
+     "subject": "comp",
+     "type": "short",
+     "q": "What does the abbreviation RAM stand for?",
+     "options": [],
+     "answer": "Random Access Memory",
+     "accept": [
+      "random-access memory"
+     ],
+     "hint": "The first word means data can be reached in any order.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cbcwsami1apz",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which type of memory keeps its contents when the power is switched off and holds the instructions to start the computer?",
+     "options": [
+      "ROM",
+      "RAM",
+      "Cache",
+      "Registers"
+     ],
+     "answer": "ROM",
+     "accept": [],
+     "hint": "Its name says it can only be read.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjei8sl16upxb4",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What does 'volatile' mean when describing memory?",
+     "options": [
+      "Its contents are lost when the power is turned off",
+      "It is very fast",
+      "It can only be read, not written",
+      "It stores data on a magnetic surface"
+     ],
+     "answer": "Its contents are lost when the power is turned off",
+     "accept": [],
+     "hint": "Think about what happens to RAM when the computer shuts down.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cwov207n2enf",
+     "subject": "comp",
+     "type": "short",
+     "q": "RAM is volatile. Is secondary storage usually volatile or non-volatile?",
+     "options": [],
+     "answer": "non-volatile",
+     "accept": [
+      "nonvolatile",
+      "non volatile"
+     ],
+     "hint": "Do your saved files survive when the computer is switched off?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn65fyxhswln6",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why do computers need secondary storage as well as RAM?",
+     "options": [
+      "To keep data and programs permanently when the power is off",
+      "Because RAM is slower than a hard disk",
+      "Because the CPU cannot use RAM",
+      "To make the screen brighter"
+     ],
+     "answer": "To keep data and programs permanently when the power is off",
+     "accept": [],
+     "hint": "Think about volatility.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxi24l61dd8ita",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which storage device uses spinning platters and a moving read/write head?",
+     "options": [
+      "Hard disk drive",
+      "Solid-state drive",
+      "Blu-ray disc",
+      "Flash memory card"
+     ],
+     "answer": "Hard disk drive",
+     "accept": [],
+     "hint": "This is magnetic storage.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17q733g1up15lq",
+     "subject": "comp",
+     "type": "mc",
+     "q": "How is data read from an optical disc such as a CD or DVD?",
+     "options": [
+      "A laser reads pits and lands on the surface",
+      "A magnetic head reads magnetised areas",
+      "Electrical charges are trapped in cells",
+      "The disc is scanned by a camera"
+     ],
+     "answer": "A laser reads pits and lands on the surface",
+     "accept": [],
+     "hint": "'Optical' is to do with light.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16mdsfl6v25j7",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which storage technology stores data in flash memory with no moving parts?",
+     "options": [
+      "Solid-state",
+      "Magnetic",
+      "Optical",
+      "Punched card"
+     ],
+     "answer": "Solid-state",
+     "accept": [],
+     "hint": "SSD is short for this type.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6n6aeaivny1i",
+     "subject": "comp",
+     "type": "short",
+     "q": "What does SSD stand for?",
+     "options": [],
+     "answer": "Solid-State Drive",
+     "accept": [
+      "solid state drive"
+     ],
+     "hint": "It has no moving parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryt6jldcqbn2v",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is a magnetic storage medium?",
+     "options": [
+      "Magnetic tape",
+      "DVD",
+      "USB stick",
+      "SD card"
+     ],
+     "answer": "Magnetic tape",
+     "accept": [],
+     "hint": "Look for the one that is still used for large backups and is read in sequence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hvdinp6wfiij",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which type of storage usually offers the lowest cost per gigabyte for very large amounts of data?",
+     "options": [
+      "Magnetic (hard disk or tape)",
+      "Solid-state",
+      "RAM",
+      "Cache"
+     ],
+     "answer": "Magnetic (hard disk or tape)",
+     "accept": [],
+     "hint": "Think about what is used for huge archives and backups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn07ffa3gub7d",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A student wants storage for a laptop that is fast, light and survives being knocked. Which is the best choice?",
+     "options": [
+      "Solid-state drive",
+      "Hard disk drive",
+      "Magnetic tape",
+      "CD-R"
+     ],
+     "answer": "Solid-state drive",
+     "accept": [],
+     "hint": "Moving parts can be damaged by bumps.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x2g962jpzqz4",
+     "subject": "comp",
+     "type": "num",
+     "q": "A file is 2 GB. A USB stick holds 32 GB. How many copies of the file can fit on the stick?",
+     "options": [],
+     "answer": "16",
+     "accept": [],
+     "hint": "Divide the capacity by the file size.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6hk8ndnz3pjt",
+     "subject": "comp",
+     "type": "open",
+     "q": "Compare a hard disk drive and a solid-state drive. Give one advantage of each.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider speed, durability, capacity and cost.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9m3qg41597b12",
+     "subject": "comp",
+     "type": "open",
+     "q": "A film company wants to send a new film to cinemas and also sell copies to the public. Explain why optical discs might be suitable for selling copies.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about cost, portability and how long the discs last.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Letters of complaint",
+   "questions": [
+    {
+     "id": "rczxbccpv1u73",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main purpose of a letter of complaint?",
+     "options": [
+      "To explain a problem and ask for it to be put right",
+      "To thank a company for good service",
+      "To tell a funny story",
+      "To apply for a job"
+     ],
+     "answer": "To explain a problem and ask for it to be put right",
+     "accept": [],
+     "hint": "Think about what the writer wants to happen.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11pv9vm1t1ak9x",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which greeting is most suitable for a formal letter when you do not know the person's name?",
+     "options": [
+      "Dear Sir or Madam,",
+      "Hi there!",
+      "Hey,",
+      "Yo,"
+     ],
+     "answer": "Dear Sir or Madam,",
+     "accept": [],
+     "hint": "Choose the most formal option.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19pltz31c740jc",
+     "subject": "en",
+     "type": "short",
+     "q": "If you begin 'Dear Sir or Madam', which sign-off should you use: 'Yours sincerely' or 'Yours faithfully'?",
+     "options": [],
+     "answer": "Yours faithfully",
+     "accept": [
+      "faithfully"
+     ],
+     "hint": "British convention: unknown name pairs with one of these.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wmh3wl3ec9a",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence has the most appropriate formal tone?",
+     "options": [
+      "I am writing to express my disappointment with the service I received.",
+      "Your shop is totally rubbish.",
+      "I'm well annoyed about my order.",
+      "Sort it out now!"
+     ],
+     "answer": "I am writing to express my disappointment with the service I received.",
+     "accept": [],
+     "hint": "Look for standard English with no slang or rudeness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmc6ah519x1sbz",
+     "subject": "en",
+     "type": "mc",
+     "q": "Where should you usually state the reason for writing in a complaint letter?",
+     "options": [
+      "In the first paragraph",
+      "In the last line only",
+      "In the address",
+      "After the signature"
+     ],
+     "answer": "In the first paragraph",
+     "accept": [],
+     "hint": "The reader should know the purpose straight away.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rji6byd14w7gwu",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which of these is the best evidence to include in a complaint about a faulty phone?",
+     "options": [
+      "The date of purchase and the order number",
+      "Your favourite phone colour",
+      "A description of your weekend",
+      "The name of your best friend"
+     ],
+     "answer": "The date of purchase and the order number",
+     "accept": [],
+     "hint": "Evidence should be factual and checkable.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10s9ajzsij8ea",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is a clear request for resolution?",
+     "options": [
+      "I would be grateful if you could send a replacement within fourteen days.",
+      "Do something about it.",
+      "I hope things get better one day.",
+      "Whatever you think is fine."
+     ],
+     "answer": "I would be grateful if you could send a replacement within fourteen days.",
+     "accept": [],
+     "hint": "A good request says exactly what you want and when.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwkbhd9191z07g",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which word is the formal alternative to 'get'?",
+     "options": [
+      "receive",
+      "grab",
+      "nab",
+      "snag"
+     ],
+     "answer": "receive",
+     "accept": [],
+     "hint": "Choose the word you would use in an official letter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g8joim1w6r7m2",
+     "subject": "en",
+     "type": "short",
+     "q": "Rewrite this phrase without the contraction: 'I can't accept this.' Write only the two words that replace 'can't'.",
+     "options": [],
+     "answer": "cannot",
+     "accept": [
+      "can not"
+     ],
+     "hint": "Formal writing avoids shortened forms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rixaz3qr73xwj",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence is polite but firm?",
+     "options": [
+      "I expect a full refund, as the item did not match its description.",
+      "Please, please, if it's no trouble, maybe refund me?",
+      "Refund me or else!",
+      "I don't really mind what happens."
+     ],
+     "answer": "I expect a full refund, as the item did not match its description.",
+     "accept": [],
+     "hint": "Firm means clear and confident; polite means respectful.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17d02xwvxkra6",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why should a complaint letter avoid insults?",
+     "options": [
+      "They make the writer seem less reasonable and less likely to be helped",
+      "They make the letter too short",
+      "They are always spelled wrongly",
+      "They are not allowed in emails"
+     ],
+     "answer": "They make the writer seem less reasonable and less likely to be helped",
+     "accept": [],
+     "hint": "Think about how the reader will react.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r97a7md17arue9",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which connective best introduces a second problem?",
+     "options": [
+      "Furthermore,",
+      "Once upon a time,",
+      "In conclusion,",
+      "Firstly,"
+     ],
+     "answer": "Furthermore,",
+     "accept": [],
+     "hint": "You are adding another point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ro8msvlqwsj68",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which closing sentence is most effective?",
+     "options": [
+      "I look forward to receiving your reply.",
+      "Bye for now!",
+      "That's all, folks.",
+      "See you around."
+     ],
+     "answer": "I look forward to receiving your reply.",
+     "accept": [],
+     "hint": "It is formal and invites action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f3ivlickvltn",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the effect of including specific details, such as dates and amounts?",
+     "options": [
+      "It makes the complaint precise and harder to dismiss",
+      "It makes the letter more emotional",
+      "It makes the letter informal",
+      "It hides the main problem"
+     ],
+     "answer": "It makes the complaint precise and harder to dismiss",
+     "accept": [],
+     "hint": "Think about how evidence strengthens an argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkgii67svmnge",
+     "subject": "en",
+     "type": "open",
+     "q": "Write the opening paragraph of a formal letter complaining that a train was cancelled without warning, making you miss an important event.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "State who you are, what happened, when, and why you are writing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13k6so61ekivrw",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how a writer can keep a polite but firm tone in a complaint letter. Give two techniques.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider vocabulary, sentence types, evidence and the request.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_read": {
+   "topic": "The Giver: memory, choice and freedom",
+   "questions": [
+    {
+     "id": "r1ii3b7f1hthu0",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "In 'The Giver', what is Jonas assigned at the Ceremony of Twelve?",
+     "options": [
+      "Receiver of Memory",
+      "Nurturer",
+      "Doctor",
+      "Pilot"
+     ],
+     "answer": "Receiver of Memory",
+     "accept": [],
+     "hint": "It is a rare and honoured role.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kgpcz85q9ylb",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What does the community call its way of life, in which differences such as colour and weather have been removed?",
+     "options": [
+      "Sameness",
+      "Harmony",
+      "Equality",
+      "Unity"
+     ],
+     "answer": "Sameness",
+     "accept": [],
+     "hint": "The word suggests everything is alike.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n9u3il6iobuf",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What is the first memory that the Giver transmits to Jonas?",
+     "options": [
+      "Sliding downhill on a sled through snow",
+      "A birthday party",
+      "A war",
+      "A sunny beach"
+     ],
+     "answer": "Sliding downhill on a sled through snow",
+     "accept": [],
+     "hint": "It involves cold weather the community no longer has.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ubh44t1puqch9",
+     "subject": "en_read",
+     "type": "short",
+     "q": "Which colour does Jonas begin to see first, for example in an apple and in Fiona's hair?",
+     "options": [],
+     "answer": "red",
+     "accept": [],
+     "hint": "Think of the apple.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16sivoxlsoo1l",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What does 'release' really mean in the community?",
+     "options": [
+      "Being killed",
+      "Moving to another community",
+      "Retiring with honour",
+      "Going on holiday"
+     ],
+     "answer": "Being killed",
+     "accept": [],
+     "hint": "Jonas learns the truth when he watches a recording.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nn96fc1uxouqc",
+     "subject": "en_read",
+     "type": "short",
+     "q": "What is the name of the newchild who stays with Jonas's family at night?",
+     "options": [],
+     "answer": "Gabriel",
+     "accept": [
+      "Gabe"
+     ],
+     "hint": "Jonas shares memories with him to help him sleep.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt4gxzy1aua3cu",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Why does the community keep memories with only one person, the Receiver?",
+     "options": [
+      "To protect people from pain and difficult choices",
+      "Because memories are illegal",
+      "Because nobody else is clever enough",
+      "To save money"
+     ],
+     "answer": "To protect people from pain and difficult choices",
+     "accept": [],
+     "hint": "Think about what memories contain besides happiness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq7np7n1b2hthf",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Which of these best describes the theme of 'choice' in the novel?",
+     "options": [
+      "Without the freedom to choose, people lose the chance to make mistakes and to truly live",
+      "Choice always leads to unhappiness",
+      "The Elders make the best choices",
+      "Choosing a job is easy"
+     ],
+     "answer": "Without the freedom to choose, people lose the chance to make mistakes and to truly live",
+     "accept": [],
+     "hint": "Think about what the community gives up for safety.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1joky0t5ebiat",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What happened to Rosemary, the earlier Receiver-in-training?",
+     "options": [
+      "She asked to be released, and her memories went back to the community",
+      "She escaped to Elsewhere",
+      "She became an Elder",
+      "She became the new Giver"
+     ],
+     "answer": "She asked to be released, and her memories went back to the community",
+     "accept": [],
+     "hint": "The Giver tells Jonas about her with great sadness.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry8z60fwrlr2n",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Why does the Giver decide to stay behind when Jonas leaves?",
+     "options": [
+      "To help the community cope when the memories return",
+      "Because he is not allowed to leave",
+      "Because he wants to become an Elder",
+      "Because he disagrees with Jonas"
+     ],
+     "answer": "To help the community cope when the memories return",
+     "accept": [],
+     "hint": "Think about what happened when Rosemary's memories were released.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ji6wgmg10a30",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What event makes Jonas decide he must leave immediately with Gabriel?",
+     "options": [
+      "He learns Gabriel is going to be released",
+      "He fails his training",
+      "His friend Asher reports him",
+      "The Giver orders him to go"
+     ],
+     "answer": "He learns Gabriel is going to be released",
+     "accept": [],
+     "hint": "Gabriel's future is in danger.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5ff5py1e9fwhh",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Why is the ending of 'The Giver' described as ambiguous?",
+     "options": [
+      "Readers cannot be sure whether Jonas and Gabriel survive and reach a real place",
+      "The last chapter is missing",
+      "Jonas returns home",
+      "The Giver explains everything"
+     ],
+     "answer": "Readers cannot be sure whether Jonas and Gabriel survive and reach a real place",
+     "accept": [],
+     "hint": "Think about the sled, the lights and the music.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mez5nj1s9cxgh",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "What does the community's strict rule about 'precision of language' show?",
+     "options": [
+      "It controls how people think and express feelings",
+      "It helps people learn foreign languages",
+      "It encourages poetry",
+      "It makes people laugh"
+     ],
+     "answer": "It controls how people think and express feelings",
+     "accept": [],
+     "hint": "Remember how Jonas's parents reply when he asks about love.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ftr7vxhgefjh",
+     "subject": "en_read",
+     "type": "mc",
+     "q": "Which word best describes the community at the start of the novel, as it appears to Jonas?",
+     "options": [
+      "Safe and orderly",
+      "Chaotic and dangerous",
+      "Colourful and loud",
+      "Poor and hungry"
+     ],
+     "answer": "Safe and orderly",
+     "accept": [],
+     "hint": "At first, Jonas does not question his world.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wskjft1vyz28e",
+     "subject": "en_read",
+     "type": "open",
+     "q": "Explain how the memories Jonas receives change the way he sees his community.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about colour, love, pain and the truth about release.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ojs9kti0xpf5",
+     "subject": "en_read",
+     "type": "open",
+     "q": "Do you think Jonas and Gabriel survive at the end? Use evidence from the final chapter to support your view.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the cold, Jonas's weakness, the sled, the lights and the music.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "A healthy lifestyle: il faut and on doit",
+   "questions": [
+    {
+     "id": "rpthcyyjvdhgg",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does 'il faut' mean in English?",
+     "options": [
+      "it is necessary / you must",
+      "it is forbidden",
+      "it is possible",
+      "it is raining"
+     ],
+     "answer": "it is necessary / you must",
+     "accept": [],
+     "hint": "It is used to give advice or rules.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xc65m8o27jhn",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which form of the verb follows 'il faut'?",
+     "options": [
+      "The infinitive",
+      "The past participle",
+      "The present tense 'nous' form",
+      "The future tense"
+     ],
+     "answer": "The infinitive",
+     "accept": [],
+     "hint": "Example: Il faut manger…",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rib5lry6audpx",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into English: 'Il faut boire de l'eau.'",
+     "options": [],
+     "answer": "You must drink water",
+     "accept": [
+      "You have to drink water",
+      "It is necessary to drink water",
+      "One must drink water",
+      "You need to drink water"
+     ],
+     "hint": "'Boire' means 'to drink'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ribpwp31ofiwvq",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "On doit dormir huit heures.",
+      "On doit dors huit heures.",
+      "On doit dormi huit heures.",
+      "On doit dormons huit heures."
+     ],
+     "answer": "On doit dormir huit heures.",
+     "accept": [],
+     "hint": "'On doit' is followed by an infinitive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vm3svd1tcbu5i",
+     "subject": "fre",
+     "type": "short",
+     "q": "Complete with the correct form of 'devoir': 'On ___ faire de l'exercice.'",
+     "options": [],
+     "answer": "doit",
+     "accept": [],
+     "hint": "'On' uses the same verb form as 'il' and 'elle'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11phmqag0k3pt",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does 'faire de l'exercice' mean?",
+     "options": [
+      "to do exercise",
+      "to do homework",
+      "to make dinner",
+      "to go to bed"
+     ],
+     "answer": "to do exercise",
+     "accept": [],
+     "hint": "Think of sport and keeping fit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh6ng8dhztp4v",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which piece of advice is healthy?",
+     "options": [
+      "Il faut manger des fruits et des légumes.",
+      "Il faut manger des bonbons tous les jours.",
+      "Il faut dormir trois heures.",
+      "Il faut boire beaucoup de soda."
+     ],
+     "answer": "Il faut manger des fruits et des légumes.",
+     "accept": [],
+     "hint": "Look for food that is good for you.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhazxc4l6m108",
+     "subject": "fre",
+     "type": "short",
+     "q": "What does 'la santé' mean in English?",
+     "options": [],
+     "answer": "health",
+     "accept": [
+      "the health"
+     ],
+     "hint": "It is the theme of this unit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxwsc9613j4lqh",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which sentence means 'You must not smoke'?",
+     "options": [
+      "Il ne faut pas fumer.",
+      "Il faut fumer.",
+      "Il faut ne fumer.",
+      "Il pas faut fumer."
+     ],
+     "answer": "Il ne faut pas fumer.",
+     "accept": [],
+     "hint": "'Ne…pas' goes around 'faut'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o2xdng1rgjihj",
+     "subject": "fre",
+     "type": "short",
+     "q": "Make this negative: 'On doit manger trop de sucre.' Write the whole sentence.",
+     "options": [],
+     "answer": "On ne doit pas manger trop de sucre.",
+     "accept": [
+      "On ne doit pas manger trop de sucre"
+     ],
+     "hint": "Put 'ne' and 'pas' around the conjugated verb.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbw6e0ne84fmx",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Translate: 'You must go to bed early.'",
+     "options": [
+      "Il faut se coucher tôt.",
+      "Il faut se lever tard.",
+      "Il faut manger tôt.",
+      "Il faut dormir tard."
+     ],
+     "answer": "Il faut se coucher tôt.",
+     "accept": [],
+     "hint": "'Se coucher' means to go to bed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t9754enulp8g",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which word completes the sentence? 'Pour être en forme, on doit ___ régulièrement.'",
+     "options": [
+      "faire du sport",
+      "regarder la télé",
+      "manger des frites",
+      "jouer aux jeux vidéo"
+     ],
+     "answer": "faire du sport",
+     "accept": [],
+     "hint": "'En forme' means fit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g83500h4xfi2",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'You must sleep well.' Start with 'Il faut'.",
+     "options": [],
+     "answer": "Il faut bien dormir",
+     "accept": [
+      "Il faut bien dormir.",
+      "Il faut dormir bien",
+      "Il faut dormir bien."
+     ],
+     "hint": "'Dormir' means to sleep; 'bien' means well.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g5wxw23cvc2h",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which sentence uses 'devoir' correctly with 'nous'?",
+     "options": [
+      "Nous devons manger équilibré.",
+      "Nous doit manger équilibré.",
+      "Nous doivent manger équilibré.",
+      "Nous dois manger équilibré."
+     ],
+     "answer": "Nous devons manger équilibré.",
+     "accept": [],
+     "hint": "The 'nous' form ends in -ons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd9d9dp9zwxik",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write three sentences in French giving advice for a healthy routine. Use 'il faut' at least once and 'on doit' at least once.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about food, sleep, exercise and water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs05q3k1kuel1j",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two sentences in French saying what you must NOT do to stay healthy.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use 'il ne faut pas' or 'on ne doit pas' + infinitive.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
