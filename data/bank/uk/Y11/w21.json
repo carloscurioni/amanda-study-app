@@ -774,6 +774,1024 @@
      "errors": []
     }
    ]
+  },
+  "chem": {
+   "topic": "Acid–base titrations",
+   "questions": [
+    {
+     "id": "r19x38wrslhg32",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which piece of apparatus is used to measure out exactly 25.0 cm³ of alkali into a conical flask?",
+     "options": [
+      "Volumetric pipette",
+      "Burette",
+      "Measuring cylinder",
+      "Beaker"
+     ],
+     "answer": "Volumetric pipette",
+     "accept": [],
+     "hint": "This apparatus delivers one fixed volume very accurately.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jm00xaae5uw9",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which piece of apparatus is used to add acid gradually and measure the volume added in a titration?",
+     "options": [
+      "Burette",
+      "Pipette",
+      "Gas syringe",
+      "Test tube"
+     ],
+     "answer": "Burette",
+     "accept": [],
+     "hint": "It has a tap and a scale running down its length.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri1qmpkjf96bl",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the term for the point in a titration at which the indicator changes colour.",
+     "options": [],
+     "answer": "end point",
+     "accept": [
+      "the end point",
+      "endpoint"
+     ],
+     "hint": "Two words: the titration 'finishes' here.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bts2mon48xio",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What colour is phenolphthalein in an alkaline solution?",
+     "options": [
+      "Pink",
+      "Colourless",
+      "Yellow",
+      "Red"
+     ],
+     "answer": "Pink",
+     "accept": [],
+     "hint": "In acid it is colourless.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b5ax1p3h4oyg",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What colour is methyl orange in an acidic solution?",
+     "options": [
+      "Red",
+      "Yellow",
+      "Pink",
+      "Blue"
+     ],
+     "answer": "Red",
+     "accept": [],
+     "hint": "In alkali it turns yellow.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lylcmik6kphm",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is the conical flask placed on a white tile during a titration?",
+     "options": [
+      "To see the colour change more clearly",
+      "To keep the flask warm",
+      "To stop the flask from rolling",
+      "To absorb any spilt acid"
+     ],
+     "answer": "To see the colour change more clearly",
+     "accept": [],
+     "hint": "Think about what you are watching for.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j5a4ezqf47fq",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is the acid added drop by drop near the end point?",
+     "options": [
+      "So the end point is not overshot",
+      "To make the reaction faster",
+      "To stop the indicator decomposing",
+      "To keep the temperature constant"
+     ],
+     "answer": "So the end point is not overshot",
+     "accept": [],
+     "hint": "One extra drop can change the colour.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvpv80x1prlpo3",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Titration results are called concordant when they are:",
+     "options": [
+      "within 0.10 cm³ of each other",
+      "exactly the same as the rough titre",
+      "all above 20 cm³",
+      "recorded to the nearest 1 cm³"
+     ],
+     "answer": "within 0.10 cm³ of each other",
+     "accept": [],
+     "hint": "They must agree very closely.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rztm7221orng34",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is universal indicator not suitable for a titration?",
+     "options": [
+      "It changes colour gradually, so there is no sharp end point",
+      "It only works in acids",
+      "It reacts with the alkali",
+      "It is colourless in all solutions"
+     ],
+     "answer": "It changes colour gradually, so there is no sharp end point",
+     "accept": [],
+     "hint": "A good titration indicator changes suddenly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryzu4is1hiejdp",
+     "subject": "chem",
+     "type": "num",
+     "q": "Convert 22.50 cm³ into dm³.",
+     "options": [],
+     "answer": "0.0225",
+     "accept": [
+      "0.02250"
+     ],
+     "hint": "1 dm³ = 1000 cm³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rix4zjtemuhgt",
+     "subject": "chem",
+     "type": "num",
+     "q": "Calculate the number of moles of NaOH in 25.0 cm³ of 0.100 mol/dm³ sodium hydroxide solution.",
+     "options": [],
+     "answer": "0.0025",
+     "accept": [
+      "0.00250",
+      "2.5×10⁻³"
+     ],
+     "hint": "Moles = concentration × volume in dm³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k0pw9o1a3raxc",
+     "subject": "chem",
+     "type": "num",
+     "q": "25.0 cm³ of 0.100 mol/dm³ NaOH is neutralised by 20.0 cm³ of HCl. NaOH + HCl → NaCl + H₂O. Calculate the concentration of the HCl in mol/dm³.",
+     "options": [],
+     "answer": "0.125",
+     "accept": [],
+     "hint": "Find moles of NaOH first; the ratio is 1 : 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r669unh151eyjd",
+     "subject": "chem",
+     "type": "num",
+     "q": "25.0 cm³ of 0.200 mol/dm³ NaOH is neutralised by 22.50 cm³ of H₂SO₄. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Calculate the concentration of the H₂SO₄ in mol/dm³, to 3 significant figures.",
+     "options": [],
+     "answer": "0.111",
+     "accept": [],
+     "hint": "Use the 1 : 2 mole ratio: acid moles are half of the alkali moles.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16ih8n21azkfxm",
+     "subject": "chem",
+     "type": "num",
+     "q": "A student's titres were: rough 24.80 cm³, then 24.10 cm³, 24.55 cm³ and 24.20 cm³. Calculate the mean titre using only the concordant results, in cm³.",
+     "options": [],
+     "answer": "24.15",
+     "accept": [
+      "24.150"
+     ],
+     "hint": "Ignore the rough titre and any result not within 0.10 cm³ of another.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra6ahd912e7z0r",
+     "subject": "chem",
+     "type": "num",
+     "q": "Hydrochloric acid has a concentration of 0.125 mol/dm³. Calculate its concentration in g/dm³, to 3 significant figures. (Mr of HCl = 36.5)",
+     "options": [],
+     "answer": "4.56",
+     "accept": [],
+     "hint": "Mass concentration = moles per dm³ × Mr.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oi5rx71u8e8n9",
+     "subject": "chem",
+     "type": "open",
+     "q": "Describe how a student should carry out an acid–base titration to find the volume of hydrochloric acid needed to neutralise 25.0 cm³ of sodium hydroxide solution.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention apparatus, indicator, how the acid is added, the end point and repeat titrations.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp": {
+   "topic": "Programming practice: 2D arrays combined with file handling",
+   "questions": [
+    {
+     "id": "r1qi9d5xfqdehj",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In pseudocode, which statement declares a 2D array with 5 rows and 4 columns of integers?",
+     "options": [
+      "DECLARE Marks : ARRAY[1:5, 1:4] OF INTEGER",
+      "DECLARE Marks : ARRAY[1:20] OF INTEGER",
+      "DECLARE Marks : INTEGER[5][4] ARRAY",
+      "DECLARE Marks : ARRAY[1:5] OF INTEGER[4]"
+     ],
+     "answer": "DECLARE Marks : ARRAY[1:5, 1:4] OF INTEGER",
+     "accept": [],
+     "hint": "A 2D array has two index ranges.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dkocj41ou7sno",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many elements are stored in an array declared as ARRAY[1:6, 1:8]?",
+     "options": [],
+     "answer": "48",
+     "accept": [],
+     "hint": "Multiply the number of rows by the number of columns.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riz8g66yo3tiw",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Using the convention ARRAY[row, column], what does Marks[3, 2] refer to?",
+     "options": [
+      "Row 3, column 2",
+      "Row 2, column 3",
+      "The 3rd and 2nd elements",
+      "The sum of rows 3 and 2"
+     ],
+     "answer": "Row 3, column 2",
+     "accept": [],
+     "hint": "The first index is the row.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxh3cihtt64js",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which structure is normally used to visit every element of a 2D array?",
+     "options": [
+      "Nested FOR loops",
+      "A single IF statement",
+      "A CASE statement",
+      "One WHILE loop with no counter"
+     ],
+     "answer": "Nested FOR loops",
+     "accept": [],
+     "hint": "One loop for rows, one for columns.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1djlqqp1s2s30",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many times is the inner statement executed? FOR R ← 1 TO 4 / FOR C ← 1 TO 3 / Total ← Total + Data[R, C] / NEXT C / NEXT R",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "Each pass of the outer loop runs the whole inner loop.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry0s1iebov75x",
+     "subject": "comp",
+     "type": "num",
+     "q": "A 3×3 array Grid holds 1, 2, 3 in row 1; 4, 5, 6 in row 2; 7, 8, 9 in row 3. What is the total of column 2?",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Column 2 is the middle value of each row.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnihved1w1s14i",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which file mode adds new data to the end of an existing file without deleting what is already there?",
+     "options": [
+      "APPEND",
+      "WRITE",
+      "READ",
+      "CLOSE"
+     ],
+     "answer": "APPEND",
+     "accept": [],
+     "hint": "Think of 'attaching' to the end.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tvcfj2t9uv3b",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What happens to the existing contents of a file opened in WRITE mode?",
+     "options": [
+      "They are overwritten",
+      "They are kept and new data is added at the end",
+      "They are only read",
+      "They are copied to a new file"
+     ],
+     "answer": "They are overwritten",
+     "accept": [],
+     "hint": "WRITE starts a new file.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru27v1p1hkp1su",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which pseudocode command is used to read one line from a text file into a variable?",
+     "options": [],
+     "answer": "READFILE",
+     "accept": [
+      "READFILE command"
+     ],
+     "hint": "It is the partner of WRITEFILE.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rww5qf81mja9yc",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which function is used to check whether the end of a text file has been reached?",
+     "options": [
+      "EOF",
+      "LENGTH",
+      "MOD",
+      "ROUND"
+     ],
+     "answer": "EOF",
+     "accept": [],
+     "hint": "Three letters: End Of File.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4nx2yq3jsvzn",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why should a program close a file after using it?",
+     "options": [
+      "To save the data properly and free it for other uses",
+      "To delete the file",
+      "To make the program run faster",
+      "To convert the data to integers"
+     ],
+     "answer": "To save the data properly and free it for other uses",
+     "accept": [],
+     "hint": "An open file may not be completely written.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19ynyh318w7fus",
+     "subject": "comp",
+     "type": "short",
+     "q": "Give the term for data that remains stored after the program stops running, for example data in a file.",
+     "options": [],
+     "answer": "persistent data",
+     "accept": [
+      "persistent",
+      "persistent storage"
+     ],
+     "hint": "It 'persists'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rblknjb2o3413",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A text file stores each student's 4 test scores on separate lines, one student after another. Which is the best structure to hold all the scores in memory for processing?",
+     "options": [
+      "A 2D array",
+      "A single integer variable",
+      "A Boolean variable",
+      "A 1D array of one element"
+     ],
+     "answer": "A 2D array",
+     "accept": [],
+     "hint": "The data is tabular: students by tests.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6cn5av1v711i",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which line correctly writes the value in the variable Line to a file called Results.txt?",
+     "options": [
+      "WRITEFILE \"Results.txt\", Line",
+      "READFILE \"Results.txt\", Line",
+      "OPENFILE Line FOR WRITE",
+      "Line ← WRITEFILE"
+     ],
+     "answer": "WRITEFILE \"Results.txt\", Line",
+     "accept": [],
+     "hint": "The file name comes first, then the data.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlym9ai15on33",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe how a program could read 30 rows of 3 values each from a text file into a 2D array.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention opening the file, nested loops, reading each value into the right index and closing the file.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k3zo2a111vmsf",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why a programmer might store the totals calculated from a 2D array back into a file.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what happens to variables when the program ends.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Synoptic links between microeconomics and macroeconomics",
+   "questions": [
+    {
+     "id": "rsh52j31tpj9i1",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A large rise in the world price of oil increases firms' costs. Which macroeconomic effect is most likely?",
+     "options": [
+      "Cost-push inflation",
+      "Demand-pull inflation",
+      "A fall in unemployment",
+      "A budget surplus"
+     ],
+     "answer": "Cost-push inflation",
+     "accept": [],
+     "hint": "Rising production costs push the general price level up.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcedb6f6um2g3",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A government gives a subsidy to farmers. Which chain of effects is most likely?",
+     "options": [
+      "Supply increases, prices fall, inflation may fall",
+      "Demand falls, prices rise, inflation rises",
+      "Supply falls, prices rise, unemployment falls",
+      "Demand rises, imports fall, deflation occurs"
+     ],
+     "answer": "Supply increases, prices fall, inflation may fall",
+     "accept": [],
+     "hint": "A subsidy lowers costs for producers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ropyg59gn7ow",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If demand for a country's exports is price elastic, what happens to export revenue when its currency depreciates?",
+     "options": [
+      "It rises",
+      "It falls",
+      "It stays the same",
+      "It becomes zero"
+     ],
+     "answer": "It rises",
+     "accept": [],
+     "hint": "Export prices fall abroad and quantity responds strongly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr5zqd2169oluj",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A higher indirect tax on petrol is most likely to cause:",
+     "options": [
+      "a rise in the consumer price index",
+      "a fall in government revenue",
+      "an increase in petrol supply",
+      "a fall in production costs"
+     ],
+     "answer": "a rise in the consumer price index",
+     "accept": [],
+     "hint": "Petrol is part of the basket of goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6od9gp12qsu0z",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A rise in labour productivity across the economy is most likely to:",
+     "options": [
+      "shift supply to the right and support economic growth",
+      "shift demand to the left and cause recession",
+      "increase cost-push inflation",
+      "reduce the economy's productive capacity"
+     ],
+     "answer": "shift supply to the right and support economic growth",
+     "accept": [],
+     "hint": "More output per worker lowers costs per unit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cwg2cd175dtgf",
+     "subject": "econ",
+     "type": "mc",
+     "q": "During a recession, demand falls most for goods with:",
+     "options": [
+      "high positive income elasticity",
+      "negative income elasticity",
+      "zero income elasticity",
+      "perfectly inelastic supply"
+     ],
+     "answer": "high positive income elasticity",
+     "accept": [],
+     "hint": "Think about luxury goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1catboqi0jx48",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A tariff on imported steel is most likely to:",
+     "options": [
+      "protect domestic steel jobs but raise costs for car makers",
+      "lower prices for all consumers",
+      "increase imports of steel",
+      "reduce government revenue"
+     ],
+     "answer": "protect domestic steel jobs but raise costs for car makers",
+     "accept": [],
+     "hint": "Consider both producers and users of steel.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qaonzj1ftlj76",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A minimum wage set above the market wage may lead to:",
+     "options": [
+      "higher unemployment among low-skilled workers",
+      "lower wages for all workers",
+      "an excess demand for labour",
+      "lower government spending on benefits only"
+     ],
+     "answer": "higher unemployment among low-skilled workers",
+     "accept": [],
+     "hint": "Firms may demand less labour at the higher wage.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riguh511nbcs6h",
+     "subject": "econ",
+     "type": "short",
+     "q": "What term describes an answer that links ideas from different parts of the economics course?",
+     "options": [],
+     "answer": "synoptic",
+     "accept": [
+      "synoptic answer",
+      "synoptic analysis"
+     ],
+     "hint": "It 'sees together' different topics.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r164snht1mzd9py",
+     "subject": "econ",
+     "type": "num",
+     "q": "The price of a good rises by 10% and the quantity demanded falls by 20%. Calculate the price elasticity of demand (give the magnitude).",
+     "options": [],
+     "answer": "2",
+     "accept": [
+      "-2",
+      "2.0"
+     ],
+     "hint": "PED = % change in quantity ÷ % change in price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pqze5fxjbia6",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A monopoly charges higher prices than a competitive market would. Which macroeconomic effect could follow?",
+     "options": [
+      "Lower real incomes for consumers",
+      "Higher productive capacity for the economy",
+      "Automatic falls in unemployment",
+      "A rise in exports"
+     ],
+     "answer": "Lower real incomes for consumers",
+     "accept": [],
+     "hint": "Same income, higher prices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pmzubicaisys",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A fall in interest rates (macro policy) is most likely to affect the housing market (micro) by:",
+     "options": [
+      "increasing demand for houses and raising house prices",
+      "reducing demand for mortgages",
+      "decreasing the supply of houses immediately",
+      "lowering house prices"
+     ],
+     "answer": "increasing demand for houses and raising house prices",
+     "accept": [],
+     "hint": "Borrowing becomes cheaper.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a4x2lr34uaad",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an example of an external cost that might lead to government intervention?",
+     "options": [
+      "Air pollution from a factory",
+      "A firm's spending on wages",
+      "A consumer's spending on food",
+      "Profit earned by a shop"
+     ],
+     "answer": "Air pollution from a factory",
+     "accept": [],
+     "hint": "It affects third parties.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r197b4m2123m5ly",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which sequence is the best chain of analysis?",
+     "options": [
+      "Higher wages → higher costs → firms raise prices → inflation rises",
+      "Inflation rises → wages are a cost → higher wages",
+      "Firms raise prices → wages → costs → inflation",
+      "Inflation → higher costs → wages fall → prices fall"
+     ],
+     "answer": "Higher wages → higher costs → firms raise prices → inflation rises",
+     "accept": [],
+     "hint": "Each step should cause the next.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd0l6gr1pt9hcm",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain how a large increase in the price of coffee beans could affect a coffee-exporting country's balance of payments and economic growth.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Link the market change to export revenue, the current account and GDP.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r89bs98p1gqqi",
+     "subject": "econ",
+     "type": "open",
+     "q": "Analyse how a government subsidy for electric cars might affect both the car market and the wider economy.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Start in the market (supply, price), then move to employment, growth and the environment.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Vocabulary for analysis: discussing effect precisely",
+   "questions": [
+    {
+     "id": "r12nm2a31eshaa7",
+     "subject": "en",
+     "type": "mc",
+     "q": "Choose the most precise verb: 'The writer ___ a sense of dread through the silent, empty corridor.'",
+     "options": [
+      "evokes",
+      "says",
+      "does",
+      "has"
+     ],
+     "answer": "evokes",
+     "accept": [],
+     "hint": "Which verb means 'calls up a feeling'?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ra91lo1pynwlj",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which verb means 'hints at something that will happen later'?",
+     "options": [
+      "foreshadows",
+      "describes",
+      "repeats",
+      "concludes"
+     ],
+     "answer": "foreshadows",
+     "accept": [],
+     "hint": "It casts a 'shadow' ahead.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "repy7oc1gecga9",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which verb best describes placing two contrasting ideas side by side?",
+     "options": [
+      "juxtaposes",
+      "summarises",
+      "lists",
+      "copies"
+     ],
+     "answer": "juxtaposes",
+     "accept": [],
+     "hint": "It literally means 'placing next to'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1211ovx6yf9ce",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which word means 'weakens or contradicts' an idea?",
+     "options": [
+      "undermines",
+      "reinforces",
+      "emphasises",
+      "establishes"
+     ],
+     "answer": "undermines",
+     "accept": [],
+     "hint": "Think of digging away beneath something.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jjwc6s8y11rs",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which word means 'strengthens' an idea already present?",
+     "options": [
+      "reinforces",
+      "undermines",
+      "questions",
+      "diminishes"
+     ],
+     "answer": "reinforces",
+     "accept": [],
+     "hint": "Think of adding extra support.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18g0ejrkkh9cp",
+     "subject": "en",
+     "type": "short",
+     "q": "Write the noun form of the verb 'imply'.",
+     "options": [],
+     "answer": "implication",
+     "accept": [
+      "an implication"
+     ],
+     "hint": "It ends in -ation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq6vnzp1tbihdu",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase shows tentative, nuanced analysis?",
+     "options": [
+      "perhaps suggests",
+      "definitely proves",
+      "obviously shows",
+      "clearly means"
+     ],
+     "answer": "perhaps suggests",
+     "accept": [],
+     "hint": "Look for a hedge word.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzdli2ir30f26",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which word means 'suggests indirectly, without stating openly'?",
+     "options": [
+      "insinuates",
+      "declares",
+      "announces",
+      "states"
+     ],
+     "answer": "insinuates",
+     "accept": [],
+     "hint": "It is often used for an unpleasant hint.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v3suxdtvnvo6",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence analyses effect most precisely?",
+     "options": [
+      "The verb 'clawed' conveys the desperation of the climber.",
+      "The writer uses a good word here.",
+      "This shows the reader what is happening.",
+      "The word 'clawed' is a verb."
+     ],
+     "answer": "The verb 'clawed' conveys the desperation of the climber.",
+     "accept": [],
+     "hint": "Look for a named feature plus a specific effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdhy4hmr6l79",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which word best replaces 'shows' in 'The image shows the character's isolation'?",
+     "options": [
+      "accentuates",
+      "makes",
+      "gets",
+      "puts"
+     ],
+     "answer": "accentuates",
+     "accept": [],
+     "hint": "Which verb means 'makes more noticeable'?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzbcjqu1bprqpm",
+     "subject": "en",
+     "type": "short",
+     "q": "What term is used for the feelings or ideas a word suggests beyond its literal meaning?",
+     "options": [],
+     "answer": "connotations",
+     "accept": [
+      "connotation"
+     ],
+     "hint": "It is the opposite of denotation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtyewylg7e0vs",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which adverb adds nuance by limiting a claim?",
+     "options": [
+      "partly",
+      "totally",
+      "always",
+      "never"
+     ],
+     "answer": "partly",
+     "accept": [],
+     "hint": "It shows the claim is not complete.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsvkdyabd0gq",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which verb means 'makes something seem less important'?",
+     "options": [
+      "diminishes",
+      "heightens",
+      "magnifies",
+      "intensifies"
+     ],
+     "answer": "diminishes",
+     "accept": [],
+     "hint": "Three of these mean the opposite.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vbj9mb1mw6bi8",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase best expresses ambiguity in a text?",
+     "options": [
+      "could be interpreted as",
+      "is definitely",
+      "only means",
+      "is simply"
+     ],
+     "answer": "could be interpreted as",
+     "accept": [],
+     "hint": "Ambiguity means more than one reading.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rekocvq3y0c0",
+     "subject": "en",
+     "type": "open",
+     "q": "Improve this sentence using precise analytical vocabulary: 'The writer uses the word \"crimson\" to show blood and it is effective.'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name the effect and use a precise verb such as 'connotes' or 'evokes'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0h3n1my48t1",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain why using verbs such as 'implies' or 'evokes' is more effective in analysis than using 'shows'.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what each verb tells the examiner about how meaning is created.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []

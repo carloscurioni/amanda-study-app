@@ -3951,6 +3951,900 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "The Rules on Gull Island",
+   "premise": "When a storm leaves twenty teenagers alone on an island camp, their elected leader and his smooth-talking spokesperson slowly bend the rules, and Wren, who writes everything down, must decide what to do with the truth.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Five Rules",
+     "synopsis": "When a storm strands the warden on the mainland, twenty teenagers on Gull Island must run their camp alone. They write five rules and elect a leader.",
+     "text": "The message crackled over the radio just after breakfast. The storm had closed the harbour, the ferry was cancelled, and Warden Abernathy would not be able to return to Gull Island for ten days. \"You have food, water and each other,\" her voice said through the static. \"Look after the camp. Look after one another.\"\nFor a moment, the twenty campers sitting in the dining hut said nothing. Then everyone spoke at once. Who would cook? Who would check the boats? Who would decide anything at all?\nWren Talley, who was fourteen and kept a notebook for everything, stood on a bench. \"We need rules,\" she said. \"Simple ones. Ones that everyone agrees with.\"\nThey spent the morning arguing on the shingle beach until, by lunchtime, five rules had been painted in white letters on the black board beside the boathouse:\n1. Everyone shares the work.\n2. Everyone shares the food equally.\n3. No one sleeps in the warden's cabin.\n4. Every decision is voted on.\n5. All campers are equal.\nWren copied the rules carefully into the back of her notebook, the way she copied everything.\nNext came the vote for a leader. Dax Merrow put his hand up first. He was sixteen, tall and confident, and he had been coming to Gull Island longer than anyone. He gave a short speech about safety and fairness, and people clapped. When the hands went up, Dax won easily.\n\"I'll need help,\" Dax said. \"Silas, you're good with words. You can be the Voice of the Council. You'll explain our decisions so everyone understands them.\"\nSilas Fenn smiled and gave a little bow. He was a slight, quick boy who could talk his way out of any argument, and he had already found a whistle to wear round his neck.\nThat evening the campers worked together. Tobias Reed, the strongest of them, carried firewood without being asked. Juno Hart, who wanted to be an engineer, checked that the radio batteries were charged. Little Pip, only eleven, swept the dining hut twice because she wanted to be useful.\nAs the sun went down, they sat around the fire and ate beans from a huge pot. Everybody had exactly one ladle each. Dax made sure of it.\n\"See?\" said Tobias, licking his spoon. \"We don't need adults. We've got the rules.\"\nWren looked across at the board beside the boathouse, its white letters glowing faintly in the firelight. She felt proud. She also felt something she could not quite name, a small worry, like a pebble in a shoe. She wrote one more line in her notebook before she slept: \"Day 1. Rules agreed by everyone.\" Then she underlined the word everyone twice.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why can the warden not return to Gull Island?",
+       "options": [
+        "A storm has cancelled the ferry",
+        "She is ill",
+        "The radio is broken",
+        "She has resigned"
+       ],
+       "answer": "A storm has cancelled the ferry",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many days will the campers be on their own?",
+       "options": [],
+       "answer": "ten",
+       "accept": [
+        "10",
+        "ten days",
+        "10 days"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where are the five rules painted?",
+       "options": [
+        "On the board beside the boathouse",
+        "On the dining hut wall",
+        "On the warden's door",
+        "On the beach"
+       ],
+       "answer": "On the board beside the boathouse",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who is elected leader of the camp?",
+       "options": [],
+       "answer": "Dax",
+       "accept": [
+        "Dax Merrow"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what job does Dax give Silas?",
+       "options": [
+        "Voice of the Council",
+        "Head cook",
+        "Boat inspector",
+        "Radio operator"
+       ],
+       "answer": "Voice of the Council",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Wren do with the rules after they are painted?",
+       "options": [
+        "She copies them into her notebook",
+        "She photographs them",
+        "She reads them on the radio",
+        "She rewrites them in red"
+       ],
+       "answer": "She copies them into her notebook",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the 'pebble in a shoe' image suggest about Wren?",
+       "options": [
+        "She feels a small, nagging worry",
+        "She has hurt her foot",
+        "She is angry with Dax",
+        "She wants to go home"
+       ],
+       "answer": "She feels a small, nagging worry",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Wren underlines the word 'everyone' twice?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: Brain Food",
+     "synopsis": "Dax and Silas take charge of the store-room key, and Silas explains why the leaders need extra food.",
+     "text": "On the third morning, Wren noticed that the store-room door had a new padlock. When she asked about it, Silas blew his whistle and called everyone to the dining hut.\n\"Friends,\" he began, spreading his hands, \"the Council has made a small adjustment to our food arrangements. Nothing to worry about. A tiny rationing improvement.\"\nHe explained that Dax and he were now keeping the key, \"purely to protect our supplies from waste.\" Then he added, almost casually, that the Council would take its meals separately in the evenings, along with the chocolate biscuits from the warden's emergency box.\nThere was a murmur. Juno folded her arms. \"Rule two says everyone shares the food equally,\" she said.\nSilas nodded warmly, as if she had made an excellent point. \"Of course. And we do share it. But think about it, Juno. Who plans the work rota? Who checks the weather reports? Who lies awake at night worrying about your safety? Leadership is brain work. Brains need fuel. If the Council grows weak and confused, who suffers?\" He paused and looked slowly around the room. \"You do. All of you. Is that what anyone wants?\"\nNobody answered. It sounded like a fair question, even though Wren felt it had not really been a question at all.\n\"Besides,\" Silas went on, \"nobody actually likes those biscuits. They're terribly dry. Dax and I are making a sacrifice, really.\"\nA few people laughed. Tobias, who was sitting in the front row, nodded seriously. \"If Dax thinks it's best,\" he said, \"then it's probably best. He's kept us safe so far.\"\n\"Exactly, Tobias,\" Silas said, clapping him on the shoulder. \"Exactly.\"\nJuno did not laugh. After the meeting, she found Wren behind the boathouse. \"Did you notice,\" Juno whispered, \"that he never actually said why they need more than us? He just asked questions until we stopped asking ours.\"\nWren took out her notebook. She wrote down Silas's phrases as accurately as she could remember them: \"small adjustment,\" \"rationing improvement,\" \"brain work,\" \"Is that what anyone wants?\"\nReading them back, she noticed something odd. None of the phrases contained the word \"more,\" although more was exactly what Dax and Silas were taking. The words made it sound as if nothing had changed at all.\nThat evening, the campers ate their beans by the fire, one ladle each. From the window of the dining hut came the soft rustle of a biscuit packet and the sound of quiet laughter.\nPip, sitting next to Wren, licked her empty spoon. \"I didn't even know there were biscuits,\" she said.\n\"Neither did I,\" said Wren. She looked at the board by the boathouse. Rule two was still there, white and clear. Nobody had touched it. Somehow that made her feel worse, not better.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what new thing appears on the store-room door?",
+       "options": [
+        "A padlock",
+        "A sign",
+        "A bell",
+        "A painted rule"
+       ],
+       "answer": "A padlock",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what phrase does Silas use to describe the change to the food?",
+       "options": [
+        "A tiny rationing improvement",
+        "A fair punishment",
+        "A new rule",
+        "An emergency order"
+       ],
+       "answer": "A tiny rationing improvement",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what food do Dax and Silas take for themselves?",
+       "options": [
+        "Chocolate biscuits",
+        "Tinned fruit",
+        "Fresh fish",
+        "Bread and jam"
+       ],
+       "answer": "Chocolate biscuits",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, which rule does Juno say is being broken? Give its number.",
+       "options": [],
+       "answer": "two",
+       "accept": [
+        "2",
+        "rule two",
+        "rule 2"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Tobias react to Silas's explanation?",
+       "options": [
+        "He trusts that Dax knows best",
+        "He complains loudly",
+        "He leaves the camp",
+        "He asks for biscuits too"
+       ],
+       "answer": "He trusts that Dax knows best",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which word does Wren notice is missing from all of Silas's phrases?",
+       "options": [
+        "more",
+        "fair",
+        "rule",
+        "food"
+       ],
+       "answer": "more",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what technique does Juno say Silas uses to stop people objecting?",
+       "options": [
+        "He asks questions until they stop asking theirs",
+        "He shouts until they are quiet",
+        "He threatens to cancel meals",
+        "He promises everyone biscuits"
+       ],
+       "answer": "He asks questions until they stop asking theirs",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Silas claims that nobody likes the biscuits anyway?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: Fresh Paint",
+     "synopsis": "Wren discovers that one of the rules on the board has been quietly changed, and Silas has an explanation ready.",
+     "text": "It rained for two days. The campers stayed inside, playing cards and patching tents, and the board beside the boathouse dripped and shone. On the sixth morning the sky cleared, and Wren went down to the shore early to check the boats.\nThat was when she saw it. Rule three no longer said what it used to say. Now it read: \"No one sleeps in the warden's cabin without a good reason.\"\nThe last four words were whiter than the rest. When Wren touched them, a faint smear came away on her fingertip. Fresh paint.\nShe ran to find Juno. Together they compared the board with the copy in Wren's notebook. There was no doubt.\n\"They've moved into the cabin,\" Juno said. \"I saw Dax carrying his sleeping bag up there last night. I thought I was imagining it.\"\nAt lunch, Wren raised her hand. Her heart was beating fast. \"Rule three has been changed,\" she said. \"Somebody added words.\"\nSilas did not look surprised. He smiled the patient smile of a teacher with a slow pupil. \"Changed? No, Wren. Clarified. The rule always meant that. We simply wrote it more clearly so there would be no confusion.\"\n\"It didn't always mean that,\" Wren said. \"I wrote it down on the first day.\"\n\"Did you?\" Silas tilted his head. \"Notebooks can be wrong, you know. Memory plays tricks, especially in a storm. And let's be honest: you were very tired that day. We all were.\"\nSome of the younger campers nodded. Wren felt her face grow hot.\n\"Anyway,\" Silas continued, turning to the room, \"does it matter? Dax needs the radio, and the radio is in the cabin. He needs to hear the weather reports at night. Would you prefer him to sleep on the cold floor of the boathouse and miss a storm warning? Would you prefer to be caught at sea because the leader was too far from the radio?\"\nAgain there was silence. Again the questions seemed to close every door.\nDax, sitting beside Silas, had not said a word. He looked out of the window and did not meet Wren's eyes.\nAfter lunch, Tobias found Wren sitting on the jetty. \"Don't be cross with them,\" he said kindly. \"They're doing their best. It's hard, being in charge.\"\n\"I'm not cross,\" said Wren. \"I just want the rules to stay the rules.\"\nTobias scratched his head. \"But Silas said it always meant that.\"\nWren opened her notebook and showed him the page. Tobias read it slowly, moving his lips. For a moment, he frowned. Then he shrugged. \"Maybe you copied it wrong,\" he said, and went back to chopping wood.\nThat night, Wren wrote: \"Day 6. Rule three changed. Silas calls it 'clarified.'\" She looked at the word for a long time. It was a clean, sensible word. It made a lie sound like tidying up.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do the campers stay inside for two days?",
+       "options": [
+        "It rains",
+        "Silas orders it",
+        "There is a fire",
+        "The boats are broken"
+       ],
+       "answer": "It rains",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, which rule number has been changed?",
+       "options": [],
+       "answer": "three",
+       "accept": [
+        "3",
+        "rule three",
+        "rule 3"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Wren know the words are new?",
+       "options": [
+        "The paint is still fresh",
+        "Pip tells her",
+        "Silas announces it",
+        "The letters are red"
+       ],
+       "answer": "The paint is still fresh",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what word does Silas use instead of 'changed'?",
+       "options": [],
+       "answer": "clarified",
+       "accept": [
+        "Clarified"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Silas make Wren doubt her notebook?",
+       "options": [
+        "He suggests she was tired and her memory is wrong",
+        "He tears out the page",
+        "He says she cannot write",
+        "He shows a photograph"
+       ],
+       "answer": "He suggests she was tired and her memory is wrong",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what reason does Silas give for Dax sleeping in the cabin?",
+       "options": [
+        "He needs to be near the radio",
+        "He is ill",
+        "The tents are full",
+        "He is afraid of the dark"
+       ],
+       "answer": "He needs to be near the radio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Dax's silence and refusal to meet Wren's eyes suggest?",
+       "options": [
+        "He may feel guilty",
+        "He is very tired",
+        "He did not hear her",
+        "He is angry with Silas"
+       ],
+       "answer": "He may feel guilty",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Tobias decides that Wren must have copied the rule wrong?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: The Numbers",
+     "synopsis": "Silas announces impressive figures about the camp's fishing, but Wren's own count tells a different story.",
+     "text": "On the seventh evening, Silas climbed onto an upturned crate by the fire and blew his whistle three times. He held a sheet of paper as if it were a royal decree.\n\"Friends, I have wonderful news,\" he announced. \"Under the Council's leadership, our fish catch has increased by two hundred per cent. Firewood collection is up by half. Camp happiness has never been higher. These are the facts.\"\nPeople cheered. It was hard not to. Everyone was tired and hungry, and it was pleasant to hear that things were going well.\nWren did not cheer. She had been on the boats every day, and she had written down every catch. On the first day they had caught six fish. Today, they had caught three.\n\"Excuse me,\" she said, standing up. \"Two hundred per cent of what?\"\nSilas smiled. \"Of the catch on our worst day, of course. The day of the storm, when we caught one fish. Today we caught three. One to three. That is an increase of two hundred per cent. Simple mathematics.\"\n\"But on the first day we caught six,\" Wren said. \"We're catching fewer fish than when we started.\"\nA few faces turned towards her. Silas raised his eyebrows. \"Wren, Wren. Always looking backwards. The Council looks forwards. Do you remember the first night, before we had a leader? The arguments? The shouting? The confusion over who would cook? Do you want to go back to that?\"\n\"That's not what I said—\"\n\"Some people,\" Silas went on smoothly, speaking now to the whole group rather than to her, \"would rather complain than help. Some people would rather count fish than catch them. Luckily, most of us are not like that. Most of us are loyal.\"\nThe word loyal hung in the cold air. Nobody wanted to be the opposite of loyal. One by one, the faces turned away from Wren and back towards the fire.\nLater, Juno sat beside her. \"He chose the worst day on purpose,\" she said. \"So the numbers would look good.\"\n\"I know,\" Wren said. \"And when I asked a question, he turned it into a question about whether I'm loyal. As if asking is the same as betraying.\"\nPip leaned over. \"Is it true, though?\" she asked. \"Are we catching fewer fish?\"\nWren showed her the page with the tally marks. Pip counted them carefully, her finger moving down the column. \"Six, four, one, two, four, three, three,\" she whispered. \"That's... less.\"\n\"Yes,\" said Wren. \"It is.\"\nPip was quiet for a moment. Then she said, \"Silas said 'These are the facts.' But he didn't show us the facts. He only told us what they meant.\"\nWren looked at her in surprise. She opened her notebook and wrote down Pip's words exactly, because they seemed more important than anything Silas had said all week.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, by how much does Silas claim the fish catch has increased?",
+       "options": [
+        "Two hundred per cent",
+        "Fifty per cent",
+        "One hundred per cent",
+        "Ten per cent"
+       ],
+       "answer": "Two hundred per cent",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many fish were caught on the first day?",
+       "options": [],
+       "answer": "six",
+       "accept": [
+        "6",
+        "six fish",
+        "6 fish"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which day does Silas compare today's catch with?",
+       "options": [
+        "The worst day, during the storm",
+        "The first day",
+        "Yesterday",
+        "The best day"
+       ],
+       "answer": "The worst day, during the storm",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what memory does Silas use to frighten the campers?",
+       "options": [
+        "The arguments of the first night",
+        "The storm at sea",
+        "The broken radio",
+        "A shark sighting"
+       ],
+       "answer": "The arguments of the first night",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which word does Silas use to make questioning seem like betrayal?",
+       "options": [
+        "loyal",
+        "fair",
+        "honest",
+        "brave"
+       ],
+       "answer": "loyal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who counts Wren's tally marks?",
+       "options": [],
+       "answer": "Pip",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is Pip's key point about Silas's speech?",
+       "options": [
+        "He told them what the facts meant without showing them",
+        "He used the wrong numbers on purpose",
+        "He forgot the firewood",
+        "He spoke too quietly"
+       ],
+       "answer": "He told them what the facts meant without showing them",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the campers cheer even though they are tired and hungry?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: The Broken Radio",
+     "synopsis": "When the radio stops working, Silas needs someone to blame, and Juno is the obvious choice.",
+     "text": "On the eighth morning, the radio went silent. Dax came down from the warden's cabin pale and worried. \"It's dead,\" he said. \"No sound at all.\"\nJuno offered at once to look at it. She had fixed radios before, with her grandfather. But before she could reach the path, Silas blew his whistle.\n\"Wait,\" he said. \"Before anyone touches that radio, we need to ask a question. Who was the last person to handle it?\"\nEveryone knew the answer. On the first day, Juno had checked the batteries.\n\"Juno,\" said Silas sadly, as though it hurt him to say it, \"has been very critical of the Council this week. Very critical. She questioned the food arrangements. She whispered behind the boathouse. And now, mysteriously, the radio has failed. I am not saying she broke it on purpose. I am only saying that it is a remarkable coincidence.\"\n\"That's ridiculous,\" said Juno. \"I checked the batteries a week ago. They were full.\"\n\"Were they?\" said Silas. \"Or is that what you want us to believe?\"\nJuno looked around for support. Some people stared at the ground. Tobias looked confused. Wren stood up, but Silas spoke first.\n\"For the safety of everyone,\" he announced, \"Juno is relieved of her duties. She will not go near the boats or the cabin. This is not a punishment. It is a precaution. We are protecting her, really, from further suspicion.\"\n\"Relieved of my duties,\" Juno repeated quietly. \"You mean you're getting rid of me.\"\n\"I mean exactly what I said,\" Silas replied.\nLater, Wren crept up to the warden's cabin while Dax and Silas were down at the beach. The radio sat on a shelf by the window. She turned it over and opened the battery compartment. It was empty. Somebody had taken the batteries out. Three of them lay in a drawer beneath the shelf, beside an empty biscuit packet and Silas's spare whistle.\nWren put the batteries back. The radio hissed into life at once.\nShe switched it off again, removed the batteries, and replaced everything exactly as it had been. Her hands were shaking. She understood now. Silas did not want the camp to hear the weather reports. He wanted to be the only one who could tell them what the weather was. And if anyone asked about the radio, he had made sure the blame would fall on Juno.\nThat evening, Wren sat with Juno, who was eating alone at the far end of the beach.\n\"I know you didn't do it,\" Wren said. She explained what she had found.\nJuno's eyes widened. \"Then tell everyone!\"\n\"I will,\" said Wren. \"But not yet. If I say it now, Silas will say I made it up, the way he said I copied the rules wrong. I need everyone to see the truth for themselves.\"\nShe opened her notebook and began to plan.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what goes wrong on the eighth morning?",
+       "options": [
+        "The radio stops working",
+        "A boat sinks",
+        "The food runs out",
+        "Pip gets lost"
+       ],
+       "answer": "The radio stops working",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Juno offer to look at the radio?",
+       "options": [
+        "She has fixed radios before",
+        "She broke it",
+        "Dax orders her to",
+        "She wants to call home"
+       ],
+       "answer": "She has fixed radios before",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who does Silas blame for the broken radio?",
+       "options": [],
+       "answer": "Juno",
+       "accept": [
+        "Juno Hart"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what phrase does Silas use for removing Juno from her jobs?",
+       "options": [
+        "Relieved of her duties",
+        "Sent away",
+        "Fired",
+        "Punished"
+       ],
+       "answer": "Relieved of her duties",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Wren find in the drawer?",
+       "options": [
+        "The radio batteries",
+        "A new rule list",
+        "A map of the island",
+        "A letter from the warden"
+       ],
+       "answer": "The radio batteries",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Silas take the batteries out, according to Wren?",
+       "options": [
+        "So only he could tell the camp about the weather",
+        "To save power for his torch",
+        "Because they were faulty",
+        "To give them to Pip"
+       ],
+       "answer": "So only he could tell the camp about the weather",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Wren decide not to tell everyone straight away?",
+       "options": [
+        "Silas would claim she made it up",
+        "She is afraid of Juno",
+        "She wants the biscuits",
+        "She forgets"
+       ],
+       "answer": "Silas would claim she made it up",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Silas insists that removing Juno is 'not a punishment'?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Promoted to Rest",
+     "synopsis": "Tobias hurts his wrist working harder than anyone, and discovers how the Council treats those who can no longer work.",
+     "text": "By the ninth day, the jetty was falling apart. A plank had cracked in the rain, and the posts were wobbling. Silas announced that the Council had \"selected\" Tobias for the honour of repairing it.\nTobias was delighted. He worked from dawn until dark, hauling timber and hammering nails, while Dax and Silas watched from the cabin porch. \"I will work harder,\" he told anyone who passed. \"Dax is counting on me.\"\nLate in the afternoon, a heavy post slipped. Tobias caught it, but his wrist twisted badly. He sat down on the shingle, holding his arm, his face white with pain. Wren ran to fetch the first-aid kit and wrapped his wrist in a bandage the way the warden had taught them. It was a sprain, she thought, not a break, but he would not be able to use it for days.\nAt dinner, Silas made an announcement. \"In recognition of his outstanding service, Tobias has been promoted to rest. He will be excused from all duties until further notice.\"\nPeople clapped. Tobias smiled weakly.\nThen the ladles came round. Everybody received one ladle of stew. Tobias received half.\n\"There's been a mistake,\" Wren said.\n\"No mistake,\" said Silas. \"Rule two has been brought up to date. You may have noticed.\" He nodded towards the boathouse.\nWren went down to the board with a torch. Rule two now read: \"Everyone shares the food equally, according to their duties.\" And rule five, which had said \"All campers are equal,\" had a new line beneath it in slightly crooked letters: \"Leaders carry heavier responsibilities.\"\nShe came back up the beach slowly. Tobias was sitting by the fire, holding his small bowl with his good hand.\n\"It's fair,\" he said when he saw her face. \"I'm not working, so I don't need as much. Silas explained it.\" But his voice was uncertain.\n\"Tobias,\" Wren said gently, \"you hurt yourself working for the camp. That's the opposite of not working.\"\nHe looked at his bowl for a long time. \"When I fixed the jetty, they called it an honour,\" he said. \"When I got hurt, they called it a promotion. They keep giving me nice words.\" He looked up. \"But I keep getting less.\"\nIt was the first time Wren had heard Tobias question anything the Council had done. She sat beside him and quietly gave him half of her own stew. Pip, on his other side, did the same. Then Juno came across from her lonely spot at the end of the beach and added a spoonful from her bowl too.\nNobody said anything. They did not need to.\nUp in the warden's cabin, a light was burning. Through the window, Wren could see Dax sitting alone, staring at the silent radio. Silas was not with him. For the first time, Dax did not look like a leader. He looked like someone who had lost his way and did not know how to find it again.\nTomorrow, the ferry was due.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Tobias have to repair?",
+       "options": [
+        "The jetty",
+        "The radio",
+        "The dining hut roof",
+        "A boat engine"
+       ],
+       "answer": "The jetty",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Tobias get hurt?",
+       "options": [
+        "He twists his wrist catching a falling post",
+        "He cuts his hand on a nail",
+        "He falls into the sea",
+        "He burns himself on the fire"
+       ],
+       "answer": "He twists his wrist catching a falling post",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what does Silas say Tobias has been 'promoted to'?",
+       "options": [],
+       "answer": "rest",
+       "accept": [
+        "promoted to rest"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how much stew does Tobias receive at dinner?",
+       "options": [
+        "Half a ladle",
+        "One ladle",
+        "Two ladles",
+        "None"
+       ],
+       "answer": "Half a ladle",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which words are added to rule two?",
+       "options": [
+        "according to their duties",
+        "except leaders",
+        "on Sundays",
+        "when possible"
+       ],
+       "answer": "according to their duties",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Tobias realise about the Council's language?",
+       "options": [
+        "They give him nice words but he keeps getting less",
+        "They always tell the truth",
+        "They speak too fast",
+        "They never praise him"
+       ],
+       "answer": "They give him nice words but he keeps getting less",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the image of Dax alone with the silent radio suggest?",
+       "options": [
+        "He feels lost and perhaps regretful",
+        "He is planning a party",
+        "He is fixing the radio",
+        "He is asleep"
+       ],
+       "answer": "He feels lost and perhaps regretful",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Wren, Pip and Juno share their stew with Tobias without saying anything?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: The Notebook",
+     "synopsis": "As the ferry approaches, Wren reads out her notebook, and the campers decide how power on Gull Island should work in future.",
+     "text": "On the tenth morning, Wren asked for a meeting before breakfast. Silas tried to blow his whistle, but Pip had hidden it in the sugar tin overnight.\nWren stood on the bench, exactly where she had stood on the first day. She opened her notebook.\n\"I want to read you something,\" she said. \"These are the rules we agreed on Day 1. All of us.\" She read them slowly, one by one. Then she walked everyone down to the board beside the boathouse and read the board aloud. People listened to the differences: \"without a good reason,\" \"according to their duties,\" \"Leaders carry heavier responsibilities.\"\n\"That's just Wren's version,\" Silas said quickly. \"Notebooks can be wrong.\"\n\"Then let's check,\" said Juno. She knelt beside the board and rubbed the added words with a wet cloth. The newer paint came off in white streaks. The old rules, underneath, did not.\nThere was a long silence. Then Wren explained about the radio. She led everyone up to the warden's cabin, opened the drawer and lifted out the batteries. Juno slotted them in. The radio crackled, and a calm voice read the shipping forecast. Good visibility. Light winds. Ferry services resumed.\nEvery head turned towards Silas. He opened his mouth, and for once, no words came out.\nIt was Dax who spoke. \"It's true,\" he said quietly. \"Most of it was Silas's idea. But I let it happen. I liked the biscuits and the cabin and people clapping for me. Every time Silas found new words for it, it felt easier to agree.\" He looked at Juno, then at Tobias's bandaged wrist. \"I'm sorry.\"\nSilas found his voice at last. \"We kept you safe,\" he said. \"Nobody drowned. Nobody starved. Isn't that what matters?\"\n\"Safe isn't the same as fair,\" said Tobias. Everyone turned in surprise. He had never contradicted Silas before.\nThey voted, there and then, on what to do. No single leader for the last day, they agreed. Instead, a council of three, chosen by lot and changed every day. Food kept in an unlocked store with a list on the door. And one new rule, which Pip suggested: \"Every camper keeps their own copy of the rules.\"\nThat afternoon, the ferry appeared on the horizon, white against the blue. Warden Abernathy stepped onto the repaired jetty and looked around at twenty tired, sunburnt faces.\n\"Well,\" she said. \"How did it go?\"\nThe campers looked at each other. There was a great deal to tell, and some of it would be hard to say.\nWren held out her notebook. \"It's all in here,\" she said. \"Every word. Including the ones that changed.\"\nThe warden took it gently. Behind her, the board by the boathouse shone in the sun, its rules painted fresh by many different hands, and beside it, every camper held a small folded page of their own.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where does Pip hide Silas's whistle?",
+       "options": [
+        "In the sugar tin",
+        "In the sea",
+        "Under her pillow",
+        "In the boathouse"
+       ],
+       "answer": "In the sugar tin",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Juno prove which words were added to the board?",
+       "options": [
+        "She rubs them off with a wet cloth",
+        "She reads Silas's diary",
+        "She asks the warden",
+        "She paints over the whole board"
+       ],
+       "answer": "She rubs them off with a wet cloth",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what does the radio announce has resumed?",
+       "options": [],
+       "answer": "ferry services",
+       "accept": [
+        "the ferry",
+        "ferries",
+        "ferry"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Dax admit?",
+       "options": [
+        "He let it happen because he enjoyed the privileges",
+        "He broke the radio himself",
+        "He never saw the rules",
+        "He wanted to leave the island"
+       ],
+       "answer": "He let it happen because he enjoyed the privileges",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who says 'Safe isn't the same as fair'?",
+       "options": [],
+       "answer": "Tobias",
+       "accept": [
+        "Tobias Reed"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how will the new council be chosen?",
+       "options": [
+        "By lot, changed every day",
+        "By Silas",
+        "By the oldest campers",
+        "By a single vote for the whole summer"
+       ],
+       "answer": "By lot, changed every day",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why is Pip's new rule important?",
+       "options": [
+        "No one can secretly change the rules if everyone has a copy",
+        "It gives Pip more power",
+        "It makes the board unnecessary",
+        "It punishes Silas"
+       ],
+       "answer": "No one can secretly change the rules if everyone has a copy",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Silas is silent for once when the radio starts working?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }
