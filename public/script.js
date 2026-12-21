@@ -1950,6 +1950,17 @@ function buildPool(subjId, rawText, seed, imported = []) {
 }
 
 /* ---------- Importação de perguntas (JSON gerado pelo Claude ou pelos pais) ---------- */
+// 🔀 Ordem das alternativas na tela e na folha impressa: as perguntas do Claude e do banco costumam trazer a resposta certa em 1º lugar.
+// Embaralha de forma estável (mesma ordem ao recarregar e ao imprimir), mantendo no fim opções do tipo "todas/nenhuma das anteriores".
+const OPT_LAST = /\b(all|none|both|neither) of (the|these)\b|\b(todas|nenhuma|ambas) (as|das) (anteriores|alternativas|opções|opcoes)\b|\bn\.?d\.?a\.?$/i;
+const OPT_REF = /\b(options?|alternativas?|opç(ão|ões)|letras?|itens?) [a-e]\b|^\(?[a-e]\)? (and|e|or|ou) \(?[a-e]\)?$/i;
+function mixedOptions(q) {
+  const opts = (q && q.options || []).map(String);
+  if (opts.length < 3 && !(opts.length === 2 && !/^(true|false|verdadeiro|falso|yes|no|sim|não)$/i.test(opts[0].trim()))) return opts;   // Verdadeiro/Falso fica na ordem natural
+  if (opts.some(o => OPT_REF.test(o.trim()))) return opts;   // "A e B", "option C": a ordem faz parte da pergunta
+  const last = opts.filter(o => OPT_LAST.test(o)); const rest = opts.filter(o => !OPT_LAST.test(o));
+  return makeRng('opt|' + (q.id || '') + '|' + q.q + '|' + opts.slice().sort().join('|')).shuffle(rest).concat(last);
+}
 function validateImported(data) {
   const arr = Array.isArray(data) ? data : (data && Array.isArray(data.questions) ? data.questions : null);
   if (!arr) throw new Error('The JSON needs a "questions" list.');
@@ -3485,7 +3496,7 @@ function questionCard(q, i, c, num = i) {
   const onPaper = c.done && !answered(q, ans) && c.verdicts[q.id];
   if (q.type === 'proof') control = `<div class="proof-wrap">${proofHtml(q, ans, c.done)}</div>`;
   else if (onPaper) control = `<div class="paper-note">📄 ${q.lang === 'pt' ? 'feita no papel' : 'done on paper'}</div>`;
-  else if (q.type === 'mc') control = `<div class="opts">${q.options.map(o => `<button type="button" class="opt ${ans != null && norm(ans, true) === norm(o, true) ? 'sel' : ''}" data-opt="${esc(o)}" ${dis}>${esc(o)}</button>`).join('')}</div>`;
+  else if (q.type === 'mc') control = `<div class="opts">${mixedOptions(q).map(o => `<button type="button" class="opt ${ans != null && norm(ans, true) === norm(o, true) ? 'sel' : ''}" data-opt="${esc(o)}" ${dis}>${esc(o)}</button>`).join('')}</div>`;
   else if (q.type === 'open') control = `<textarea data-in placeholder="${q.lang === 'pt' ? 'Sua resposta…' : 'Your answer…'}" ${dis}>${esc(ans || '')}</textarea>`;
   else control = `<input type="text" data-in ${q.type === 'num' ? 'inputmode="decimal"' : ''} autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(ans || '')}" placeholder="${q.lang === 'pt' ? 'Resposta' : 'Answer'}" ${dis}>`;
   let stateCls = '', mark = '', expected = '';
@@ -3728,7 +3739,7 @@ function showLesson(L, lang, q) {
     const x = L.practice[i];
     const m = openModal(`<div class="modal-head"><h3>✏️ ${pt ? 'Treino' : 'Practice'} ${i + 1}/${L.practice.length}</h3><button class="btn small" data-close>${pt ? 'Fechar' : 'Close'}</button></div>
       <div class="modal-body lesson-q"><p class="lq">${esc(x.q)}</p>
-        ${x.type === 'mc' ? `<div class="opts">${x.options.map(o => `<button type="button" class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
+        ${x.type === 'mc' ? `<div class="opts">${mixedOptions(x).map(o => `<button type="button" class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
           : `<input type="text" id="lq-in" ${x.type === 'num' ? 'inputmode="decimal"' : ''} autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${pt ? 'Sua resposta' : 'Your answer'}">`}
         <div id="lq-fb" class="lq-fb"></div></div>
       <div class="modal-foot">${x.hint ? `<button class="btn small" data-h>💡</button>` : ''}<span class="grow"></span>${x.type === 'mc' ? '' : `<button class="btn primary" data-check>${pt ? 'Conferir' : 'Check'}</button>`}</div>`);
@@ -3870,7 +3881,7 @@ function openPrintDialog(date) {
 function printQuestionHtml(q, i) {
   const s = SUBJ[q.subject] || { short: '', icon: '' };
   let ans = '';
-  if (q.type === 'mc') ans = `<div class="p-opts">${q.options.map((o, j) => `<span>◯ ${'abcd'[j] || ''}) ${esc(o)}</span>`).join('')}</div>`;
+  if (q.type === 'mc') ans = `<div class="p-opts">${mixedOptions(q).map((o, j) => `<span>◯ ${'abcd'[j] || ''}) ${esc(o)}</span>`).join('')}</div>`;
   else if (q.type === 'open') ans = '<div class="p-lines"><i></i><i></i><i></i></div>';
   else if (q.type === 'proof') ans = `<div class="p-proof">${esc(q.text)}</div>
     <div class="p-fix-lbl">${q.lang === 'pt' ? 'Circule as palavras erradas e escreva certo:' : 'Circle the wrong words and write them correctly:'}</div>
@@ -4829,7 +4840,7 @@ async function dareStart(reading) {
     <div class="modal-body dare-body">
       ${q.excerpt ? `<div class="dare-excerpt"><div class="tiny muted">📖 ${esc(q.title || '')}</div>${q.excerpt.split(/\n+/).map(x => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
       <div class="dare-q"><span class="q-subj">${sb.icon} ${esc(sb.short || '')}</span> ${esc(q.q)}${gapNote(q) ? ` <span class="gap-note">✏️ ${gapNote(q)}</span>` : ''}</div>
-      ${q.type === 'mc' ? `<div class="opts">${q.options.map(o => `<button type="button" class="opt" data-dopt="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
+      ${q.type === 'mc' ? `<div class="opts">${mixedOptions(q).map(o => `<button type="button" class="opt" data-dopt="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
         : `<input type="text" id="dare-in" ${q.type === 'num' ? 'inputmode="decimal"' : ''} autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${pt ? 'Sua resposta' : 'Your answer'}">`}
       <p class="tiny muted" style="margin:6px 0 0">One try · no hints or mini-lesson · you never lose coins.</p>
       <div id="dare-out"></div></div>
