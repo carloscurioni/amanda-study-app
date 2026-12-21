@@ -4793,7 +4793,7 @@ async function dareQuestion(reading) {
   if (reading) {
     const p = dareReadingPassage(); const paras = p.text.split(/\n+/).filter(Boolean);
     let ex = ''; for (const x of paras) { if ((ex + ' ' + x).length > 700 && ex) break; ex = (ex ? ex + '\n' : '') + x; }
-    const r = await apiCall('/api/ai/dare', { method: 'POST', timeout: 60000, data: { mode: 'reading', excerpt: ex, title: p.title, subject: p.subject, lang: SUBJ[p.subject].lang } });
+    const r = await apiCall('/api/ai/dare', { method: 'POST', timeout: 60000, data: { mode: 'reading', excerpt: ex, title: p.title, subject: p.subject, lang: SUBJ[p.subject].lang, exclude: seen.list.slice(0, 40) } });   // sem repetir desafios e perguntas recentes sobre o mesmo texto
     return Object.assign({ subject: p.subject, lang: SUBJ[p.subject].lang, excerpt: ex, title: p.title }, r);
   }
   const subs = weekSubjects() || mySubjects().filter(id => !weekSkip().includes(id));

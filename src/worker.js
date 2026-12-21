@@ -768,7 +768,8 @@ async function handleDare(env, b, ctx) {
 Text: ${String(b.title || '').slice(0, 160)}
 Excerpt:
 ${String(b.excerpt || '').slice(0, 1500)}
-Use subject "${SUBJECT_IDS.includes(b.subject) ? b.subject : 'en_read'}". Write everything in ${lang}.`
+Use subject "${SUBJECT_IDS.includes(b.subject) ? b.subject : 'en_read'}". Write everything in ${lang}.
+Ask about a different detail or idea from any of these questions the student has already answered: ${(Array.isArray(b.exclude) ? b.exclude : []).slice(-40).map(x => String(x).slice(0, 120)).join(' | ') || '(none)'}`
     : `Write ONE hard but fair "challenge" question for a student (${level(b)}) on this week's school topics. Pick any one of these subjects: ${subs.map(id => `${id} = ${subjDesc(id)}`).join('; ')}.
 This week's topics:
 ${String(b.topics || '').slice(0, 3000)}
