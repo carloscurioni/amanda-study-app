@@ -511,6 +511,7 @@ async function handlePlanOutline(env, b, ctx) {
   const text = String(b.text || '').slice(0, 6000);
   if (!text.trim() && !images.length) throw new HttpError(400, 'Tell me what you’re learning (or send a photo).');
   const reading = days.filter(d => d.read);
+  const avoidBooks = (Array.isArray(b.avoidBooks) ? b.avoidBooks : []).map(t => String(t || '').replace(/["\n\r]/g, ' ').trim().slice(0, 80)).filter(Boolean).slice(0, 12);
   const content = [
     ...images.flatMap((img, i) => [{ type: 'text', text: `Foto ${i + 1} (material da escola):` }, { type: 'image', source: { type: 'base64', media_type: img.type || 'image/jpeg', data: img.data } }]),
     { type: 'text', text: `O que o estudante (ou os pais) escreveu sobre a semana na escola, por matéria:
@@ -525,7 +526,7 @@ Tarefa (é só o ROTEIRO; as perguntas serão criadas depois, dia a dia):
 1. "topics": uma linha por matéria citada, no idioma da matéria, com os detalhes necessários para criar exercícios sem ver as fotos. Corrija erros de digitação óbvios (ex.: "surfs" = surds).
    Ortografia/Spelling — respeite o [modo]: "lista de palavras" = use exatamente as dadas; "tema" ou "a Lumi escolhe" = escolha 8–10 palavras adequadas ao ano e liste todas em "topics".
 2. "focus": para cada dia acima, um subtema curto de CADA matéria citada, variando ao longo da semana (sem repetir a mesma ideia).
-3. ${reading.length ? `"books": um livro original por matéria de leitura (${[...new Set(reading.map(d => d.read.subject))].join(', ')}), com título, premissa e um capítulo por dia em que essa matéria é a leitura do dia (${reading.map(d => `${d.dow}: ${d.read.subject}`).join(', ')}). Cada capítulo continua o anterior do mesmo livro (personagens fixos, gancho no fim). Se o estudante citou um livro, autor ou tema, inspire-se sem copiar.` : '"books": lista vazia (sem leitura diária).'}
+3. ${reading.length ? `"books": um livro original por matéria de leitura (${[...new Set(reading.map(d => d.read.subject))].join(', ')}), com título, premissa e um capítulo por dia em que essa matéria é a leitura do dia (${reading.map(d => `${d.dow}: ${d.read.subject}`).join(', ')}). Cada capítulo continua o anterior do mesmo livro (personagens fixos, gancho no fim). Se o estudante citou um livro, autor ou tema, inspire-se sem copiar.${avoidBooks.length ? ` O estudante JÁ LEU estes livros nas últimas semanas: ${avoidBooks.map(t => `"${t}"`).join('; ')}. Crie uma história totalmente nova: outro título, outros personagens, outro cenário e outro enredo.` : ''}` : '"books": lista vazia (sem leitura diária).'}
 4. "message": 1–2 frases da Lumi animando o estudante, in British English.` },
   ];
   return claude(env, ctx, {

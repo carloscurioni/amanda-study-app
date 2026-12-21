@@ -479,6 +479,7 @@ function mergeStates(localRaw, remoteRaw) {
   M.workshop = Object.assign({}, R.workshop); Object.entries(L.workshop || {}).forEach(([d, v]) => { M.workshop[d] = Math.max(v || 0, M.workshop[d] || 0); });
   if (L.extra && (!R.extra || (L.extra.date || '') >= (R.extra.date || ''))) M.extra = L.extra;
   if (L.qHist || R.qHist) { const m = new Map(); [...(L.qHist || []), ...(R.qHist || [])].forEach(h => { if (h && h.start && !m.has(h.start)) m.set(h.start, h); }); M.qHist = [...m.values()].sort((a, b) => (a.start < b.start ? 1 : -1)).slice(0, QHIST_WEEKS); }
+  if (L.bookHist || R.bookHist) { const m = new Map(); [...(R.bookHist || []), ...(L.bookHist || [])].forEach(h => { if (!h || !h.d) return; const id = [h.d, h.s, h.k || '', h.t || ''].join('|'); if (!m.has(id)) m.set(id, h); }); M.bookHist = [...m.values()].sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : 0)).slice(-40); }
   if (L.extraHist || R.extraHist) { const m = new Map(); [...(R.extraHist || []), ...(L.extraHist || [])].forEach(h => { if (h && h.k && !m.has(h.k)) m.set(h.k, h); }); M.extraHist = [...m.values()].sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : 0)).slice(-400); }
   ['pt', 'en'].forEach(k => { M.practice[k] = [...new Set([...(L.practice[k] || []), ...(R.practice[k] || [])])].slice(0, 30); });
   M.missed = (() => { const m = new Map(); [...(L.missed || []), ...(R.missed || [])].forEach(x => { if (x && x.q && !m.has(x.q.q)) m.set(x.q.q, x); }); return [...m.values()].slice(0, 40); })();
@@ -2167,11 +2168,36 @@ function noteWeekHist(w) {
     (items[q.subject] = items[q.subject] || []).push({ k: qk(q), q: String(q.q).slice(0, 140) + (q.text ? ` [${String(q.text).slice(0, 50)}…]` : q.say ? ` (${q.say})` : (q.options || []).length ? ` (${q.options.slice(0, 4).join(' / ')})` : ''), b: q.bank || undefined }); }));
   (w.imported || []).filter(q => !q.day && q.subject && (w.spareUsed || []).includes(qk(q))).forEach(q => (items[q.subject] = items[q.subject] || []).push({ k: qk(q), q: String(q.q).slice(0, 140) }));
   S.qHist = [{ start: w.start, topics: Object.assign({}, w.topics || {}), items }].concat((S.qHist || []).filter(h => h.start !== w.start)).slice(0, QHIST_WEEKS);
+  noteBookHist(w);
 }
 // semanas anteriores (sem a atual): chaves, ids do banco e textos por matéria
 const pastWeeks = () => S.qHist || [];   // inclui a semana atual (gravada antes de planejar/refazer), para a nova não repetir nada dela
 function pastKeys() { const s = new Set(); pastWeeks().forEach(h => Object.values(h.items || {}).forEach(l => l.forEach(x => s.add(x.k)))); return s; }
 function pastBankIds() { return pastWeeks().flatMap(h => Object.values(h.items || {}).flatMap(l => l.map(x => x.b).filter(Boolean))); }
+// 📚 Livros já lidos (S.bookHist: [{ s: matéria, t: título, k: chave do livro no banco, d: início da semana }] — os 40 últimos).
+// Nas férias a semana letiva não avança e o banco tem um só livro por semana letiva: sem isto, a mesma história voltava toda semana.
+const BOOKHIST_MAX = 40;
+const bookKeyOf = b => { const i = String(b || '').lastIndexOf('#'); return i > 0 ? String(b).slice(0, i) : ''; };
+function noteBookHist(w) {
+  if (!w || !w.start) return;
+  const list = [];
+  [...new Set((w.passages || []).map(x => x.subject))].forEach(sid => {
+    const title = String(((w.passages || []).find(x => x.subject === sid) || {}).title || '').split(' — ')[0].trim().slice(0, 80);
+    const keys = new Set(); Object.values(w.days || {}).forEach(d => (d.questions || []).forEach(q => { if (q.subject === sid && bookKeyOf(q.bank)) keys.add(bookKeyOf(q.bank)); }));
+    (keys.size ? [...keys] : ['']).forEach(k => { if (title || k) list.push({ s: sid, t: title, k: k || undefined, d: w.start }); });
+  });
+  if (!list.length) return;
+  const same = (a, b) => a.d === b.d && a.s === b.s && (a.k || '') === (b.k || '') && a.t === b.t;
+  S.bookHist = (S.bookHist || []).filter(h => !list.some(x => same(x, h))).concat(list).slice(-BOOKHIST_MAX);
+}
+// livros do banco que a criança já leu em OUTRAS semanas (a semana que está sendo planejada/refeita não conta)
+function pastBookKeys(exceptStart) {
+  const s = new Set();
+  (S.bookHist || []).forEach(h => { if (h.k && h.d !== exceptStart) s.add(h.k); });
+  pastWeeks().forEach(h => { if (h.start !== exceptStart) Object.values(h.items || {}).forEach(l => l.forEach(x => { const k = bookKeyOf(x.b); if (k) s.add(k); })); });
+  return s;
+}
+function pastBookTitles(n = 12) { return [...new Set((S.bookHist || []).map(h => h.t).filter(Boolean))].slice(-n); }
 function pastTexts(sid, n = 40) { return pastWeeks().slice(0, 3).flatMap(h => ((h.items || {})[sid] || []).map(x => x.q)).slice(0, n); }
 // o tema desta matéria já apareceu nas últimas semanas? (palavras em comum)
 function topicRepeats(sid, topic) {
@@ -2859,9 +2885,9 @@ async function generateWithClaude(editing) {
   let res;
   try {
     if (S.week) noteWeekHist(S.week);   // a semana atual/anterior entra no histórico antes de criar as novas perguntas
-    const base = { name: S.name, text, images, days, perSubject: perTheme(), previous: S.week && S.week.summary ? S.week.summary.map(x => `${x.subject}: ${x.summary}`).join(' | ') : '' };
+    const base = { name: S.name, text, images, days, perSubject: perTheme(), previous: S.week && S.week.summary ? S.week.summary.map(x => `${x.subject}: ${x.summary}`).join(' | ') : '', avoidBooks: pastBookTitles() };
     const info = await bankPlanInfo(subjTexts, subjOpts, images);
-    res = info && Object.keys(info.shared).length ? await planWithBank(base, info, lineOf) : await planInSteps(base);
+    res = info && Object.keys(info.shared).length ? await planWithBank(base, info, lineOf, start) : await planInSteps(base);
   } catch (e) {
     stop();
     say(`Oops, I couldn’t reach Claude right now (${esc(e.message)}). Try again in a moment, or use subject-by-subject mode.`, { mood: 'sad', ms: 12000 });
@@ -2961,7 +2987,7 @@ async function bankPlanInfo(subjTexts, subjOpts, images) {
   });
   return { week, shared };
 }
-async function planWithBank(base, info, lineOf) {
+async function planWithBank(base, info, lineOf, weekStart) {
   const prog = t => { const m = $('#ld-msg'); if (m) m.textContent = t; };
   prog('Searching Lumi’s question bank… 📚');
   const daily = !!S.settings.dailyReading;
@@ -2973,7 +2999,7 @@ async function planWithBank(base, info, lineOf) {
   const personal = mixIds.filter(id => !info.shared[id]);
   const need = id => base.days.reduce((a, d) => a + (alloc[d.dow][id] || 0), 0);
   const slot = id => id + (info.shared[id].level ? '-' + info.shared[id].level : '');
-  const readSubs = [...new Set(base.days.filter(d => d.read && info.shared[d.read.subject]).map(d => d.read.subject))];
+  let readSubs = [...new Set(base.days.filter(d => d.read && info.shared[d.read.subject]).map(d => d.read.subject))];
   const readLevelOf = sid => (base.days.find(d => d.read && d.read.subject === sid) || {}).read.level;
   const exclude = (S.week ? Object.values(S.week.days).flatMap(d => d.questions || []).map(q => q.bank).filter(Boolean) : []).concat(pastBankIds()).slice(0, 600);
   const drawn = await apiCall('/api/bank/draw', { method: 'POST', data: { childId: Server.childId, week: info.week, exclude,
@@ -2984,6 +3010,11 @@ async function planWithBank(base, info, lineOf) {
   const fresh = q => { const k = qk(q); if (seenQ.has(k)) return false; seenQ.add(k); return true; };
   const got = {}; sharedMix.forEach(id => { got[id] = (drawn.questions[slot(id)] || []).filter(fresh).map(q => Object.assign({}, q, { subject: id })); });
   const books = Object.assign({}, drawn.books || {});
+  // livro do banco que a criança já leu em outra semana (acontece nas férias: a semana letiva não avança): a Lumi escreve um novo, só para ela
+  const readBefore = pastBookKeys(weekStart);
+  const repeatRead = new Set(readSubs.filter(sid => books[sid] && books[sid].key && readBefore.has(books[sid].key)));
+  repeatRead.forEach(sid => { delete books[sid]; });
+  readSubs = readSubs.filter(sid => !repeatRead.has(sid));
   // o que falta: perguntas por matéria, livros e capítulos, e a parte personalizada — tudo em paralelo
   const jobs = []; let done = 0, fromBank = sharedMix.reduce((a, id) => a + got[id].length, 0), created = 0;
   const tick = () => prog(`Filling in the rest with Lumi… ${done} of ${jobs.length} ready ✏️`);
@@ -3014,7 +3045,7 @@ async function planWithBank(base, info, lineOf) {
     });
   });
   let personalRes = null;
-  const pDays = base.days.map(d => ({ dow: d.dow, label: d.label, read: d.read && !info.shared[d.read.subject] ? d.read : null, n: personal.reduce((a, id) => a + (alloc[d.dow][id] || 0), 0) }))
+  const pDays = base.days.map(d => ({ dow: d.dow, label: d.label, read: d.read && (!info.shared[d.read.subject] || repeatRead.has(d.read.subject)) ? d.read : null, n: personal.reduce((a, id) => a + (alloc[d.dow][id] || 0), 0) }))
     .map(d => Object.assign(d, { n: d.n + (d.read ? d.read.n || 3 : 0) })).filter(d => d.n > 0);
   const pIds = [...personal, ...new Set(pDays.filter(d => d.read).map(d => d.read.subject))];
   if (pIds.length && pDays.length) job(async () => { personalRes = await planInSteps(Object.assign({}, base, { text: pIds.map(id => lineOf[id]).filter(Boolean).join('\n'), days: pDays })).catch(e => ({ error: e })); });

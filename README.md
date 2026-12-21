@@ -253,6 +253,7 @@ Modelo por etapa: no painel de admin (cartão 💳 Claude spending), o menu 🤖
 
 Perguntas e livros da leitura diária ficam num **banco compartilhado entre todas as famílias**, por currículo · ano · matéria · nível (HL/SL) · semana letiva.
 - **Ao criar a semana:** cada matéria que segue o currículo de referência (preenchida pela 🪄 varinha, com texto igual ao do currículo, ou "a Lumi escolhe") vem do banco. Cada criança recebe uma ordem diferente, e as perguntas que ela já tem não se repetem.
+- **Livro já lido não volta (21/12):** o banco tem um livro por semana letiva, e nas férias a semana letiva não avança. O app guarda os livros que a criança já leu (`S.bookHist`, os 40 últimos); se o livro do banco já foi lido em outra semana, a Lumi escreve uma história nova só para ela (roteiro personalizado), avisada dos títulos já lidos (`avoidBooks`).
 - **Quando falta:** o Claude cria só o que falta, e o resultado volta para o banco. A próxima criança do mesmo ano e semana não gasta nada.
 - **O que nunca entra no banco:** texto digitado diferente do currículo, fotos e reforço com os erros da criança. Isso continua personalizado e não é compartilhado. Os prompts do banco usam só a linha do currículo, sem o nome nem o texto da criança.
 - **Avisos:** o 🚩 numa pergunta do banco (depois de concluir o dia) avisa o admin. Avisos de 2 famílias diferentes, ou do admin, escondem o item até a revisão no cartão 🏦 do Admin.
