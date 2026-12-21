@@ -1252,6 +1252,2603 @@
      "errors": []
     }
    ]
+  },
+  "chem-sl": {
+   "topic": "R2.2 Factors affecting rate, Maxwell–Boltzmann and catalysts",
+   "questions": [
+    {
+     "id": "r1fn1bnd1db4hue",
+     "subject": "chem",
+     "type": "mc",
+     "q": "According to collision theory, which two conditions must be met for a collision to lead to a reaction?",
+     "options": [
+      "Sufficient energy and correct orientation",
+      "High temperature and a catalyst",
+      "Large surface area and high pressure",
+      "Correct orientation and a solid reactant"
+     ],
+     "answer": "Sufficient energy and correct orientation",
+     "accept": [],
+     "hint": "Think about energy and the way particles meet.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p4b5k81uhii0",
+     "subject": "chem",
+     "type": "short",
+     "q": "State the term for the minimum energy that colliding particles need in order to react.",
+     "options": [],
+     "answer": "activation energy",
+     "accept": [
+      "Ea",
+      "the activation energy"
+     ],
+     "hint": "It is shown as a 'hill' on an energy profile.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11fyv9y153zxu6",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why does increasing the concentration of a solution increase the rate of reaction?",
+     "options": [
+      "Collisions become more frequent",
+      "Activation energy decreases",
+      "Each particle gains more kinetic energy",
+      "The enthalpy change becomes more negative"
+     ],
+     "answer": "Collisions become more frequent",
+     "accept": [],
+     "hint": "More particles are present in the same volume.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq55dxn1y5z2dn",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why do magnesium powder and magnesium ribbon of the same mass react with acid at different rates?",
+     "options": [
+      "The powder has a larger surface area",
+      "The ribbon has a lower activation energy",
+      "The powder contains more atoms",
+      "The ribbon is more concentrated"
+     ],
+     "answer": "The powder has a larger surface area",
+     "accept": [],
+     "hint": "Think about how many particles are exposed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dkf9ege2w082",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Increasing the pressure of a gaseous reaction mixture increases the rate mainly because…",
+     "options": [
+      "particles are closer together, so collisions are more frequent",
+      "the activation energy is lowered",
+      "the particles move more slowly",
+      "the reaction becomes exothermic"
+     ],
+     "answer": "particles are closer together, so collisions are more frequent",
+     "accept": [],
+     "hint": "Pressure for gases behaves like concentration.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r115bix21bsc33k",
+     "subject": "chem",
+     "type": "mc",
+     "q": "On a Maxwell–Boltzmann distribution, what is plotted on the x-axis?",
+     "options": [
+      "Kinetic energy of particles",
+      "Number of particles",
+      "Time",
+      "Concentration"
+     ],
+     "answer": "Kinetic energy of particles",
+     "accept": [],
+     "hint": "The y-axis shows how many particles have each value.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkaqph34waco",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which statement about a Maxwell–Boltzmann curve is correct?",
+     "options": [
+      "It starts at the origin and never touches the energy axis at high energy",
+      "It is symmetrical about the peak",
+      "It ends sharply at the activation energy",
+      "It starts high on the y-axis at zero energy"
+     ],
+     "answer": "It starts at the origin and never touches the energy axis at high energy",
+     "accept": [],
+     "hint": "No particles have zero energy; a few have very high energy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x4yccetpitlg",
+     "subject": "chem",
+     "type": "mc",
+     "q": "When the temperature of a gas is increased, how does the Maxwell–Boltzmann curve change?",
+     "options": [
+      "The peak moves to the right and becomes lower",
+      "The peak moves to the left and becomes higher",
+      "The curve stays the same but the area increases",
+      "The peak moves to the right and becomes higher"
+     ],
+     "answer": "The peak moves to the right and becomes lower",
+     "accept": [],
+     "hint": "The number of particles does not change, so the area stays the same.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn12jw8n96fdm",
+     "subject": "chem",
+     "type": "short",
+     "q": "What stays the same about the area under a Maxwell–Boltzmann curve when only the temperature changes?",
+     "options": [],
+     "answer": "it stays constant",
+     "accept": [
+      "constant",
+      "the same",
+      "unchanged",
+      "it is constant"
+     ],
+     "hint": "The area represents the total number of particles.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h8f797l359om",
+     "subject": "chem",
+     "type": "mc",
+     "q": "The main reason a small temperature rise causes a large increase in rate is that…",
+     "options": [
+      "a much larger proportion of particles have energy ≥ Ea",
+      "collisions become twice as frequent for every 1 °C",
+      "the activation energy falls sharply",
+      "the orientation of particles improves"
+     ],
+     "answer": "a much larger proportion of particles have energy ≥ Ea",
+     "accept": [],
+     "hint": "Look at the shaded area beyond Ea on the curve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1985vmd1q729xx",
+     "subject": "chem",
+     "type": "mc",
+     "q": "How does a catalyst increase the rate of a reaction?",
+     "options": [
+      "It provides an alternative pathway with a lower activation energy",
+      "It increases the kinetic energy of the particles",
+      "It shifts the Maxwell–Boltzmann curve to the right",
+      "It makes the reaction more exothermic"
+     ],
+     "answer": "It provides an alternative pathway with a lower activation energy",
+     "accept": [],
+     "hint": "The catalyst changes the route, not the particles' energies.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r19shu1toqlt5",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What effect does a catalyst have on the enthalpy change (ΔH) of a reaction?",
+     "options": [
+      "No effect",
+      "It makes ΔH more negative",
+      "It makes ΔH more positive",
+      "It reduces ΔH to zero"
+     ],
+     "answer": "No effect",
+     "accept": [],
+     "hint": "Compare the energies of reactants and products only.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf9xwcp4v76j",
+     "subject": "chem",
+     "type": "mc",
+     "q": "On a Maxwell–Boltzmann distribution, how is the effect of a catalyst shown?",
+     "options": [
+      "The activation energy line moves to a lower energy",
+      "The whole curve moves to the right",
+      "The peak becomes higher",
+      "The area under the curve increases"
+     ],
+     "answer": "The activation energy line moves to a lower energy",
+     "accept": [],
+     "hint": "The curve itself does not change at constant temperature.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r72pdth1erodhn",
+     "subject": "chem",
+     "type": "num",
+     "q": "A reaction produces 48 cm³ of gas in the first 30 s. Calculate the mean rate of gas production in cm³ s⁻¹.",
+     "options": [],
+     "answer": "1.6",
+     "accept": [],
+     "hint": "Rate = amount produced ÷ time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h5eta5xtmpo",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain, with reference to the Maxwell–Boltzmann distribution, why increasing temperature increases the rate of reaction.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention both the frequency of collisions and the fraction of particles with E ≥ Ea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r174fe0o11zsjrb",
+     "subject": "chem",
+     "type": "open",
+     "q": "Hydrogen peroxide decomposes slowly at room temperature but quickly when a little manganese(IV) oxide is added. Explain this observation in terms of activation energy and successful collisions.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "What does the solid provide, and what happens to the proportion of successful collisions?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-hl": {
+   "topic": "A2.2 Network architecture",
+   "questions": [
+    {
+     "id": "rbp8raaqtezyx",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a client–server model, what is the role of the server?",
+     "options": [
+      "It provides resources or services requested by clients",
+      "It only sends requests to other computers",
+      "It connects devices without storing anything",
+      "It acts only as a backup for clients"
+     ],
+     "answer": "It provides resources or services requested by clients",
+     "accept": [],
+     "hint": "Think of a web server and a browser.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sxadyqass6yd",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a peer-to-peer (P2P) network, each node…",
+     "options": [
+      "can act as both client and server",
+      "depends on one central server",
+      "can only request resources",
+      "must be a high-powered computer"
+     ],
+     "answer": "can act as both client and server",
+     "accept": [],
+     "hint": "There is no central authority.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l8lrek1qbcve",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is an advantage of a client–server network over a peer-to-peer network?",
+     "options": [
+      "Centralised security and backups",
+      "No single point of failure",
+      "Lower set-up cost for a small home",
+      "No need for network administration"
+     ],
+     "answer": "Centralised security and backups",
+     "accept": [],
+     "hint": "Where is the data kept and controlled?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lm18ye1bi9jy0",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a disadvantage of a client–server network?",
+     "options": [
+      "The server is a single point of failure",
+      "Files are scattered across many devices",
+      "Security is hard to manage centrally",
+      "It cannot be scaled"
+     ],
+     "answer": "The server is a single point of failure",
+     "accept": [],
+     "hint": "What happens if the server goes down?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7ltzu11h9nwh4",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In which topology are all devices connected to a central switch?",
+     "options": [
+      "Star",
+      "Bus",
+      "Ring",
+      "Mesh"
+     ],
+     "answer": "Star",
+     "accept": [],
+     "hint": "Picture lines radiating from a centre.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ibfbdej4qeyn",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a full mesh topology, each device is…",
+     "options": [
+      "connected directly to every other device",
+      "connected to one central hub",
+      "connected in a closed loop",
+      "connected to a single backbone cable"
+     ],
+     "answer": "connected directly to every other device",
+     "accept": [],
+     "hint": "This gives maximum redundancy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1planzc5qtsxd",
+     "subject": "comp",
+     "type": "short",
+     "q": "Name the topology in which all devices share a single backbone cable.",
+     "options": [],
+     "answer": "bus",
+     "accept": [
+      "bus topology"
+     ],
+     "hint": "Think of passengers sharing one route.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13xqjpilzd7u8",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a key advantage of a star topology?",
+     "options": [
+      "A failure of one cable affects only one device",
+      "It uses the least cable of any topology",
+      "It has no central point of failure",
+      "Data travels through every node"
+     ],
+     "answer": "A failure of one cable affects only one device",
+     "accept": [],
+     "hint": "Each device has its own link to the centre.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r151kgas1go7jo2",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which cloud service model provides ready-to-use applications over the internet, such as online email?",
+     "options": [
+      "SaaS",
+      "IaaS",
+      "PaaS",
+      "LAN"
+     ],
+     "answer": "SaaS",
+     "accept": [],
+     "hint": "S stands for the thing the user directly uses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ap4af3v7d2nt",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which cloud service model provides virtual machines, storage and networking that the customer manages?",
+     "options": [
+      "IaaS",
+      "SaaS",
+      "PaaS",
+      "VPN"
+     ],
+     "answer": "IaaS",
+     "accept": [],
+     "hint": "Infrastructure is the lowest layer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10xmenfr2rcu4",
+     "subject": "comp",
+     "type": "short",
+     "q": "What does the abbreviation 'PaaS' stand for?",
+     "options": [],
+     "answer": "Platform as a Service",
+     "accept": [
+      "platform as a service"
+     ],
+     "hint": "It sits between infrastructure and software.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11hzduc1ktnnu0",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A network is divided into subnets. Which is a benefit of this segmentation?",
+     "options": [
+      "It limits broadcast traffic and contains security breaches",
+      "It removes the need for routers",
+      "It gives every device the same IP address",
+      "It increases the number of collisions"
+     ],
+     "answer": "It limits broadcast traffic and contains security breaches",
+     "accept": [],
+     "hint": "Smaller segments mean smaller 'blast zones'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5u7gzd7gxhrk",
+     "subject": "comp",
+     "type": "num",
+     "q": "A full mesh network has 6 nodes. How many direct links are needed? (Use n(n − 1)/2.)",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Substitute n = 6.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17b05cp1rsalsj",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A company stores data with a cloud provider in another country. Which concern is most directly raised?",
+     "options": [
+      "Data sovereignty and legal jurisdiction",
+      "Collision domains",
+      "Cable length limits",
+      "Signal attenuation"
+     ],
+     "answer": "Data sovereignty and legal jurisdiction",
+     "accept": [],
+     "hint": "Whose laws apply to the data?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rk6m2p1bry52k",
+     "subject": "comp",
+     "type": "open",
+     "q": "Compare client–server and peer-to-peer models for a small design studio of eight people that shares large project files. Recommend one model and justify your choice.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider cost, security, backups and administration.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryl1h9d8bod0e",
+     "subject": "comp",
+     "type": "open",
+     "q": "Evaluate the use of public cloud computing for a hospital that stores patient records.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh scalability and cost against privacy, availability and control.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-sl": {
+   "topic": "A2.2 Network architecture",
+   "questions": [
+    {
+     "id": "r41blml1gk533u",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a client–server model, what is the role of the server?",
+     "options": [
+      "It provides resources or services requested by clients",
+      "It only sends requests to other computers",
+      "It connects devices without storing anything",
+      "It acts only as a backup for clients"
+     ],
+     "answer": "It provides resources or services requested by clients",
+     "accept": [],
+     "hint": "Think of a web server and a browser.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9s0o9b1e1v3bc",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a peer-to-peer (P2P) network, each node…",
+     "options": [
+      "can act as both client and server",
+      "depends on one central server",
+      "can only request resources",
+      "must be a high-powered computer"
+     ],
+     "answer": "can act as both client and server",
+     "accept": [],
+     "hint": "There is no central authority.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk3am9b1prs3wp",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is an advantage of a client–server network over a peer-to-peer network?",
+     "options": [
+      "Centralised security and backups",
+      "No single point of failure",
+      "Lower set-up cost for a small home",
+      "No need for network administration"
+     ],
+     "answer": "Centralised security and backups",
+     "accept": [],
+     "hint": "Where is the data kept and controlled?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r2e2d317xyvnx",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a disadvantage of a client–server network?",
+     "options": [
+      "The server is a single point of failure",
+      "Files are scattered across many devices",
+      "Security is hard to manage centrally",
+      "It cannot be scaled"
+     ],
+     "answer": "The server is a single point of failure",
+     "accept": [],
+     "hint": "What happens if the server goes down?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16h4c0wl955wx",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In which topology are all devices connected to a central switch?",
+     "options": [
+      "Star",
+      "Bus",
+      "Ring",
+      "Mesh"
+     ],
+     "answer": "Star",
+     "accept": [],
+     "hint": "Picture lines radiating from a centre.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rrw0pnwh1kle",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a full mesh topology, each device is…",
+     "options": [
+      "connected directly to every other device",
+      "connected to one central hub",
+      "connected in a closed loop",
+      "connected to a single backbone cable"
+     ],
+     "answer": "connected directly to every other device",
+     "accept": [],
+     "hint": "This gives maximum redundancy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15u882nz6shv6",
+     "subject": "comp",
+     "type": "short",
+     "q": "Name the topology in which all devices share a single backbone cable.",
+     "options": [],
+     "answer": "bus",
+     "accept": [
+      "bus topology"
+     ],
+     "hint": "Think of passengers sharing one route.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n9yzizofa81l",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a key advantage of a star topology?",
+     "options": [
+      "A failure of one cable affects only one device",
+      "It uses the least cable of any topology",
+      "It has no central point of failure",
+      "Data travels through every node"
+     ],
+     "answer": "A failure of one cable affects only one device",
+     "accept": [],
+     "hint": "Each device has its own link to the centre.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m5tsin12wx7j9",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which cloud service model provides ready-to-use applications over the internet, such as online email?",
+     "options": [
+      "SaaS",
+      "IaaS",
+      "PaaS",
+      "LAN"
+     ],
+     "answer": "SaaS",
+     "accept": [],
+     "hint": "S stands for the thing the user directly uses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6m65126eh8lw",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which cloud service model provides virtual machines, storage and networking that the customer manages?",
+     "options": [
+      "IaaS",
+      "SaaS",
+      "PaaS",
+      "VPN"
+     ],
+     "answer": "IaaS",
+     "accept": [],
+     "hint": "Infrastructure is the lowest layer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpk5d0i1gbvh91",
+     "subject": "comp",
+     "type": "short",
+     "q": "What does the abbreviation 'PaaS' stand for?",
+     "options": [],
+     "answer": "Platform as a Service",
+     "accept": [
+      "platform as a service"
+     ],
+     "hint": "It sits between infrastructure and software.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk3s49x6i9nin",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is a subnet?",
+     "options": [
+      "A smaller logical section of a larger network",
+      "A type of cable",
+      "A cloud storage service",
+      "A wireless access point"
+     ],
+     "answer": "A smaller logical section of a larger network",
+     "accept": [],
+     "hint": "'Sub' means under or part of.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrbrtqs1qe6g9m",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which device is normally used to forward traffic between different subnets?",
+     "options": [
+      "Router",
+      "Repeater",
+      "Hub",
+      "Network interface card"
+     ],
+     "answer": "Router",
+     "accept": [],
+     "hint": "It works with IP addresses to choose a route.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru1igdvlcaoeh",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a typical advantage of cloud computing for a school?",
+     "options": [
+      "Resources can be scaled up or down as needed",
+      "It never needs an internet connection",
+      "Data is always stored on the school's own premises",
+      "It removes all security risks"
+     ],
+     "answer": "Resources can be scaled up or down as needed",
+     "accept": [],
+     "hint": "Think about paying only for what you use.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16f373y1f5q65v",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe one advantage and one disadvantage of a peer-to-peer network for a family sharing files at home.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about cost and about security or backups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1llpvce9aknqh",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why a star topology is commonly used in school computer rooms.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider fault tolerance and ease of adding devices.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-hl": {
+   "topic": "Aggregate demand and its components — HL: market power and competition policy",
+   "questions": [
+    {
+     "id": "r1klua18150g30s",
+     "subject": "econ",
+     "type": "short",
+     "q": "State the formula for aggregate demand.",
+     "options": [],
+     "answer": "C + I + G + (X − M)",
+     "accept": [
+      "C+I+G+(X-M)",
+      "C + I + G + X − M",
+      "C+I+G+X-M",
+      "C + I + G + (X - M)"
+     ],
+     "hint": "Four components; the last one is net exports.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19rmn8f1xliwth",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which component is usually the largest share of aggregate demand in most economies?",
+     "options": [
+      "Consumption",
+      "Investment",
+      "Government spending",
+      "Net exports"
+     ],
+     "answer": "Consumption",
+     "accept": [],
+     "hint": "Spending by households.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c88y0k18inktg",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In macroeconomics, 'investment' (I) refers to…",
+     "options": [
+      "firms' spending on capital goods",
+      "households buying shares",
+      "saving money in a bank",
+      "government spending on welfare"
+     ],
+     "answer": "firms' spending on capital goods",
+     "accept": [],
+     "hint": "Think machinery and factories.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk05nyv1n1ec4d",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is NOT included in government spending (G) in the AD equation?",
+     "options": [
+      "Pension and unemployment benefits",
+      "Salaries of public school teachers",
+      "Building new roads",
+      "Buying equipment for hospitals"
+     ],
+     "answer": "Pension and unemployment benefits",
+     "accept": [],
+     "hint": "Transfer payments do not buy new output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn3mjr014ljp1w",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why does the AD curve slope downwards?",
+     "options": [
+      "A lower average price level raises real wealth, lowers interest rates and makes exports more competitive",
+      "Lower prices always increase government spending",
+      "Firms produce more when prices fall",
+      "Imports become cheaper when prices fall"
+     ],
+     "answer": "A lower average price level raises real wealth, lowers interest rates and makes exports more competitive",
+     "accept": [],
+     "hint": "There are three effects: wealth, interest rate and trade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qqbhfo1dcw3h1",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A fall in the general price level causes…",
+     "options": [
+      "a movement down along the AD curve",
+      "a rightward shift of AD",
+      "a leftward shift of AD",
+      "no change in real output demanded"
+     ],
+     "answer": "a movement down along the AD curve",
+     "accept": [],
+     "hint": "The price level is on the axis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfw65l9eryzop",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which would shift the AD curve to the right?",
+     "options": [
+      "An increase in consumer confidence",
+      "An increase in income tax rates",
+      "A rise in interest rates",
+      "An appreciation of the exchange rate"
+     ],
+     "answer": "An increase in consumer confidence",
+     "accept": [],
+     "hint": "Which change makes households spend more?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hxgmmpsi4odh",
+     "subject": "econ",
+     "type": "mc",
+     "q": "An appreciation of a country's currency is most likely to…",
+     "options": [
+      "reduce net exports and shift AD left",
+      "increase net exports and shift AD right",
+      "increase investment and shift AD right",
+      "have no effect on AD"
+     ],
+     "answer": "reduce net exports and shift AD left",
+     "accept": [],
+     "hint": "Exports become more expensive abroad.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5w8s4mwp0pi0",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A central bank cuts interest rates. The most likely effect on AD is…",
+     "options": [
+      "AD shifts right as consumption and investment rise",
+      "AD shifts left as saving rises",
+      "a movement up along AD",
+      "AD shifts left as borrowing becomes cheaper"
+     ],
+     "answer": "AD shifts right as consumption and investment rise",
+     "accept": [],
+     "hint": "Borrowing becomes cheaper.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xsmaae1454kbs",
+     "subject": "econ",
+     "type": "num",
+     "q": "In an economy, C = $600 bn, I = $150 bn, G = $200 bn, X = $120 bn and M = $140 bn. Calculate aggregate demand in $ bn.",
+     "options": [],
+     "answer": "930",
+     "accept": [],
+     "hint": "Remember net exports can be negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryf2r911ovpeco",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why is market power considered a market failure?",
+     "options": [
+      "Firms restrict output and raise prices, causing allocative inefficiency",
+      "Firms always produce too much output",
+      "It leads to perfect competition",
+      "It removes all profits from the industry"
+     ],
+     "answer": "Firms restrict output and raise prices, causing allocative inefficiency",
+     "accept": [],
+     "hint": "Compare price with marginal cost.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsmsez211347vt",
+     "subject": "econ",
+     "type": "num",
+     "q": "The four largest firms in a market have shares of 25%, 20%, 15% and 10%. Calculate the four-firm concentration ratio (CR4) in %.",
+     "options": [],
+     "answer": "70",
+     "accept": [],
+     "hint": "Add the four shares.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rva47dt1914l14",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which policy is an example of competition policy?",
+     "options": [
+      "Blocking a merger that would create a dominant firm",
+      "Raising income tax",
+      "Subsidising exports",
+      "Cutting interest rates"
+     ],
+     "answer": "Blocking a merger that would create a dominant firm",
+     "accept": [],
+     "hint": "Its aim is to protect competition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtd4mle3dcmua",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Price-cap regulation of a natural monopoly aims to…",
+     "options": [
+      "limit prices while keeping incentives to cut costs",
+      "guarantee the firm a fixed profit",
+      "force the firm to close",
+      "increase barriers to entry"
+     ],
+     "answer": "limit prices while keeping incentives to cut costs",
+     "accept": [],
+     "hint": "Prices are allowed to rise by less than a set formula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmh2t841y8endy",
+     "subject": "econ",
+     "type": "open",
+     "q": "Using an AD diagram, explain how a fall in business confidence could affect the economy. Then evaluate competition policy as a way to reduce market power, with reference to one possible drawback.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Two parts: shift of AD; then benefits and limits such as information problems or regulatory capture.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1atptvy1k1shno",
+     "subject": "econ",
+     "type": "open",
+     "q": "Evaluate the view that breaking up firms with large market power always benefits consumers.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider economies of scale and innovation as well as prices.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-sl": {
+   "topic": "Aggregate demand and its components",
+   "questions": [
+    {
+     "id": "rbexce71bburt7",
+     "subject": "econ",
+     "type": "short",
+     "q": "State the formula for aggregate demand.",
+     "options": [],
+     "answer": "C + I + G + (X − M)",
+     "accept": [
+      "C+I+G+(X-M)",
+      "C + I + G + X − M",
+      "C+I+G+X-M",
+      "C + I + G + (X - M)"
+     ],
+     "hint": "Four components; the last one is net exports.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jkr29qm20n18",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which component is usually the largest share of aggregate demand in most economies?",
+     "options": [
+      "Consumption",
+      "Investment",
+      "Government spending",
+      "Net exports"
+     ],
+     "answer": "Consumption",
+     "accept": [],
+     "hint": "Spending by households.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d4g5hpkbgb25",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In macroeconomics, 'investment' (I) refers to…",
+     "options": [
+      "firms' spending on capital goods",
+      "households buying shares",
+      "saving money in a bank",
+      "government spending on welfare"
+     ],
+     "answer": "firms' spending on capital goods",
+     "accept": [],
+     "hint": "Think machinery and factories.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re4sdvy1z0ofb0",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is NOT included in government spending (G) in the AD equation?",
+     "options": [
+      "Pension and unemployment benefits",
+      "Salaries of public school teachers",
+      "Building new roads",
+      "Buying equipment for hospitals"
+     ],
+     "answer": "Pension and unemployment benefits",
+     "accept": [],
+     "hint": "Transfer payments do not buy new output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vlg3r91wu0dqd",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why does the AD curve slope downwards?",
+     "options": [
+      "A lower average price level raises real wealth, lowers interest rates and makes exports more competitive",
+      "Lower prices always increase government spending",
+      "Firms produce more when prices fall",
+      "Imports become cheaper when prices fall"
+     ],
+     "answer": "A lower average price level raises real wealth, lowers interest rates and makes exports more competitive",
+     "accept": [],
+     "hint": "There are three effects: wealth, interest rate and trade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r168jo471p7g31e",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A fall in the general price level causes…",
+     "options": [
+      "a movement down along the AD curve",
+      "a rightward shift of AD",
+      "a leftward shift of AD",
+      "no change in real output demanded"
+     ],
+     "answer": "a movement down along the AD curve",
+     "accept": [],
+     "hint": "The price level is on the axis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1riusoofvvrdg",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which would shift the AD curve to the right?",
+     "options": [
+      "An increase in consumer confidence",
+      "An increase in income tax rates",
+      "A rise in interest rates",
+      "An appreciation of the exchange rate"
+     ],
+     "answer": "An increase in consumer confidence",
+     "accept": [],
+     "hint": "Which change makes households spend more?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt4bsjsjpx6r0",
+     "subject": "econ",
+     "type": "mc",
+     "q": "An appreciation of a country's currency is most likely to…",
+     "options": [
+      "reduce net exports and shift AD left",
+      "increase net exports and shift AD right",
+      "increase investment and shift AD right",
+      "have no effect on AD"
+     ],
+     "answer": "reduce net exports and shift AD left",
+     "accept": [],
+     "hint": "Exports become more expensive abroad.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s2f78z1va9c3p",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A central bank cuts interest rates. The most likely effect on AD is…",
+     "options": [
+      "AD shifts right as consumption and investment rise",
+      "AD shifts left as saving rises",
+      "a movement up along AD",
+      "AD shifts left as borrowing becomes cheaper"
+     ],
+     "answer": "AD shifts right as consumption and investment rise",
+     "accept": [],
+     "hint": "Borrowing becomes cheaper.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzugv9z1rz7j85",
+     "subject": "econ",
+     "type": "num",
+     "q": "In an economy, C = $600 bn, I = $150 bn, G = $200 bn, X = $120 bn and M = $140 bn. Calculate aggregate demand in $ bn.",
+     "options": [],
+     "answer": "930",
+     "accept": [],
+     "hint": "Remember net exports can be negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12f7l7r13q04vn",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which would shift AD to the left?",
+     "options": [
+      "A fall in household wealth after a stock-market crash",
+      "A cut in corporate tax",
+      "Higher government spending on schools",
+      "A depreciation of the currency"
+     ],
+     "answer": "A fall in household wealth after a stock-market crash",
+     "accept": [],
+     "hint": "Which change makes people spend less?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jgqak41892sgh",
+     "subject": "econ",
+     "type": "mc",
+     "q": "An increase in incomes abroad is most likely to…",
+     "options": [
+      "increase exports and shift AD right",
+      "reduce exports and shift AD left",
+      "increase imports and shift AD left",
+      "leave AD unchanged"
+     ],
+     "answer": "increase exports and shift AD right",
+     "accept": [],
+     "hint": "Foreign buyers can afford more of our goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nyjxjc19nb78k",
+     "subject": "econ",
+     "type": "short",
+     "q": "What is the name for the difference between exports and imports?",
+     "options": [],
+     "answer": "net exports",
+     "accept": [
+      "X − M",
+      "X-M",
+      "trade balance",
+      "the trade balance"
+     ],
+     "hint": "It is the last bracket in the AD formula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tehimq1odw6lg",
+     "subject": "econ",
+     "type": "num",
+     "q": "Exports are $85 bn and imports are $100 bn. Calculate net exports in $ bn.",
+     "options": [],
+     "answer": "-15",
+     "accept": [],
+     "hint": "Exports minus imports.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yw18pe2vu70m",
+     "subject": "econ",
+     "type": "open",
+     "q": "Using an AD diagram, explain the effect of an increase in government spending on infrastructure.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "State the component that changes and the direction of the shift.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7iobs5g693hu",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain two reasons why a rise in interest rates may reduce aggregate demand.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about consumption and investment.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-hl": {
+   "topic": "The World's Wife: dramatic monologue and form",
+   "questions": [
+    {
+     "id": "rkziltq1ss3zei",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a dramatic monologue?",
+     "options": [
+      "A poem spoken by a single character to an implied listener",
+      "A conversation between two characters",
+      "A poem in fourteen lines",
+      "A play performed by one actor without words"
+     ],
+     "answer": "A poem spoken by a single character to an implied listener",
+     "accept": [],
+     "hint": "One voice, but someone is being addressed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r26lmig1bkqko1",
+     "subject": "en",
+     "type": "mc",
+     "q": "In a dramatic monologue, the speaker often reveals…",
+     "options": [
+      "more about themselves than they intend",
+      "only facts about the setting",
+      "the poet's own biography directly",
+      "nothing about their feelings"
+     ],
+     "answer": "more about themselves than they intend",
+     "accept": [],
+     "hint": "Think about what the listener might notice.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v092bz19sag7d",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the central idea behind the collection The World's Wife?",
+     "options": [
+      "Female figures connected to famous stories and myths tell their side",
+      "Famous men describe their own heroic deeds",
+      "Children retell fairy tales for adults",
+      "Animals narrate scenes from history"
+     ],
+     "answer": "Female figures connected to famous stories and myths tell their side",
+     "accept": [],
+     "hint": "Look at the word 'Wife' in the title.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f23mdm1q5n7qv",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Mrs Midas', what problem does the husband face?",
+     "options": [
+      "Everything he touches turns to gold",
+      "He turns to stone",
+      "He cannot stop growing",
+      "He loses his memory"
+     ],
+     "answer": "Everything he touches turns to gold",
+     "accept": [],
+     "hint": "The myth is about greed and a wish.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg767h61152na9",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Medusa', what feeling drives the speaker's transformation?",
+     "options": [
+      "Jealousy",
+      "Joy",
+      "Boredom",
+      "Gratitude"
+     ],
+     "answer": "Jealousy",
+     "accept": [],
+     "hint": "Think of the 'green-eyed monster'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwyw7xo16okm3q",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which poem opens The World's Wife?",
+     "options": [
+      "Little Red Cap",
+      "Demeter",
+      "Penelope",
+      "Queen Kong"
+     ],
+     "answer": "Little Red Cap",
+     "accept": [],
+     "hint": "It draws on a fairy tale about a wolf.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgwmkyqc0tbw9",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Penelope', how does the speaker spend the time while waiting?",
+     "options": [
+      "She becomes absorbed in her own sewing and creativity",
+      "She travels the world",
+      "She writes letters every day",
+      "She sleeps for years"
+     ],
+     "answer": "She becomes absorbed in her own sewing and creativity",
+     "accept": [],
+     "hint": "In the myth she weaves; here the work becomes her own.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7jbbty1odyus6",
+     "subject": "en",
+     "type": "short",
+     "q": "What term describes a reference to a well-known story, myth or text?",
+     "options": [],
+     "answer": "allusion",
+     "accept": [
+      "an allusion"
+     ],
+     "hint": "It starts with 'all-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15rvl4a5uwwnl",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which feature is most typical of the tone in many poems in the collection?",
+     "options": [
+      "Witty and ironic, often humorous",
+      "Formal and solemn throughout",
+      "Purely descriptive with no emotion",
+      "Written as instructions"
+     ],
+     "answer": "Witty and ironic, often humorous",
+     "accept": [],
+     "hint": "Think of puns and unexpected twists on old tales.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2muxtg5lfrn4",
+     "subject": "en",
+     "type": "mc",
+     "q": "A run-on line that continues into the next line without punctuation is called…",
+     "options": [
+      "enjambment",
+      "caesura",
+      "assonance",
+      "a couplet"
+     ],
+     "answer": "enjambment",
+     "accept": [],
+     "hint": "It comes from the French for 'straddle'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1av3ysz1glk92w",
+     "subject": "en",
+     "type": "short",
+     "q": "What is the term for a pause in the middle of a line of poetry, often marked by punctuation?",
+     "options": [],
+     "answer": "caesura",
+     "accept": [
+      "a caesura"
+     ],
+     "hint": "It is the opposite effect to enjambment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv0uthb1hh52wh",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why might a poet choose irregular stanza lengths in a dramatic monologue?",
+     "options": [
+      "To mirror the natural rhythm of speech and shifting emotion",
+      "To follow a strict sonnet pattern",
+      "To make the poem easier to sing",
+      "To hide who the speaker is"
+     ],
+     "answer": "To mirror the natural rhythm of speech and shifting emotion",
+     "accept": [],
+     "hint": "Monologues imitate a voice talking.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a3y9s017ispf8",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Pygmalion's Bride', how does the speaker finally escape the sculptor's attention?",
+     "options": [
+      "She becomes overly eager so that he loses interest",
+      "She turns back into stone forever",
+      "She runs away to the sea",
+      "She asks the gods to punish him"
+     ],
+     "answer": "She becomes overly eager so that he loses interest",
+     "accept": [],
+     "hint": "She uses his own desire against him.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t97s1ktqziyz",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which effect is created when a poem uses internal rhyme and sound patterning in a speaking voice?",
+     "options": [
+      "It adds musicality and can sharpen humour or emphasis",
+      "It makes the poem a list",
+      "It removes the sense of a speaker",
+      "It always signals sadness"
+     ],
+     "answer": "It adds musicality and can sharpen humour or emphasis",
+     "accept": [],
+     "hint": "Think about how sound draws attention to words.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15vts51xrdvt6",
+     "subject": "en",
+     "type": "open",
+     "q": "Analyse how form and structure shape the presentation of the speaker in one poem from The World's Wife.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Comment on stanza shape, line length, rhyme or the ending, linked to meaning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9bgous8w51cx",
+     "subject": "en",
+     "type": "open",
+     "q": "To what extent do the poems in the collection rewrite the original myths rather than simply retell them? Refer to two poems.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare the source story with the new perspective and its effect.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-sl": {
+   "topic": "The World's Wife: dramatic monologue and form",
+   "questions": [
+    {
+     "id": "rp0ul751e4x21x",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a dramatic monologue?",
+     "options": [
+      "A poem spoken by a single character to an implied listener",
+      "A conversation between two characters",
+      "A poem in fourteen lines",
+      "A play performed by one actor without words"
+     ],
+     "answer": "A poem spoken by a single character to an implied listener",
+     "accept": [],
+     "hint": "One voice, but someone is being addressed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru7zb431weitwm",
+     "subject": "en",
+     "type": "mc",
+     "q": "In a dramatic monologue, the speaker often reveals…",
+     "options": [
+      "more about themselves than they intend",
+      "only facts about the setting",
+      "the poet's own biography directly",
+      "nothing about their feelings"
+     ],
+     "answer": "more about themselves than they intend",
+     "accept": [],
+     "hint": "Think about what the listener might notice.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6to2sy134dgbw",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the central idea behind the collection The World's Wife?",
+     "options": [
+      "Female figures connected to famous stories and myths tell their side",
+      "Famous men describe their own heroic deeds",
+      "Children retell fairy tales for adults",
+      "Animals narrate scenes from history"
+     ],
+     "answer": "Female figures connected to famous stories and myths tell their side",
+     "accept": [],
+     "hint": "Look at the word 'Wife' in the title.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r102iz1r1d6xzja",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Mrs Midas', what problem does the husband face?",
+     "options": [
+      "Everything he touches turns to gold",
+      "He turns to stone",
+      "He cannot stop growing",
+      "He loses his memory"
+     ],
+     "answer": "Everything he touches turns to gold",
+     "accept": [],
+     "hint": "The myth is about greed and a wish.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jw1tkz17o73ss",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Medusa', what feeling drives the speaker's transformation?",
+     "options": [
+      "Jealousy",
+      "Joy",
+      "Boredom",
+      "Gratitude"
+     ],
+     "answer": "Jealousy",
+     "accept": [],
+     "hint": "Think of the 'green-eyed monster'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jb12151u3xe33",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which poem opens The World's Wife?",
+     "options": [
+      "Little Red Cap",
+      "Demeter",
+      "Penelope",
+      "Queen Kong"
+     ],
+     "answer": "Little Red Cap",
+     "accept": [],
+     "hint": "It draws on a fairy tale about a wolf.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raesboj1n2mlbo",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Penelope', how does the speaker spend the time while waiting?",
+     "options": [
+      "She becomes absorbed in her own sewing and creativity",
+      "She travels the world",
+      "She writes letters every day",
+      "She sleeps for years"
+     ],
+     "answer": "She becomes absorbed in her own sewing and creativity",
+     "accept": [],
+     "hint": "In the myth she weaves; here the work becomes her own.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5nwubt18e7ltl",
+     "subject": "en",
+     "type": "short",
+     "q": "What term describes a reference to a well-known story, myth or text?",
+     "options": [],
+     "answer": "allusion",
+     "accept": [
+      "an allusion"
+     ],
+     "hint": "It starts with 'all-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtmyhdf1eq8mvs",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which feature is most typical of the tone in many poems in the collection?",
+     "options": [
+      "Witty and ironic, often humorous",
+      "Formal and solemn throughout",
+      "Purely descriptive with no emotion",
+      "Written as instructions"
+     ],
+     "answer": "Witty and ironic, often humorous",
+     "accept": [],
+     "hint": "Think of puns and unexpected twists on old tales.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r120g3ilde3agd",
+     "subject": "en",
+     "type": "mc",
+     "q": "A run-on line that continues into the next line without punctuation is called…",
+     "options": [
+      "enjambment",
+      "caesura",
+      "assonance",
+      "a couplet"
+     ],
+     "answer": "enjambment",
+     "accept": [],
+     "hint": "It comes from the French for 'straddle'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl5lf7i1s210q1",
+     "subject": "en",
+     "type": "short",
+     "q": "What is the term for a pause in the middle of a line of poetry, often marked by punctuation?",
+     "options": [],
+     "answer": "caesura",
+     "accept": [
+      "a caesura"
+     ],
+     "hint": "It is the opposite effect to enjambment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc6925poqvzok",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Mrs Midas', what does the wife eventually do about her husband?",
+     "options": [
+      "She makes him live apart, in a caravan",
+      "She asks the gods to reverse the wish",
+      "She leaves the country",
+      "She turns him into gold"
+     ],
+     "answer": "She makes him live apart, in a caravan",
+     "accept": [],
+     "hint": "She needs to keep safe from his touch.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o9y9pl1fkv6pn",
+     "subject": "en",
+     "type": "mc",
+     "q": "In 'Mrs Darwin', the joke depends on…",
+     "options": [
+      "a comment that suggests her husband resembles a chimpanzee",
+      "her husband's journey on a ship",
+      "a long argument about plants",
+      "a letter from a scientist"
+     ],
+     "answer": "a comment that suggests her husband resembles a chimpanzee",
+     "accept": [],
+     "hint": "The theory of evolution connects humans and apes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhpo0x0h1bqt",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why is the first person ('I') important in a dramatic monologue?",
+     "options": [
+      "It lets the reader hear the character's own voice and opinions",
+      "It means the poet is describing their own life",
+      "It shows the poem is a ballad",
+      "It makes the poem objective"
+     ],
+     "answer": "It lets the reader hear the character's own voice and opinions",
+     "accept": [],
+     "hint": "Whose point of view do we get?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rap3auofx4qve",
+     "subject": "en",
+     "type": "open",
+     "q": "How does the speaker in 'Little Red Cap' change from the beginning to the end of the poem?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about her attitude to the wolf at the start and at the end.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ykbs8v1g5jhi8",
+     "subject": "en",
+     "type": "open",
+     "q": "Choose one poem and explain how humour is used to make a serious point.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Identify the joke, then the idea behind it.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-hl": {
+   "topic": "Individual oral preparation: choosing extracts",
+   "questions": [
+    {
+     "id": "rgae46v14kps36",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How long is the IB Language A: Literature individual oral in total?",
+     "options": [
+      "15 minutes",
+      "10 minutes",
+      "20 minutes",
+      "30 minutes"
+     ],
+     "answer": "15 minutes",
+     "accept": [],
+     "hint": "It includes a presentation and teacher questions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tx4gm31x6cn8h",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How is the 15 minutes of the individual oral divided?",
+     "options": [
+      "10 minutes of presentation, 5 minutes of teacher questions",
+      "5 minutes of presentation, 10 minutes of questions",
+      "15 minutes of presentation with no questions",
+      "7 minutes each, plus 1 minute of reading"
+     ],
+     "answer": "10 minutes of presentation, 5 minutes of teacher questions",
+     "accept": [],
+     "hint": "The candidate speaks first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f29med163z2y4",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which two works does the individual oral require?",
+     "options": [
+      "One originally written in the language studied and one studied in translation",
+      "Two works by the same author",
+      "Two poems from the same collection",
+      "Any two non-literary texts"
+     ],
+     "answer": "One originally written in the language studied and one studied in translation",
+     "accept": [],
+     "hint": "Think about language and translation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d8c3istpwyn",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is the maximum length of each extract used in the individual oral?",
+     "options": [
+      "About 40 lines",
+      "About 10 lines",
+      "About 100 lines",
+      "A whole chapter"
+     ],
+     "answer": "About 40 lines",
+     "accept": [],
+     "hint": "Enough for close analysis, but not a whole section.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jt3t711gyv2de",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What must connect both extracts in the individual oral? (two words)",
+     "options": [],
+     "answer": "global issue",
+     "accept": [
+      "a global issue",
+      "the global issue"
+     ],
+     "hint": "It has local relevance and wide, transnational significance.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e9ehjt1qhlj2d",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which of these is one of the five fields of inquiry suggested for global issues?",
+     "options": [
+      "Politics, power and justice",
+      "Mathematics and logic",
+      "Sport and leisure",
+      "Grammar and syntax"
+     ],
+     "answer": "Politics, power and justice",
+     "accept": [],
+     "hint": "They are broad areas of human concern.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxb72uiox2t3h",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is the best example of a global issue for the oral?",
+     "options": [
+      "The way the powerful silence those who question authority",
+      "A character called Ana",
+      "The novel's chapter structure",
+      "The author's date of birth"
+     ],
+     "answer": "The way the powerful silence those who question authority",
+     "accept": [],
+     "hint": "It should be a broad issue, not a single detail.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17qd640omiy73",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A good extract for the oral is one that…",
+     "options": [
+      "shows the global issue clearly through rich authorial choices",
+      "contains the most dialogue",
+      "is the shortest passage in the book",
+      "has no connection to the rest of the work"
+     ],
+     "answer": "shows the global issue clearly through rich authorial choices",
+     "accept": [],
+     "hint": "You need material for detailed analysis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtyvjpbochjma",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Besides the extracts, what else should the candidate refer to?",
+     "options": [
+      "The work as a whole",
+      "Only the extracts, nothing else",
+      "The author's personal letters",
+      "Film adaptations of the work"
+     ],
+     "answer": "The work as a whole",
+     "accept": [],
+     "hint": "Show how the extract fits the bigger picture.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18icnz3laj0t8",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which criterion assesses how well the oral is structured and stays on topic?",
+     "options": [
+      "Focus and organization",
+      "Language",
+      "Knowledge and understanding",
+      "Analysis and evaluation"
+     ],
+     "answer": "Focus and organization",
+     "accept": [],
+     "hint": "Think of a clear line of argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6592ntakdi3j",
+     "subject": "en_lit",
+     "type": "num",
+     "q": "Each of the four assessment criteria for the individual oral is marked out of 10. What is the maximum total mark?",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "Multiply the number of criteria by the marks for each.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m4br3dozjk4w",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What percentage of the final grade is the individual oral worth at HL?",
+     "options": [
+      "20%",
+      "30%",
+      "25%",
+      "35%"
+     ],
+     "answer": "20%",
+     "accept": [],
+     "hint": "HL has an additional component, so each part weighs less.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kfx5dpa1g7r6",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which approach best justifies choosing an extract from a work in translation?",
+     "options": [
+      "Explain how its language and structure present the global issue, while noting it is a translation",
+      "Avoid discussing language because it was translated",
+      "Focus only on the translator's life",
+      "Retell the plot of the extract"
+     ],
+     "answer": "Explain how its language and structure present the global issue, while noting it is a translation",
+     "accept": [],
+     "hint": "You can still analyse choices in the text.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13cpyhh1b2hrnt",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A strong oral moves between the two extracts by…",
+     "options": [
+      "comparing how each writer presents the same aspect of the issue",
+      "describing one work fully and then the other",
+      "listing quotations without comment",
+      "giving a personal story"
+     ],
+     "answer": "comparing how each writer presents the same aspect of the issue",
+     "accept": [],
+     "hint": "Look for connections and contrasts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oxlh4vv0ajl7",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Propose a global issue for the oral and explain why it allows meaningful analysis of both a work in English and a work in translation.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Show the issue is broad enough, and name the kind of authorial choices each extract offers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1euk5tw6vqrir",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Justify the choice of one extract for the individual oral, explaining why it is a better choice than another passage from the same work.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare density of techniques and relevance to the global issue.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-sl": {
+   "topic": "Individual oral preparation: choosing extracts",
+   "questions": [
+    {
+     "id": "r1avnjso1g45tyd",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How long is the IB Language A: Literature individual oral in total?",
+     "options": [
+      "15 minutes",
+      "10 minutes",
+      "20 minutes",
+      "30 minutes"
+     ],
+     "answer": "15 minutes",
+     "accept": [],
+     "hint": "It includes a presentation and teacher questions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj9a7cg5lq4by",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How is the 15 minutes of the individual oral divided?",
+     "options": [
+      "10 minutes of presentation, 5 minutes of teacher questions",
+      "5 minutes of presentation, 10 minutes of questions",
+      "15 minutes of presentation with no questions",
+      "7 minutes each, plus 1 minute of reading"
+     ],
+     "answer": "10 minutes of presentation, 5 minutes of teacher questions",
+     "accept": [],
+     "hint": "The candidate speaks first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq3lh8wzg3ed",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which two works does the individual oral require?",
+     "options": [
+      "One originally written in the language studied and one studied in translation",
+      "Two works by the same author",
+      "Two poems from the same collection",
+      "Any two non-literary texts"
+     ],
+     "answer": "One originally written in the language studied and one studied in translation",
+     "accept": [],
+     "hint": "Think about language and translation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrjidh7kz2d84",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is the maximum length of each extract used in the individual oral?",
+     "options": [
+      "About 40 lines",
+      "About 10 lines",
+      "About 100 lines",
+      "A whole chapter"
+     ],
+     "answer": "About 40 lines",
+     "accept": [],
+     "hint": "Enough for close analysis, but not a whole section.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn8etxgse036j",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What must connect both extracts in the individual oral? (two words)",
+     "options": [],
+     "answer": "global issue",
+     "accept": [
+      "a global issue",
+      "the global issue"
+     ],
+     "hint": "It has local relevance and wide, transnational significance.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e506ki16ianki",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which of these is one of the five fields of inquiry suggested for global issues?",
+     "options": [
+      "Politics, power and justice",
+      "Mathematics and logic",
+      "Sport and leisure",
+      "Grammar and syntax"
+     ],
+     "answer": "Politics, power and justice",
+     "accept": [],
+     "hint": "They are broad areas of human concern.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1htlb9r1p3igtk",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is the best example of a global issue for the oral?",
+     "options": [
+      "The way the powerful silence those who question authority",
+      "A character called Ana",
+      "The novel's chapter structure",
+      "The author's date of birth"
+     ],
+     "answer": "The way the powerful silence those who question authority",
+     "accept": [],
+     "hint": "It should be a broad issue, not a single detail.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8tr3cf455e1w",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A good extract for the oral is one that…",
+     "options": [
+      "shows the global issue clearly through rich authorial choices",
+      "contains the most dialogue",
+      "is the shortest passage in the book",
+      "has no connection to the rest of the work"
+     ],
+     "answer": "shows the global issue clearly through rich authorial choices",
+     "accept": [],
+     "hint": "You need material for detailed analysis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pwd4usfx1w4t",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Besides the extracts, what else should the candidate refer to?",
+     "options": [
+      "The work as a whole",
+      "Only the extracts, nothing else",
+      "The author's personal letters",
+      "Film adaptations of the work"
+     ],
+     "answer": "The work as a whole",
+     "accept": [],
+     "hint": "Show how the extract fits the bigger picture.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e420bi34s1f9",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which criterion assesses how well the oral is structured and stays on topic?",
+     "options": [
+      "Focus and organization",
+      "Language",
+      "Knowledge and understanding",
+      "Analysis and evaluation"
+     ],
+     "answer": "Focus and organization",
+     "accept": [],
+     "hint": "Think of a clear line of argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhlxwv8hjxbx6",
+     "subject": "en_lit",
+     "type": "num",
+     "q": "Each of the four assessment criteria for the individual oral is marked out of 10. What is the maximum total mark?",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "Multiply the number of criteria by the marks for each.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh4whf815btfop",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What percentage of the final grade is the individual oral worth at SL?",
+     "options": [
+      "30%",
+      "20%",
+      "25%",
+      "40%"
+     ],
+     "answer": "30%",
+     "accept": [],
+     "hint": "SL has fewer components than HL.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsg1rtw10jy25y",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Before choosing extracts, which step is most helpful?",
+     "options": [
+      "Decide on the global issue and find where it appears in both works",
+      "Pick the two shortest passages",
+      "Choose passages with the most characters",
+      "Memorise the whole work"
+     ],
+     "answer": "Decide on the global issue and find where it appears in both works",
+     "accept": [],
+     "hint": "Start from the link between the works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lyy5921i1xxur",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which opening sentence best suits an individual oral?",
+     "options": [
+      "Both extracts explore how society treats people who refuse to conform",
+      "This book is very long and interesting",
+      "I chose these texts because I had to",
+      "The author was born in a big city"
+     ],
+     "answer": "Both extracts explore how society treats people who refuse to conform",
+     "accept": [],
+     "hint": "It introduces the global issue and both works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11it85a12wqkuc",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain why it is important to refer to the work as a whole, not just the extract, in the individual oral.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about context and showing wider understanding.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xxg0uj10adyo5",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Describe two features you would look for when choosing a 40-line extract for the oral.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the global issue and literary techniques.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre-hl": {
+   "topic": "Cinema and bande dessinée — HL: No et moi, symbols and ending",
+   "questions": [
+    {
+     "id": "r1ocec8r1vhqlu8",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'the cinema'.",
+     "options": [],
+     "answer": "le cinéma",
+     "accept": [
+      "cinéma",
+      "le cinema"
+     ],
+     "hint": "It is masculine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrsxxdb14s48tb",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct translation of 'comic book' (the French art form).",
+     "options": [
+      "la bande dessinée",
+      "le dessin animé",
+      "le roman policier",
+      "la série télé"
+     ],
+     "answer": "la bande dessinée",
+     "accept": [],
+     "hint": "Often shortened to 'BD'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10mcoj91pqgglk",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct meaning of 'un dessin animé'.",
+     "options": [
+      "a cartoon / animated film",
+      "a comic strip",
+      "a documentary",
+      "a horror film"
+     ],
+     "answer": "a cartoon / animated film",
+     "accept": [],
+     "hint": "'Animé' means 'brought to life'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnv14hd13p2z2d",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Astérix and his friends live in a village that resists which people?",
+     "options": [
+      "Les Romains",
+      "Les Vikings",
+      "Les Anglais",
+      "Les Pirates"
+     ],
+     "answer": "Les Romains",
+     "accept": [],
+     "hint": "The stories are set in ancient Gaul.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16qkzomlnsrsy",
+     "subject": "fre",
+     "type": "mc",
+     "q": "In the Astérix stories, what gives the villagers their super strength?",
+     "options": [
+      "la potion magique",
+      "le pain magique",
+      "l'épée magique",
+      "le chapeau magique"
+     ],
+     "answer": "la potion magique",
+     "accept": [],
+     "hint": "The druid prepares it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riwz2yn1r2f75h",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Tintin's job in the comics is…",
+     "options": [
+      "reporter",
+      "médecin",
+      "policier",
+      "professeur"
+     ],
+     "answer": "reporter",
+     "accept": [],
+     "hint": "He investigates stories around the world.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10vsags1lgqoor",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: « Je préfère les comédies ___ films d'horreur. »",
+     "options": [
+      "aux",
+      "que les",
+      "de les",
+      "à les"
+     ],
+     "answer": "aux",
+     "accept": [],
+     "hint": "Préférer A à B; à + les = ?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dqj4ek1b0h4z9",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the best way to recommend a film: « Je te ___ ce film, il est génial ! »",
+     "options": [
+      "recommande",
+      "recommandes",
+      "recommander",
+      "recommandons"
+     ],
+     "answer": "recommande",
+     "accept": [],
+     "hint": "Verb with 'je' in the present tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ch3t3ky8se93",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'the ending' (of a story).",
+     "options": [],
+     "answer": "le dénouement",
+     "accept": [
+      "dénouement",
+      "la fin",
+      "le denouement"
+     ],
+     "hint": "From 'dénouer', to untie.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ovofyrywbpb",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which sentence correctly expresses an opinion?",
+     "options": [
+      "À mon avis, ce film est trop long.",
+      "À mon avis, ce film sont trop long.",
+      "Mon avis, ce film est trop long.",
+      "À mon avis, cette film est trop long."
+     ],
+     "answer": "À mon avis, ce film est trop long.",
+     "accept": [],
+     "hint": "Check agreement: 'film' is masculine singular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rut5wi41e35kgt",
+     "subject": "fre",
+     "type": "mc",
+     "q": "In 'No et moi', what is Lou's school presentation (exposé) about?",
+     "options": [
+      "Les femmes sans abri",
+      "Les animaux en danger",
+      "L'histoire du cinéma",
+      "Les voyages dans l'espace"
+     ],
+     "answer": "Les femmes sans abri",
+     "accept": [],
+     "hint": "It is how she meets No.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryshoa71wk0hot",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Where does Lou first meet No?",
+     "options": [
+      "Dans une gare",
+      "Dans un cinéma",
+      "À la plage",
+      "Dans un musée"
+     ],
+     "answer": "Dans une gare",
+     "accept": [],
+     "hint": "A busy place full of travellers in Paris.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb3rktvu6dybi",
+     "subject": "fre",
+     "type": "mc",
+     "q": "At the end of 'No et moi', what happens to No?",
+     "options": [
+      "Elle part et disparaît de la vie de Lou",
+      "Elle devient professeur",
+      "Elle s'installe définitivement chez Lou",
+      "Elle gagne un prix littéraire"
+     ],
+     "answer": "Elle part et disparaît de la vie de Lou",
+     "accept": [],
+     "hint": "The ending is open and bittersweet.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq1xftz1ei6lxt",
+     "subject": "fre",
+     "type": "mc",
+     "q": "How does Lou's relationship with her mother change by the end of the novel?",
+     "options": [
+      "Elles se rapprochent",
+      "Elles ne se parlent plus",
+      "Sa mère quitte la maison",
+      "Rien ne change"
+     ],
+     "answer": "Elles se rapprochent",
+     "accept": [],
+     "hint": "Her mother slowly comes back to life.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16n01wu12md6kq",
+     "subject": "fre",
+     "type": "open",
+     "q": "En 3–4 phrases, présentez un film ou une bande dessinée que vous aimez et dites pourquoi vous le recommandez.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Utilisez 'Il s'agit de…', 'À mon avis…', 'Je le recommande parce que…'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7p4schaky67k",
+     "subject": "fre",
+     "type": "open",
+     "q": "En 3–5 phrases, expliquez le message du dénouement de 'No et moi'. Est-ce une fin heureuse ou triste, selon vous ?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pensez à ce que Lou apprend et à ce qui change dans sa famille.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
