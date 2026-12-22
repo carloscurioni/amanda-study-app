@@ -2034,6 +2034,2567 @@
      "errors": []
     }
    ]
+  },
+  "fmath": {
+   "topic": "Coordinate geometry of the circle: equation of a circle",
+   "questions": [
+    {
+     "id": "rrrzlgxv4a4nb",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "State the centre of the circle (x − 3)² + (y − 5)² = 16.",
+     "options": [
+      "(3, 5)",
+      "(−3, −5)",
+      "(5, 3)",
+      "(3, −5)"
+     ],
+     "answer": "(3, 5)",
+     "accept": [],
+     "hint": "Compare with (x − a)² + (y − b)² = r².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e95c331sn555c",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the radius of the circle (x − 3)² + (y − 5)² = 16.",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "The right-hand side is r², not r.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3lq3q8deruqq",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "State the centre of the circle (x + 2)² + (y − 7)² = 9.",
+     "options": [
+      "(−2, 7)",
+      "(2, −7)",
+      "(2, 7)",
+      "(−2, −7)"
+     ],
+     "answer": "(−2, 7)",
+     "accept": [],
+     "hint": "x + 2 can be written as x − (−2).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxx0dnr1p8n9mf",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Find the exact radius of the circle (x − 1)² + (y + 4)² = 12. Give your answer in simplest surd form.",
+     "options": [],
+     "answer": "2√3",
+     "accept": [
+      "2sqrt3",
+      "2√(3)"
+     ],
+     "hint": "Simplify √12 by finding a square factor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd29aiy1x2kojz",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Which is the equation of the circle with centre (4, −1) and radius 6?",
+     "options": [
+      "(x − 4)² + (y + 1)² = 36",
+      "(x + 4)² + (y − 1)² = 36",
+      "(x − 4)² + (y + 1)² = 6",
+      "(x − 4)² + (y − 1)² = 36"
+     ],
+     "answer": "(x − 4)² + (y + 1)² = 36",
+     "accept": [],
+     "hint": "Square the radius and watch the signs inside the brackets.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tx3pj414krwas",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Which equation describes a circle centred at the origin with radius 5?",
+     "options": [
+      "x² + y² = 25",
+      "x² + y² = 5",
+      "(x − 5)² + (y − 5)² = 25",
+      "x² + y² = 10"
+     ],
+     "answer": "x² + y² = 25",
+     "accept": [],
+     "hint": "At the origin, a = 0 and b = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzkzgk31dgvl2h",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Complete the square: x² − 6x can be written as",
+     "options": [
+      "(x − 3)² − 9",
+      "(x − 3)² + 9",
+      "(x − 6)² − 36",
+      "(x + 3)² − 9"
+     ],
+     "answer": "(x − 3)² − 9",
+     "accept": [],
+     "hint": "Halve the coefficient of x, then subtract its square.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn70ib426f0c9",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Find the centre of the circle x² + y² − 6x + 4y − 12 = 0.",
+     "options": [
+      "(3, −2)",
+      "(−3, 2)",
+      "(6, −4)",
+      "(−6, 4)"
+     ],
+     "answer": "(3, −2)",
+     "accept": [],
+     "hint": "Complete the square for x and for y separately.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4gf3xs1bkoymu",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the radius of the circle x² + y² − 6x + 4y − 12 = 0.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "After completing the square, collect all the constants on the right-hand side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpcl9g8mweip8",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Find the centre of the circle x² + y² + 8x − 2y + 8 = 0.",
+     "options": [
+      "(−4, 1)",
+      "(4, −1)",
+      "(8, −2)",
+      "(−8, 2)"
+     ],
+     "answer": "(−4, 1)",
+     "accept": [],
+     "hint": "x² + 8x = (x + 4)² − 16.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjtzucgare9ce",
+     "subject": "fmath",
+     "type": "num",
+     "q": "Find the radius of the circle x² + y² + 8x − 2y + 8 = 0.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Add 16 and 1, then subtract 8.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r157ng1yxgn8rq",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "The point (7, 2) lies on a circle with centre (4, −2). What is the equation of the circle?",
+     "options": [
+      "(x − 4)² + (y + 2)² = 25",
+      "(x − 4)² + (y + 2)² = 5",
+      "(x + 4)² + (y − 2)² = 25",
+      "(x − 7)² + (y − 2)² = 25"
+     ],
+     "answer": "(x − 4)² + (y + 2)² = 25",
+     "accept": [],
+     "hint": "The radius is the distance from the centre to the point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4fsldkl0fmhm",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "A diameter of a circle has end points (−1, 3) and (5, 11). What is the centre of the circle?",
+     "options": [
+      "(2, 7)",
+      "(3, 4)",
+      "(6, 8)",
+      "(4, 14)"
+     ],
+     "answer": "(2, 7)",
+     "accept": [],
+     "hint": "The centre is the midpoint of any diameter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3zk9nmtyjl6k",
+     "subject": "fmath",
+     "type": "num",
+     "q": "A diameter of a circle has end points (−1, 3) and (5, 11). Find the radius of the circle.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Find the length of the diameter first, then halve it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtssjyb1igm62k",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "Is the point (1, 1) inside, on or outside the circle (x − 2)² + (y − 3)² = 4?",
+     "options": [
+      "Outside",
+      "Inside",
+      "On the circle"
+     ],
+     "answer": "Outside",
+     "accept": [],
+     "hint": "Compare the squared distance from the centre with r².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "reab837k8qjdv",
+     "subject": "fmath",
+     "type": "open",
+     "q": "Show that the equation x² + y² − 10x + 6y + 30 = 0 represents a circle, and find its centre and its exact radius.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Complete the square in x and y and check that the right-hand side is positive.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "Shopping for clothes: sizes and returns (direct object pronouns)",
+   "questions": [
+    {
+     "id": "rhvf5sf1bpa7qj",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct translation: 'What size are you?' (clothes)",
+     "options": [
+      "Quelle taille faites-vous ?",
+      "Quelle heure est-il ?",
+      "Combien ça coûte ?",
+      "Où est la cabine ?"
+     ],
+     "answer": "Quelle taille faites-vous ?",
+     "accept": [],
+     "hint": "'Taille' is the word for clothes size.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruku5nrghcxfj",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'the fitting room'.",
+     "options": [],
+     "answer": "la cabine d'essayage",
+     "accept": [
+      "cabine d'essayage",
+      "la cabine d’essayage"
+     ],
+     "hint": "It comes from the verb 'essayer', to try on.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16cik2z93bq2h",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does 'Je peux l'essayer ?' mean?",
+     "options": [
+      "Can I try it on?",
+      "Can I return it?",
+      "Can I pay for it?",
+      "Can I buy it?"
+     ],
+     "answer": "Can I try it on?",
+     "accept": [],
+     "hint": "Essayer = to try (on).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11r9yythuquif",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does 'rendre' mean in a shop?",
+     "options": [
+      "to return (an item)",
+      "to try on",
+      "to pay",
+      "to choose"
+     ],
+     "answer": "to return (an item)",
+     "accept": [],
+     "hint": "Think of what you do when a jumper is too small.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rftgotx1bvm51s",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Tu aimes cette robe ? — Oui, je ___ aime.",
+     "options": [
+      "l'",
+      "le",
+      "les",
+      "la"
+     ],
+     "answer": "l'",
+     "accept": [],
+     "hint": "Before a vowel, le and la shorten.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh49rra1kqkj26",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Tu achètes ces chaussures ? — Oui, je ___ achète.",
+     "options": [
+      "les",
+      "la",
+      "le",
+      "lui"
+     ],
+     "answer": "les",
+     "accept": [],
+     "hint": "'Ces chaussures' is plural.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wo2dsdegsgr5",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Tu prends le pantalon noir ? — Oui, je ___ prends.",
+     "options": [
+      "le",
+      "la",
+      "les",
+      "l'"
+     ],
+     "answer": "le",
+     "accept": [],
+     "hint": "'Le pantalon' is masculine singular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ix4am21hlgce9",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct pronoun: Vous essayez la veste ? — Non, je ne ___ essaie pas.",
+     "options": [
+      "l'",
+      "le",
+      "la",
+      "les"
+     ],
+     "answer": "l'",
+     "accept": [],
+     "hint": "'Essaie' begins with a vowel.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzgb9ob18tivqb",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Where does the direct object pronoun go in 'Je vais acheter la chemise' → 'Je vais ___ acheter'?",
+     "options": [
+      "Before the infinitive: Je vais la acheter → Je vais l'acheter",
+      "Before 'vais': Je la vais acheter",
+      "At the end: Je vais acheter la",
+      "After 'acheter': Je vais acheter l'"
+     ],
+     "answer": "Before the infinitive: Je vais la acheter → Je vais l'acheter",
+     "accept": [],
+     "hint": "With aller + infinitive, the pronoun goes in front of the infinitive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qlkaqs1lsg6nl",
+     "subject": "fre",
+     "type": "short",
+     "q": "Rewrite with a pronoun and write the whole sentence: 'Je rends le pull.'",
+     "options": [],
+     "answer": "Je le rends.",
+     "accept": [
+      "Je le rends",
+      "je le rends."
+     ],
+     "hint": "Replace 'le pull' and put the pronoun before the verb.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ljzevmojpeu0",
+     "subject": "fre",
+     "type": "short",
+     "q": "Rewrite with a pronoun and write the whole sentence: 'Elle ne trouve pas les sandales.'",
+     "options": [],
+     "answer": "Elle ne les trouve pas.",
+     "accept": [
+      "Elle ne les trouve pas"
+     ],
+     "hint": "The pronoun goes between 'ne' and the verb.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk65pse1ulr3ys",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which sentence explains a problem with an item?",
+     "options": [
+      "Il y a un trou dans la manche.",
+      "Je voudrais payer par carte.",
+      "Je fais du 38.",
+      "Ça me plaît beaucoup."
+     ],
+     "answer": "Il y a un trou dans la manche.",
+     "accept": [],
+     "hint": "Look for something that is wrong with the clothes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxe3l7i1khf5hm",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What does 'C'est trop serré' mean?",
+     "options": [
+      "It's too tight.",
+      "It's too expensive.",
+      "It's too long.",
+      "It's too big."
+     ],
+     "answer": "It's too tight.",
+     "accept": [],
+     "hint": "Serré is the opposite of large.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhohrou9kmprn",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct past participle agreement: Les chaussures ? Je les ai ___ hier.",
+     "options": [
+      "achetées",
+      "acheté",
+      "achetés",
+      "achetée"
+     ],
+     "answer": "achetées",
+     "accept": [],
+     "hint": "With avoir, the participle agrees with a preceding direct object (here feminine plural).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14283ixu7upia",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two or three sentences in French: you are returning a jumper to a shop. Say what the problem is and what you want.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use 'rendre', describe the problem (taille, couleur, trou) and ask for 'un échange' or 'un remboursement'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vvaupovt3npk",
+     "subject": "fre",
+     "type": "open",
+     "q": "Write two sentences in French about clothes you bought recently, using a direct object pronoun (le, la or les) in the second sentence.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "For example: name the item first, then replace it with the pronoun before the verb.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "geog": {
+   "topic": "Earth's structure and plate boundaries",
+   "questions": [
+    {
+     "id": "r1iv6snt15tn1xt",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is the outermost solid layer of the Earth called?",
+     "options": [
+      "Crust",
+      "Mantle",
+      "Outer core",
+      "Inner core"
+     ],
+     "answer": "Crust",
+     "accept": [],
+     "hint": "It is the thinnest layer, where we live.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ro827cq1cwf86r",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which layer of the Earth is liquid?",
+     "options": [
+      "Outer core",
+      "Inner core",
+      "Crust",
+      "Lithosphere"
+     ],
+     "answer": "Outer core",
+     "accept": [],
+     "hint": "It surrounds the solid centre of the Earth.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re49d45kdq2gm",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why is the inner core solid even though it is extremely hot?",
+     "options": [
+      "The enormous pressure",
+      "It is made of rock",
+      "It is cooler than the crust",
+      "It is surrounded by water"
+     ],
+     "answer": "The enormous pressure",
+     "accept": [],
+     "hint": "Think about the weight of all the layers above it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruyymcy10amag4",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which type of crust is thicker but less dense?",
+     "options": [
+      "Continental crust",
+      "Oceanic crust",
+      "Both are the same",
+      "Neither – crust has no density"
+     ],
+     "answer": "Continental crust",
+     "accept": [],
+     "hint": "This type of crust makes up the land masses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru0c8bzp1erqh",
+     "subject": "geog",
+     "type": "short",
+     "q": "What are the large moving pieces of the Earth's crust called?",
+     "options": [],
+     "answer": "tectonic plates",
+     "accept": [
+      "plates",
+      "tectonic plate"
+     ],
+     "hint": "They move very slowly on top of the mantle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7jtha21s0ylsl",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What is thought to drive the movement of tectonic plates?",
+     "options": [
+      "Convection currents in the mantle",
+      "Ocean tides",
+      "Wind",
+      "The rotation of the Moon"
+     ],
+     "answer": "Convection currents in the mantle",
+     "accept": [],
+     "hint": "Heat from the core makes material in the mantle rise and sink.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tgwp3eeevzqx",
+     "subject": "geog",
+     "type": "mc",
+     "q": "At which type of plate boundary do plates move apart?",
+     "options": [
+      "Divergent",
+      "Convergent",
+      "Conservative",
+      "Collision"
+     ],
+     "answer": "Divergent",
+     "accept": [],
+     "hint": "'Diverge' means to separate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14fdjmmgric6o",
+     "subject": "geog",
+     "type": "mc",
+     "q": "At which type of plate boundary do plates slide past each other?",
+     "options": [
+      "Conservative",
+      "Divergent",
+      "Convergent",
+      "Constructive"
+     ],
+     "answer": "Conservative",
+     "accept": [],
+     "hint": "Crust is neither created nor destroyed here.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r22t5rs1mc2uvv",
+     "subject": "geog",
+     "type": "mc",
+     "q": "When oceanic crust meets continental crust at a convergent boundary, what happens to the oceanic crust?",
+     "options": [
+      "It subducts (sinks) under the continental crust",
+      "It rises above the continental crust",
+      "It stops moving",
+      "It turns into continental crust immediately"
+     ],
+     "answer": "It subducts (sinks) under the continental crust",
+     "accept": [],
+     "hint": "Denser material sinks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rj6e6j1ahj1md",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which feature is formed at a divergent boundary under the ocean?",
+     "options": [
+      "Mid-ocean ridge",
+      "Ocean trench",
+      "Fold mountains",
+      "Delta"
+     ],
+     "answer": "Mid-ocean ridge",
+     "accept": [],
+     "hint": "Magma rises to fill the gap between the plates.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10yspfij92in0",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which feature is formed where two continental plates collide?",
+     "options": [
+      "Fold mountains",
+      "Mid-ocean ridge",
+      "Rift valley under the sea",
+      "Volcanic island chain"
+     ],
+     "answer": "Fold mountains",
+     "accept": [],
+     "hint": "Neither plate subducts easily, so the crust crumples upwards.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n3yzm411sm1u2",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which type of boundary usually has earthquakes but no volcanoes?",
+     "options": [
+      "Conservative",
+      "Divergent",
+      "Convergent (oceanic–continental)",
+      "Hotspot"
+     ],
+     "answer": "Conservative",
+     "accept": [],
+     "hint": "No magma is produced when plates simply slide past each other.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvhvoxj1prj736",
+     "subject": "geog",
+     "type": "short",
+     "q": "What name is given to the zone of frequent earthquakes and volcanoes around the edge of the Pacific Ocean?",
+     "options": [],
+     "answer": "Ring of Fire",
+     "accept": [
+      "the Ring of Fire",
+      "Pacific Ring of Fire"
+     ],
+     "hint": "Its name refers to a circle and to volcanoes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r210h7jcuv5s",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which statement best describes the global distribution of earthquakes and volcanoes?",
+     "options": [
+      "Mostly in narrow belts along plate boundaries",
+      "Spread evenly across the world",
+      "Mostly in the centre of continents",
+      "Only near the Equator"
+     ],
+     "answer": "Mostly in narrow belts along plate boundaries",
+     "accept": [],
+     "hint": "Look at where the plates meet on a map.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrtsqkgui2gzj",
+     "subject": "geog",
+     "type": "open",
+     "q": "Explain why volcanoes form at convergent boundaries where oceanic crust meets continental crust.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention subduction, melting and rising magma.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1spv9p2mtmyfu",
+     "subject": "geog",
+     "type": "open",
+     "q": "Describe the differences between the mantle and the core.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare state (solid/liquid), composition and temperature.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "hist": {
+   "topic": "Hitler and the early Nazi Party; the Munich Putsch",
+   "questions": [
+    {
+     "id": "rb6s4yc8uyqvo",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What did the letters NSDAP stand for in English?",
+     "options": [
+      "National Socialist German Workers' Party",
+      "National Social Democratic Army Party",
+      "New Socialist German Armed Party",
+      "National Security of the German Army Party"
+     ],
+     "answer": "National Socialist German Workers' Party",
+     "accept": [],
+     "hint": "The party grew out of the German Workers' Party (DAP).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxvf8m5ku3xxz",
+     "subject": "hist",
+     "type": "num",
+     "q": "In which year did Hitler join the German Workers' Party (DAP)?",
+     "options": [],
+     "answer": "1919",
+     "accept": [],
+     "hint": "It was the year the Treaty of Versailles was signed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8nl34scyg70z",
+     "subject": "hist",
+     "type": "mc",
+     "q": "In which city was the German Workers' Party founded?",
+     "options": [
+      "Munich",
+      "Berlin",
+      "Hamburg",
+      "Weimar"
+     ],
+     "answer": "Munich",
+     "accept": [],
+     "hint": "It is the capital of Bavaria.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jxtlam1eu22zg",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which of these was a demand of the Twenty-Five Point Programme (1920)?",
+     "options": [
+      "Abolition of the Treaty of Versailles",
+      "Joining the League of Nations immediately",
+      "Keeping the Weimar Constitution unchanged",
+      "Giving more land to France"
+     ],
+     "answer": "Abolition of the Treaty of Versailles",
+     "accept": [],
+     "hint": "The Nazis blamed Germany's problems on the peace settlement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dz9353v193nk",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What was the SA?",
+     "options": [
+      "The Nazi Party's paramilitary 'Stormtroopers'",
+      "The German national army",
+      "A Weimar political party",
+      "A trade union"
+     ],
+     "answer": "The Nazi Party's paramilitary 'Stormtroopers'",
+     "accept": [],
+     "hint": "They were also known as the 'Brownshirts'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r22en0f1d7onzk",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which of these was a role of the SA in the early 1920s?",
+     "options": [
+      "Protecting Nazi meetings and disrupting opponents' meetings",
+      "Collecting taxes for the government",
+      "Writing the party newspaper",
+      "Running the Reichstag"
+     ],
+     "answer": "Protecting Nazi meetings and disrupting opponents' meetings",
+     "accept": [],
+     "hint": "Think about why a party would want its own uniformed force.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx3etbgczuf6q",
+     "subject": "hist",
+     "type": "mc",
+     "q": "When did the Munich Putsch take place?",
+     "options": [
+      "November 1923",
+      "January 1919",
+      "October 1929",
+      "January 1933"
+     ],
+     "answer": "November 1923",
+     "accept": [],
+     "hint": "It happened during the year of hyperinflation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri3dgb81y17sg4",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Where did the Munich Putsch begin?",
+     "options": [
+      "In a beer hall",
+      "In the Reichstag",
+      "At a railway station",
+      "In a newspaper office"
+     ],
+     "answer": "In a beer hall",
+     "accept": [],
+     "hint": "Nazis interrupted a political meeting held in a large Munich venue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4547r117so2w2",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which First World War general supported Hitler in the Munich Putsch?",
+     "options": [
+      "Ludendorff",
+      "Stresemann",
+      "Ebert",
+      "Kapp"
+     ],
+     "answer": "Ludendorff",
+     "accept": [],
+     "hint": "He had been a leading army commander during the war.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pgct5hfc0aze",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Why did Hitler think 1923 was a good moment to attempt a putsch?",
+     "options": [
+      "Hyperinflation and the Ruhr occupation had made the government very unpopular",
+      "The economy was booming",
+      "Germany had just joined the League of Nations",
+      "The Nazis had won a majority in the Reichstag"
+     ],
+     "answer": "Hyperinflation and the Ruhr occupation had made the government very unpopular",
+     "accept": [],
+     "hint": "Think about the crises Germany faced that year.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjxcex110b9twi",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What happened to the Munich Putsch?",
+     "options": [
+      "It was put down by armed police and failed",
+      "It succeeded and the Nazis took over Bavaria",
+      "The army joined it",
+      "It was cancelled before it started"
+     ],
+     "answer": "It was put down by armed police and failed",
+     "accept": [],
+     "hint": "Shots were fired in the streets the next day.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g9j7em19juy14",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What sentence did Hitler receive after his trial in 1924?",
+     "options": [
+      "Five years in prison, of which he served about nine months",
+      "Life imprisonment",
+      "He was found not guilty",
+      "Execution, later cancelled"
+     ],
+     "answer": "Five years in prison, of which he served about nine months",
+     "accept": [],
+     "hint": "The judges were sympathetic to him.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmq28bh1uoxtqq",
+     "subject": "hist",
+     "type": "short",
+     "q": "What was the title of the book Hitler wrote while in prison?",
+     "options": [],
+     "answer": "Mein Kampf",
+     "accept": [
+      "Mein Kampf (My Struggle)"
+     ],
+     "hint": "Its title means 'My Struggle'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kdpd9f19eavyl",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which idea was set out in Mein Kampf?",
+     "options": [
+      "Lebensraum – 'living space' for Germans in the East",
+      "Support for the Weimar democracy",
+      "Friendship with all European nations",
+      "Equal rights for all ethnic groups"
+     ],
+     "answer": "Lebensraum – 'living space' for Germans in the East",
+     "accept": [],
+     "hint": "The book described expanding German territory.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qmjxc71br9977",
+     "subject": "hist",
+     "type": "open",
+     "q": "Explain one way in which the Munich Putsch helped Hitler in the long term.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the trial publicity and the change of strategy afterwards.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcgfzdcjc735c",
+     "subject": "hist",
+     "type": "open",
+     "q": "Explain why the failure of the Munich Putsch led Hitler to change his strategy for gaining power.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider elections versus armed revolt.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math": {
+   "topic": "Similarity and congruence; areas and volumes of similar shapes",
+   "questions": [
+    {
+     "id": "r6tqh7vfdou0e",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which conditions prove that two triangles are congruent?",
+     "options": [
+      "SSS, SAS, ASA and RHS",
+      "AAA only",
+      "SSA only",
+      "Any two equal sides"
+     ],
+     "answer": "SSS, SAS, ASA and RHS",
+     "accept": [],
+     "hint": "Remember the four standard conditions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmncxr7jv2qkv",
+     "subject": "math",
+     "type": "mc",
+     "q": "Why is AAA not a condition for congruence?",
+     "options": [
+      "Triangles with equal angles can be different sizes",
+      "Triangles cannot have three equal angles",
+      "It only works for right-angled triangles",
+      "Angles cannot be measured accurately"
+     ],
+     "answer": "Triangles with equal angles can be different sizes",
+     "accept": [],
+     "hint": "AAA proves similarity, not congruence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k1erz5m76x90",
+     "subject": "math",
+     "type": "mc",
+     "q": "What does 'RHS' stand for in congruence?",
+     "options": [
+      "Right angle, Hypotenuse, Side",
+      "Radius, Height, Side",
+      "Right, Half, Side",
+      "Rotation, Height, Symmetry"
+     ],
+     "answer": "Right angle, Hypotenuse, Side",
+     "accept": [],
+     "hint": "It is used only for right-angled triangles.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpwb901b848o0",
+     "subject": "math",
+     "type": "mc",
+     "q": "Two shapes are similar. What must be true?",
+     "options": [
+      "Corresponding angles are equal and sides are in the same ratio",
+      "They are exactly the same size",
+      "Only one pair of sides is equal",
+      "Their areas are equal"
+     ],
+     "answer": "Corresponding angles are equal and sides are in the same ratio",
+     "accept": [],
+     "hint": "One is an enlargement of the other.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p274671rtfmb",
+     "subject": "math",
+     "type": "num",
+     "q": "Triangle A has sides 3 cm, 4 cm and 5 cm. Triangle B is similar with longest side 15 cm. Find the shortest side of triangle B, in cm.",
+     "options": [],
+     "answer": "9",
+     "accept": [],
+     "hint": "Find the scale factor using the longest sides.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14pa84x1trth9g",
+     "subject": "math",
+     "type": "num",
+     "q": "Two similar rectangles have lengths 6 cm and 18 cm. What is the length scale factor?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Divide the larger length by the smaller.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry9wzv9178j443",
+     "subject": "math",
+     "type": "num",
+     "q": "Two similar shapes have a length scale factor of 3. By what factor is the area multiplied?",
+     "options": [],
+     "answer": "9",
+     "accept": [],
+     "hint": "Area factor = (length factor)².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rao0bv4c1ips3",
+     "subject": "math",
+     "type": "num",
+     "q": "Two similar solids have a length scale factor of 2. By what factor is the volume multiplied?",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Volume factor = (length factor)³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s5tjnpej36hi",
+     "subject": "math",
+     "type": "num",
+     "q": "A shape has area 12 cm². It is enlarged by length scale factor 4. Find the area of the enlarged shape, in cm².",
+     "options": [],
+     "answer": "192",
+     "accept": [],
+     "hint": "Multiply by the square of the scale factor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb4j6c15w9e5o",
+     "subject": "math",
+     "type": "num",
+     "q": "Two similar cylinders have heights 5 cm and 10 cm. The smaller has volume 40 cm³. Find the volume of the larger, in cm³.",
+     "options": [],
+     "answer": "320",
+     "accept": [],
+     "hint": "Length factor 2, so volume factor is 2³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgv45qk6osqaz",
+     "subject": "math",
+     "type": "num",
+     "q": "Two similar shapes have areas 25 cm² and 100 cm². Find the length scale factor.",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Take the square root of the area factor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5qoya51hx7z3i",
+     "subject": "math",
+     "type": "num",
+     "q": "Two similar solids have volumes 27 cm³ and 125 cm³. The smaller has height 6 cm. Find the height of the larger, in cm.",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Length factor = cube root of the volume factor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1upnsiyrk1qk",
+     "subject": "math",
+     "type": "num",
+     "q": "Two similar jugs have surface areas 80 cm² and 180 cm². The smaller holds 400 ml. How many ml does the larger hold?",
+     "options": [],
+     "answer": "1350",
+     "accept": [],
+     "hint": "Area factor 9/4 gives length factor 3/2; then cube it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ner8g01gn675d",
+     "subject": "math",
+     "type": "num",
+     "q": "A model car is made with a scale of 1 : 20. The model's windscreen has area 15 cm². Find the area of the real windscreen, in cm².",
+     "options": [],
+     "answer": "6000",
+     "accept": [],
+     "hint": "Areas scale by 20².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15n9ilp1bdg6gr",
+     "subject": "math",
+     "type": "open",
+     "q": "Triangles PQR and XYZ have PQ = XY, QR = YZ and angle PQR = angle XYZ. State whether the triangles are congruent and give the reason.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Check which condition uses two sides and the angle between them.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16raf0s2ywn4",
+     "subject": "math",
+     "type": "open",
+     "q": "A statue is 2 m tall and its model is 20 cm tall. The model has mass 0.5 kg and is made of the same material. Explain how to find the mass of the statue, and find it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mass is proportional to volume, so use the cube of the length factor.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys": {
+   "topic": "Conduction and convection",
+   "questions": [
+    {
+     "id": "rt2433217lfnhq",
+     "subject": "phys",
+     "type": "mc",
+     "q": "How is thermal energy transferred by conduction?",
+     "options": [
+      "By vibrating particles passing energy to neighbouring particles",
+      "By the movement of a whole fluid",
+      "By electromagnetic waves only",
+      "By sound waves"
+     ],
+     "answer": "By vibrating particles passing energy to neighbouring particles",
+     "accept": [],
+     "hint": "Think about particles that are close together in a solid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10okbqmkd3nvg",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In which state of matter is conduction most effective?",
+     "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Vacuum"
+     ],
+     "answer": "Solid",
+     "accept": [],
+     "hint": "Particles are closest together in this state.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ufau19r34bcp",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why are metals much better thermal conductors than most non-metals?",
+     "options": [
+      "They contain free (delocalised) electrons",
+      "Their atoms are bigger",
+      "They are always shiny",
+      "They contain air pockets"
+     ],
+     "answer": "They contain free (delocalised) electrons",
+     "accept": [],
+     "hint": "Something in metals can move through the whole structure carrying energy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtt4fzp1cvg57",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which material is the best thermal insulator?",
+     "options": [
+      "Air trapped in foam",
+      "Copper",
+      "Aluminium",
+      "Iron"
+     ],
+     "answer": "Air trapped in foam",
+     "accept": [],
+     "hint": "Gases are poor conductors, especially when they cannot move.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh6bzu01mxy7rf",
+     "subject": "phys",
+     "type": "short",
+     "q": "What word describes a material that is a poor conductor of thermal energy?",
+     "options": [],
+     "answer": "insulator",
+     "accept": [
+      "thermal insulator",
+      "an insulator"
+     ],
+     "hint": "Such materials are used in winter coats.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16lajxh1gxouhr",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why does a metal spoon feel colder than a wooden spoon at the same temperature?",
+     "options": [
+      "Metal conducts energy away from your hand faster",
+      "Metal is at a lower temperature",
+      "Wood produces its own heat",
+      "Metal absorbs light"
+     ],
+     "answer": "Metal conducts energy away from your hand faster",
+     "accept": [],
+     "hint": "Both spoons are at room temperature.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11hmxipjr6v6g",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Convection can occur in:",
+     "options": [
+      "Liquids and gases",
+      "Solids only",
+      "Solids and liquids",
+      "A vacuum"
+     ],
+     "answer": "Liquids and gases",
+     "accept": [],
+     "hint": "The particles must be free to move from place to place.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5tczajve7q6r",
+     "subject": "phys",
+     "type": "mc",
+     "q": "When part of a fluid is heated, what happens to its density?",
+     "options": [
+      "It decreases, so the fluid rises",
+      "It increases, so the fluid sinks",
+      "It stays the same",
+      "It becomes zero"
+     ],
+     "answer": "It decreases, so the fluid rises",
+     "accept": [],
+     "hint": "Heated particles move faster and spread out.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dsj2om9ycn9o",
+     "subject": "phys",
+     "type": "short",
+     "q": "What is the name of the circular flow set up when a fluid is heated from below?",
+     "options": [],
+     "answer": "convection current",
+     "accept": [
+      "a convection current",
+      "convection currents"
+     ],
+     "hint": "Warm fluid rises, cools and sinks again.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmtujwp19ev7sb",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why is the heating element of an electric kettle placed at the bottom?",
+     "options": [
+      "So that heated water rises and sets up convection currents",
+      "Because hot water sinks",
+      "To stop conduction",
+      "To make the kettle lighter"
+     ],
+     "answer": "So that heated water rises and sets up convection currents",
+     "accept": [],
+     "hint": "Think about which way warm water moves.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg5vf59108ufx9",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why is a freezer compartment often placed at the top of an old-style fridge?",
+     "options": [
+      "Cold air sinks and sets up a convection current",
+      "Cold air rises",
+      "It stops conduction",
+      "It is easier to reach"
+     ],
+     "answer": "Cold air sinks and sets up a convection current",
+     "accept": [],
+     "hint": "Cooled air becomes denser.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qpg1c1zixwjp",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In an experiment, rods of copper, steel, glass and wood are heated at one end. Wax at the other end melts first on which rod?",
+     "options": [
+      "Copper",
+      "Steel",
+      "Glass",
+      "Wood"
+     ],
+     "answer": "Copper",
+     "accept": [],
+     "hint": "The best conductor transfers energy fastest.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ab3io2ypio4o",
+     "subject": "phys",
+     "type": "mc",
+     "q": "To make the rod experiment a fair test, which variable should be kept the same?",
+     "options": [
+      "The length and thickness of each rod",
+      "The material of each rod",
+      "The time the wax takes to melt",
+      "The colour of the wax only"
+     ],
+     "answer": "The length and thickness of each rod",
+     "accept": [],
+     "hint": "Only the material should change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r161kak6qv94rw",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why can convection not happen in a vacuum?",
+     "options": [
+      "There are no particles to move",
+      "It is too cold",
+      "Light cannot pass through it",
+      "The pressure is too high"
+     ],
+     "answer": "There are no particles to move",
+     "accept": [],
+     "hint": "Convection needs a fluid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h40los17vysf9",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain, in terms of particles, how a convection current forms in a pan of water heated from below.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention energy, particle spacing, density, rising and sinking.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13yqgdeiq0keh",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain why a double-glazed window with a thin gap of trapped gas reduces energy loss by conduction and convection.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider how well gas conducts and why the gap is narrow.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych": {
+   "topic": "Core study: Iorio et al. (2020) — dreams and trauma",
+   "questions": [
+    {
+     "id": "rj1s2nabt9uux",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In which country was the Iorio et al. (2020) study carried out?",
+     "options": [
+      "Italy",
+      "the United Kingdom",
+      "the USA",
+      "Brazil"
+     ],
+     "answer": "Italy",
+     "accept": [],
+     "hint": "The country had one of the first national lockdowns in Europe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rj5q26vjgam3",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What real-world event provided the context for Iorio et al. (2020)?",
+     "options": [
+      "The COVID-19 pandemic lockdown",
+      "A major earthquake",
+      "A war",
+      "A financial crisis"
+     ],
+     "answer": "The COVID-19 pandemic lockdown",
+     "accept": [],
+     "hint": "It happened in early 2020.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ujk2wc1gz1bac",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What was the main aim of Iorio et al. (2020)?",
+     "options": [
+      "To investigate how the pandemic affected people's sleep and dreams",
+      "To test a new sleeping pill",
+      "To measure IQ during lockdown",
+      "To study memory for faces"
+     ],
+     "answer": "To investigate how the pandemic affected people's sleep and dreams",
+     "accept": [],
+     "hint": "Look at the key words of the study: dreams and trauma.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r88klfd1maswd7",
+     "subject": "psych",
+     "type": "mc",
+     "q": "How were data collected in Iorio et al. (2020)?",
+     "options": [
+      "An online questionnaire including a dream report",
+      "Brain scans in a sleep lab",
+      "Face-to-face interviews in hospitals",
+      "Observation of people sleeping"
+     ],
+     "answer": "An online questionnaire including a dream report",
+     "accept": [],
+     "hint": "Lockdown meant researchers could not meet participants.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vctncu1nexsjd",
+     "subject": "psych",
+     "type": "num",
+     "q": "Approximately how many Italian participants took part in Iorio et al. (2020)? (whole number)",
+     "options": [],
+     "answer": "796",
+     "accept": [],
+     "hint": "The sample was just under 800 people.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k085dk17ft1oa",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The study is described as 'quali-quantitative'. What does this mean?",
+     "options": [
+      "It collected both qualitative and quantitative data",
+      "It used only numbers",
+      "It used only interviews",
+      "It was an experiment with a control group"
+     ],
+     "answer": "It collected both qualitative and quantitative data",
+     "accept": [],
+     "hint": "The word combines two types of data.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj2n3mk1w1ji1h",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What is a 'dream report'?",
+     "options": [
+      "A participant's written description of a dream they had",
+      "A doctor's diagnosis of a sleep disorder",
+      "A brain scan taken during sleep",
+      "A diary of daily activities"
+     ],
+     "answer": "A participant's written description of a dream they had",
+     "accept": [],
+     "hint": "Participants wrote it themselves.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxl6jq7103sd00",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a typical finding of Iorio et al. (2020)?",
+     "options": [
+      "Many dreams contained references to the pandemic and negative emotions",
+      "Dreams became more positive during lockdown",
+      "People stopped dreaming completely",
+      "Sleep quality improved for everyone"
+     ],
+     "answer": "Many dreams contained references to the pandemic and negative emotions",
+     "accept": [],
+     "hint": "Think about how a stressful event might show up at night.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzcune1vbc1cd",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The findings support the idea that dreams reflect our waking concerns. What is this idea called?",
+     "options": [
+      "The continuity hypothesis",
+      "The levels of processing model",
+      "Operant conditioning",
+      "The multi-store model"
+     ],
+     "answer": "The continuity hypothesis",
+     "accept": [],
+     "hint": "Dreams 'continue' daytime experience.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdjnynq1t30vun",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a weakness of using self-report questionnaires to study dreams?",
+     "options": [
+      "Participants may not remember their dreams accurately",
+      "They are always too expensive",
+      "They give no data at all",
+      "Participants are observed directly"
+     ],
+     "answer": "Participants may not remember their dreams accurately",
+     "accept": [],
+     "hint": "Dreams fade quickly after waking.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1alht3y5u8mm0",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a strength of collecting data online in this study?",
+     "options": [
+      "A large sample could be reached safely during lockdown",
+      "Researchers could control the sleeping environment",
+      "It removed all bias",
+      "It allowed brain activity to be measured"
+     ],
+     "answer": "A large sample could be reached safely during lockdown",
+     "accept": [],
+     "hint": "Think about the restrictions at the time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwp570ksb84l8",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why might the sample limit generalisability?",
+     "options": [
+      "Only people with internet access who chose to respond took part",
+      "The sample was too large",
+      "Everyone was a sleep expert",
+      "It included people from every country"
+     ],
+     "answer": "Only people with internet access who chose to respond took part",
+     "accept": [],
+     "hint": "Consider who volunteers for an online survey.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oddue05iujxx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which ethical issue is most relevant when asking people about dreams during a traumatic event?",
+     "options": [
+      "Risk of psychological distress",
+      "Physical harm from equipment",
+      "Deception about the aim",
+      "Use of animals"
+     ],
+     "answer": "Risk of psychological distress",
+     "accept": [],
+     "hint": "Recalling worrying dreams can be upsetting.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rev0d5kbo2rsy",
+     "subject": "psych",
+     "type": "short",
+     "q": "What ethical guideline is met by keeping participants' names out of the data?",
+     "options": [],
+     "answer": "confidentiality",
+     "accept": [
+      "anonymity"
+     ],
+     "hint": "It protects participants' identities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6o562o17f985l",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate the use of dream reports as a method of measuring the effect of trauma on dreams.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Give a strength (rich qualitative data) and a weakness (recall, subjectivity), with reasons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12ftxwp7c891a",
+     "subject": "psych",
+     "type": "open",
+     "q": "Describe the procedure of Iorio et al. (2020).",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Include who took part, when, how data were collected and what was measured.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Coesão textual: referencial e sequencial",
+   "questions": [
+    {
+     "id": "r3yetxhph9ocy",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é coesão textual?",
+     "options": [
+      "A ligação entre as partes do texto por meio de palavras e expressões",
+      "O assunto principal do texto",
+      "A quantidade de parágrafos",
+      "A pontuação usada no título"
+     ],
+     "answer": "A ligação entre as partes do texto por meio de palavras e expressões",
+     "accept": [],
+     "hint": "Pense nos 'fios' que amarram as frases.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbh3dy61993ex",
+     "subject": "pt",
+     "type": "mc",
+     "q": "A coesão que retoma ou antecipa termos do texto chama-se:",
+     "options": [
+      "referencial",
+      "sequencial",
+      "semântica",
+      "fonética"
+     ],
+     "answer": "referencial",
+     "accept": [],
+     "hint": "Ela faz referência a algo já dito ou que será dito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cehopq8mq7vh",
+     "subject": "pt",
+     "type": "mc",
+     "q": "A coesão que encadeia as ideias e indica relações de tempo, causa, oposição etc. chama-se:",
+     "options": [
+      "sequencial",
+      "referencial",
+      "lexical apenas",
+      "ortográfica"
+     ],
+     "answer": "sequencial",
+     "accept": [],
+     "hint": "Ela organiza a sequência do texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18tkwzv1kntvzt",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Mariana comprou um livro. Ela o leu em dois dias.\", a palavra \"o\" retoma:",
+     "options": [
+      "um livro",
+      "Mariana",
+      "dois dias",
+      "comprou"
+     ],
+     "answer": "um livro",
+     "accept": [],
+     "hint": "Pergunte: ela leu o quê?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16ulo531dsykne",
+     "subject": "pt",
+     "type": "short",
+     "q": "Na frase \"Os alunos chegaram cedo. Eles queriam bons lugares.\", qual pronome retoma \"Os alunos\"?",
+     "options": [],
+     "answer": "Eles",
+     "accept": [
+      "eles"
+     ],
+     "hint": "Procure o pronome pessoal na segunda frase.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1puph6m1h5qehu",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Quando um termo retoma algo que já apareceu antes no texto, temos uma:",
+     "options": [
+      "anáfora",
+      "catáfora",
+      "metáfora",
+      "elipse de verbo"
+     ],
+     "answer": "anáfora",
+     "accept": [],
+     "hint": "O prefixo 'ana-' indica 'para trás'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18uu07y5of04e",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Quando um termo antecipa algo que ainda vai aparecer no texto, temos uma:",
+     "options": [
+      "catáfora",
+      "anáfora",
+      "hipérbole",
+      "onomatopeia"
+     ],
+     "answer": "catáfora",
+     "accept": [],
+     "hint": "A referência aponta 'para frente'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpdg27v1hwvnc9",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Só desejo isto: que você seja feliz.\", o pronome \"isto\" é um caso de:",
+     "options": [
+      "catáfora",
+      "anáfora",
+      "coesão sequencial",
+      "pleonasmo"
+     ],
+     "answer": "catáfora",
+     "accept": [],
+     "hint": "O conteúdo de 'isto' vem depois dos dois-pontos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ydp05jwppxhn",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"O cachorro latiu a noite toda. O animal estava assustado.\", a expressão \"O animal\" é um exemplo de retomada por:",
+     "options": [
+      "hiperônimo",
+      "antônimo",
+      "homônimo",
+      "neologismo"
+     ],
+     "answer": "hiperônimo",
+     "accept": [],
+     "hint": "É uma palavra de sentido mais geral.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1303dtc1kh3uka",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Chegamos à praia e ___ ficamos até o pôr do sol.\", qual palavra completa a frase retomando \"praia\"?",
+     "options": [
+      "lá",
+      "quando",
+      "porém",
+      "cujo"
+     ],
+     "answer": "lá",
+     "accept": [],
+     "hint": "Procure um advérbio de lugar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rumagtg1x9qp3j",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Pedro estudou muito. ___, foi aprovado.\", qual conectivo estabelece relação de consequência?",
+     "options": [
+      "Por isso",
+      "Embora",
+      "Mas",
+      "Enquanto"
+     ],
+     "answer": "Por isso",
+     "accept": [],
+     "hint": "O segundo fato é resultado do primeiro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rezkwm1dcr7t2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual conectivo indica oposição?",
+     "options": [
+      "entretanto",
+      "portanto",
+      "além disso",
+      "assim que"
+     ],
+     "answer": "entretanto",
+     "accept": [],
+     "hint": "Procure a ideia contrária.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n0iyly105hht4",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Primeiro, lave as mãos; depois, prepare a massa\", as palavras \"primeiro\" e \"depois\" estabelecem coesão:",
+     "options": [
+      "sequencial temporal",
+      "referencial anafórica",
+      "catafórica",
+      "por sinonímia"
+     ],
+     "answer": "sequencial temporal",
+     "accept": [],
+     "hint": "Elas indicam a ordem dos acontecimentos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gvftajo96m0",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual reescrita evita a repetição de forma coesa? \"Lia adotou um gato. O gato é branco.\"",
+     "options": [
+      "Lia adotou um gato, que é branco.",
+      "Lia adotou um gato. O gato gato é branco.",
+      "Lia adotou. É branco o gato um.",
+      "Lia um gato adotou o gato branco."
+     ],
+     "answer": "Lia adotou um gato, que é branco.",
+     "accept": [],
+     "hint": "O pronome relativo pode retomar o termo anterior.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryqe9o21uskdrl",
+     "subject": "pt",
+     "type": "open",
+     "q": "Reescreva o trecho evitando repetições com mecanismos de coesão referencial: \"A cidade cresceu muito. A cidade ganhou novas escolas. Os moradores da cidade estão contentes.\"",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use pronomes, sinônimos ou elipse para retomar 'a cidade'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tu8c961ap1aio",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique, com um exemplo seu, a diferença entre anáfora e catáfora.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense se a palavra aponta para algo já dito ou para algo que ainda vai ser dito.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit": {
+   "topic": "Literatura afro-brasileira: Conceição Evaristo e a escrevivência",
+   "questions": [
+    {
+     "id": "r105g52k1gkznqd",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O termo \"escrevivência\", criado por Conceição Evaristo, junta quais ideias?",
+     "options": [
+      "escrever e viver",
+      "escrever e esquecer",
+      "ler e ouvir",
+      "escrever e vender"
+     ],
+     "answer": "escrever e viver",
+     "accept": [],
+     "hint": "Desmonte a palavra em duas partes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwomox61ubwfr3",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A escrevivência é uma escrita que nasce principalmente:",
+     "options": [
+      "da experiência de vida e da memória, especialmente de mulheres negras",
+      "de regras clássicas de composição",
+      "de traduções de autores europeus",
+      "de manuais técnicos"
+     ],
+     "answer": "da experiência de vida e da memória, especialmente de mulheres negras",
+     "accept": [],
+     "hint": "Pense em quem conta e de onde vêm as histórias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n2qu221a12v5r",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em que estado brasileiro nasceu Conceição Evaristo?",
+     "options": [
+      "Minas Gerais",
+      "Bahia",
+      "Rio Grande do Sul",
+      "Amazonas"
+     ],
+     "answer": "Minas Gerais",
+     "accept": [],
+     "hint": "Ela nasceu em Belo Horizonte.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pfflvd99b2sw",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas obras é um romance de Conceição Evaristo?",
+     "options": [
+      "Ponciá Vicêncio",
+      "Dom Casmurro",
+      "Vidas Secas",
+      "O Cortiço"
+     ],
+     "answer": "Ponciá Vicêncio",
+     "accept": [],
+     "hint": "O título é o nome da protagonista.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk1a0afv9r8xq",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "\"Olhos d'Água\", de Conceição Evaristo, é um livro de:",
+     "options": [
+      "contos",
+      "poemas épicos",
+      "peças de teatro",
+      "crônicas esportivas"
+     ],
+     "answer": "contos",
+     "accept": [],
+     "hint": "Reúne narrativas curtas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3b3bg3qhig9g",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destes livros de Conceição Evaristo reúne histórias de mulheres que contam suas próprias experiências?",
+     "options": [
+      "Insubmissas Lágrimas de Mulheres",
+      "Memórias de um Sargento de Milícias",
+      "Iracema",
+      "A Moreninha"
+     ],
+     "answer": "Insubmissas Lágrimas de Mulheres",
+     "accept": [],
+     "hint": "O título fala de mulheres que não se submetem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lv3sp3nczfwz",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Por que a literatura afro-brasileira é importante para a representatividade?",
+     "options": [
+      "Porque apresenta a perspectiva de pessoas negras como sujeitos da própria história",
+      "Porque fala apenas de fatos do passado europeu",
+      "Porque evita temas sociais",
+      "Porque segue sempre o mesmo modelo de romance"
+     ],
+     "answer": "Porque apresenta a perspectiva de pessoas negras como sujeitos da própria história",
+     "accept": [],
+     "hint": "Pense em quem narra e quem é narrado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13vt2b5kb5hmb",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Na obra de Conceição Evaristo, a memória costuma ser apresentada como:",
+     "options": [
+      "um elo entre gerações e uma forma de resistência",
+      "algo que deve ser apagado",
+      "um tema sem importância",
+      "um recurso apenas cômico"
+     ],
+     "answer": "um elo entre gerações e uma forma de resistência",
+     "accept": [],
+     "hint": "Pense nas avós, mães e filhas das narrativas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rly7av81u6enj7",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destes temas é frequente na obra de Conceição Evaristo?",
+     "options": [
+      "desigualdade social e racial",
+      "viagens espaciais",
+      "vida na corte imperial",
+      "aventuras de cavaleiros medievais"
+     ],
+     "answer": "desigualdade social e racial",
+     "accept": [],
+     "hint": "Pense na realidade das personagens das favelas e periferias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj1wrphd0hygf",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em uma narrativa de escrevivência, a voz que conta a história geralmente:",
+     "options": [
+      "se aproxima da experiência coletiva de sua comunidade",
+      "fala de um ponto de vista distante e neutro",
+      "não tem relação com o vivido",
+      "imita o narrador de romances de cavalaria"
+     ],
+     "answer": "se aproxima da experiência coletiva de sua comunidade",
+     "accept": [],
+     "hint": "A escrita de um 'eu' que carrega um 'nós'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhk7rhc51ffw4",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Que nome se dá à literatura produzida por autores negros que tematiza a experiência negra no Brasil?",
+     "options": [],
+     "answer": "literatura afro-brasileira",
+     "accept": [
+      "afro-brasileira",
+      "literatura negra"
+     ],
+     "hint": "O nome aparece no tema desta semana.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx2cma1143ay84",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual série de antologias, publicada desde 1978, divulgou textos de Conceição Evaristo e de muitos outros autores negros?",
+     "options": [
+      "Cadernos Negros",
+      "Revista de Antropofagia",
+      "Klaxon",
+      "Semana de 22"
+     ],
+     "answer": "Cadernos Negros",
+     "accept": [],
+     "hint": "O nome da série tem a palavra 'negros'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m6gzpg1jfvu8m",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A obra de Conceição Evaristo é marcada por uma linguagem:",
+     "options": [
+      "poética, que une oralidade e lirismo",
+      "exclusivamente técnica",
+      "sempre humorística",
+      "sem imagens ou metáforas"
+     ],
+     "answer": "poética, que une oralidade e lirismo",
+     "accept": [],
+     "hint": "Pense nas histórias contadas de geração em geração.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtautf73ewo6l",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique, com suas palavras, o conceito de escrevivência e por que ele dá voz a experiências historicamente silenciadas.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Ligue escrita, vida, memória e representatividade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwoiaqp13arx53",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Por que a memória é importante para a construção de identidade nas narrativas de Conceição Evaristo? Argumente em 3 a 5 frases.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em ancestralidade, família e resistência.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp5u47r13dtt2t",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Que diferença faz, para o leitor, conhecer uma história narrada por quem a viveu? Responda em 3 a 5 frases.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare um narrador de dentro com um de fora da experiência.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Operadores argumentativos e coesão",
+   "questions": [
+    {
+     "id": "r13y2zqm9z8pyl",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que são operadores argumentativos?",
+     "options": [
+      "Palavras e expressões que orientam o sentido dos argumentos",
+      "Sinais de pontuação no fim do texto",
+      "Os títulos dos parágrafos",
+      "As citações de autores"
+     ],
+     "answer": "Palavras e expressões que orientam o sentido dos argumentos",
+     "accept": [],
+     "hint": "Eles mostram para onde o argumento caminha.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kt7l3u14deypt",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual operador introduz um argumento que soma ao anterior?",
+     "options": [
+      "além disso",
+      "no entanto",
+      "portanto",
+      "embora"
+     ],
+     "answer": "além disso",
+     "accept": [],
+     "hint": "Procure a ideia de acréscimo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmn4bmfjnv9j9",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual operador introduz uma conclusão?",
+     "options": [
+      "portanto",
+      "mas",
+      "visto que",
+      "apesar de"
+     ],
+     "answer": "portanto",
+     "accept": [],
+     "hint": "Ele fecha o raciocínio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzc0dyw127h2bc",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual operador introduz uma ideia contrária?",
+     "options": [
+      "contudo",
+      "ademais",
+      "logo",
+      "já que"
+     ],
+     "answer": "contudo",
+     "accept": [],
+     "hint": "Procure a ideia de oposição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv2uelg1g9fawf",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual operador introduz uma causa ou justificativa?",
+     "options": [
+      "visto que",
+      "todavia",
+      "em suma",
+      "inclusive"
+     ],
+     "answer": "visto que",
+     "accept": [],
+     "hint": "Ele explica o porquê.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13l9oiy1suh2sz",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual operador introduz o argumento mais forte de uma série?",
+     "options": [
+      "até mesmo",
+      "ou seja",
+      "entretanto",
+      "assim"
+     ],
+     "answer": "até mesmo",
+     "accept": [],
+     "hint": "Ele indica o ponto mais alto da escala.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17wcb07z7mezr",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Complete: \"O uso de bicicletas reduz a poluição; ___, melhora a saúde da população.\"",
+     "options": [
+      "além disso",
+      "no entanto",
+      "embora",
+      "porque"
+     ],
+     "answer": "além disso",
+     "accept": [],
+     "hint": "As duas ideias são vantagens.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcunf1d1ateimv",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Complete: \"A tecnologia aproxima pessoas distantes; ___, pode afastar quem está perto.\"",
+     "options": [
+      "por outro lado",
+      "portanto",
+      "inclusive",
+      "ou seja"
+     ],
+     "answer": "por outro lado",
+     "accept": [],
+     "hint": "A segunda ideia contrasta com a primeira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfwmadr1656h3d",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Complete: \"O desperdício de água é grave, ___ os reservatórios estão abaixo do normal.\"",
+     "options": [
+      "uma vez que",
+      "contudo",
+      "em contrapartida",
+      "embora"
+     ],
+     "answer": "uma vez que",
+     "accept": [],
+     "hint": "A segunda parte explica a primeira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r179mb21175xc6d",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual conectivo é mais adequado para iniciar o parágrafo de conclusão de uma dissertação?",
+     "options": [
+      "Diante do exposto,",
+      "Em primeiro lugar,",
+      "Por exemplo,",
+      "Ainda assim,"
+     ],
+     "answer": "Diante do exposto,",
+     "accept": [],
+     "hint": "Ele retoma tudo o que foi dito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d6emg91lahftx",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Em \"Embora o projeto seja caro, ele trará benefícios duradouros\", o operador \"embora\" indica:",
+     "options": [
+      "concessão",
+      "conclusão",
+      "adição",
+      "finalidade"
+     ],
+     "answer": "concessão",
+     "accept": [],
+     "hint": "Reconhece um argumento contrário, mas mantém a tese.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kzp32o1761l0e",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase usa o conectivo de forma INADEQUADA?",
+     "options": [
+      "Choveu muito; portanto, as ruas ficaram secas.",
+      "Choveu muito; por isso, as ruas alagaram.",
+      "Choveu muito; além disso, ventou forte.",
+      "Choveu muito; no entanto, o jogo aconteceu."
+     ],
+     "answer": "Choveu muito; portanto, as ruas ficaram secas.",
+     "accept": [],
+     "hint": "Verifique se a conclusão combina com a causa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4jm17k1jwenzp",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual operador indica explicação ou reformulação de uma ideia?",
+     "options": [
+      "isto é",
+      "porém",
+      "entretanto",
+      "logo"
+     ],
+     "answer": "isto é",
+     "accept": [],
+     "hint": "Ele diz 'a mesma coisa com outras palavras'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrzdhgjefyh92",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Para ligar o 2º parágrafo de desenvolvimento ao 1º, acrescentando um novo argumento, qual expressão é adequada?",
+     "options": [
+      "Ademais,",
+      "Em suma,",
+      "Por conseguinte,",
+      "Todavia,"
+     ],
+     "answer": "Ademais,",
+     "accept": [],
+     "hint": "Procure um operador de adição formal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3ssbq4kgm1p2",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva um período sobre o uso de celulares em sala de aula que contenha um operador de concessão e um de conclusão.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use, por exemplo, 'embora' ou 'apesar de' e 'portanto' ou 'logo'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11w8bubr3nf4y",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Reescreva unindo as frases com operadores argumentativos adequados: \"A leitura amplia o vocabulário. A leitura desenvolve o senso crítico. Muitos jovens leem pouco.\"",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use um operador de adição e outro de oposição.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
