@@ -1013,6 +1013,1027 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Network hardware: NIC, MAC address, IP address and router",
+   "questions": [
+    {
+     "id": "r1i0znyw8s21zb",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What does NIC stand for?",
+     "options": [
+      "Network Interface Card",
+      "Network Internet Connector",
+      "New Internal Cable",
+      "Network Information Code"
+     ],
+     "answer": "Network Interface Card",
+     "accept": [],
+     "hint": "It is a piece of hardware that lets a device join a network.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2tjrwtegn644",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which statement best describes the purpose of a NIC?",
+     "options": [
+      "It allows a device to connect to a network",
+      "It stores the operating system",
+      "It converts analogue sound to digital",
+      "It cools the processor"
+     ],
+     "answer": "It allows a device to connect to a network",
+     "accept": [],
+     "hint": "Think about what a computer needs before it can talk to others.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j2h5gd18k02so",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Who assigns a MAC address to a device?",
+     "options": [
+      "The manufacturer",
+      "The router",
+      "The user",
+      "The internet service provider"
+     ],
+     "answer": "The manufacturer",
+     "accept": [],
+     "hint": "It is set before the device is ever sold.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rabj0rk1w77zne",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many bits are in a standard MAC address?",
+     "options": [],
+     "answer": "48",
+     "accept": [],
+     "hint": "It is written as 12 hexadecimal digits; each hex digit is 4 bits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18fy81oesycqp",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A MAC address is usually written as six pairs of which type of digits?",
+     "options": [
+      "Hexadecimal",
+      "Binary",
+      "Denary",
+      "Octal"
+     ],
+     "answer": "Hexadecimal",
+     "accept": [],
+     "hint": "The digits include 0–9 and A–F.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmck3bm112nlso",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What does the first half of a MAC address usually identify?",
+     "options": [
+      "The manufacturer",
+      "The device's serial number",
+      "The country",
+      "The network the device is on"
+     ],
+     "answer": "The manufacturer",
+     "accept": [],
+     "hint": "The second half identifies the individual device.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qlx72id62vyq",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many bits are in an IPv4 address?",
+     "options": [],
+     "answer": "32",
+     "accept": [],
+     "hint": "It is made of four groups of 8 bits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4891be13gqia0",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is a valid IPv4 address?",
+     "options": [
+      "192.168.0.12",
+      "192.168.0.312",
+      "192.168.12",
+      "192:168:0:12"
+     ],
+     "answer": "192.168.0.12",
+     "accept": [],
+     "hint": "Each of the four numbers must be between 0 and 255, separated by dots.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxd14l219zlu5d",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many bits are in an IPv6 address?",
+     "options": [],
+     "answer": "128",
+     "accept": [],
+     "hint": "It is four times longer than an IPv4 address.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ygrm3x1ik1cgs",
+     "subject": "comp",
+     "type": "mc",
+     "q": "How is an IPv6 address written?",
+     "options": [
+      "Eight groups of hexadecimal digits separated by colons",
+      "Four denary numbers separated by dots",
+      "Six pairs of binary digits separated by dashes",
+      "Twelve denary digits"
+     ],
+     "answer": "Eight groups of hexadecimal digits separated by colons",
+     "accept": [],
+     "hint": "Look for colons rather than dots.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmurz9e1k4jp8o",
+     "subject": "comp",
+     "type": "short",
+     "q": "What type of IP address stays the same every time a device connects to the network?",
+     "options": [],
+     "answer": "Static",
+     "accept": [
+      "static IP",
+      "static IP address",
+      "a static address"
+     ],
+     "hint": "The opposite of dynamic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "russo7dw9uq6a",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A dynamic IP address is:",
+     "options": [
+      "assigned each time the device connects and may change",
+      "fixed by the manufacturer",
+      "the same as the MAC address",
+      "only used by web servers"
+     ],
+     "answer": "assigned each time the device connects and may change",
+     "accept": [],
+     "hint": "Think about the word 'dynamic' meaning changing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sd35171j8cpl9",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which device connects a local area network to the internet and forwards data packets between networks?",
+     "options": [
+      "Router",
+      "Monitor",
+      "Keyboard",
+      "Printer"
+     ],
+     "answer": "Router",
+     "accept": [],
+     "hint": "It reads the destination IP address of each packet.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dt496k8f6cgr",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why IPv6 was introduced to replace IPv4.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the number of devices now connected to the internet.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2bhn45u1ye05",
+     "subject": "comp",
+     "type": "open",
+     "q": "Compare a MAC address and an IP address. Give two differences.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider who assigns each one and whether it can change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r94g5k8ysopvq",
+     "subject": "comp",
+     "type": "open",
+     "q": "A web server hosting a company website uses a static IP address. Explain why a static IP address is suitable for a web server.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how other computers find the server each time.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Firms: classification, small firms and the growth of firms",
+   "questions": [
+    {
+     "id": "r64dq9aa1y0en",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which sector of the economy extracts natural resources, such as farming, fishing and mining?",
+     "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "Public sector"
+     ],
+     "answer": "Primary sector",
+     "accept": [],
+     "hint": "This sector comes first in the chain of production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rifg4kc1mfe5u5",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A car factory belongs to which sector?",
+     "options": [
+      "Secondary sector",
+      "Primary sector",
+      "Tertiary sector",
+      "Voluntary sector"
+     ],
+     "answer": "Secondary sector",
+     "accept": [],
+     "hint": "It turns raw materials into finished goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yqnp31508on6",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A bank that provides services to customers is in which sector?",
+     "options": [
+      "Tertiary sector",
+      "Primary sector",
+      "Secondary sector",
+      "Extraction sector"
+     ],
+     "answer": "Tertiary sector",
+     "accept": [],
+     "hint": "It does not make physical goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c6mqa4m0jquo",
+     "subject": "econ",
+     "type": "short",
+     "q": "Which sector of the economy is made up of firms owned and controlled by the government?",
+     "options": [],
+     "answer": "Public sector",
+     "accept": [
+      "the public sector",
+      "public"
+     ],
+     "hint": "The opposite of the private sector.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17lte1diqk6jo",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Firms owned by private individuals or shareholders are part of the:",
+     "options": [
+      "private sector",
+      "public sector",
+      "primary sector",
+      "state sector"
+     ],
+     "answer": "private sector",
+     "accept": [],
+     "hint": "Think about who owns the firm.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp1atxigkm84b",
+     "subject": "econ",
+     "type": "mc",
+     "q": "As an economy develops, the share of employment in which sector usually grows the most?",
+     "options": [
+      "Tertiary sector",
+      "Primary sector",
+      "Secondary sector",
+      "Agricultural sector"
+     ],
+     "answer": "Tertiary sector",
+     "accept": [],
+     "hint": "Think about rich economies, where most people work in services.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lbg63b2aax2d",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is a common way to measure the size of a firm?",
+     "options": [
+      "Number of employees",
+      "Number of customers' cars",
+      "Age of the owner",
+      "Colour of the logo"
+     ],
+     "answer": "Number of employees",
+     "accept": [],
+     "hint": "Think about how many people work there.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh1hsxwwtu4ia",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a reason why small firms can survive alongside large firms?",
+     "options": [
+      "They can offer a personal, flexible service",
+      "They always have lower costs",
+      "They can easily borrow large sums",
+      "They benefit from bulk buying"
+     ],
+     "answer": "They can offer a personal, flexible service",
+     "accept": [],
+     "hint": "Think about what customers might like about a local shop.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3j5l7t7hmykj",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Small firms often serve a niche market. What is a niche market?",
+     "options": [
+      "A small, specialised part of a market",
+      "The whole market for a product",
+      "A market controlled by the government",
+      "A market with only one buyer"
+     ],
+     "answer": "A small, specialised part of a market",
+     "accept": [],
+     "hint": "Think of a shop selling only left-handed tools.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qg3inix9nt22",
+     "subject": "econ",
+     "type": "short",
+     "q": "What is the name for growth when a firm expands using its own resources, for example by opening new branches?",
+     "options": [],
+     "answer": "Internal growth",
+     "accept": [
+      "organic growth",
+      "internal",
+      "organic"
+     ],
+     "hint": "It happens from inside the firm, without joining another firm.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s6saxbq1siqm",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Two supermarket chains merge. What type of integration is this?",
+     "options": [
+      "Horizontal integration",
+      "Vertical integration",
+      "Conglomerate integration",
+      "Backward integration"
+     ],
+     "answer": "Horizontal integration",
+     "accept": [],
+     "hint": "Both firms are at the same stage of production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ksmmjo1dnidtx",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A chocolate maker takes over a cocoa farm. What type of integration is this?",
+     "options": [
+      "Backward vertical integration",
+      "Forward vertical integration",
+      "Horizontal integration",
+      "Conglomerate integration"
+     ],
+     "answer": "Backward vertical integration",
+     "accept": [],
+     "hint": "The firm moves back towards its raw materials.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l4pkxu1q4j664",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A clothing company merges with a firm that makes video games. This is an example of:",
+     "options": [
+      "conglomerate integration",
+      "horizontal integration",
+      "forward vertical integration",
+      "internal growth"
+     ],
+     "answer": "conglomerate integration",
+     "accept": [],
+     "hint": "The two firms are in unrelated industries.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riv7gi51up1r7o",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain one reason why a firm might choose to grow by merging with another firm rather than by internal growth.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about speed and what the other firm already has.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjrwqqysv9gvm",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain two reasons why many small firms continue to exist in an economy.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the type of product, the size of the market and the owner's aims.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhrarp1ys7y34",
+     "subject": "econ",
+     "type": "open",
+     "q": "Discuss whether horizontal integration is always good for consumers.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh up lower costs against less competition.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Directed writing: reports with an objective tone",
+   "questions": [
+    {
+     "id": "r1wumj3l1fmevz0",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main purpose of a report?",
+     "options": [
+      "To present information clearly so that a reader can make a decision",
+      "To tell an exciting story",
+      "To describe a personal memory",
+      "To persuade through emotional language only"
+     ],
+     "answer": "To present information clearly so that a reader can make a decision",
+     "accept": [],
+     "hint": "Think about who reads a report and why.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19mpinsjcle1a",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which register is most suitable for a report to a school's head teacher?",
+     "options": [
+      "Formal",
+      "Informal",
+      "Slang",
+      "Chatty"
+     ],
+     "answer": "Formal",
+     "accept": [],
+     "hint": "Think about the audience and the purpose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh95lsa1c7ecom",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence has the most objective tone?",
+     "options": [
+      "Survey results show that 64% of students use the library each week.",
+      "Everyone knows the library is totally amazing.",
+      "I personally adore the library.",
+      "The library is the worst room ever."
+     ],
+     "answer": "Survey results show that 64% of students use the library each week.",
+     "accept": [],
+     "hint": "Objective writing relies on evidence, not personal feelings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrbsz391ghzkj0",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which feature is typical of a report?",
+     "options": [
+      "Subheadings",
+      "Rhyming lines",
+      "Stage directions",
+      "Dialogue between characters"
+     ],
+     "answer": "Subheadings",
+     "accept": [],
+     "hint": "Think about how readers find information quickly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k22plrwp79wf",
+     "subject": "en",
+     "type": "short",
+     "q": "In a report, what word describes a suggestion for future action, usually placed near the end?",
+     "options": [],
+     "answer": "Recommendation",
+     "accept": [
+      "recommendations",
+      "a recommendation"
+     ],
+     "hint": "It often begins with 'It is suggested that…'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r195rr5o1yisnc4",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the best title for a report on the school canteen?",
+     "options": [
+      "Report on the School Canteen: Findings and Recommendations",
+      "Yummy or Yucky?!",
+      "My Lunchtime Adventures",
+      "Dear Head Teacher"
+     ],
+     "answer": "Report on the School Canteen: Findings and Recommendations",
+     "accept": [],
+     "hint": "A report title should be clear and formal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwwf2oz8dxjo3",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase is most appropriate for introducing a report's purpose?",
+     "options": [
+      "The purpose of this report is to evaluate…",
+      "So, basically, I'm going to talk about…",
+      "Once upon a time…",
+      "Hey everyone!"
+     ],
+     "answer": "The purpose of this report is to evaluate…",
+     "accept": [],
+     "hint": "Choose the most formal and direct option.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15ofu471xygvty",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence uses the passive voice to sound impersonal?",
+     "options": [
+      "It was found that most students prefer later start times.",
+      "We found out loads of stuff.",
+      "I think students like later starts.",
+      "You'd love later start times."
+     ],
+     "answer": "It was found that most students prefer later start times.",
+     "accept": [],
+     "hint": "Look for a sentence that does not name who did the action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjw0s9z15om3x5",
+     "subject": "en",
+     "type": "mc",
+     "q": "What should you avoid in an objective report?",
+     "options": [
+      "Exaggeration and emotive language",
+      "Facts and figures",
+      "Clear paragraphs",
+      "A logical order"
+     ],
+     "answer": "Exaggeration and emotive language",
+     "accept": [],
+     "hint": "Objective means balanced and fair.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pxtup419gkmfv",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which discourse marker best introduces a contrasting point in a report?",
+     "options": [
+      "However,",
+      "Firstly,",
+      "In addition,",
+      "For example,"
+     ],
+     "answer": "However,",
+     "accept": [],
+     "hint": "You need a word that shows a different side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r97xcfk67p0k2",
+     "subject": "en",
+     "type": "mc",
+     "q": "Rewrite in formal register: 'Loads of kids reckon the field is a mess.' Which is best?",
+     "options": [
+      "A significant number of students consider the playing field to be in poor condition.",
+      "Lots of kids think the field is rubbish.",
+      "The field is a total mess, right?",
+      "Kids say the field is gross."
+     ],
+     "answer": "A significant number of students consider the playing field to be in poor condition.",
+     "accept": [],
+     "hint": "Replace slang with precise, formal vocabulary.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n3ig401u0ewjc",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the best order for the sections of a report?",
+     "options": [
+      "Introduction, findings, conclusion and recommendations",
+      "Recommendations, introduction, findings",
+      "Conclusion, introduction, findings",
+      "Findings, title, introduction"
+     ],
+     "answer": "Introduction, findings, conclusion and recommendations",
+     "accept": [],
+     "hint": "Readers need to know the purpose before the results.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13a9sk2cmix07",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why are contractions such as 'don't' and 'it's' usually avoided in a report?",
+     "options": [
+      "They make the writing sound informal",
+      "They are grammatically incorrect",
+      "They make sentences too long",
+      "They are only used in poetry"
+     ],
+     "answer": "They make the writing sound informal",
+     "accept": [],
+     "hint": "Think about register.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1keq7o41yvmhz6",
+     "subject": "en",
+     "type": "open",
+     "q": "Write an opening paragraph for a report to your head teacher about how students travel to school. Use an objective, formal tone.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "State the purpose and how the information was gathered.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri6lnkq1m28s9h",
+     "subject": "en",
+     "type": "open",
+     "q": "Write two recommendations for improving the school library, using formal language and modal verbs such as 'should' or 'could'.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Each recommendation should be clear and linked to evidence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc7ixj6rh74xw",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain why using evidence such as statistics and survey results makes a report more convincing.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how a reader judges whether information is reliable.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "Drama: answering the passage-based question",
+   "questions": [
+    {
+     "id": "r1dtfsyrqp32tw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In a passage-based question on a play, what are you mainly asked to analyse?",
+     "options": [
+      "How the extract creates meaning and dramatic effect",
+      "The author's life story",
+      "The history of the theatre",
+      "Your favourite character in another play"
+     ],
+     "answer": "How the extract creates meaning and dramatic effect",
+     "accept": [],
+     "hint": "Focus on the extract and its impact on an audience.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r79n2l1q1b3t2",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does 'dramatic effect' refer to?",
+     "options": [
+      "The impact a moment has on the audience",
+      "The length of a scene",
+      "The number of characters on stage",
+      "The price of theatre tickets"
+     ],
+     "answer": "The impact a moment has on the audience",
+     "accept": [],
+     "hint": "Think about tension, shock or humour.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n7sygu2emws",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What are stage directions?",
+     "options": [
+      "Instructions in a script about actions, setting or tone",
+      "Lines spoken to the audience",
+      "The names of the actors",
+      "Notes written by the audience"
+     ],
+     "answer": "Instructions in a script about actions, setting or tone",
+     "accept": [],
+     "hint": "They are often printed in italics or brackets.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10qilwn1d5bbf2",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the term for a speech in which a character, alone on stage, reveals their thoughts?",
+     "options": [],
+     "answer": "Soliloquy",
+     "accept": [
+      "a soliloquy"
+     ],
+     "hint": "It comes from the Latin for 'speaking alone'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14o7j18b1nnvg",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the term for a short remark spoken to the audience that other characters on stage do not hear?",
+     "options": [],
+     "answer": "Aside",
+     "accept": [
+      "an aside"
+     ],
+     "hint": "It is said 'to one side'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riq7ub29gr5tk",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "When the audience knows something a character does not, this is called:",
+     "options": [
+      "dramatic irony",
+      "a monologue",
+      "an aside",
+      "a prologue"
+     ],
+     "answer": "dramatic irony",
+     "accept": [],
+     "hint": "It often creates tension.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uxqsgk11z010e",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In a passage-based answer, why should you link the extract to the whole play?",
+     "options": [
+      "To show how the moment fits the play's development and themes",
+      "To retell the full plot",
+      "To avoid analysing the extract",
+      "To list every character"
+     ],
+     "answer": "To show how the moment fits the play's development and themes",
+     "accept": [],
+     "hint": "Think about what came before and what comes after.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmwdoscoo1543",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A character speaks in short, broken sentences with many dashes. What effect does this most likely create?",
+     "options": [
+      "It suggests panic or strong emotion",
+      "It suggests calm and control",
+      "It shows the character is bored",
+      "It shows the scene is a comedy"
+     ],
+     "answer": "It suggests panic or strong emotion",
+     "accept": [],
+     "hint": "Think about how people speak when upset.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y9gk62lo80fy",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A stage direction reads: '(The lights dim. A clock strikes midnight.)' What is the most likely effect?",
+     "options": [
+      "It builds tension and a sense of foreboding",
+      "It makes the scene feel cheerful",
+      "It shows the play is ending",
+      "It introduces a new character"
+     ],
+     "answer": "It builds tension and a sense of foreboding",
+     "accept": [],
+     "hint": "Think about darkness and midnight in drama.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q7ufpo1tm3c7z",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is the best way to use quotations in a passage-based answer?",
+     "options": [
+      "Short, embedded quotations followed by analysis",
+      "Copying out the whole extract",
+      "Long quotations with no comment",
+      "Avoiding quotations completely"
+     ],
+     "answer": "Short, embedded quotations followed by analysis",
+     "accept": [],
+     "hint": "Quality of analysis matters more than length of quotation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpdjylpgx7q2y",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which sentence is the strongest analytical point?",
+     "options": [
+      "The repeated question 'Why?' suggests the character's growing desperation, which heightens tension.",
+      "The character says 'Why?' a lot.",
+      "This part of the play is very good.",
+      "I liked this scene because it was exciting."
+     ],
+     "answer": "The repeated question 'Why?' suggests the character's growing desperation, which heightens tension.",
+     "accept": [],
+     "hint": "Look for a point that analyses a technique and its effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11sgueznigpg1",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A character's entrance interrupts a tender moment between two others. This is an example of:",
+     "options": [
+      "a dramatic interruption that creates contrast",
+      "a soliloquy",
+      "a prologue",
+      "an epilogue"
+     ],
+     "answer": "a dramatic interruption that creates contrast",
+     "accept": [],
+     "hint": "Think about the sudden change of mood.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4okin6fdjh0p",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In an exam answer, what does 'explore' ask you to do?",
+     "options": [
+      "Consider different ideas and interpretations in detail",
+      "List facts briefly",
+      "Retell the story",
+      "Give a one-word answer"
+     ],
+     "answer": "Consider different ideas and interpretations in detail",
+     "accept": [],
+     "hint": "It is a command word that asks for depth.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhz2jr1cxl4ff",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain how a playwright can use stage directions to create tension in a scene.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider lighting, sound, movement and silence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwckjbzrwmlyt",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explore how dramatic irony can affect an audience's response to a character.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the feelings it creates: sympathy, dread or humour.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjmkur41cdkiix",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain why it is important to consider the audience's reaction, not just the reader's, when answering a passage-based question on drama.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "A play is written to be performed.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
