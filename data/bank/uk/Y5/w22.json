@@ -2318,5 +2318,869 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "A Vida de Celina, por Nina",
+   "premise": "Nina, do 4º ano, escreve a biografia da bisavó Celina, uma pilota pioneira de uma cidade do interior. Visita após visita, ela investiga documentos, fotos e um diário, monta uma linha do tempo e descobre a diferença entre biografia e autobiografia.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A tarefa da biografia",
+     "synopsis": "A professora Marta pede que a turma escreva a biografia de alguém da família. Nina escolhe a bisavó Celina, que foi pilota de avião.",
+     "text": "Na segunda-feira, a professora Marta escreveu uma palavra bem grande na lousa: BIOGRAFIA.\n— Alguém sabe o que significa? — perguntou ela.\nTéo levantou a mão.\n— É um livro sobre a vida de alguém?\n— Quase isso! — disse a professora. — Biografia é o texto que conta a história da vida de uma pessoa, escrito por outra pessoa. Ele mostra os fatos mais importantes, quase sempre na ordem em que aconteceram.\nDepois, ela explicou a tarefa do mês. Cada aluno ia escrever a biografia de alguém da própria família e montar uma linha do tempo para apresentar na Feira de Histórias.\nNina ficou pensativa. Ela podia escrever sobre o pai, que fazia pães deliciosos, ou sobre a tia Rosa, que tocava violino. Mas, no caminho de volta para casa, olhou para o céu e viu um avião pequeno passando bem alto. Na mesma hora, lembrou da bisavó Celina.\nA bisa Celina tinha noventa e quatro anos e morava numa casa amarela, com um jardim cheio de margaridas. Todo mundo na família dizia que, quando jovem, ela tinha sido pilota de avião. Mas Nina nunca tinha ouvido a história inteira.\nÀ noite, Nina ligou para a bisa.\n— Bisa, posso escrever a sua biografia?\nDo outro lado da linha, a bisa deu uma risada gostosa.\n— A minha vida num livro? Que honra! Venha no sábado. Eu tenho uma caixa cheia de lembranças esperando por você.\nNina desligou o telefone com o coração acelerado. Pegou um caderno novo e escreveu na capa, com letras caprichadas: \"A vida de Celina, por Nina\".\nNa primeira página, anotou o que a professora tinha ensinado: uma biografia precisa de fatos verdadeiros, datas e lugares. E ela teria que ser uma boa detetive para descobrir tudo.\nAntes de dormir, Nina ainda escreveu uma pergunta no alto da página: \"Como uma menina do interior virou pilota de avião?\". Era isso que ela ia descobrir.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que palavra a professora Marta escreveu na lousa?",
+       "options": [
+        "Biografia",
+        "Autobiografia",
+        "Aventura",
+        "Família"
+       ],
+       "answer": "Biografia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da bisavó de Nina?",
+       "options": [],
+       "answer": "Celina",
+       "accept": [
+        "bisa Celina",
+        "Bisa Celina"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, quem escreve uma biografia?",
+       "options": [
+        "Outra pessoa, que conta a vida de alguém",
+        "A própria pessoa, sobre a sua vida",
+        "Um personagem inventado",
+        "Somente jornalistas"
+       ],
+       "answer": "Outra pessoa, que conta a vida de alguém",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que cada aluno vai apresentar na Feira de Histórias?",
+       "options": [
+        "Uma biografia e uma linha do tempo",
+        "Um desenho do bairro",
+        "Uma receita da família",
+        "Uma música"
+       ],
+       "answer": "Uma biografia e uma linha do tempo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos anos tem a bisa Celina?",
+       "options": [],
+       "answer": "94",
+       "accept": [
+        "noventa e quatro",
+        "94 anos",
+        "noventa e quatro anos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que fez Nina lembrar da bisavó?",
+       "options": [
+        "Um avião pequeno passando no céu",
+        "Uma foto na escola",
+        "Um livro da biblioteca",
+        "Uma conversa com Téo"
+       ],
+       "answer": "Um avião pequeno passando no céu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nina diz que precisará ser uma boa detetive?",
+       "options": [
+        "Porque terá que descobrir fatos, datas e lugares verdadeiros",
+        "Porque a bisa escondeu um tesouro",
+        "Porque o caderno sumiu",
+        "Porque a professora deu uma charada"
+       ],
+       "answer": "Porque terá que descobrir fatos, datas e lugares verdadeiros",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Nina ficou com o coração acelerado depois de falar com a bisa?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A caixa de lembranças",
+     "synopsis": "Na casa da bisa, Nina abre uma caixa de documentos e fotos. Ela descobre onde e quando a bisa nasceu e começa a linha do tempo.",
+     "text": "No sábado de manhã, Nina chegou à casa amarela com o caderno debaixo do braço. A bisa Celina já esperava na varanda, com uma caixa de madeira no colo.\n— Aqui dentro estão os meus tesouros — disse ela, abrindo a tampa devagar.\nHavia fotos em preto e branco, cartas amareladas, um par de óculos de aviador e muitos papéis dobrados. Nina não sabia por onde começar.\n— Toda biografia começa pelo começo — disse a bisa, rindo. — Procure a minha certidão de nascimento.\nNina encontrou um papel antigo, com letras desenhadas à mão. Leu em voz alta:\n— Celina Prado. Nascida em 3 de maio de 1932, na cidade de Vale das Garças.\n— Isso mesmo. Uma cidadezinha no interior, cercada de plantações de café — contou a bisa. — Meu pai era ferreiro e minha mãe era costureira. Eu era a caçula de cinco irmãos.\nNina anotou tudo. Depois, desenhou uma linha comprida atravessando duas páginas do caderno. Na ponta esquerda, fez um pontinho e escreveu: \"1932 – Celina nasce em Vale das Garças\".\n— Por que você desenhou uma linha? — perguntou a bisa, curiosa.\n— É uma linha do tempo, bisa. A professora disse que ela mostra os fatos na ordem em que aconteceram, do mais antigo para o mais recente. Assim fica fácil ver a vida inteira de uma vez.\nA bisa achou a ideia muito esperta. Então, pegou uma foto pequena, de bordas onduladas. Nela, uma menina magrinha, de tranças, segurava uma pipa quase do tamanho dela.\n— Essa sou eu, com dez anos. Foi nessa época que eu comecei a sonhar com o céu.\nNina olhou o verso da foto. Estava escrito: \"Celina, 1942\".\n— Mais um fato para a linha do tempo! — comemorou Nina.\nEla fez um segundo pontinho, um pouco à direita do primeiro, e escreveu: \"1942 – começa a construir pipas\".\nQuando a mãe de Nina chegou para buscá-la, o caderno já tinha duas datas, três nomes e muitas perguntas novas. A bisa fechou a caixa e piscou um olho:\n— Semana que vem eu conto o que aconteceu com aquelas pipas.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a bisa trazia no colo, na varanda?",
+       "options": [
+        "Uma caixa de madeira",
+        "Um álbum de fotos azul",
+        "Uma cesta de frutas",
+        "Um avião de brinquedo"
+       ],
+       "answer": "Uma caixa de madeira",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual documento Nina procura primeiro?",
+       "options": [
+        "A certidão de nascimento",
+        "Um passaporte",
+        "Uma carta de amor",
+        "Um diploma"
+       ],
+       "answer": "A certidão de nascimento",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que ano a bisa Celina nasceu?",
+       "options": [],
+       "answer": "1932",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que cidade a bisa nasceu?",
+       "options": [],
+       "answer": "Vale das Garças",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a profissão do pai da bisa?",
+       "options": [
+        "Ferreiro",
+        "Costureiro",
+        "Professor",
+        "Agricultor"
+       ],
+       "answer": "Ferreiro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Nina explica para que serve a linha do tempo?",
+       "options": [
+        "Mostra os fatos na ordem em que aconteceram",
+        "Mostra os lugares num mapa",
+        "Mostra só as fotos mais bonitas",
+        "Mostra as pessoas da família por idade"
+       ],
+       "answer": "Mostra os fatos na ordem em que aconteceram",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nina colocou o segundo pontinho à direita do primeiro?",
+       "options": [
+        "Porque 1942 vem depois de 1932",
+        "Porque faltava espaço à esquerda",
+        "Porque a bisa pediu",
+        "Porque a foto era maior"
+       ],
+       "answer": "Porque 1942 vem depois de 1932",
+       "accept": [],
+       "hint": "Pense na ordem das datas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a bisa guardou aqueles objetos numa caixa por tantos anos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: Pipas e bicicletas",
+     "synopsis": "A bisa conta como as pipas a levaram à oficina do tio Lauro, onde aprendeu a consertar máquinas. Nina descobre como uma coisa leva a outra na vida de alguém.",
+     "text": "No sábado seguinte, Nina e a bisa sentaram no jardim, perto das margaridas. A bisa começou a contar, com os olhos brilhando:\n— Em Vale das Garças, todas as crianças soltavam pipa. Mas as minhas eram diferentes. Eu queria entender por que algumas voavam alto e outras caíam logo.\n— E você descobriu? — perguntou Nina.\n— Aos poucos. Eu testava varetas mais finas, rabiolas mais longas, papel mais leve. Anotava tudo num caderninho, igual você faz agora.\nNina sorriu e continuou escrevendo.\nA bisa contou que, aos quinze anos, em 1947, começou a ajudar o tio Lauro na oficina de bicicletas da cidade. Naquela época, poucas meninas trabalhavam em oficinas, e alguns vizinhos achavam aquilo estranho.\n— Eu não ligava — disse a bisa. — Eu adorava desmontar as peças, limpar as correntes e montar tudo de novo. Aprendi que toda máquina tem uma lógica, como as pipas.\nUm dia, um homem pousou um avião pequeno num pasto perto da cidade, porque o motor estava falhando. A cidade inteira correu para ver. O piloto precisava de ajuda, e o tio Lauro levou a sobrinha junto.\n— Fui eu que encontrei a mangueira solta — contou a bisa, orgulhosa. — O piloto ficou tão agradecido que me deixou sentar na cabine. Naquele dia, eu decidi: um dia eu vou voar.\nNina parou de escrever e arregalou os olhos.\n— Bisa, isso parece filme!\n— A vida tem dessas coisas — respondeu ela.\nEm casa, Nina abriu a linha do tempo. Escreveu \"1947 – começa a trabalhar na oficina do tio Lauro\". Logo depois, ficou em dúvida. Em que ano o avião tinha pousado no pasto? Ela tinha esquecido de perguntar!\nNina ligou para a bisa, um pouco envergonhada.\n— Foi em 1949, no inverno — respondeu a bisa. — Eu lembro porque fazia muito frio.\nNina colocou o novo pontinho no lugar certo: \"1949 – ajuda a consertar um avião e decide ser pilota\".\nOlhando a linha, ela percebeu uma coisa interessante: as pipas levaram à oficina, e a oficina levou ao avião. Na vida da bisa, um fato puxava o outro, como os elos de uma corrente.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a bisa queria entender sobre as pipas?",
+       "options": [
+        "Por que algumas voavam alto e outras caíam",
+        "Como pintar as pipas",
+        "Quem fazia as pipas mais bonitas",
+        "Onde comprar papel"
+       ],
+       "answer": "Por que algumas voavam alto e outras caíam",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do tio que tinha a oficina?",
+       "options": [],
+       "answer": "Lauro",
+       "accept": [
+        "tio Lauro",
+        "Tio Lauro"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que tipo de oficina era a do tio?",
+       "options": [
+        "Oficina de bicicletas",
+        "Oficina de carros",
+        "Oficina de relógios",
+        "Oficina de rádios"
+       ],
+       "answer": "Oficina de bicicletas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que ano a bisa começou a trabalhar na oficina?",
+       "options": [],
+       "answer": "1947",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual problema do avião a jovem Celina encontrou?",
+       "options": [
+        "Uma mangueira solta",
+        "Uma roda furada",
+        "Uma asa quebrada",
+        "Falta de combustível"
+       ],
+       "answer": "Uma mangueira solta",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que ano o avião pousou no pasto?",
+       "options": [],
+       "answer": "1949",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Nina quer dizer ao comparar os fatos com os elos de uma corrente?",
+       "options": [
+        "Que um acontecimento levou ao outro",
+        "Que a bisa gostava de joias",
+        "Que a oficina consertava correntes",
+        "Que a história era muito pesada"
+       ],
+       "answer": "Que um acontecimento levou ao outro",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a jovem Celina não ligava para o que os vizinhos pensavam?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O diário escondido",
+     "synopsis": "Nina encontra um diário que a bisa escreveu quando jovem. Com a ajuda da professora, entende a diferença entre biografia e autobiografia.",
+     "text": "Na terceira visita, enquanto a bisa preparava um suco de laranja, Nina encontrou no fundo da caixa um caderno de capa vermelha, com as bordas gastas. Na primeira página estava escrito: \"Meu diário – Celina, 1953\".\n— Bisa, posso ler?\n— Pode, sim. Já faz tanto tempo que nem tenho mais segredos ali — respondeu ela, rindo.\nNina abriu numa página qualquer e leu em voz alta:\n\"Hoje eu fiz minha primeira aula no aeroclube. Eu estava tão nervosa que minhas mãos suavam. O instrutor disse que eu tenho jeito. Eu quase chorei de alegria.\"\nNina percebeu uma coisa diferente. No caderno dela, ela escrevia \"Celina nasceu\", \"ela trabalhou\", \"ela decidiu\". No diário, a bisa escrevia \"eu fiz\", \"eu estava\", \"eu quase chorei\".\nNa segunda-feira, Nina levou a dúvida para a escola.\n— Professora, quando a própria pessoa escreve sobre a vida dela, também é biografia?\n— Ótima pergunta! — disse a professora Marta. — Quando a pessoa conta a própria vida, chamamos de autobiografia. \"Auto\" quer dizer \"a si mesmo\". Na autobiografia, o texto é escrito em primeira pessoa, com \"eu\". Na biografia, outra pessoa conta a história, em terceira pessoa, com \"ele\" ou \"ela\".\nTéo coçou a cabeça.\n— Então o diário da bisa da Nina é uma autobiografia?\n— Um diário é um texto pessoal, escrito em primeira pessoa, dia após dia. Ele se parece com uma autobiografia e pode ajudar muito quem escreve uma biografia — explicou a professora. — Mas atenção: no diário, a pessoa conta só o que ela viu e sentiu. O biógrafo precisa conferir os fatos em outras fontes também, como documentos e fotos.\nNina anotou tudo no caderno. Desenhou duas colunas: de um lado, \"Biografia – outra pessoa conta – ela\"; do outro, \"Autobiografia – a própria pessoa conta – eu\".\nÀ tarde, ela releu o diário com mais atenção e descobriu uma data importante: a primeira aula no aeroclube tinha sido em 10 de março de 1953. Conferiu com uma foto da caixa, em que a bisa aparecia ao lado de um avião amarelo. No verso, a mesma data.\n— Fonte confirmada! — disse Nina, satisfeita, e marcou mais um pontinho na linha do tempo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor era a capa do diário?",
+       "options": [
+        "Vermelha",
+        "Azul",
+        "Verde",
+        "Amarela"
+       ],
+       "answer": "Vermelha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de que ano era o diário da bisa?",
+       "options": [],
+       "answer": "1953",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que a bisa escreveu na página que Nina leu?",
+       "options": [
+        "Sua primeira aula no aeroclube",
+        "Seu casamento",
+        "Sua viagem à praia",
+        "Seu primeiro emprego na oficina"
+       ],
+       "answer": "Sua primeira aula no aeroclube",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, o que é uma autobiografia?",
+       "options": [
+        "A história da vida contada pela própria pessoa",
+        "A história da vida contada por outra pessoa",
+        "Um livro só de fotos",
+        "Uma notícia de jornal"
+       ],
+       "answer": "A história da vida contada pela própria pessoa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que pessoa é escrita uma autobiografia?",
+       "options": [
+        "Primeira pessoa (eu)",
+        "Terceira pessoa (ela)",
+        "Segunda pessoa (você)",
+        "Não tem pessoa"
+       ],
+       "answer": "Primeira pessoa (eu)",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Nina usou para confirmar a data do diário?",
+       "options": [
+        "Uma foto com a mesma data no verso",
+        "Um jornal antigo",
+        "Uma conversa com o tio Lauro",
+        "Um site da internet"
+       ],
+       "answer": "Uma foto com a mesma data no verso",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora diz que o biógrafo deve conferir outras fontes?",
+       "options": [
+        "Porque o diário mostra só o que a pessoa viu e sentiu",
+        "Porque diários sempre mentem",
+        "Porque a letra do diário é difícil",
+        "Porque fotos são mais bonitas"
+       ],
+       "answer": "Porque o diário mostra só o que a pessoa viu e sentiu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a bisa deixou Nina ler o diário?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O primeiro voo sozinha",
+     "synopsis": "A bisa conta o dia em que voou sozinha pela primeira vez e recebeu sua licença de pilota. Nina ouve a mesma história contada pelo tio-avô Bento.",
+     "text": "— Hoje você vai ouvir a minha parte favorita — disse a bisa, ajeitando os óculos de aviador na cabeça de Nina.\nEla contou que estudou por dois anos no aeroclube da cidade vizinha. Juntava dinheiro costurando roupas com a mãe e pedalava quarenta minutos até as aulas. Estudava mapas, ventos, nuvens e o funcionamento do motor.\n— E então chegou o dia do voo solo — disse a bisa. — É quando o aluno voa sozinho pela primeira vez, sem o instrutor do lado.\n— Você teve medo? — perguntou Nina.\n— Muito! Mas, quando as rodas saíram do chão, o medo virou alegria. Eu vi Vale das Garças lá de cima, pequenininha, com as plantações de café parecendo uma colcha de retalhos.\nEm 1955, aos vinte e três anos, a bisa recebeu a licença de pilota. Foi a primeira mulher de Vale das Garças a conseguir isso. O jornal da cidade publicou uma notícia com a foto dela.\nA bisa tirou da caixa o recorte do jornal, todo amarelado. O título dizia: \"Moça da cidade conquista as nuvens\".\nNina copiou o título com cuidado. Era um documento importante, uma prova de que a história era verdadeira.\nNaquela tarde, o tio-avô Bento, irmão da bisa, apareceu para tomar café. Quando soube da biografia, quis contar a sua versão.\n— Eu estava lá no dia do voo solo! — disse ele. — A Celina deu três voltas em cima do aeroclube. Eu gritava tanto que fiquei rouco.\n— Foram duas voltas, Bento — corrigiu a bisa.\n— Foram três, tenho certeza!\nNina riu, mas ficou pensando. Quem estava certo? Ela olhou de novo o recorte do jornal. Lá estava escrito: \"A jovem fez duas voltas sobre a pista antes de pousar\".\n— O jornal diz duas — anunciou Nina.\nO tio-avô Bento levantou as mãos, rindo.\n— Está bem, está bem. A memória da gente às vezes aumenta as coisas.\nEm casa, Nina escreveu na linha do tempo: \"1955 – recebe a licença de pilota\". E, no caderno de anotações, acrescentou uma regra para si mesma: \"Quando as pessoas lembram diferente, procurar um documento\".",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como a bisa juntava dinheiro para as aulas?",
+       "options": [
+        "Costurando roupas com a mãe",
+        "Vendendo pipas",
+        "Trabalhando no jornal",
+        "Consertando aviões"
+       ],
+       "answer": "Costurando roupas com a mãe",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que é um voo solo?",
+       "options": [
+        "Quando o aluno voa sozinho pela primeira vez",
+        "Quando o avião voa à noite",
+        "Quando o piloto leva passageiros",
+        "Quando o avião voa muito alto"
+       ],
+       "answer": "Quando o aluno voa sozinho pela primeira vez",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que ano a bisa recebeu a licença de pilota?",
+       "options": [],
+       "answer": "1955",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos anos a bisa tinha ao receber a licença?",
+       "options": [],
+       "answer": "23",
+       "accept": [
+        "vinte e três",
+        "23 anos",
+        "vinte e três anos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem é o tio-avô Bento?",
+       "options": [
+        "O irmão da bisa",
+        "O instrutor do aeroclube",
+        "O dono do jornal",
+        "O pai de Nina"
+       ],
+       "answer": "O irmão da bisa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Nina descobriu quantas voltas a bisa deu sobre a pista?",
+       "options": [
+        "Lendo o recorte do jornal",
+        "Perguntando à professora",
+        "Olhando o diário",
+        "Fazendo uma votação"
+       ],
+       "answer": "Lendo o recorte do jornal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa a regra que Nina anotou?",
+       "options": [
+        "Um documento ajuda a decidir quando as lembranças não combinam",
+        "As pessoas mais velhas sempre erram",
+        "O tio-avô não deve ser ouvido",
+        "Só fotos servem como prova"
+       ],
+       "answer": "Um documento ajuda a decidir quando as lembranças não combinam",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o tio-avô Bento lembrava de três voltas, e não de duas?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A escola do céu",
+     "synopsis": "Nina descobre que a bisa fundou uma escola de pilotagem e ensinou jovens por trinta anos. Ela precisa organizar fatos que chegaram fora de ordem.",
+     "text": "Na quinta visita, a bisa não estava sozinha. Uma senhora de cabelos curtos e grisalhos tomava chá com ela na varanda.\n— Nina, esta é a Dona Ivone. Ela foi minha aluna — disse a bisa.\n— Sua aluna? Na escola de aviação? — perguntou Nina, surpresa.\nDona Ivone sorriu.\n— A sua bisa abriu a Escola do Céu em 1968. Eu entrei em 1970, com dezoito anos. Graças a ela, eu virei pilota e voei por mais de trinta anos.\nNina pegou o caderno depressa. As informações começaram a chegar todas misturadas, e ela foi anotando do jeito que conseguia:\n\"Escola do Céu aberta em 1968.\"\n\"Bisa se casou com o bisavô Joaquim em 1960.\"\n\"Bisa parou de dar aulas em 1998.\"\n\"Nasceu a vovó Lúcia em 1962.\"\n\"Mais de quinhentos alunos formados.\"\nQuando chegou em casa, Nina olhou as anotações e se sentiu confusa. Os fatos estavam fora de ordem! Se ela colocasse tudo assim na linha do tempo, ninguém ia entender a história.\nEla se lembrou de uma dica da professora: para organizar uma linha do tempo, primeiro encontre todas as datas e depois coloque-as da menor para a maior.\nNina pegou papel e tesoura. Escreveu cada fato num pedacinho de papel e espalhou tudo em cima da mesa. Depois, foi colocando em ordem: 1960, 1962, 1968, 1998.\n— Ficou faltando um — disse a mãe, olhando por cima do ombro dela. — \"Mais de quinhentos alunos formados\" não tem data.\nNina pensou um pouco.\n— É verdade. Esse fato não é de um dia só. Aconteceu durante os trinta anos da escola, de 1968 a 1998.\nEntão ela teve uma ideia: desenhou uma faixa colorida embaixo da linha do tempo, de 1968 até 1998, e escreveu dentro dela: \"Escola do Céu – mais de 500 alunos formados\".\nA mãe aplaudiu.\n— Que solução inteligente!\nAntes de dormir, Nina contou as datas da linha do tempo. Já eram dez datas importantes. A vida da bisa começava a ganhar forma, como um quebra-cabeça quase completo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem estava tomando chá com a bisa?",
+       "options": [
+        "Dona Ivone, uma ex-aluna",
+        "A professora Marta",
+        "A tia Rosa",
+        "A mãe de Nina"
+       ],
+       "answer": "Dona Ivone, uma ex-aluna",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual era o nome da escola de pilotagem da bisa?",
+       "options": [],
+       "answer": "Escola do Céu",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que ano a Escola do Céu foi aberta?",
+       "options": [],
+       "answer": "1968",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que ano a bisa se casou?",
+       "options": [],
+       "answer": "1960",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a dica da professora para organizar a linha do tempo?",
+       "options": [
+        "Encontrar as datas e colocá-las da menor para a maior",
+        "Começar pelo fato mais divertido",
+        "Colocar só as fotos",
+        "Escrever tudo em uma frase"
+       ],
+       "answer": "Encontrar as datas e colocá-las da menor para a maior",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o fato dos quinhentos alunos não cabia num só pontinho?",
+       "options": [
+        "Porque aconteceu ao longo de trinta anos",
+        "Porque não era verdadeiro",
+        "Porque era muito pequeno",
+        "Porque a bisa esqueceu"
+       ],
+       "answer": "Porque aconteceu ao longo de trinta anos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas sequências está na ordem certa?",
+       "options": [
+        "Casamento, nascimento da vovó Lúcia, abertura da escola",
+        "Abertura da escola, casamento, nascimento da vovó Lúcia",
+        "Nascimento da vovó Lúcia, abertura da escola, casamento",
+        "Abertura da escola, nascimento da vovó Lúcia, casamento"
+       ],
+       "answer": "Casamento, nascimento da vovó Lúcia, abertura da escola",
+       "accept": [],
+       "hint": "Compare os anos: 1960, 1962 e 1968.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Dona Ivone quis visitar a bisa?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A Feira de Histórias",
+     "synopsis": "Nina apresenta a biografia da bisa na Feira de Histórias e recebe uma surpresa. No fim, a bisa decide escrever algo também.",
+     "text": "Chegou o dia da Feira de Histórias. O pátio da escola estava cheio de cartazes, fotos e linhas do tempo coloridas. Téo apresentava a vida do avô, que tinha sido jogador de vôlei. Outra colega mostrava a história da avó, que veio de outro país.\nO cartaz de Nina era o maior de todos. No meio, a linha do tempo atravessava a cartolina de um lado a outro: 1932, 1942, 1947, 1949, 1953, 1955, 1960, 1962 e a faixa colorida de 1968 a 1998. Em cima de cada data havia um desenho: uma pipa, uma bicicleta, um avião amarelo, uma escola com asas.\nQuando chegou a vez dela, Nina respirou fundo.\n— Esta é a biografia de Celina Prado, minha bisavó. Ela nasceu em 1932, em Vale das Garças, e foi a primeira mulher da cidade a ter licença de pilota.\nEla contou sobre as pipas, a oficina, o avião no pasto, o diário vermelho e as duas voltas sobre a pista. Explicou como tinha conferido as datas em documentos e fotos, e por que um diário é diferente de uma biografia.\nFoi então que ela ouviu palmas vindas do fundo do pátio. Nina olhou e quase não acreditou: a bisa Celina estava ali, de cadeira de rodas, com os óculos de aviador pendurados no pescoço. A mãe de Nina tinha preparado a surpresa.\nA professora Marta convidou a bisa para dizer algumas palavras. Ela segurou o microfone com as mãos trêmulas.\n— Eu vivi tudo isso, mas foi a minha bisneta que juntou os pedaços. Ver a minha vida em ordem, numa linha só, foi como voar de novo e olhar tudo lá de cima.\nO pátio inteiro aplaudiu. Algumas pessoas até enxugaram os olhos.\nNo caminho de volta, dentro do carro, a bisa ficou quieta por um tempo. Depois, falou:\n— Nina, você me deu uma ideia. Vou escrever as minhas memórias, contadas por mim mesma.\n— Uma autobiografia! — disse Nina, animada.\n— Isso. Você escreveu a minha vida com \"ela\". Agora eu vou escrever com \"eu\". Assim, a nossa família vai ter as duas versões.\nNina sorriu e olhou pela janela. Lá no alto, um avião pequeno cruzava o céu azul, deixando um risquinho branco, como uma linha do tempo desenhada nas nuvens.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, sobre quem era a apresentação de Téo?",
+       "options": [
+        "O avô, que tinha sido jogador de vôlei",
+        "A mãe, que era médica",
+        "O pai, que era piloto",
+        "A avó, que era cantora"
+       ],
+       "answer": "O avô, que tinha sido jogador de vôlei",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que desenho Nina colocou na linha do tempo?",
+       "options": [
+        "Uma pipa, uma bicicleta, um avião e uma escola com asas",
+        "Um barco e um trem",
+        "Flores e borboletas",
+        "Um mapa do Brasil"
+       ],
+       "answer": "Uma pipa, uma bicicleta, um avião e uma escola com asas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o sobrenome da bisa Celina?",
+       "options": [],
+       "answer": "Prado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem preparou a surpresa da bisa na feira?",
+       "options": [
+        "A mãe de Nina",
+        "A professora Marta",
+        "O tio-avô Bento",
+        "Dona Ivone"
+       ],
+       "answer": "A mãe de Nina",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que a bisa compara ver a sua vida numa linha do tempo?",
+       "options": [
+        "Com voar de novo e olhar tudo lá de cima",
+        "Com soltar pipa no quintal",
+        "Com consertar uma bicicleta",
+        "Com ler um jornal"
+       ],
+       "answer": "Com voar de novo e olhar tudo lá de cima",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a bisa decide escrever?",
+       "options": [
+        "Uma autobiografia",
+        "Uma biografia de Nina",
+        "Um livro de receitas",
+        "Uma notícia para o jornal"
+       ],
+       "answer": "Uma autobiografia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a bisa quer dizer com \"a nossa família vai ter as duas versões\"?",
+       "options": [
+        "Uma história contada por Nina e outra contada por ela mesma",
+        "Dois cartazes iguais",
+        "Duas fotos da feira",
+        "Uma versão em inglês e outra em português"
+       ],
+       "answer": "Uma história contada por Nina e outra contada por ela mesma",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que algumas pessoas enxugaram os olhos quando a bisa falou?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
