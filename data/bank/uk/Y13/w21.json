@@ -5580,6 +5580,2516 @@
      "errors": []
     }
    ]
+  },
+  "phys-hl": {
+   "topic": "Synthesis: nuclear and quantum physics (theme E)",
+   "questions": [
+    {
+     "id": "r5cl4631xl3tpo",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In the photoelectric effect, light above the threshold frequency is made more intense. What increases?",
+     "options": [
+      "The number of electrons emitted per second",
+      "The maximum kinetic energy of the electrons",
+      "The work function of the metal",
+      "The threshold frequency"
+     ],
+     "answer": "The number of electrons emitted per second",
+     "accept": [],
+     "hint": "Intensity is linked to how many photons arrive each second.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcl0oza1qeskia",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which particle is emitted together with an electron in β⁻ decay?",
+     "options": [
+      "Electron antineutrino",
+      "Electron neutrino",
+      "Positron",
+      "Alpha particle"
+     ],
+     "answer": "Electron antineutrino",
+     "accept": [],
+     "hint": "Lepton number must be conserved.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g3c8j010tssd8",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In the Bohr model of hydrogen, Eₙ = −13.6/n² eV. What is the energy of the n = 2 level?",
+     "options": [
+      "−3.4 eV",
+      "−6.8 eV",
+      "−13.6 eV",
+      "−1.5 eV"
+     ],
+     "answer": "−3.4 eV",
+     "accept": [],
+     "hint": "Square n before dividing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r126zf3t13wynlh",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A sample has gone through 3 half-lives. What fraction of the original nuclei remains undecayed?",
+     "options": [
+      "1/8",
+      "1/6",
+      "1/3",
+      "1/9"
+     ],
+     "answer": "1/8",
+     "accept": [],
+     "hint": "Halve the amount once for each half-life.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1upfvhl1mxqlt0",
+     "subject": "phys",
+     "type": "mc",
+     "q": "According to the binding energy per nucleon curve used in IB Physics, which nuclide is among the most stable?",
+     "options": [
+      "Iron-56",
+      "Helium-4",
+      "Uranium-235",
+      "Hydrogen-2"
+     ],
+     "answer": "Iron-56",
+     "accept": [],
+     "hint": "Look for the peak of the curve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dzik401cavrwo",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What keeps a main-sequence star stable in size?",
+     "options": [
+      "Hydrostatic equilibrium between radiation pressure and gravity",
+      "Balance between fission and fusion",
+      "Equal numbers of protons and neutrons in the core",
+      "Magnetic forces cancelling gravity"
+     ],
+     "answer": "Hydrostatic equilibrium between radiation pressure and gravity",
+     "accept": [],
+     "hint": "Think of an outward push and an inward pull.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r33em8zchfii6",
+     "subject": "phys",
+     "type": "short",
+     "q": "Name the nuclear process that releases energy in the core of a main-sequence star.",
+     "options": [],
+     "answer": "nuclear fusion",
+     "accept": [
+      "fusion",
+      "hydrogen fusion"
+     ],
+     "hint": "Light nuclei join together.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w5wih71kpjiuz",
+     "subject": "phys",
+     "type": "short",
+     "q": "State the name of the minimum energy needed to remove an electron from the surface of a metal.",
+     "options": [],
+     "answer": "work function",
+     "accept": [
+      "the work function"
+     ],
+     "hint": "It is written with the symbol Φ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb10yxl1ldil86",
+     "subject": "phys",
+     "type": "num",
+     "q": "Calculate the energy, in eV, of a photon of wavelength 500 nm. Give your answer to 2 significant figures. (Use h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C.)",
+     "options": [],
+     "answer": "2.5",
+     "accept": [],
+     "hint": "Use E = hc/λ, then divide by e.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0h1x16rrd3p",
+     "subject": "phys",
+     "type": "num",
+     "q": "Light with photon energy 3.5 eV falls on a metal with work function 2.3 eV. Determine the maximum kinetic energy, in eV, of the emitted electrons.",
+     "options": [],
+     "answer": "1.2",
+     "accept": [],
+     "hint": "Einstein's photoelectric equation: Eₖ(max) = hf − Φ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hgy1ba1653vm",
+     "subject": "phys",
+     "type": "num",
+     "q": "Using Eₙ = −13.6/n² eV, calculate the energy, in eV, of the photon emitted when an electron in hydrogen falls from n = 3 to n = 2. Give your answer to 2 significant figures.",
+     "options": [],
+     "answer": "1.9",
+     "accept": [],
+     "hint": "Find E₃ and E₂ and take the difference.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpbm6gvjsxp32",
+     "subject": "phys",
+     "type": "num",
+     "q": "An electron has momentum 1.0 × 10⁻²⁴ kg m s⁻¹. Calculate its de Broglie wavelength in nm, to 2 significant figures. (h = 6.63 × 10⁻³⁴ J s)",
+     "options": [],
+     "answer": "0.66",
+     "accept": [],
+     "hint": "λ = h/p, then convert metres to nanometres.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ak4mvv1ku8m88",
+     "subject": "phys",
+     "type": "num",
+     "q": "A radioactive isotope has a half-life of 20 s. Calculate its decay constant in s⁻¹, to 3 significant figures.",
+     "options": [],
+     "answer": "0.0347",
+     "accept": [],
+     "hint": "λ = ln 2 / T½.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y10w2va845p9",
+     "subject": "phys",
+     "type": "num",
+     "q": "A sample contains 4.0 × 10¹⁰ undecayed nuclei and has decay constant 2.0 × 10⁻³ s⁻¹. Calculate its activity in units of 10⁷ Bq.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "A = λN.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgf3d9w1lcp5mq",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain how the photoelectric effect provides evidence for the particle nature of light.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider what happens below the threshold frequency, however intense the light is.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3hp7kpjqmqcq",
+     "subject": "phys",
+     "type": "open",
+     "q": "Using the binding energy per nucleon curve, explain why fusion in the cores of stars cannot produce elements much heavier than iron, and suggest how heavier elements are formed.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare binding energy per nucleon before and after the reaction.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys-sl": {
+   "topic": "Synthesis: nuclear and quantum physics (theme E)",
+   "questions": [
+    {
+     "id": "r1we76tqepf0rd",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which type of radiation is the most strongly ionising?",
+     "options": [
+      "Alpha",
+      "Beta-minus",
+      "Gamma",
+      "Beta-plus"
+     ],
+     "answer": "Alpha",
+     "accept": [],
+     "hint": "The most ionising radiation is also the least penetrating.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv2qxma152ytph",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In β⁻ decay, what happens inside the nucleus?",
+     "options": [
+      "A neutron changes into a proton",
+      "A proton changes into a neutron",
+      "Two protons and two neutrons are emitted",
+      "A photon is absorbed"
+     ],
+     "answer": "A neutron changes into a proton",
+     "accept": [],
+     "hint": "The proton number goes up by one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dwopfl1lc80fm",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What does a line emission spectrum provide evidence for?",
+     "options": [
+      "Discrete energy levels in atoms",
+      "The wave nature of electrons",
+      "The size of the nucleus",
+      "Continuous electron energies"
+     ],
+     "answer": "Discrete energy levels in atoms",
+     "accept": [],
+     "hint": "Only certain wavelengths appear.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10w2pus1ylmgxj",
+     "subject": "phys",
+     "type": "mc",
+     "q": "The alpha-particle scattering experiment showed that most of the mass of an atom is concentrated in…",
+     "options": [
+      "a small, dense, positive nucleus",
+      "a uniform positive sphere",
+      "the electron cloud",
+      "neutrons spread through the atom"
+     ],
+     "answer": "a small, dense, positive nucleus",
+     "accept": [],
+     "hint": "Most alpha particles passed straight through, a few bounced back.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16c09yippxklb",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What is the role of the moderator in a nuclear fission reactor?",
+     "options": [
+      "To slow down neutrons",
+      "To absorb all neutrons",
+      "To cool the fuel rods",
+      "To shield workers from gamma rays"
+     ],
+     "answer": "To slow down neutrons",
+     "accept": [],
+     "hint": "Slow neutrons are more likely to cause fission of uranium-235.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx4bxnrw0xc8t",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What is the role of the control rods in a nuclear reactor?",
+     "options": [
+      "To absorb neutrons and control the reaction rate",
+      "To speed up neutrons",
+      "To transfer thermal energy to the turbine",
+      "To hold the fuel in place"
+     ],
+     "answer": "To absorb neutrons and control the reaction rate",
+     "accept": [],
+     "hint": "They reduce the number of neutrons available.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raamxr01x5uk6l",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Compared with the Sun, where on the HR diagram is a much more massive main-sequence star found?",
+     "options": [
+      "Upper left: hotter and more luminous",
+      "Lower right: cooler and dimmer",
+      "Upper right: cooler and more luminous",
+      "Lower left: hotter and dimmer"
+     ],
+     "answer": "Upper left: hotter and more luminous",
+     "accept": [],
+     "hint": "More mass means a faster rate of fusion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10pxyhvkl4u7q",
+     "subject": "phys",
+     "type": "short",
+     "q": "What is the collective name for protons and neutrons?",
+     "options": [],
+     "answer": "nucleons",
+     "accept": [
+      "nucleon"
+     ],
+     "hint": "They are the particles in the nucleus.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re02yv71w89wkj",
+     "subject": "phys",
+     "type": "short",
+     "q": "Fission of uranium-235 in a reactor is triggered when the nucleus absorbs which particle?",
+     "options": [],
+     "answer": "a neutron",
+     "accept": [
+      "neutron",
+      "slow neutron",
+      "thermal neutron"
+     ],
+     "hint": "It has no charge, so it is not repelled by the nucleus.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r57744gkxq0wt",
+     "subject": "phys",
+     "type": "short",
+     "q": "State the final stage of a low-mass star like the Sun.",
+     "options": [],
+     "answer": "white dwarf",
+     "accept": [
+      "a white dwarf"
+     ],
+     "hint": "It forms after the red giant stage and planetary nebula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nsns3o14h8vp4",
+     "subject": "phys",
+     "type": "num",
+     "q": "An isotope has a half-life of 6.0 hours. How many hours does it take for the count rate to fall from 800 to 100 counts per minute?",
+     "options": [],
+     "answer": "18",
+     "accept": [],
+     "hint": "Count the halvings first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlokjcfc2lz5d",
+     "subject": "phys",
+     "type": "num",
+     "q": "Calculate the energy, in eV, of a photon of wavelength 600 nm, to 2 significant figures. (Use h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C.)",
+     "options": [],
+     "answer": "2.1",
+     "accept": [],
+     "hint": "E = hc/λ, then divide by e.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r176rcozc0rumw",
+     "subject": "phys",
+     "type": "num",
+     "q": "A nuclear reaction has a mass defect of 0.0030 u. Calculate the energy released in MeV, to 2 significant figures. (1 u = 931.5 MeV c⁻²)",
+     "options": [],
+     "answer": "2.8",
+     "accept": [],
+     "hint": "Multiply the mass defect by the conversion factor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru5v2h91v1sx4r",
+     "subject": "phys",
+     "type": "num",
+     "q": "Uranium-238 has proton number 92. What is the proton number of the nucleus formed after it emits an alpha particle?",
+     "options": [],
+     "answer": "90",
+     "accept": [],
+     "hint": "An alpha particle contains 2 protons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j5a1nc7zn9mk",
+     "subject": "phys",
+     "type": "num",
+     "q": "The total binding energy of a helium-4 nucleus is 28.3 MeV. Calculate the binding energy per nucleon in MeV, to 2 significant figures.",
+     "options": [],
+     "answer": "7.1",
+     "accept": [],
+     "hint": "Divide by the number of nucleons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8tbiyr1wmz8ju",
+     "subject": "phys",
+     "type": "open",
+     "q": "Referring to the binding energy per nucleon curve, explain why fusion of light nuclei and fission of heavy nuclei both release energy.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "In which direction does binding energy per nucleon increase for each process?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-hl": {
+   "topic": "Research methods revisited: evaluating qualitative studies — HL: Paper 3 qualitative data",
+   "questions": [
+    {
+     "id": "r156dt1b1th9b1y",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In qualitative research, credibility is closest in meaning to which quantitative concept?",
+     "options": [
+      "Internal validity",
+      "Reliability",
+      "Sample size",
+      "Statistical significance"
+     ],
+     "answer": "Internal validity",
+     "accept": [],
+     "hint": "It asks whether the findings truly reflect participants' experiences.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r303huv17kxp9y",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Transferability in qualitative research is closest in meaning to…",
+     "options": [
+      "external validity",
+      "inter-rater reliability",
+      "operationalisation",
+      "control of variables"
+     ],
+     "answer": "external validity",
+     "accept": [],
+     "hint": "It concerns applying findings to other settings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r182xqp8xie5qz",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which pair names the two types of reflexivity?",
+     "options": [
+      "Personal and epistemological",
+      "Internal and external",
+      "Inductive and deductive",
+      "Overt and covert"
+     ],
+     "answer": "Personal and epistemological",
+     "accept": [],
+     "hint": "One is about the researcher's own beliefs, the other about the research design.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s29mgi1qbixnk",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Returning interview transcripts to participants so they can check the interpretation is called…",
+     "options": [
+      "credibility checking (member checking)",
+      "double-blind control",
+      "counterbalancing",
+      "random allocation"
+     ],
+     "answer": "credibility checking (member checking)",
+     "accept": [],
+     "hint": "Participants confirm that their meaning was understood.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d2toa41yj1olw",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Providing a thick description of the setting and participants mainly supports…",
+     "options": [
+      "transferability",
+      "random sampling",
+      "inter-rater reliability",
+      "statistical analysis"
+     ],
+     "answer": "transferability",
+     "accept": [],
+     "hint": "Readers need detail to judge whether findings apply to their own context.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9zrsi71sotgwk",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which sampling method is most suitable for reaching a hidden or hard-to-reach population?",
+     "options": [
+      "Snowball sampling",
+      "Random sampling",
+      "Stratified sampling",
+      "Opportunity sampling of passers-by"
+     ],
+     "answer": "Snowball sampling",
+     "accept": [],
+     "hint": "Participants help recruit others they know.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwmh2tmbydhjv",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In inductive content analysis, the categories…",
+     "options": [
+      "emerge from the data",
+      "are fixed before data collection",
+      "are taken from a questionnaire",
+      "are decided by a statistical test"
+     ],
+     "answer": "emerge from the data",
+     "accept": [],
+     "hint": "Inductive means working from the data upwards.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1twlptr308fo",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Case-to-case generalisation in qualitative research is another name for…",
+     "options": [
+      "transferability",
+      "representative sampling",
+      "replication",
+      "reliability"
+     ],
+     "answer": "transferability",
+     "accept": [],
+     "hint": "It compares one context with another similar context.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r59orst1ex0uxo",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Using two researchers to code the same transcripts independently is an example of…",
+     "options": [
+      "researcher triangulation",
+      "method triangulation",
+      "data triangulation",
+      "theory triangulation"
+     ],
+     "answer": "researcher triangulation",
+     "accept": [],
+     "hint": "The variation is in who does the analysis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m3x79n13udkpt",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is a key strength of a qualitative design compared with a quantitative design?",
+     "options": [
+      "It gives rich, detailed data about participants' experiences",
+      "It allows cause-and-effect conclusions",
+      "It always uses large samples",
+      "It removes researcher bias completely"
+     ],
+     "answer": "It gives rich, detailed data about participants' experiences",
+     "accept": [],
+     "hint": "Think about depth versus breadth.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kq84f714fm634",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes a researcher reflecting on how their own beliefs and experiences may influence the research?",
+     "options": [],
+     "answer": "reflexivity",
+     "accept": [
+      "personal reflexivity"
+     ],
+     "hint": "It begins with 'reflex-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pfh1r1u1yhg9",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the type of interview with a set of planned topics but flexible follow-up questions.",
+     "options": [],
+     "answer": "semi-structured interview",
+     "accept": [
+      "semi-structured",
+      "semi structured interview"
+     ],
+     "hint": "It sits between structured and unstructured.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r68bjld1ui4vtn",
+     "subject": "psych",
+     "type": "open",
+     "q": "Paper 3 style. A researcher used purposive sampling to recruit 8 nurses for semi-structured interviews about burnout. Describe the sampling method used in this study.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Explain what 'purposive' means and why it suits these participants.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1387k4r1h85ah1",
+     "subject": "psych",
+     "type": "open",
+     "q": "Paper 3 style. In a study of 8 nurses interviewed about burnout, the transcripts were analysed using inductive content analysis. Suggest how researcher triangulation could improve the credibility of this study.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Who could analyse the data and what would they compare?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4a96811qc7skc",
+     "subject": "psych",
+     "type": "open",
+     "q": "Paper 3 style. A researcher interviewed 8 nurses from one hospital about burnout. Discuss the possibility of generalising the findings of this study.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider sample-to-population, case-to-case and theoretical generalisation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b1pszm4yudrw",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate the use of semi-structured interviews compared with a questionnaire for studying how teenagers experience exam stress.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh depth of data against standardisation and sample size.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-sl": {
+   "topic": "Research methods revisited: evaluating qualitative studies",
+   "questions": [
+    {
+     "id": "r1ti4rgu1of09g6",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does credibility refer to in qualitative research?",
+     "options": [
+      "Whether the findings truly reflect participants' perspectives",
+      "Whether the results can be repeated exactly",
+      "Whether the sample is large",
+      "Whether the data can be counted"
+     ],
+     "answer": "Whether the findings truly reflect participants' perspectives",
+     "accept": [],
+     "hint": "It is the qualitative version of internal validity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rys9ox0w3fp5v",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which technique is most directly used to increase transferability?",
+     "options": [
+      "Thick description",
+      "Random allocation",
+      "Using a control group",
+      "Double-blind procedure"
+     ],
+     "answer": "Thick description",
+     "accept": [],
+     "hint": "Readers need detail to compare contexts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rexa90mrkggsk",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Personal reflexivity involves the researcher considering…",
+     "options": [
+      "how their own values and experiences may affect the research",
+      "how the research design limited the findings",
+      "whether the sample was random",
+      "how many participants dropped out"
+     ],
+     "answer": "how their own values and experiences may affect the research",
+     "accept": [],
+     "hint": "It is about the researcher as a person.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t0ox1u1ddab5d",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Epistemological reflexivity involves the researcher considering…",
+     "options": [
+      "how the research design and methods shaped the findings",
+      "their personal friendships with participants",
+      "how to choose a statistical test",
+      "the number of variables"
+     ],
+     "answer": "how the research design and methods shaped the findings",
+     "accept": [],
+     "hint": "It is about the method, not the person.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rub9kbv2tnjpj",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Using interviews and observation together in the same study is an example of…",
+     "options": [
+      "method triangulation",
+      "researcher triangulation",
+      "data triangulation",
+      "counterbalancing"
+     ],
+     "answer": "method triangulation",
+     "accept": [],
+     "hint": "More than one way of collecting data.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h5auh7ivmpw2",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which situation is most likely to reduce the credibility of an interview study?",
+     "options": [
+      "Participants answer in a way they think the researcher wants",
+      "The researcher records the interviews",
+      "Participants check their transcripts",
+      "Two researchers analyse the data"
+     ],
+     "answer": "Participants answer in a way they think the researcher wants",
+     "accept": [],
+     "hint": "Think about participant expectations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bap9bjk1q9qx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which sampling technique selects participants because they have the specific experience being studied?",
+     "options": [
+      "Purposive sampling",
+      "Random sampling",
+      "Systematic sampling",
+      "Quota sampling by age only"
+     ],
+     "answer": "Purposive sampling",
+     "accept": [],
+     "hint": "The sample is chosen 'on purpose'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vece8nuf6t5a",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which statement best compares qualitative and quantitative designs?",
+     "options": [
+      "Qualitative studies explore meaning in depth; quantitative studies measure variables numerically",
+      "Qualitative studies always establish cause and effect",
+      "Quantitative studies never use questionnaires",
+      "Both always use small samples"
+     ],
+     "answer": "Qualitative studies explore meaning in depth; quantitative studies measure variables numerically",
+     "accept": [],
+     "hint": "Depth of meaning versus measurement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10e04dj1df6lwy",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A focus group is…",
+     "options": [
+      "a group interview where participants discuss a topic together",
+      "a type of laboratory experiment",
+      "a statistical test",
+      "an observation with no researcher present"
+     ],
+     "answer": "a group interview where participants discuss a topic together",
+     "accept": [],
+     "hint": "Interaction between participants is part of the data.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vm23wtftdln9",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why is generalising from a small qualitative sample to a whole population usually limited?",
+     "options": [
+      "The sample is not chosen to be statistically representative",
+      "Qualitative data cannot be written down",
+      "Interviews are always unethical",
+      "Small samples have no participants"
+     ],
+     "answer": "The sample is not chosen to be statistically representative",
+     "accept": [],
+     "hint": "Think about how the participants were selected.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz39h811rwumhk",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term means checking findings by using more than one method, researcher or data source?",
+     "options": [],
+     "answer": "triangulation",
+     "accept": [
+      "triangulating"
+     ],
+     "hint": "It comes from the idea of three points.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl04uoav8urya",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the type of observation in which the researcher joins the group being studied.",
+     "options": [],
+     "answer": "participant observation",
+     "accept": [
+      "participant"
+     ],
+     "hint": "The researcher takes part.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6i7cva1se87gg",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the qualitative concept that corresponds to external validity.",
+     "options": [],
+     "answer": "transferability",
+     "accept": [
+      "case-to-case generalisation"
+     ],
+     "hint": "It concerns other settings and contexts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11a0d02kyeqs7",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain one way a researcher could increase the credibility of an interview study about how students cope with homesickness.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider triangulation or member checking.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfj9rynq5np2z",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain why reflexivity is important when a researcher studies a group they belong to.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how shared experiences could influence interpretation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w2hg5k9hmtq",
+     "subject": "psych",
+     "type": "open",
+     "q": "Compare a qualitative interview study with a quantitative questionnaire study for investigating attitudes to social media.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention depth, sample size and how the data are analysed.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Vozes verbais e transitividade",
+   "questions": [
+    {
+     "id": "r1jnpnm4xinfbz",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em que voz verbal está a frase \"O cachorro mordeu o carteiro\"?",
+     "options": [
+      "Ativa",
+      "Passiva analítica",
+      "Passiva sintética",
+      "Reflexiva"
+     ],
+     "answer": "Ativa",
+     "accept": [],
+     "hint": "Observe se o sujeito pratica ou sofre a ação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pbsbj117jm30k",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em que voz verbal está a frase \"O carteiro foi mordido pelo cachorro\"?",
+     "options": [
+      "Passiva analítica",
+      "Ativa",
+      "Reflexiva",
+      "Passiva sintética"
+     ],
+     "answer": "Passiva analítica",
+     "accept": [],
+     "hint": "Há locução com o verbo ser + particípio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1np7xkl117a4vg",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em que voz verbal está a frase \"Vendem-se casas na praia\"?",
+     "options": [
+      "Passiva sintética",
+      "Ativa",
+      "Reflexiva",
+      "Passiva analítica"
+     ],
+     "answer": "Passiva sintética",
+     "accept": [],
+     "hint": "Repare no pronome \"se\" junto a um verbo transitivo direto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x6pic3w9o9ep",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em que voz verbal está a frase \"Lia se olhou no espelho\"?",
+     "options": [
+      "Reflexiva",
+      "Passiva sintética",
+      "Passiva analítica",
+      "Ativa"
+     ],
+     "answer": "Reflexiva",
+     "accept": [],
+     "hint": "O sujeito pratica e recebe a ação ao mesmo tempo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mycqks113lnxa",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase apresenta voz reflexiva recíproca?",
+     "options": [
+      "Os dois amigos abraçaram-se na despedida.",
+      "Os amigos foram abraçados pela família.",
+      "Abraçaram os amigos na despedida.",
+      "Os amigos abraçaram a professora."
+     ],
+     "answer": "Os dois amigos abraçaram-se na despedida.",
+     "accept": [],
+     "hint": "Recíproca: um faz a ação ao outro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjfipg83quu37",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual tipo de verbo admite a transposição para a voz passiva analítica?",
+     "options": [
+      "Transitivo direto",
+      "Intransitivo",
+      "De ligação",
+      "Transitivo indireto apenas"
+     ],
+     "answer": "Transitivo direto",
+     "accept": [],
+     "hint": "A passiva precisa de um objeto direto que vire sujeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk3t3tp1ufyznv",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Por que a frase \"Eu gosto de música\" não pode ir para a voz passiva analítica?",
+     "options": [
+      "Porque o verbo é transitivo indireto",
+      "Porque o verbo é intransitivo",
+      "Porque não há sujeito",
+      "Porque o verbo está no presente"
+     ],
+     "answer": "Porque o verbo é transitivo indireto",
+     "accept": [],
+     "hint": "Veja a preposição que liga o verbo ao complemento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1br4apx102wkof",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a voz passiva analítica de \"Os operários construirão a ponte\"?",
+     "options": [
+      "A ponte será construída pelos operários.",
+      "A ponte foi construída pelos operários.",
+      "A ponte é construída pelos operários.",
+      "A ponte seria construída pelos operários."
+     ],
+     "answer": "A ponte será construída pelos operários.",
+     "accept": [],
+     "hint": "Mantenha o tempo verbal: futuro do presente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vzlqls19awq5b",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase está de acordo com a norma-padrão?",
+     "options": [
+      "Alugam-se apartamentos.",
+      "Aluga-se apartamentos.",
+      "Alugam-se apartamento.",
+      "Alugou-se apartamentos."
+     ],
+     "answer": "Alugam-se apartamentos.",
+     "accept": [],
+     "hint": "Na passiva sintética, o verbo concorda com o sujeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5nkrnhp4o234",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Precisa-se de funcionários\", qual é a função do \"se\"?",
+     "options": [
+      "Índice de indeterminação do sujeito",
+      "Partícula apassivadora",
+      "Pronome reflexivo",
+      "Conjunção condicional"
+     ],
+     "answer": "Índice de indeterminação do sujeito",
+     "accept": [],
+     "hint": "O verbo \"precisar\" aqui é transitivo indireto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "robrcbuzjpcsu",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a voz passiva analítica de \"Consertaram-se os relógios\"?",
+     "options": [
+      "Os relógios foram consertados.",
+      "Os relógios consertaram-se sozinhos.",
+      "Consertaram os relógios.",
+      "Os relógios são consertados."
+     ],
+     "answer": "Os relógios foram consertados.",
+     "accept": [],
+     "hint": "Mantenha o pretérito perfeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f1nwrj11zbt7j",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na frase \"O sol nasceu cedo\", como se classifica o verbo quanto à transitividade?",
+     "options": [
+      "Intransitivo",
+      "Transitivo direto",
+      "Transitivo indireto",
+      "De ligação"
+     ],
+     "answer": "Intransitivo",
+     "accept": [],
+     "hint": "O verbo tem sentido completo sozinho?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1itbg1yv7jagn",
+     "subject": "pt",
+     "type": "short",
+     "q": "Qual é o agente da passiva em \"A carta foi escrita pela avó\"?",
+     "options": [],
+     "answer": "pela avó",
+     "accept": [
+      "a avó",
+      "avó"
+     ],
+     "hint": "É quem pratica a ação na voz passiva.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp16jap15k98ak",
+     "subject": "pt",
+     "type": "short",
+     "q": "Qual é a função sintática de \"o bolo\" em \"Rafa fez o bolo\"?",
+     "options": [],
+     "answer": "objeto direto",
+     "accept": [
+      "objeto direto do verbo"
+     ],
+     "hint": "Complementa o verbo sem preposição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8h5o2vdr179k",
+     "subject": "pt",
+     "type": "short",
+     "q": "Em \"O bolo foi feito por Rafa\", qual é a função sintática de \"o bolo\"?",
+     "options": [],
+     "answer": "sujeito",
+     "accept": [
+      "sujeito paciente"
+     ],
+     "hint": "Na voz passiva, quem sofre a ação ocupa outra função.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16kbemkvze5z2",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique o efeito de sentido da voz passiva sem agente em uma manchete como \"Praça é reformada após anos de espera\".",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no que a manchete destaca e no que ela deixa de mencionar.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-hl": {
+   "topic": "Contexto sem biografismo",
+   "questions": [
+    {
+     "id": "r1j2pirx8kq089",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que é biografismo na análise literária?",
+     "options": [
+      "Explicar o texto pela vida do autor, como se o eu lírico fosse o próprio autor",
+      "Analisar os recursos estilísticos do texto",
+      "Relacionar o texto ao seu movimento literário",
+      "Comparar duas obras do mesmo período"
+     ],
+     "answer": "Explicar o texto pela vida do autor, como se o eu lírico fosse o próprio autor",
+     "accept": [],
+     "hint": "Pense em quem fala no texto e em quem o escreveu.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17yohzyhqknwe",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual frase integra o contexto à análise sem cair no biografismo?",
+     "options": [
+      "A imagem da fábrica que \"engole\" os trabalhadores dialoga com a industrialização acelerada do período e reforça o tom de denúncia do poema.",
+      "O autor trabalhou numa fábrica, por isso escreveu esse poema.",
+      "O poema é triste porque o autor estava triste.",
+      "O autor quis contar a própria vida no poema."
+     ],
+     "answer": "A imagem da fábrica que \"engole\" os trabalhadores dialoga com a industrialização acelerada do período e reforça o tom de denúncia do poema.",
+     "accept": [],
+     "hint": "O contexto deve explicar o efeito de um recurso do texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5tgumt1r0r6",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas frases é um exemplo de biografismo?",
+     "options": [
+      "Como o escritor perdeu o pai cedo, o narrador sente saudade.",
+      "O narrador em primeira pessoa limita o que o leitor sabe.",
+      "A repetição do verso final cria um efeito de circularidade.",
+      "O cenário urbano reflete as tensões sociais da época."
+     ],
+     "answer": "Como o escritor perdeu o pai cedo, o narrador sente saudade.",
+     "accept": [],
+     "hint": "Procure a frase que usa a vida do escritor como prova.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt3ye891mysnzf",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Na análise, para que serve o contexto?",
+     "options": [
+      "Para apoiar a explicação do efeito de um recurso do texto",
+      "Para substituir a leitura atenta do texto",
+      "Para contar a biografia do autor",
+      "Para preencher o parágrafo com datas"
+     ],
+     "answer": "Para apoiar a explicação do efeito de um recurso do texto",
+     "accept": [],
+     "hint": "O contexto é apoio, não o centro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8l1xi5f42lg1",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual ordem descreve melhor um parágrafo analítico?",
+     "options": [
+      "Afirmação, citação, análise do efeito, ligação com contexto e tese",
+      "Biografia do autor, resumo, opinião",
+      "Citação longa, resumo, conclusão",
+      "Datas históricas, lista de recursos, opinião"
+     ],
+     "answer": "Afirmação, citação, análise do efeito, ligação com contexto e tese",
+     "accept": [],
+     "hint": "Comece pelo argumento e termine voltando a ele.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqgzwwo54ixi5",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Como se chama o equívoco de julgar a obra pela intenção declarada do autor?",
+     "options": [
+      "Falácia intencional",
+      "Licença poética",
+      "Discurso indireto livre",
+      "Intertextualidade"
+     ],
+     "answer": "Falácia intencional",
+     "accept": [],
+     "hint": "O nome lembra a palavra \"intenção\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx2ybz81dvwzdl",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que significa \"contexto de recepção\"?",
+     "options": [
+      "O modo como leitores de diferentes épocas leem e interpretam a obra",
+      "O lugar onde o autor nasceu",
+      "O primeiro capítulo do romance",
+      "A editora que publicou o livro"
+     ],
+     "answer": "O modo como leitores de diferentes épocas leem e interpretam a obra",
+     "accept": [],
+     "hint": "Pense em quem recebe o texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd6wf5y1y5z4lk",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o problema de um \"contexto decorativo\"?",
+     "options": [
+      "Lista fatos históricos sem ligá-los ao texto analisado",
+      "Analisa demais as figuras de linguagem",
+      "Usa citações curtas",
+      "Compara o texto com outra obra"
+     ],
+     "answer": "Lista fatos históricos sem ligá-los ao texto analisado",
+     "accept": [],
+     "hint": "O contexto aparece, mas não ajuda a explicar nada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r57liwt1k1jo42",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual formulação é mais adequada numa análise?",
+     "options": [
+      "O poema sugere uma cidade que sufoca os seus habitantes.",
+      "O autor quis dizer que odiava a cidade.",
+      "O autor sentia que a cidade o sufocava.",
+      "Na vida real, o autor se mudou da cidade."
+     ],
+     "answer": "O poema sugere uma cidade que sufoca os seus habitantes.",
+     "accept": [],
+     "hint": "Atribua os sentidos ao texto, não à cabeça do autor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra0wge5wdaull",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "No ensaio comparativo do Paper 2 (HL), como o contexto deve ser usado?",
+     "options": [
+      "Para iluminar semelhanças e diferenças no modo como as obras tratam a questão",
+      "Como um parágrafo separado sobre a vida dos autores",
+      "Apenas na conclusão, como curiosidade",
+      "Não deve ser mencionado em nenhum momento"
+     ],
+     "answer": "Para iluminar semelhanças e diferenças no modo como as obras tratam a questão",
+     "accept": [],
+     "hint": "O foco do ensaio é a comparação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bg0q5w16qfi3",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Leia: \"Na cidade de chaminés, o céu é uma dívida que ninguém paga.\" Qual análise integra melhor o contexto?",
+     "options": [
+      "A metáfora do céu como \"dívida\" associa a paisagem poluída à lógica econômica da cidade industrial, sugerindo que o progresso cobra um preço coletivo.",
+      "O autor devia dinheiro quando escreveu o verso.",
+      "O verso fala de chaminés e de céu.",
+      "O autor não gostava de chaminés."
+     ],
+     "answer": "A metáfora do céu como \"dívida\" associa a paisagem poluída à lógica econômica da cidade industrial, sugerindo que o progresso cobra um preço coletivo.",
+     "accept": [],
+     "hint": "Ligue o recurso, o efeito e o contexto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7gweqo18y5pbo",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual figura de linguagem aparece em \"o céu é uma dívida\"?",
+     "options": [],
+     "answer": "metáfora",
+     "accept": [
+      "uma metáfora"
+     ],
+     "hint": "Há uma comparação sem conectivo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r176firwklr1j",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a voz que fala em um poema, distinta do autor?",
+     "options": [],
+     "answer": "eu lírico",
+     "accept": [
+      "eu poético",
+      "sujeito lírico",
+      "eu-lírico"
+     ],
+     "hint": "Não é o poeta, mas uma voz criada no texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r162fsod1mddao5",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Reescreva a frase sem biografismo: \"Como o autor estava sozinho depois de se mudar, o poema fala de solidão.\"",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Atribua a solidão ao eu lírico e aponte um recurso do texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rydrxcwcre14m",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Leia: \"Na cidade de chaminés, o céu é uma dívida que ninguém paga.\" Escreva um parágrafo analítico (3 a 5 frases) que integre o contexto da industrialização ao efeito da imagem.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Afirmação, citação, efeito, contexto, ligação com a tese.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17apnwijnl9y0",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Discuta em 3 a 5 frases por que ler um texto apenas pela biografia do autor pode limitar a interpretação.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense na autonomia do texto e no papel do leitor.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-sl": {
+   "topic": "Contexto sem biografismo",
+   "questions": [
+    {
+     "id": "rkmjk3y118r8m9",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a diferença entre autor e narrador?",
+     "options": [
+      "O narrador é uma voz criada no texto; o autor é a pessoa que escreve",
+      "São sempre a mesma pessoa",
+      "O autor só aparece na poesia",
+      "O narrador é sempre o personagem principal"
+     ],
+     "answer": "O narrador é uma voz criada no texto; o autor é a pessoa que escreve",
+     "accept": [],
+     "hint": "Um existe fora do texto, o outro dentro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dhr56012349m0",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas frases cai no biografismo?",
+     "options": [
+      "O poema é melancólico porque o poeta estava doente quando o escreveu.",
+      "O ritmo lento dos versos reforça a melancolia do eu lírico.",
+      "A imagem da chuva contínua cria uma atmosfera melancólica.",
+      "A pontuação fragmentada sugere hesitação."
+     ],
+     "answer": "O poema é melancólico porque o poeta estava doente quando o escreveu.",
+     "accept": [],
+     "hint": "Procure a frase que usa a vida do poeta como explicação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcp18ak1d29qta",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual frase usa bem o contexto histórico?",
+     "options": [
+      "A censura do período ajuda a entender por que o conto fala de forma indireta, por meio de alegorias.",
+      "O conto foi escrito num certo ano.",
+      "O autor era muito famoso na época.",
+      "O período histórico era interessante."
+     ],
+     "answer": "A censura do período ajuda a entender por que o conto fala de forma indireta, por meio de alegorias.",
+     "accept": [],
+     "hint": "O contexto explica uma escolha do texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15d9qbs1a5whta",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em uma análise, o contexto deve vir…",
+     "options": [
+      "ligado à explicação de um recurso ou efeito do texto",
+      "sempre no primeiro parágrafo, como biografia",
+      "só na bibliografia",
+      "no lugar das citações"
+     ],
+     "answer": "ligado à explicação de um recurso ou efeito do texto",
+     "accept": [],
+     "hint": "Contexto a serviço da análise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mkxf2xa59nye",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual expressão é mais adequada para analisar um texto?",
+     "options": [
+      "\"O narrador revela…\"",
+      "\"O autor estava pensando…\"",
+      "\"Na vida, o autor sofreu…\"",
+      "\"O autor certamente queria…\""
+     ],
+     "answer": "\"O narrador revela…\"",
+     "accept": [],
+     "hint": "Fale do que está no texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jaryl0156rfzo",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o tipo de contexto que se refere ao movimento ou à tradição a que a obra pertence?",
+     "options": [
+      "Contexto literário",
+      "Contexto de recepção",
+      "Contexto pessoal",
+      "Contexto geográfico"
+     ],
+     "answer": "Contexto literário",
+     "accept": [],
+     "hint": "Pense em estilos e escolas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a8n59k1i9uh0",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que deve vir logo depois de uma citação num parágrafo analítico?",
+     "options": [
+      "A análise do efeito da citação",
+      "Outra citação sem comentário",
+      "A biografia do autor",
+      "A conclusão do ensaio"
+     ],
+     "answer": "A análise do efeito da citação",
+     "accept": [],
+     "hint": "Uma citação sozinha não prova nada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpi3vmj1ehqvkc",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Leia: \"A casa fechada guarda o silêncio como quem guarda um segredo.\" Qual recurso aparece?",
+     "options": [
+      "Comparação",
+      "Hipérbole",
+      "Onomatopeia",
+      "Aliteração"
+     ],
+     "answer": "Comparação",
+     "accept": [],
+     "hint": "Repare na palavra \"como\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7r49in1rh7ckn",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Leia: \"A casa fechada guarda o silêncio como quem guarda um segredo.\" Qual leitura evita o biografismo?",
+     "options": [
+      "A comparação personifica a casa e sugere um passado escondido que o texto ainda vai revelar.",
+      "O autor tinha uma casa fechada.",
+      "O autor guardava segredos da família.",
+      "O autor morava sozinho."
+     ],
+     "answer": "A comparação personifica a casa e sugere um passado escondido que o texto ainda vai revelar.",
+     "accept": [],
+     "hint": "Fique no texto e no efeito da imagem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kgz9ft15grwyu",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Por que evitar o biografismo?",
+     "options": [
+      "Porque o texto literário cria sentidos próprios, que não dependem só da vida do autor",
+      "Porque a vida do autor é sempre desconhecida",
+      "Porque o contexto nunca importa",
+      "Porque o leitor não deve interpretar"
+     ],
+     "answer": "Porque o texto literário cria sentidos próprios, que não dependem só da vida do autor",
+     "accept": [],
+     "hint": "Pense na autonomia do texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrqg7bxh1hsa3",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a voz que conta a história em um conto?",
+     "options": [],
+     "answer": "narrador",
+     "accept": [
+      "o narrador"
+     ],
+     "hint": "Não é o autor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12kvievzo5f94",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual palavra completa: um bom parágrafo analítico termina voltando à ___ do ensaio.",
+     "options": [],
+     "answer": "tese",
+     "accept": [
+      "a tese"
+     ],
+     "hint": "É a ideia central que o ensaio defende.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12ik5as5m897p",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a figura de linguagem que atribui ações humanas a seres inanimados, como em \"a casa guarda o silêncio\"?",
+     "options": [],
+     "answer": "personificação",
+     "accept": [
+      "prosopopeia"
+     ],
+     "hint": "A casa age como uma pessoa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryec82o3ek2ha",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Reescreva a frase evitando o biografismo: \"O narrador é triste porque o autor teve uma infância difícil.\"",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Explique a tristeza com elementos do próprio texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18y2aib77gha6",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Leia: \"A casa fechada guarda o silêncio como quem guarda um segredo.\" Escreva um parágrafo curto (3 a 5 frases) analisando a imagem.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Afirmação, citação, efeito, ligação com a tese.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riz9oedk6v3vq",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique, em 2 ou 3 frases, como o contexto pode enriquecer uma análise sem tomar o lugar do texto.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Contexto como apoio para o efeito de um recurso.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Eixo temático: alimentação e segurança alimentar",
+   "questions": [
+    {
+     "id": "r1t6ts1apcj0tk",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Segundo a Lei Orgânica de Segurança Alimentar e Nutricional (Lei 11.346/2006), segurança alimentar é…",
+     "options": [
+      "o acesso regular e permanente a alimentos de qualidade, em quantidade suficiente, sem comprometer outras necessidades essenciais",
+      "a produção de alimentos apenas para exportação",
+      "a proibição do uso de agrotóxicos",
+      "a distribuição de cestas básicas em datas comemorativas"
+     ],
+     "answer": "o acesso regular e permanente a alimentos de qualidade, em quantidade suficiente, sem comprometer outras necessidades essenciais",
+     "accept": [],
+     "hint": "Pense em acesso, regularidade, qualidade e quantidade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y7ps4vq4duwj",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Desde 2010, a Constituição Federal inclui a alimentação entre os…",
+     "options": [
+      "direitos sociais",
+      "deveres dos municípios apenas",
+      "impostos federais",
+      "símbolos nacionais"
+     ],
+     "answer": "direitos sociais",
+     "accept": [],
+     "hint": "Está no artigo 6º, ao lado de saúde e educação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2mv9t7x01l14",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual Objetivo de Desenvolvimento Sustentável da ONU trata de \"Fome zero e agricultura sustentável\"?",
+     "options": [
+      "ODS 2",
+      "ODS 7",
+      "ODS 10",
+      "ODS 15"
+     ],
+     "answer": "ODS 2",
+     "accept": [],
+     "hint": "É um dos primeiros da lista.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jxrkj6lhklps",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é a diferença entre perda e desperdício de alimentos?",
+     "options": [
+      "Perda ocorre na produção, transporte e armazenamento; desperdício ocorre no varejo e no consumo",
+      "São exatamente a mesma coisa",
+      "Perda ocorre só em casa; desperdício, só no campo",
+      "Desperdício é o alimento exportado"
+     ],
+     "answer": "Perda ocorre na produção, transporte e armazenamento; desperdício ocorre no varejo e no consumo",
+     "accept": [],
+     "hint": "Pense em em que etapa da cadeia o alimento é descartado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hxbq7f1064ask",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Que programa federal oferece alimentação a estudantes da rede pública de educação básica?",
+     "options": [
+      "PNAE (Programa Nacional de Alimentação Escolar)",
+      "ENEM",
+      "SUS",
+      "FGTS"
+     ],
+     "answer": "PNAE (Programa Nacional de Alimentação Escolar)",
+     "accept": [],
+     "hint": "A sigla tem \"alimentação escolar\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3aye1b1iu9uyl",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Na Escala Brasileira de Insegurança Alimentar, quais são os níveis de insegurança alimentar?",
+     "options": [
+      "Leve, moderada e grave",
+      "Baixa e alta",
+      "Urbana e rural",
+      "Temporária e eterna"
+     ],
+     "answer": "Leve, moderada e grave",
+     "accept": [],
+     "hint": "São três níveis, do menos ao mais intenso.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e97yq96ta5mc",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é um bom repertório sociocultural para um texto sobre desperdício?",
+     "options": [
+      "A estimativa da FAO de que cerca de um terço dos alimentos produzidos no mundo é perdido ou desperdiçado",
+      "Uma opinião pessoal sem fonte",
+      "Um ditado popular sem relação com o tema",
+      "A receita favorita do autor do texto"
+     ],
+     "answer": "A estimativa da FAO de que cerca de um terço dos alimentos produzidos no mundo é perdido ou desperdiçado",
+     "accept": [],
+     "hint": "Repertório legitimado e ligado ao tema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nobkid1x2v14g",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Na proposta de intervenção do ENEM, quais elementos são esperados?",
+     "options": [
+      "Agente, ação, modo ou meio, finalidade e detalhamento",
+      "Título, rima e assinatura",
+      "Apenas uma pergunta retórica",
+      "Introdução, citação e despedida"
+     ],
+     "answer": "Agente, ação, modo ou meio, finalidade e detalhamento",
+     "accept": [],
+     "hint": "São cinco elementos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjuxw0g7t9970",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual proposta de intervenção está mais completa?",
+     "options": [
+      "O Ministério da Educação deve incluir a educação alimentar nos currículos, por meio de oficinas nas escolas, a fim de reduzir o desperdício doméstico.",
+      "Alguém precisa fazer algo contra a fome.",
+      "O governo deve acabar com a fome.",
+      "As pessoas devem ter consciência."
+     ],
+     "answer": "O Ministério da Educação deve incluir a educação alimentar nos currículos, por meio de oficinas nas escolas, a fim de reduzir o desperdício doméstico.",
+     "accept": [],
+     "hint": "Procure agente, ação, meio e finalidade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eh5qhd11add43",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual tese é mais adequada para o tema \"Os desafios para garantir a segurança alimentar no Brasil\"?",
+     "options": [
+      "A insegurança alimentar persiste no país não por falta de produção, mas por desigualdade de renda e por desperdício ao longo da cadeia.",
+      "A comida é muito importante para todos.",
+      "Existem muitos alimentos no Brasil.",
+      "A fome é um assunto triste."
+     ],
+     "answer": "A insegurança alimentar persiste no país não por falta de produção, mas por desigualdade de renda e por desperdício ao longo da cadeia.",
+     "accept": [],
+     "hint": "Uma tese apresenta um ponto de vista e as causas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra058m3q22bn",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Que lei de 2020 autorizou estabelecimentos a doar excedentes de alimentos próprios para consumo? Escreva o número.",
+     "options": [],
+     "answer": "14.016",
+     "accept": [
+      "14016",
+      "Lei 14.016",
+      "Lei 14.016/2020"
+     ],
+     "hint": "É uma lei federal de junho de 2020.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc0gtvw1ebr3e0",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Como se chamam as instituições que recolhem alimentos excedentes e os redistribuem a entidades sociais?",
+     "options": [],
+     "answer": "bancos de alimentos",
+     "accept": [
+      "banco de alimentos"
+     ],
+     "hint": "O nome lembra uma instituição financeira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry33hmocpobin",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Qual competência do ENEM avalia a proposta de intervenção? Escreva o número.",
+     "options": [],
+     "answer": "5",
+     "accept": [
+      "cinco",
+      "competência 5"
+     ],
+     "hint": "É a última das competências.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfzydti117ii05",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva uma introdução (3 a 4 frases) para uma redação sobre o desperdício de alimentos no Brasil, com repertório e tese.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Contextualize, apresente um dado ou referência e anuncie dois argumentos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r6clvz1kltub8",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Explique, em 2 ou 3 frases, por que um país pode produzir muitos alimentos e ainda assim ter pessoas em insegurança alimentar.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em acesso, renda e distribuição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2drpf937sdrg",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Elabore uma proposta de intervenção completa para reduzir o desperdício de alimentos em restaurantes e supermercados.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Inclua agente, ação, meio, finalidade e detalhamento.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-hl": {
+   "topic": "Timed practice: Paper 2 reading",
+   "questions": [
+    {
+     "id": "r13bupb61210npo",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"A pesar de la lluvia, los voluntarios siguieron limpiando la playa hasta el anochecer.\" What does \"a pesar de\" mean?",
+     "options": [
+      "despite",
+      "because of",
+      "before",
+      "instead of"
+     ],
+     "answer": "despite",
+     "accept": [],
+     "hint": "It introduces an obstacle that did not stop the action.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1guy773c4fphw",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"El museo, que había permanecido cerrado durante dos años, reabrió sus puertas con una exposición sobre el agua.\" Which statement is true?",
+     "options": [
+      "The museum had been closed for two years.",
+      "The museum opened for the first time.",
+      "The exhibition was about fire.",
+      "The museum closed after the exhibition."
+     ],
+     "answer": "The museum had been closed for two years.",
+     "accept": [],
+     "hint": "Look at the clause between commas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xuearn1rhcsvh",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Marta no solo aprendió a cocinar, sino que también empezó a cultivar sus propias verduras.\" What does \"sino que también\" introduce?",
+     "options": [
+      "an additional action",
+      "a contrast that cancels the first action",
+      "a condition",
+      "a reason"
+     ],
+     "answer": "an additional action",
+     "accept": [],
+     "hint": "\"No solo… sino que también\" = \"not only… but also\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rhf45biqoerx",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Los jóvenes del barrio crearon una biblioteca de semillas. Así, cualquiera puede llevarse unas y devolver otras tras la cosecha.\" What can people do at the seed library?",
+     "options": [
+      "Take seeds and return others after the harvest",
+      "Buy seeds at a discount",
+      "Only look at the seeds",
+      "Sell their vegetables"
+     ],
+     "answer": "Take seeds and return others after the harvest",
+     "accept": [],
+     "hint": "Find the verbs \"llevarse\" and \"devolver\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ank1bgkq9y4m",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Cuando el profesor Ibáñez llegó, los estudiantes ya habían terminado el experimento.\" What happened first?",
+     "options": [
+      "The students finished the experiment.",
+      "The teacher arrived.",
+      "Both happened at the same time.",
+      "The teacher started the experiment."
+     ],
+     "answer": "The students finished the experiment.",
+     "accept": [],
+     "hint": "\"Habían terminado\" is the pluperfect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5v2igf1blgpcl",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Ojalá que el ayuntamiento instale más fuentes de agua en los parques.\" What is the writer expressing?",
+     "options": [
+      "a wish",
+      "a complaint about the past",
+      "an order",
+      "a fact"
+     ],
+     "answer": "a wish",
+     "accept": [],
+     "hint": "\"Ojalá\" is followed by the subjunctive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19rk8sy11i4yrm",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Aunque el viaje fue agotador, mereció la pena ver el glaciar.\" What does \"mereció la pena\" mean?",
+     "options": [
+      "it was worth it",
+      "it was painful",
+      "it was too expensive",
+      "it was cancelled"
+     ],
+     "answer": "it was worth it",
+     "accept": [],
+     "hint": "The writer is positive about the outcome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18st7r11i7o7w3",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Las redes sociales pueden acercar a las personas; sin embargo, también pueden aislarlas.\" What is the function of \"sin embargo\"?",
+     "options": [
+      "to introduce a contrast",
+      "to give an example",
+      "to conclude",
+      "to add a time reference"
+     ],
+     "answer": "to introduce a contrast",
+     "accept": [],
+     "hint": "It means \"however\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ngba5w1onuus3",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Si tuviera más tiempo, me apuntaría a un club de teatro.\" Which statement is true?",
+     "options": [
+      "The speaker does not have much time now.",
+      "The speaker is already in a theatre club.",
+      "The speaker dislikes theatre.",
+      "The speaker joined the club yesterday."
+     ],
+     "answer": "The speaker does not have much time now.",
+     "accept": [],
+     "hint": "This is a hypothetical (si + imperfect subjunctive).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdxxvag1afp5ws",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"Lucía regaló su bicicleta a su primo porque a él le hacía falta para ir al instituto.\" In \"a él le hacía falta\", who does \"él\" refer to? Answer in English.",
+     "options": [],
+     "answer": "her cousin",
+     "accept": [
+      "the cousin",
+      "cousin",
+      "Lucía's cousin"
+     ],
+     "hint": "Look for a masculine person in the sentence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14anfrh1h9yqt5",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"Durante el festival, las calles se llenaron de música, comida y alegría.\" Find the word that means \"were filled\". Write it in Spanish.",
+     "options": [],
+     "answer": "se llenaron",
+     "accept": [
+      "llenaron"
+     ],
+     "hint": "It is a reflexive verb in the preterite.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7lf2zgxkfnms",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"El pueblo, rodeado de montañas, recibe cada año a miles de excursionistas.\" Find the word that means \"hikers\". Write it in Spanish.",
+     "options": [],
+     "answer": "excursionistas",
+     "accept": [
+      "los excursionistas"
+     ],
+     "hint": "It is the plural noun at the end.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwnb9431dp7mxq",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"Tras el incendio, los vecinos se organizaron para replantar el bosque.\" Find the word that means \"after\". Write it in Spanish.",
+     "options": [],
+     "answer": "tras",
+     "accept": [
+      "Tras"
+     ],
+     "hint": "It is the first word of the sentence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bspqsa1n36yfg",
+     "subject": "spa",
+     "type": "open",
+     "q": "Read: \"Antes se pensaba que reciclar era cosa de unos pocos; hoy, en muchas escuelas, separar los residuos forma parte de la rutina.\" True or false: recycling has always been part of the school routine. Justify your answer with words from the text.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare \"antes\" with \"hoy\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry3v59715bp43n",
+     "subject": "spa",
+     "type": "open",
+     "q": "Read: \"Daniel dejó el móvil en casa durante una semana. Al principio se sentía perdido, pero al final descubrió que dormía mejor y hablaba más con su familia.\" Explain in English how Daniel's feelings changed. Use evidence from the text.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look at \"al principio\" and \"al final\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryfu04hfurae",
+     "subject": "spa",
+     "type": "open",
+     "q": "Explain two strategies you can use to manage your time in a timed Paper 2 reading exam.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about reading the questions first and when to move on.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-sl": {
+   "topic": "Timed practice: Paper 2 reading",
+   "questions": [
+    {
+     "id": "r1nnav90sqbxvp",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Me levanto a las siete y desayuno con mi hermana antes de ir al colegio.\" When does the writer get up?",
+     "options": [
+      "at seven o'clock",
+      "at eleven o'clock",
+      "after school",
+      "at noon"
+     ],
+     "answer": "at seven o'clock",
+     "accept": [],
+     "hint": "\"Siete\" is a number.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2op0e3cw3fwc",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"El sábado pasado fuimos al mercado y compramos fruta fresca.\" When did they go to the market?",
+     "options": [
+      "last Saturday",
+      "next Saturday",
+      "every Saturday",
+      "on Sunday"
+     ],
+     "answer": "last Saturday",
+     "accept": [],
+     "hint": "\"Pasado\" means past.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq6hscw1rhnrml",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"No me gusta el invierno porque hace mucho frío y llueve a menudo.\" Why doesn't the writer like winter?",
+     "options": [
+      "It is very cold and often rains.",
+      "It is too hot.",
+      "It is very windy and sunny.",
+      "There is no school."
+     ],
+     "answer": "It is very cold and often rains.",
+     "accept": [],
+     "hint": "Look after \"porque\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8q864aig3bbr",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"En mi barrio hay un parque, una piscina y una biblioteca, pero no hay cine.\" What is NOT in the neighbourhood?",
+     "options": [
+      "a cinema",
+      "a park",
+      "a swimming pool",
+      "a library"
+     ],
+     "answer": "a cinema",
+     "accept": [],
+     "hint": "Find \"no hay\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11q01pzde2wth",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Mi mejor amiga es alta, simpática y muy divertida.\" Which word describes the friend's personality, not her appearance?",
+     "options": [
+      "simpática",
+      "alta",
+      "pelo",
+      "ojos"
+     ],
+     "answer": "simpática",
+     "accept": [],
+     "hint": "One word describes how she looks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wf5cpc1boqavv",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Para proteger el medio ambiente, apago las luces y voy al colegio en bicicleta.\" What does the writer do?",
+     "options": [
+      "switches off the lights and cycles to school",
+      "takes the bus and recycles paper",
+      "plants trees",
+      "uses the car every day"
+     ],
+     "answer": "switches off the lights and cycles to school",
+     "accept": [],
+     "hint": "Find the two verbs in the present tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjewq2q1vykgk7",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Mañana vamos a visitar a mis abuelos en el campo.\" What tense describes this plan?",
+     "options": [
+      "the near future",
+      "the past",
+      "the present only",
+      "the conditional"
+     ],
+     "answer": "the near future",
+     "accept": [],
+     "hint": "\"Ir a + infinitive\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1obn78ioj8ej",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"Normalmente ceno a las nueve, pero hoy voy a cenar más tarde.\" Which statement is true?",
+     "options": [
+      "Today dinner will be later than usual.",
+      "The writer never eats dinner.",
+      "Today dinner is at nine.",
+      "The writer eats dinner at noon."
+     ],
+     "answer": "Today dinner will be later than usual.",
+     "accept": [],
+     "hint": "Compare \"normalmente\" with \"hoy\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1323u431m2tdjy",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Read: \"El concierto fue increíble, aunque las entradas eran un poco caras.\" What was the negative point?",
+     "options": [
+      "the tickets were a bit expensive",
+      "the music was bad",
+      "it was too long",
+      "it was cancelled"
+     ],
+     "answer": "the tickets were a bit expensive",
+     "accept": [],
+     "hint": "\"Aunque\" introduces it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16pydu1x6pozr",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"Mi hermano Pablo tiene doce años y le encanta jugar al baloncesto.\" How old is Pablo? Answer with a number.",
+     "options": [],
+     "answer": "12",
+     "accept": [
+      "twelve",
+      "doce"
+     ],
+     "hint": "Find the number before \"años\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgfau8r1x0fzw0",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"Para llegar a la estación, gira a la derecha y sigue todo recto.\" Find the word that means \"right\". Write it in Spanish.",
+     "options": [],
+     "answer": "derecha",
+     "accept": [
+      "la derecha"
+     ],
+     "hint": "It follows \"a la\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5ct71j19pfjvr",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"Ayer mi familia y yo comimos paella en un restaurante del puerto.\" Find the verb that means \"we ate\". Write it in Spanish.",
+     "options": [],
+     "answer": "comimos",
+     "accept": [],
+     "hint": "It is a preterite verb ending in -imos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r109nacq191cidh",
+     "subject": "spa",
+     "type": "short",
+     "q": "Read: \"Prefiero leer novelas de misterio porque me hacen pensar.\" What kind of novels does the writer prefer? Answer in English.",
+     "options": [],
+     "answer": "mystery novels",
+     "accept": [
+      "mystery",
+      "mysteries"
+     ],
+     "hint": "Look after \"novelas de\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yle2xi1twk6zi",
+     "subject": "spa",
+     "type": "open",
+     "q": "Read: \"Antes jugaba al fútbol todos los días, pero ahora prefiero nadar.\" True or false: the writer still plays football every day. Justify with words from the text.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare \"antes\" and \"ahora\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz2vbia19x48ha",
+     "subject": "spa",
+     "type": "open",
+     "q": "Read: \"Cuando era pequeña, tenía miedo del mar. Ahora hago surf cada verano.\" Explain in English how the writer has changed. Use evidence from the text.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look at \"cuando era pequeña\" and \"ahora\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r184dcig1t4pc2b",
+     "subject": "spa",
+     "type": "open",
+     "q": "Explain one strategy for answering true/false questions with justification in a Spanish reading paper.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about locating the exact words in the text.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
