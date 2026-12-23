@@ -4595,7 +4595,1417 @@
      "errors": []
     }
    ]
+  },
+  "sci": {
+   "topic": "Chemistry: electrolysis",
+   "questions": [
+    {
+     "id": "r7wncmhwgawin",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is electrolysis?",
+     "options": [
+      "The decomposition of an ionic compound using electricity",
+      "The burning of a metal in oxygen",
+      "The dissolving of a salt in water",
+      "The separation of a mixture by filtering"
+     ],
+     "answer": "The decomposition of an ionic compound using electricity",
+     "accept": [],
+     "hint": "Think about what the electric current does to the compound.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q5fyho1qyg4xv",
+     "subject": "sci",
+     "type": "short",
+     "q": "State the name given to the liquid or solution that conducts electricity and is broken down during electrolysis.",
+     "options": [],
+     "answer": "electrolyte",
+     "accept": [
+      "the electrolyte",
+      "an electrolyte"
+     ],
+     "hint": "It contains mobile ions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzx44tqg5c8yu",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which electrode is the negative electrode?",
+     "options": [
+      "Cathode",
+      "Anode",
+      "Electrolyte",
+      "Terminal"
+     ],
+     "answer": "Cathode",
+     "accept": [],
+     "hint": "Positive ions are attracted to it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fn4dq4dspl4w",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Explain why solid sodium chloride cannot be electrolysed.",
+     "options": [
+      "Its ions are fixed in a lattice and cannot move",
+      "It has no ions",
+      "Its electrons are too tightly held to flow",
+      "It is a covalent compound"
+     ],
+     "answer": "Its ions are fixed in a lattice and cannot move",
+     "accept": [],
+     "hint": "What has to move for an ionic compound to conduct?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14pgrbp1o55g1y",
+     "subject": "sci",
+     "type": "short",
+     "q": "Molten lead(II) bromide is electrolysed. Name the product formed at the cathode.",
+     "options": [],
+     "answer": "lead",
+     "accept": [
+      "lead metal",
+      "Pb"
+     ],
+     "hint": "Metal ions are positive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vgq9sq9e2m",
+     "subject": "sci",
+     "type": "short",
+     "q": "Molten lead(II) bromide is electrolysed. Name the product formed at the anode.",
+     "options": [],
+     "answer": "bromine",
+     "accept": [
+      "bromine gas",
+      "Br2"
+     ],
+     "hint": "Non-metal ions are negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzvv4pw1fvtiah",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which process happens at the cathode during electrolysis?",
+     "options": [
+      "Reduction (gain of electrons)",
+      "Oxidation (loss of electrons)",
+      "Neutralisation",
+      "Combustion"
+     ],
+     "answer": "Reduction (gain of electrons)",
+     "accept": [],
+     "hint": "Remember OIL RIG.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r137ikr81xif3zj",
+     "subject": "sci",
+     "type": "num",
+     "q": "Complete the half equation: Al³⁺ + __ e⁻ → Al. How many electrons are needed?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Balance the charge on the ion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e9xxcvkob6tx",
+     "subject": "sci",
+     "type": "num",
+     "q": "In the half equation 2Cl⁻ → Cl₂ + n e⁻, what is the value of n?",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Count the total negative charge on the left.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv52rof1ofzdob",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Aqueous copper(II) sulfate is electrolysed with inert electrodes. What forms at the anode?",
+     "options": [
+      "Oxygen",
+      "Sulfur",
+      "Copper",
+      "Hydrogen"
+     ],
+     "answer": "Oxygen",
+     "accept": [],
+     "hint": "Sulfate ions are not usually discharged.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q11o90lmdj91",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which test identifies chlorine gas produced at the anode?",
+     "options": [
+      "It bleaches damp litmus paper",
+      "It relights a glowing splint",
+      "It burns with a squeaky pop",
+      "It turns limewater milky"
+     ],
+     "answer": "It bleaches damp litmus paper",
+     "accept": [],
+     "hint": "Chlorine is used in household products for this effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ih589911m15bo",
+     "subject": "sci",
+     "type": "num",
+     "q": "When dilute sulfuric acid is electrolysed, 15 cm³ of oxygen forms at the anode. What volume of hydrogen, in cm³, forms at the cathode at the same time?",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "Water is H₂O: look at the ratio of the gases.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1847ycx1aeed67",
+     "subject": "sci",
+     "type": "mc",
+     "q": "In the extraction of aluminium, why are the carbon anodes replaced regularly?",
+     "options": [
+      "They react with the oxygen produced and form carbon dioxide",
+      "They dissolve in the cryolite",
+      "They are coated with aluminium",
+      "They melt at the high temperature"
+     ],
+     "answer": "They react with the oxygen produced and form carbon dioxide",
+     "accept": [],
+     "hint": "What gas forms at the anode, and what does it do to hot carbon?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmhzk9avk5qo",
+     "subject": "sci",
+     "type": "open",
+     "q": "Explain why hydrogen, not potassium, is produced at the cathode when aqueous potassium bromide is electrolysed.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the reactivity series and the ions present in water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2adv9zzez8m",
+     "subject": "sci",
+     "type": "open",
+     "q": "Predict and explain the products at each electrode when molten zinc chloride is electrolysed.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name both ions and say which electrode attracts each one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13uec4t18wwy0q",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Concentrated aqueous sodium chloride is electrolysed with inert electrodes. What forms at the cathode?",
+     "options": [
+      "Hydrogen",
+      "Sodium",
+      "Chlorine",
+      "Oxygen"
+     ],
+     "answer": "Hydrogen",
+     "accept": [],
+     "hint": "The less reactive of the positive ions present is discharged.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa": {
+   "topic": "Shopping: clothes shops, sizes and returns (direct object pronouns)",
+   "questions": [
+    {
+     "id": "r14giiy41dmtrgm",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct translation of \"the fitting room\".",
+     "options": [
+      "el probador",
+      "la talla",
+      "la caja",
+      "el escaparate"
+     ],
+     "answer": "el probador",
+     "accept": [],
+     "hint": "It comes from the verb probarse.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m9bvj61slxip7",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: \"the size\" (of clothes).",
+     "options": [],
+     "answer": "la talla",
+     "accept": [
+      "talla"
+     ],
+     "hint": "It is a feminine noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1twntge1lickj6",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct question: \"Can I try it on?\" (la camisa)",
+     "options": [
+      "¿Puedo probármela?",
+      "¿Puedo probármelo?",
+      "¿Puedo probárselos?",
+      "¿Puedo probarme?"
+     ],
+     "answer": "¿Puedo probármela?",
+     "accept": [],
+     "hint": "La camisa is feminine singular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x8ejmu17q748",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Replace the noun with a pronoun: \"Compro los zapatos.\"",
+     "options": [
+      "Los compro.",
+      "Las compro.",
+      "Lo compro.",
+      "La compro."
+     ],
+     "answer": "Los compro.",
+     "accept": [],
+     "hint": "Zapatos is masculine plural.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8jd216hfplxr",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Replace the noun with a pronoun: \"Quiero devolver la falda.\"",
+     "options": [
+      "Quiero devolverla.",
+      "Quiero devolverlo.",
+      "Quiero devolverlas.",
+      "Quiero devolverle."
+     ],
+     "answer": "Quiero devolverla.",
+     "accept": [],
+     "hint": "The pronoun can attach to the end of the infinitive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1twlvmw2c6xvv",
+     "subject": "spa",
+     "type": "short",
+     "q": "Complete with the correct pronoun: \"¿Te gustan las botas? Sí, ___ voy a comprar.\"",
+     "options": [],
+     "answer": "las",
+     "accept": [],
+     "hint": "Botas is feminine and plural.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nf7k3m6vibaz",
+     "subject": "spa",
+     "type": "short",
+     "q": "Complete with the correct pronoun: \"¿Dónde está el abrigo? ___ tengo en la bolsa.\"",
+     "options": [],
+     "answer": "Lo",
+     "accept": [
+      "lo"
+     ],
+     "hint": "Abrigo is masculine singular.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re6sesj1ewhyud",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does \"Me queda pequeño\" mean?",
+     "options": [
+      "It is too small for me",
+      "It looks nice on me",
+      "It is too expensive",
+      "I like the colour"
+     ],
+     "answer": "It is too small for me",
+     "accept": [],
+     "hint": "Quedar is used to talk about fit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb64uam1phypye",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence means \"I would like to return this jumper\"?",
+     "options": [
+      "Quisiera devolver este jersey.",
+      "Quisiera comprar este jersey.",
+      "Quisiera probarme este jersey.",
+      "Quisiera cambiar de talla."
+     ],
+     "answer": "Quisiera devolver este jersey.",
+     "accept": [],
+     "hint": "Look for the verb meaning to give back.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqn0izr1f954wc",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: \"the receipt\".",
+     "options": [],
+     "answer": "el recibo",
+     "accept": [
+      "recibo",
+      "el tique",
+      "el ticket",
+      "el tíquet"
+     ],
+     "hint": "You show it at the till when you return something.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcjvuky5sx993",
+     "subject": "spa",
+     "type": "mc",
+     "q": "A shop assistant asks \"¿Qué talla usa?\". Which is the best answer?",
+     "options": [
+      "Uso la talla mediana.",
+      "Uso el color azul.",
+      "Cuesta treinta euros.",
+      "Está en el probador."
+     ],
+     "answer": "Uso la talla mediana.",
+     "accept": [],
+     "hint": "The question is about size.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k56c1y102emjn",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct order: \"I have bought them (las camisetas) already.\"",
+     "options": [
+      "Ya las he comprado.",
+      "Ya he las comprado.",
+      "Ya he comprado las.",
+      "Las ya he comprado."
+     ],
+     "answer": "Ya las he comprado.",
+     "accept": [],
+     "hint": "The pronoun goes before the conjugated verb haber.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8zwdfj13bdggv",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence explains a problem with an item?",
+     "options": [
+      "Tiene una mancha en la manga.",
+      "Me encanta el diseño.",
+      "Está de moda este año.",
+      "Hay rebajas en enero."
+     ],
+     "answer": "Tiene una mancha en la manga.",
+     "accept": [],
+     "hint": "Look for a defect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15nvj38m56621",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct translation: \"I want to try on the trousers.\"",
+     "options": [
+      "Quiero probarme los pantalones.",
+      "Quiero devolver los pantalones.",
+      "Quiero comprarme los zapatos.",
+      "Quiero probarte la camisa."
+     ],
+     "answer": "Quiero probarme los pantalones.",
+     "accept": [],
+     "hint": "Probarse means to try on.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sqw9iew2rhm",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write two or three sentences in Spanish to return a pair of shoes: say when you bought them, what the problem is and what you want.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the preterite for when you bought them and lo/la/los/las at least once.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4a7cr0a7nnja",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write a short dialogue in Spanish (3–4 lines) between a customer and a shop assistant about trying on a dress in a different size.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Include la talla, el probador and the pronoun lo or la.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_lit",
+   "level": "",
+   "read_level": "at",
+   "title": "A Colcha de Retalhos",
+   "premise": "Luana, de quinze anos, acha que sua vida não cabe nos livros, até que um concurso de contos a leva a ouvir a avó costureira, as vozes do bairro e as mulheres da família, descobrindo que escrever a partir da própria vivência é também guardar a memória de muitas.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Uma vida que não cabe nos livros",
+     "synopsis": "A professora propõe um concurso de contos escritos a partir da própria vida, e Luana acha que sua história não interessa a ninguém.",
+     "text": "Na segunda-feira, a professora Teresa entrou na sala com um cartaz enrolado debaixo do braço e um sorriso de quem guarda um segredo. Prendeu o papel no quadro com fita adesiva: “Concurso de Contos — Escrever a partir do que se vive”.\n— Este ano a proposta é diferente — explicou. — Não quero dragões, nem castelos, nem detetives em Londres. Quero que vocês escrevam a partir da própria vivência. Da casa de vocês, da rua, da família. Há quem chame isso de escrevivência: a escrita que nasce da vida de quem escreve e, muitas vezes, da vida de quem veio antes.\nA turma reagiu como sempre reagia a novidades: metade bocejou, metade cochichou. Luana, sentada perto da janela, apenas olhou para o caderno em branco. Tinha quinze anos e uma certeza que carregava fazia tempo: a vida dela não era assunto de livro.\nEla gostava de ler, e muito. Tinha lido quase todos os romances da estante da biblioteca. Mas, pensando bem, quase nunca encontrava ali alguém parecido com ela. As heroínas moravam em casas com jardim, tinham cabelos que o vento balançava nas capas e mães que tomavam chá à tarde. A mãe de Luana saía de casa às cinco e meia da manhã, pegava dois ônibus e voltava à noite com os pés inchados. A avó, dona Benedita, costurava na sala até tarde, sob uma lâmpada fraca.\n“Quem vai querer ler isso?”, pensou.\nNo intervalo, a amiga Joana perguntou o que ela ia escrever.\n— Não sei. Acho que vou inventar uma menina que mora em outro país.\n— Mas a professora pediu vida real.\n— A minha vida real é ônibus lotado e arroz com feijão. Isso não é literatura.\nJoana deu de ombros e mordeu a maçã. — Sei lá. Eu acho que o seu bairro tem mais história que muito livro chato que a gente leu.\nLuana riu, mas a frase ficou grudada nela o resto do dia.\nÀ noite, enquanto lavava a louça, ouviu a avó cantarolar uma música antiga, daquelas que ninguém mais tocava no rádio. A voz era rouca, cansada, mas firme. Luana fechou a torneira para escutar melhor. Percebeu que não sabia de onde vinha aquela música, nem quem tinha ensinado a avó a cantá-la.\nFoi para o quarto, abriu o caderno e escreveu na primeira linha: “Eu não sei de onde vem a música da minha avó.”\nNão era um começo de conto. Era só uma frase. Mas, pela primeira vez, a página não parecia vazia: parecia uma porta entreaberta.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da professora que propõe o concurso?",
+       "options": [],
+       "answer": "Teresa",
+       "accept": [
+        "professora Teresa"
+       ],
+       "hint": "Ela entra com um cartaz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora pede que os alunos escrevam?",
+       "options": [
+        "Contos a partir da própria vivência",
+        "Histórias de dragões e castelos",
+        "Poemas sobre outros países",
+        "Resenhas de livros clássicos"
+       ],
+       "answer": "Contos a partir da própria vivência",
+       "accept": [],
+       "hint": "Leia o que está escrito no cartaz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Luana acha que sua vida não é assunto de livro?",
+       "options": [
+        "Porque quase nunca encontrou nos livros alguém parecido com ela",
+        "Porque não gosta de ler",
+        "Porque mora em outro país",
+        "Porque a professora proibiu"
+       ],
+       "answer": "Porque quase nunca encontrou nos livros alguém parecido com ela",
+       "accept": [],
+       "hint": "Pense nas heroínas das capas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó Benedita faz à noite na sala?",
+       "options": [
+        "Costura",
+        "Assiste à televisão",
+        "Lê romances",
+        "Prepara o jantar"
+       ],
+       "answer": "Costura",
+       "accept": [],
+       "hint": "Ela trabalha sob uma lâmpada fraca.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Joana diz sobre o bairro de Luana?",
+       "options": [
+        "Que tem mais história que muito livro chato",
+        "Que é perigoso demais para escrever",
+        "Que é igual a todos os outros",
+        "Que não aparece em nenhum mapa"
+       ],
+       "answer": "Que tem mais história que muito livro chato",
+       "accept": [],
+       "hint": "É uma frase que fica grudada em Luana.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é a primeira frase que Luana escreve no caderno?",
+       "options": [
+        "Eu não sei de onde vem a música da minha avó",
+        "Era uma vez uma menina em outro país",
+        "Minha vida é ônibus lotado",
+        "Hoje começou o concurso"
+       ],
+       "answer": "Eu não sei de onde vem a música da minha avó",
+       "accept": [],
+       "hint": "Ela escreve depois de ouvir a avó cantar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que significa a comparação da página com uma “porta entreaberta”?",
+       "options": [
+        "Que Luana começou a enxergar um caminho para a sua história",
+        "Que o caderno estava rasgado",
+        "Que alguém entrou no quarto",
+        "Que ela desistiu do concurso"
+       ],
+       "answer": "Que Luana começou a enxergar um caminho para a sua história",
+       "accept": [],
+       "hint": "Uma porta entreaberta convida a entrar.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Luana muda de ideia sobre escrever a partir da própria vida no fim do capítulo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense na música da avó e na frase de Joana.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Retalhos",
+     "synopsis": "Luana pergunta à avó sobre a música e descobre a história da bisavó lavadeira, enquanto observa a colcha de retalhos que a avó costura.",
+     "text": "No sábado, Luana sentou-se no chão da sala, ao lado da máquina de costura. A avó trabalhava numa colcha enorme, feita de pedacinhos de pano de todas as cores: um quadrado de chita florida, outro de brim azul, outro de um tecido dourado que brilhava quando pegava luz.\n— Vó, que música é aquela que a senhora canta lavando a louça?\nDona Benedita parou o pé no pedal. A máquina silenciou.\n— É da minha mãe. Ela cantava na beira do rio, quando lavava roupa para as famílias da cidade. Eram trouxas e mais trouxas. Ela cantava para o tempo passar e para as costas doerem menos.\n— A senhora ia junto?\n— Ia. Eu era pequena e ficava sentada numa pedra, olhando a espuma descer o rio. Minha mãe dizia que a música vinha da mãe dela, e da mãe da mãe dela. Ninguém sabia mais de onde. Era como água: a gente não vê a nascente, mas bebe.\nLuana pegou um retalho dourado do chão e virou-o entre os dedos.\n— E este pano?\nA avó sorriu.\n— Esse é do vestido da minha formatura do curso de costura. A primeira roupa que fiz para mim mesma, com meu próprio dinheiro. Este azul é de uma calça do seu avô. Este florido sobrou do vestido que fiz para sua mãe no aniversário de sete anos.\nLuana olhou a colcha com outros olhos. Não era só um cobertor. Cada quadrado guardava um pedaço de alguém, uma data, uma pequena vitória. Os pontos de linha ligavam tudo, e o que estava separado virava um desenho só.\n— Vó, posso escrever sobre isso? Sobre a senhora, a bisavó, o rio?\nDona Benedita ficou um tempo calada, com as mãos paradas sobre o tecido.\n— Escrever sobre gente como a gente? — perguntou, sem esconder a surpresa. — Minha mãe nem sabia ler, filha.\n— Por isso mesmo — respondeu Luana, e ela mesma se espantou com a firmeza da própria voz. — Se ninguém escrever, a história some.\nA avó voltou a pedalar a máquina, mas agora devagar, como quem pensa.\n— Então escreve direito. Não escreve que a gente era coitada. Minha mãe era forte. Lavava a roupa dos outros, mas a música era dela, e ninguém nunca tirou.\nÀ noite, Luana anotou no caderno: “Minha bisavó não sabia ler, mas sabia cantar uma música que atravessou três gerações. Talvez a memória seja como a colcha da minha avó: pedaços costurados que, juntos, contam quem somos.”\nReleu a frase e sentiu algo novo. Não estava inventando nada. Estava costurando.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, do que é feita a colcha que a avó costura?",
+       "options": [
+        "De retalhos de pano de várias cores",
+        "De lã de uma só cor",
+        "De papel colorido",
+        "De plástico reciclado"
+       ],
+       "answer": "De retalhos de pano de várias cores",
+       "accept": [],
+       "hint": "Repare no título do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde a bisavó de Luana cantava a música?",
+       "options": [
+        "Na beira do rio, enquanto lavava roupa",
+        "Na igreja, aos domingos",
+        "Numa rádio da cidade",
+        "Na escola onde trabalhava"
+       ],
+       "answer": "Na beira do rio, enquanto lavava roupa",
+       "accept": [],
+       "hint": "Ela lavava roupa para famílias da cidade.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, de que roupa veio o retalho dourado?",
+       "options": [],
+       "answer": "do vestido de formatura",
+       "accept": [
+        "vestido de formatura",
+        "vestido da formatura",
+        "do vestido da formatura"
+       ],
+       "hint": "Foi a primeira roupa que a avó fez para si mesma.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, a avó compara a música da família com o quê?",
+       "options": [
+        "Com a água, cuja nascente não se vê",
+        "Com um livro antigo",
+        "Com o vento da tarde",
+        "Com uma fotografia"
+       ],
+       "answer": "Com a água, cuja nascente não se vê",
+       "accept": [],
+       "hint": "Ela diz que a gente não vê, mas bebe.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como a avó reage quando Luana pede para escrever sobre a família?",
+       "options": [
+        "Fica surpresa, pois a mãe dela nem sabia ler",
+        "Fica brava e proíbe",
+        "Ri e não leva a sério",
+        "Pede para Luana escrever sobre outra família"
+       ],
+       "answer": "Fica surpresa, pois a mãe dela nem sabia ler",
+       "accept": [],
+       "hint": "Ela pergunta: “Escrever sobre gente como a gente?”",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó pede que Luana NÃO faça ao escrever?",
+       "options": [
+        "Mostrar a família como coitada",
+        "Usar palavras difíceis",
+        "Falar do rio",
+        "Escrever à mão"
+       ],
+       "answer": "Mostrar a família como coitada",
+       "accept": [],
+       "hint": "Ela insiste que a mãe dela era forte.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Luana quer dizer com “Não estava inventando nada. Estava costurando”?",
+       "options": [
+        "Que escrever era juntar memórias reais da família",
+        "Que tinha aprendido a usar a máquina",
+        "Que ia desistir de escrever",
+        "Que copiava um livro"
+       ],
+       "answer": "Que escrever era juntar memórias reais da família",
+       "accept": [],
+       "hint": "Pense na colcha como imagem da memória.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que a avó diz que a música era da bisavó “e ninguém nunca tirou”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que a bisavó não podia escolher e no que era só dela.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: As vozes da rua",
+     "synopsis": "Luana passa uma manhã andando pelo bairro e anotando falas e sons, descobrindo que a linguagem do dia a dia também pode virar literatura.",
+     "text": "No domingo, Luana saiu cedo com o caderno no bolso do moletom. Tinha decidido fazer uma experiência: andar pelo bairro sem fone de ouvido e anotar tudo o que ouvisse.\nA primeira parada foi a feira. As barracas já estavam montadas, e o ar tinha cheiro de pastel, de coentro e de laranja cortada. Um feirante gritava:\n— Olha a laranja docinha! Docinha que nem beijo de vó!\nLuana riu e anotou. Do outro lado, uma senhora pechinchava o preço do tomate com tanta elegância que parecia estar declamando um poema. Um menino pequeno, puxando a saia da mãe, repetia: “Mãe, mãe, mãe, o pastel tá chamando a gente.”\nEla anotou tudo, palavra por palavra.\nDepois passou pela praça, onde três senhores jogavam dominó numa mesa de concreto. As pedras batiam na mesa como tambores, e cada jogada vinha acompanhada de um comentário. “Essa aí eu guardei desde o tempo do bonde”, dizia um deles, e os outros gargalhavam.\nNa esquina, a vizinha dona Cida varria a calçada cantando alto, sem se importar com quem passava. Na porta do salão de cabeleireiro, duas moças trançavam o cabelo de uma criança e conversavam sobre a novela, sobre o preço do ônibus, sobre o filho de alguém que tinha passado na faculdade. A notícia corria de boca em boca, e cada pessoa que repetia acrescentava um pouco de orgulho.\nLuana sentou-se no banco da praça e leu o que tinha escrito. Eram frases soltas, algumas engraçadas, outras bonitas, outras cheias de cansaço. Percebeu que aquelas falas tinham ritmo, imagens, comparações. “Docinha que nem beijo de vó” era uma comparação tão boa quanto as que a professora mostrava nos livros. “O pastel tá chamando a gente” era uma personificação, sem tirar nem pôr.\nEla se lembrou de uma redação antiga em que a professora do outro ano tinha riscado a palavra “tá” e escrito ao lado: “informal”. Luana não discordava: num texto formal, era preciso escrever “está”. Mas, num conto, a fala de um personagem podia soar do jeito que as pessoas realmente falam. Era uma escolha, não um erro.\nVoltou para casa com o caderno cheio e a cabeça fervendo. Escreveu no alto de uma página nova: “Meu bairro fala em verso e ninguém percebe.”\nÀ noite, mostrou algumas anotações para a mãe, que tinha acabado de chegar do trabalho.\n— Você escreveu o seu Zé do dominó! — disse a mãe, rindo pela primeira vez naquele dia. — É assim mesmo que ele fala!\nLuana entendeu, então, que reconhecer-se num texto era uma espécie de abraço.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é a experiência que Luana decide fazer?",
+       "options": [
+        "Andar pelo bairro sem fone e anotar o que ouvir",
+        "Entrevistar a professora",
+        "Ler um livro na praça",
+        "Fotografar as casas da rua"
+       ],
+       "answer": "Andar pelo bairro sem fone e anotar o que ouvir",
+       "accept": [],
+       "hint": "Ela leva o caderno no bolso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual fruta o feirante anuncia como “docinha que nem beijo de vó”?",
+       "options": [],
+       "answer": "laranja",
+       "accept": [
+        "a laranja"
+       ],
+       "hint": "Ele grita na feira.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que os três senhores fazem na praça?",
+       "options": [
+        "Jogam dominó",
+        "Jogam futebol",
+        "Vendem pastel",
+        "Tocam tambor"
+       ],
+       "answer": "Jogam dominó",
+       "accept": [],
+       "hint": "As pedras batem como tambores.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que recurso Luana identifica na frase “O pastel tá chamando a gente”?",
+       "options": [
+        "Personificação",
+        "Rima",
+        "Onomatopeia",
+        "Hipérbole"
+       ],
+       "answer": "Personificação",
+       "accept": [],
+       "hint": "Algo que não é humano faz uma ação humana.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que notícia corre de boca em boca no salão?",
+       "options": [
+        "O filho de alguém passou na faculdade",
+        "A feira ia fechar",
+        "O ônibus ficaria de graça",
+        "A praça seria reformada"
+       ],
+       "answer": "O filho de alguém passou na faculdade",
+       "accept": [],
+       "hint": "Cada pessoa acrescenta um pouco de orgulho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Luana conclui sobre usar “tá” num conto?",
+       "options": [
+        "Na fala de um personagem, pode ser uma escolha, não um erro",
+        "É sempre proibido",
+        "Só pode ser usado em poemas",
+        "Deve ser trocado por “estar” em qualquer texto"
+       ],
+       "answer": "Na fala de um personagem, pode ser uma escolha, não um erro",
+       "accept": [],
+       "hint": "Ela diferencia texto formal e conto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a mãe de Luana ri ao ler as anotações?",
+       "options": [
+        "Porque reconhece o jeito de falar de um vizinho",
+        "Porque o texto tinha erros",
+        "Porque Luana desenhou algo engraçado",
+        "Porque achou o caderno bagunçado"
+       ],
+       "answer": "Porque reconhece o jeito de falar de um vizinho",
+       "accept": [],
+       "hint": "Ela fala do seu Zé do dominó.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Luana diz que “reconhecer-se num texto era uma espécie de abraço”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense na reação da mãe depois de um dia cansativo.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O espelho da estante",
+     "synopsis": "Na biblioteca, Luana encontra uma antologia de autoras negras brasileiras e, pela primeira vez, se vê representada nas páginas de um livro.",
+     "text": "Na quarta-feira, Luana ficou na biblioteca depois da aula. Queria ler contos parecidos com o que estava tentando escrever, mas não sabia por onde começar. Foi o bibliotecário, seu Arnaldo, que a ajudou. Ele era um homem calado, de óculos grossos, que conhecia cada livro da escola pelo cheiro, segundo diziam os alunos.\n— Contos sobre família, memória, bairro? — repetiu, pensativo. — Espera aí.\nVoltou com um livro de capa laranja, um pouco gasto nas bordas. Era uma antologia de contos e poemas escritos por mulheres negras brasileiras.\n— Está numa prateleira alta. Pouca gente pega. Uma pena.\nLuana sentou-se numa mesa perto da janela e abriu numa página qualquer. O primeiro conto falava de uma menina que ajudava a mãe a vender doces na estação de trem. O segundo, de uma avó que contava histórias enquanto debulhava feijão. Num poema, uma mulher descrevia as próprias mãos: calejadas, escuras, bonitas, mãos que tinham lavado, cozinhado, escrito.\nLuana leu o poema três vezes. Depois olhou para as próprias mãos, apoiadas na mesa.\nNunca tinha sentido aquilo com um livro. Era como passar diante de um espelho inesperado e descobrir que o reflexo sorria de volta. Aquelas personagens tinham cabelos crespos, sobrenomes comuns, mães que trabalhavam fora. Moravam em bairros como o dela. E, mesmo assim, ninguém nas páginas era só sofrimento. Havia dor, sim, mas também havia festa, humor, teimosia, sonho.\nEla foi até o balcão com o livro abraçado ao peito.\n— Seu Arnaldo, por que este livro fica lá em cima?\nO bibliotecário tirou os óculos e limpou as lentes na camisa, devagar.\n— Porque, durante muito tempo, as estantes foram montadas por quem achava que só certas histórias mereciam estar na altura dos olhos. A gente vai mudando aos poucos. — Ele fez uma pausa. — Você pode me ajudar, se quiser.\nNo dia seguinte, Luana e seu Arnaldo passaram o intervalo reorganizando uma prateleira. Colocaram a antologia laranja bem no meio, à altura dos olhos, ao lado dos clássicos. Joana ajudou a fazer uma plaquinha de papel: “Vozes que também são nossas”.\nQuando chegou em casa, Luana copiou no caderno um verso do poema das mãos e, embaixo, escreveu com a própria letra: “Se alguém escreveu sobre mãos como as da minha avó, então eu também posso.”\nPela primeira vez, o concurso deixou de parecer uma tarefa escolar. Parecia uma responsabilidade bonita: escrever para que outra menina, um dia, encontrasse o próprio reflexo numa estante.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, como se chama o bibliotecário que ajuda Luana?",
+       "options": [],
+       "answer": "Arnaldo",
+       "accept": [
+        "seu Arnaldo"
+       ],
+       "hint": "Ele usa óculos grossos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que tipo de livro o bibliotecário entrega a Luana?",
+       "options": [
+        "Uma antologia de autoras negras brasileiras",
+        "Um dicionário de rimas",
+        "Um romance policial",
+        "Um livro de receitas"
+       ],
+       "answer": "Uma antologia de autoras negras brasileiras",
+       "accept": [],
+       "hint": "O livro tem capa laranja.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, sobre o que é o poema que Luana lê três vezes?",
+       "options": [
+        "As mãos de uma mulher",
+        "O mar à noite",
+        "Uma viagem de trem",
+        "Um jardim florido"
+       ],
+       "answer": "As mãos de uma mulher",
+       "accept": [],
+       "hint": "Depois ela olha para as próprias mãos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde o livro estava guardado antes?",
+       "options": [
+        "Numa prateleira alta",
+        "No balcão",
+        "Numa caixa no depósito",
+        "Na sala da professora"
+       ],
+       "answer": "Numa prateleira alta",
+       "accept": [],
+       "hint": "Pouca gente pegava o livro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, a que Luana compara a experiência de ler aqueles textos?",
+       "options": [
+        "A encontrar um espelho inesperado",
+        "A acordar de um pesadelo",
+        "A correr uma maratona",
+        "A ouvir uma música triste"
+       ],
+       "answer": "A encontrar um espelho inesperado",
+       "accept": [],
+       "hint": "O reflexo sorria de volta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo seu Arnaldo, por que certos livros ficavam fora da altura dos olhos?",
+       "options": [
+        "Porque as estantes eram montadas por quem achava que só certas histórias mereciam destaque",
+        "Porque eram livros muito pesados",
+        "Porque estavam estragados",
+        "Porque eram só para professores"
+       ],
+       "answer": "Porque as estantes eram montadas por quem achava que só certas histórias mereciam destaque",
+       "accept": [],
+       "hint": "Ele fala de como as estantes foram organizadas por muito tempo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra a plaquinha “Vozes que também são nossas”?",
+       "options": [
+        "Que aquelas histórias fazem parte da cultura de todos",
+        "Que os livros estavam à venda",
+        "Que a prateleira era proibida",
+        "Que os livros eram estrangeiros"
+       ],
+       "answer": "Que aquelas histórias fazem parte da cultura de todos",
+       "accept": [],
+       "hint": "Pense no lugar onde colocaram o livro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que ver personagens parecidas com ela deu coragem a Luana para escrever?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense na frase que ela escreve sobre as mãos da avó.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O que dói também se escreve",
+     "synopsis": "Luana lembra de um episódio de preconceito numa loja e decide escrevê-lo com verdade, mas sem deixar que a dor apague a dignidade da personagem.",
+     "text": "Havia uma lembrança que Luana evitava. Ela sabia que, se fosse escrever a partir da própria vida, cedo ou tarde teria de encontrá-la.\nTinha acontecido no ano anterior, numa loja de departamentos do centro. Ela e a mãe tinham ido comprar um tênis para a festa de aniversário de uma prima. Enquanto andavam entre as prateleiras, Luana percebeu que um segurança as seguia, a poucos passos de distância. Parava quando elas paravam. Andava quando elas andavam. Na seção de calçados, ficou encostado num pilar, olhando fixo para a bolsa da mãe.\nA mãe também percebeu. Luana viu quando ela endireitou as costas, segurou a bolsa com firmeza e continuou escolhendo o tênis como se nada estivesse acontecendo. Pagaram, guardaram a nota fiscal e saíram. No ônibus, nenhuma das duas falou do assunto. Mas Luana lembrava do calor no rosto, da vontade de sumir, da raiva que não tinha onde pôr.\nAgora, diante do caderno, ela hesitava. Escrever aquilo era abrir de novo a ferida. E havia outra dúvida: será que o conto ia virar só uma história triste? A avó tinha pedido: “Não escreve que a gente era coitada.”\nLuana foi conversar com a professora Teresa no fim da aula.\n— Professora, dá para escrever uma coisa ruim que aconteceu sem que o texto fique só sobre a coisa ruim?\nA professora pensou antes de responder.\n— A literatura não precisa esconder a dor. Mas quem escreve escolhe onde pôr a luz. Você pode mostrar o que aconteceu e, ao mesmo tempo, mostrar quem a sua personagem é: o que ela sente, o que ela pensa, o que ela faz depois. A dor faz parte da história, mas não é a história inteira.\nNaquela noite, Luana escreveu a cena da loja. Escreveu o segurança, os passos, o pilar. Mas escreveu também a mãe endireitando as costas, a nota fiscal dobrada com cuidado, o silêncio no ônibus que não era fraqueza, era cansaço de quem já tinha vivido aquilo muitas vezes. E acrescentou algo que, na vida real, não tinha acontecido, mas poderia: a menina do conto, já em casa, calçando o tênis novo e dançando na sala com a avó, rindo alto, ocupando todo o espaço que quisesse.\nQuando terminou, leu em voz baixa. Doía, mas de outro jeito. A raiva tinha virado palavra, e a palavra tinha lugar para ficar.\nNo dia seguinte, perguntou à mãe se podia usar aquela lembrança no conto. A mãe ficou em silêncio por um longo momento. Depois assentiu.\n— Pode. Mas escreve que eu saí de cabeça erguida.\n— A senhora saiu — respondeu Luana. — Eu vi.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Luana e a mãe foram comprar na loja?",
+       "options": [
+        "Um tênis",
+        "Um vestido",
+        "Um livro",
+        "Uma bolsa"
+       ],
+       "answer": "Um tênis",
+       "accept": [],
+       "hint": "Era para a festa de uma prima.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que o segurança faz?",
+       "options": [
+        "Segue Luana e a mãe pela loja",
+        "Ajuda a encontrar o número do tênis",
+        "Pede para elas saírem da fila",
+        "Oferece um desconto"
+       ],
+       "answer": "Segue Luana e a mãe pela loja",
+       "accept": [],
+       "hint": "Ele para quando elas param.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como a mãe reage ao perceber o segurança?",
+       "options": [
+        "Endireita as costas e continua escolhendo o tênis",
+        "Sai correndo da loja",
+        "Começa a gritar",
+        "Desiste da compra"
+       ],
+       "answer": "Endireita as costas e continua escolhendo o tênis",
+       "accept": [],
+       "hint": "Ela age como se nada estivesse acontecendo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é a dúvida de Luana antes de escrever a cena?",
+       "options": [
+        "Se o conto ia virar só uma história triste",
+        "Se a professora aceitaria contos longos",
+        "Se devia escrever em verso",
+        "Se a loja ainda existia"
+       ],
+       "answer": "Se o conto ia virar só uma história triste",
+       "accept": [],
+       "hint": "Ela lembra do pedido da avó.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora diz sobre a dor na literatura?",
+       "options": [
+        "Quem escreve escolhe onde pôr a luz; a dor não é a história inteira",
+        "A dor nunca deve aparecer num conto",
+        "Só adultos podem escrever sobre dor",
+        "É melhor inventar outra história"
+       ],
+       "answer": "Quem escreve escolhe onde pôr a luz; a dor não é a história inteira",
+       "accept": [],
+       "hint": "Pense na imagem da luz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que cena Luana acrescenta ao conto, mesmo não tendo acontecido de verdade?",
+       "options": [
+        "A menina dançando na sala com a avó, de tênis novo",
+        "A menina voltando à loja para reclamar",
+        "A mãe brigando com o segurança",
+        "A família mudando de cidade"
+       ],
+       "answer": "A menina dançando na sala com a avó, de tênis novo",
+       "accept": [],
+       "hint": "Ela quer mostrar a personagem ocupando espaço.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como Luana interpreta o silêncio da mãe no ônibus?",
+       "options": [
+        "Como cansaço de quem já tinha vivido aquilo muitas vezes",
+        "Como sinal de que a mãe não tinha percebido",
+        "Como raiva de Luana",
+        "Como fraqueza"
+       ],
+       "answer": "Como cansaço de quem já tinha vivido aquilo muitas vezes",
+       "accept": [],
+       "hint": "Ela diz que não era fraqueza.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Luana pede permissão à mãe antes de usar aquela lembrança no conto?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em quem também viveu aquela memória.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Eu, nós",
+     "synopsis": "Luana entrevista a mãe e as tias e percebe que o “eu” do seu conto carrega a voz de muitas mulheres da família.",
+     "text": "No domingo seguinte, havia almoço na casa da tia Rosa, irmã mais velha da mãe. A casa era pequena e o quintal, apertado, mas cabia todo mundo: tias, primos, vizinhos, um cachorro que roubava pedaços de frango debaixo da mesa. Luana levou o caderno e um gravador antigo emprestado pela professora.\n— Vou fazer umas perguntas, pode ser? É para o conto.\nAs tias se olharam, desconfiadas, e depois começaram a rir.\n— Agora a gente vai virar livro! — disse tia Rosa, ajeitando o cabelo como se fosse sair numa foto.\nLuana perguntou sobre a infância delas, sobre a bisavó lavadeira, sobre a música do rio. E as histórias foram chegando, uma puxando a outra, como contas de um colar.\nTia Rosa contou que tinha sido a primeira da família a terminar o ensino médio, estudando à noite depois do trabalho numa fábrica de tecidos. Tia Lurdes lembrou do dia em que a avó Benedita costurou, numa única madrugada, o vestido de noiva de uma vizinha que não tinha dinheiro para comprar um. A mãe de Luana, mais quieta, contou que tinha sonhado ser professora, mas precisou trabalhar cedo.\n— Mas eu não desisti, não — disse ela, olhando para a filha. — Só mudei o caminho do sonho. Ele passou para você.\nTodo mundo ficou em silêncio por um instante. Depois o cachorro derrubou uma travessa de farofa, e a risada voltou.\nNa volta para casa, no ônibus, Luana ouviu a gravação com um fone só, dividindo o outro com a mãe. Ali estavam vozes que se sobrepunham, interrompiam, completavam frases umas das outras. Ninguém contava uma história sozinha.\nFoi então que ela entendeu algo que ainda não sabia explicar direito. O conto que estava escrevendo era narrado em primeira pessoa, por uma menina parecida com ela. Mas aquele “eu” não era só dela. Era também a bisavó no rio, a avó na máquina de costura, a tia que estudava à noite, a mãe que mudou o caminho do sonho. Quando a personagem dizia “eu”, era como se dissesse “nós”.\nEm casa, reescreveu o começo do conto. Antes, ele abria assim: “Eu moro num bairro que ninguém conhece.” Agora, abria assim: “Eu venho de um rio que ninguém viu, de uma música sem dono, de mãos que costuram o que o mundo rasga.”\nLeu para a avó, que estava na sala separando retalhos.\nDona Benedita não disse nada por um bom tempo. Depois, tirou do cesto o retalho dourado do vestido de formatura e o colocou sobre o caderno da neta.\n— Para dar sorte — disse. — E para você lembrar de onde vem.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, na casa de quem acontece o almoço de domingo?",
+       "options": [],
+       "answer": "tia Rosa",
+       "accept": [
+        "da tia Rosa",
+        "Rosa"
+       ],
+       "hint": "Ela é a irmã mais velha da mãe.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Luana leva ao almoço para registrar as histórias?",
+       "options": [
+        "Um caderno e um gravador",
+        "Uma câmera de vídeo",
+        "Um computador",
+        "Apenas o celular"
+       ],
+       "answer": "Um caderno e um gravador",
+       "accept": [],
+       "hint": "O gravador foi emprestado pela professora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a conquista da tia Rosa?",
+       "options": [
+        "Ser a primeira da família a terminar o ensino médio",
+        "Abrir uma fábrica de tecidos",
+        "Ganhar um concurso de culinária",
+        "Tornar-se professora"
+       ],
+       "answer": "Ser a primeira da família a terminar o ensino médio",
+       "accept": [],
+       "hint": "Ela estudava à noite.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó Benedita costurou numa única madrugada?",
+       "options": [
+        "O vestido de noiva de uma vizinha",
+        "Uma colcha para o neto",
+        "Uma cortina para a igreja",
+        "O uniforme de Luana"
+       ],
+       "answer": "O vestido de noiva de uma vizinha",
+       "accept": [],
+       "hint": "A vizinha não tinha dinheiro para comprar um.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a mãe de Luana queria ter sido?",
+       "options": [
+        "Professora",
+        "Costureira",
+        "Médica",
+        "Escritora"
+       ],
+       "answer": "Professora",
+       "accept": [],
+       "hint": "Ela precisou trabalhar cedo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, a que o narrador compara as histórias que vão surgindo?",
+       "options": [
+        "Às contas de um colar",
+        "Às gotas de chuva",
+        "Às folhas de uma árvore",
+        "Aos vagões de um trem"
+       ],
+       "answer": "Às contas de um colar",
+       "accept": [],
+       "hint": "Uma história puxa a outra.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Luana percebe sobre o “eu” do seu conto?",
+       "options": [
+        "Que ele representa também a voz das mulheres da família",
+        "Que deveria trocar para a terceira pessoa",
+        "Que ele fala só da vida dela",
+        "Que é melhor não usar narrador"
+       ],
+       "answer": "Que ele representa também a voz das mulheres da família",
+       "accept": [],
+       "hint": "Pense no “eu” que vira “nós”.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que a avó entrega o retalho dourado a Luana no fim do capítulo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Lembre o que esse retalho significava no capítulo 2.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A leitura",
+     "synopsis": "No sarau da escola, Luana lê seu conto diante da família e dos colegas e descobre que sua história, afinal, cabia num livro.",
+     "text": "O resultado do concurso seria anunciado num sarau, na quadra da escola, numa sexta-feira à noite. Cada finalista leria um trecho do próprio conto. Quando a professora Teresa colou a lista no mural, Joana deu um grito que fez metade do corredor olhar: o nome de Luana estava lá.\nNa noite do sarau, a quadra estava enfeitada com bandeirinhas e luzes amarelas. Havia cadeiras de plástico enfileiradas, um microfone que chiava e cheiro de pipoca vindo da cantina. Luana espiou pela cortina improvisada e viu a família inteira na terceira fileira: a mãe, de vestido azul; tia Rosa, abanando-se com o programa; tia Lurdes; os primos; e, bem no meio, dona Benedita, de lenço colorido na cabeça, sentada com as mãos cruzadas no colo.\nO coração de Luana batia tão forte que ela achou que o microfone ia captar.\nQuando chamaram seu nome, ela subiu no pequeno palco com o caderno nas mãos. O retalho dourado estava preso na capa com um alfinete. Por um segundo, a quadra inteira pareceu ficar em silêncio. Então ela começou:\n— “Eu venho de um rio que ninguém viu, de uma música sem dono, de mãos que costuram o que o mundo rasga.”\nLeu sobre a bisavó cantando na beira do rio. Leu sobre a feira, os senhores do dominó, a vizinha que cantava varrendo a calçada. Leu sobre a loja, o segurança, a mãe saindo de cabeça erguida, e sobre a menina dançando de tênis novo na sala. A voz tremeu no começo, mas foi ficando firme, como a da avó quando cantava.\nQuando terminou, houve um instante de silêncio. Depois, os aplausos vieram de todos os lados. Luana procurou a terceira fileira. A mãe chorava e ria ao mesmo tempo. Tia Rosa batia palmas acima da cabeça. E dona Benedita, que nunca falava alto em público, estava cantarolando baixinho a música do rio.\nLuana não ganhou o primeiro lugar. Ficou em segundo, atrás de um colega que escreveu sobre o avô pescador. Mas, quando o seu Arnaldo se aproximou no fim da noite, ela entendeu que o prêmio tinha sido outro.\n— A escola vai fazer uma coletânea com os contos finalistas — disse ele. — Vai ficar na biblioteca. Na altura dos olhos.\nNo caminho de volta, a avó segurou a mão de Luana dentro do ônibus.\n— Agora a música da minha mãe está escrita — disse. — Não vai mais sumir.\nNaquela noite, antes de dormir, Luana abriu o caderno numa página nova. Pensou em outra menina, em algum lugar, passando diante de uma estante e encontrando um livro com uma capa simples e um retalho dourado desenhado. Sorriu e escreveu a primeira frase de uma história nova.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde acontece o sarau?",
+       "options": [
+        "Na quadra da escola",
+        "Na biblioteca municipal",
+        "Na casa da tia Rosa",
+        "Numa praça do bairro"
+       ],
+       "answer": "Na quadra da escola",
+       "accept": [],
+       "hint": "Há bandeirinhas e cadeiras de plástico.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, em que fileira a família de Luana está sentada?",
+       "options": [
+        "Na terceira",
+        "Na primeira",
+        "Na última",
+        "Na segunda"
+       ],
+       "answer": "Na terceira",
+       "accept": [],
+       "hint": "Luana espia pela cortina.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que está preso na capa do caderno de Luana?",
+       "options": [
+        "O retalho dourado",
+        "Uma foto da bisavó",
+        "Uma flor seca",
+        "A lista dos finalistas"
+       ],
+       "answer": "O retalho dourado",
+       "accept": [],
+       "hint": "Foi um presente da avó.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, em que lugar Luana fica no concurso?",
+       "options": [],
+       "answer": "segundo",
+       "accept": [
+        "segundo lugar",
+        "2º lugar",
+        "2º",
+        "em segundo"
+       ],
+       "hint": "Ela fica atrás de um colega.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que dona Benedita faz quando a leitura termina?",
+       "options": [
+        "Cantarola baixinho a música do rio",
+        "Sobe ao palco",
+        "Sai da quadra",
+        "Lê um trecho do conto"
+       ],
+       "answer": "Cantarola baixinho a música do rio",
+       "accept": [],
+       "hint": "Ela nunca falava alto em público.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual notícia seu Arnaldo dá a Luana?",
+       "options": [
+        "Os contos finalistas vão virar uma coletânea na biblioteca",
+        "Ela ganhou uma bolsa de estudos",
+        "O conto vai virar filme",
+        "Ela será a nova bibliotecária"
+       ],
+       "answer": "Os contos finalistas vão virar uma coletânea na biblioteca",
+       "accept": [],
+       "hint": "Ele diz que o livro ficará na altura dos olhos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a frase “Na altura dos olhos” é importante?",
+       "options": [
+        "Retoma a ideia de dar destaque a histórias antes esquecidas",
+        "Indica que o livro será pequeno",
+        "Mostra que a biblioteca vai mudar de lugar",
+        "Significa que o livro é só para crianças"
+       ],
+       "answer": "Retoma a ideia de dar destaque a histórias antes esquecidas",
+       "accept": [],
+       "hint": "Lembre da prateleira do capítulo 4.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que, para Luana, o prêmio mais importante não foi o primeiro lugar?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que a avó diz no ônibus.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
