@@ -1012,7 +1012,1872 @@
      ]
     }
    ]
+  },
+  "ipc": {
+   "topic": "Saving the World: rainforest layers and climate",
+   "questions": [
+    {
+     "id": "r16yszgy101xua",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Which of these is the top layer of a rainforest, where the very tallest trees poke out?",
+     "options": [
+      "emergent layer",
+      "forest floor",
+      "understorey",
+      "roots"
+     ],
+     "answer": "emergent layer",
+     "accept": [],
+     "hint": "It is higher than the canopy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcnyhk91ryzkv4",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "What is the lowest layer of a rainforest called?",
+     "options": [
+      "forest floor",
+      "canopy",
+      "emergent layer",
+      "understorey"
+     ],
+     "answer": "forest floor",
+     "accept": [],
+     "hint": "It is right down on the ground.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16877abraj5cn",
+     "subject": "ipc",
+     "type": "short",
+     "q": "Which rainforest layer is like a thick green roof made of the tops of most trees?",
+     "options": [],
+     "answer": "canopy",
+     "accept": [
+      "the canopy"
+     ],
+     "hint": "It starts with the letter c.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g21vmgb7vnsv",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Which layer is found between the canopy and the forest floor?",
+     "options": [
+      "understorey",
+      "emergent layer",
+      "sky layer",
+      "desert layer"
+     ],
+     "answer": "understorey",
+     "accept": [],
+     "hint": "Its name means 'under' another layer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r167gurq1023v9b",
+     "subject": "ipc",
+     "type": "num",
+     "q": "How many main layers does a rainforest have in most textbooks?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Count: emergent, canopy, understorey and one more on the ground.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxp91a4gueewm",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Put the layers in order from the top down. Which order is correct?",
+     "options": [
+      "emergent, canopy, understorey, forest floor",
+      "canopy, emergent, forest floor, understorey",
+      "forest floor, understorey, canopy, emergent",
+      "understorey, canopy, emergent, forest floor"
+     ],
+     "answer": "emergent, canopy, understorey, forest floor",
+     "accept": [],
+     "hint": "Start with the tallest trees.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk6w7x21pa2h34",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Why is the forest floor quite dark?",
+     "options": [
+      "The canopy blocks most of the sunlight",
+      "It is always night there",
+      "The soil is black",
+      "Clouds sit on the ground"
+     ],
+     "answer": "The canopy blocks most of the sunlight",
+     "accept": [],
+     "hint": "Think about what is high above it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vd9caxmuxnff",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Which word best describes the weather in a tropical rainforest?",
+     "options": [
+      "hot and wet",
+      "cold and dry",
+      "snowy and windy",
+      "cool and dry"
+     ],
+     "answer": "hot and wet",
+     "accept": [],
+     "hint": "The name 'rainforest' is a clue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlbayfd1g5baxk",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Tropical rainforests are found near which imaginary line around the middle of the Earth?",
+     "options": [
+      "the Equator",
+      "the North Pole",
+      "the Arctic Circle",
+      "the South Pole"
+     ],
+     "answer": "the Equator",
+     "accept": [],
+     "hint": "It is where the Sun shines most strongly all year.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ov152j1svm008",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "How often does it rain in many tropical rainforests?",
+     "options": [
+      "almost every day",
+      "once every few years",
+      "only in winter",
+      "never"
+     ],
+     "answer": "almost every day",
+     "accept": [],
+     "hint": "It is called a RAINforest for a reason.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r178aiw969bx85",
+     "subject": "ipc",
+     "type": "short",
+     "q": "The air in a rainforest feels damp because it holds lots of water. What word means 'damp, moist air'?",
+     "options": [],
+     "answer": "humid",
+     "accept": [
+      "humidity"
+     ],
+     "hint": "It begins with h.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkrdt5tp9soa8",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Which large rainforest is found in Brazil?",
+     "options": [
+      "the Amazon",
+      "the Sahara",
+      "the Arctic",
+      "the Gobi"
+     ],
+     "answer": "the Amazon",
+     "accept": [],
+     "hint": "It shares its name with a huge river.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pmqpqw1rfgiw0",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Which layer gets the most sunlight and wind?",
+     "options": [
+      "emergent layer",
+      "forest floor",
+      "understorey",
+      "under the leaves on the ground"
+     ],
+     "answer": "emergent layer",
+     "accept": [],
+     "hint": "The highest place is the least shaded.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re42ymp1mnfiej",
+     "subject": "ipc",
+     "type": "mc",
+     "q": "Fallen leaves rot quickly on the forest floor. Why does this happen so fast?",
+     "options": [
+      "It is warm and wet, so tiny living things break them down quickly",
+      "It is freezing cold",
+      "There are no insects",
+      "The leaves are made of plastic"
+     ],
+     "answer": "It is warm and wet, so tiny living things break them down quickly",
+     "accept": [],
+     "hint": "Heat and water help rotting.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrbs45i18v9f2x",
+     "subject": "ipc",
+     "type": "open",
+     "q": "Why do you think many animals, such as monkeys and birds, live in the canopy rather than on the forest floor?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about food, light and safety.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1si3ks1s7p5yv",
+     "subject": "ipc",
+     "type": "open",
+     "q": "The rainforest is home to many plants and animals. Give one reason why it is important to protect rainforests.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about animals, the air or the climate.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math": {
+   "topic": "Fractions of a set of objects",
+   "questions": [
+    {
+     "id": "r167lmv51kziqr",
+     "subject": "math",
+     "type": "mc",
+     "q": "What does 1/3 of a set mean?",
+     "options": [
+      "one of 3 equal groups",
+      "three of 1 group",
+      "one third more",
+      "3 groups of 1 extra"
+     ],
+     "answer": "one of 3 equal groups",
+     "accept": [],
+     "hint": "Share the set into equal groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq7qzfhhpglu6",
+     "subject": "math",
+     "type": "num",
+     "q": "What is 1/2 of 12 sweets?",
+     "options": [],
+     "answer": "6",
+     "accept": [],
+     "hint": "Share 12 into 2 equal groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ic28r0etf3x6",
+     "subject": "math",
+     "type": "num",
+     "q": "What is 1/4 of 20 marbles?",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Share 20 into 4 equal groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqil16y1p1lg69",
+     "subject": "math",
+     "type": "num",
+     "q": "What is 1/3 of 15 apples?",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Divide 15 by 3.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1aoz4j7ltdsez",
+     "subject": "math",
+     "type": "num",
+     "q": "What is 1/5 of 30 stickers?",
+     "options": [],
+     "answer": "6",
+     "accept": [],
+     "hint": "Divide 30 by 5.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ukq7uk1rz02fn",
+     "subject": "math",
+     "type": "num",
+     "q": "Find 1/10 of 40 pencils.",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Divide by the bottom number.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p31c4119d38l7",
+     "subject": "math",
+     "type": "mc",
+     "q": "To find 1/8 of 24, which calculation do you do?",
+     "options": [
+      "24 ÷ 8",
+      "24 × 8",
+      "24 + 8",
+      "24 − 8"
+     ],
+     "answer": "24 ÷ 8",
+     "accept": [],
+     "hint": "The denominator tells you how many equal groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkvzbrd6xx4un",
+     "subject": "math",
+     "type": "num",
+     "q": "What is 2/3 of 12 cupcakes?",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "First find 1/3, then double it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh8hjvm1sy8til",
+     "subject": "math",
+     "type": "num",
+     "q": "What is 3/4 of 16 counters?",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "Find 1/4 first, then take 3 of those groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i01c00mwz0c9",
+     "subject": "math",
+     "type": "num",
+     "q": "What is 2/5 of 20 beads?",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Find 1/5, then multiply by 2.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raqcufofjadmj",
+     "subject": "math",
+     "type": "mc",
+     "q": "A bar model of 18 is split into 6 equal parts. What is the value of one part?",
+     "options": [
+      "3",
+      "6",
+      "12",
+      "2"
+     ],
+     "answer": "3",
+     "accept": [],
+     "hint": "18 shared into 6 parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrzo9pd1vcvbm1",
+     "subject": "math",
+     "type": "num",
+     "q": "A bar model shows 24 split into 4 equal parts. Three parts are shaded. What is the total of the shaded parts?",
+     "options": [],
+     "answer": "18",
+     "accept": [],
+     "hint": "Find one part first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kg181ktjnko8",
+     "subject": "math",
+     "type": "num",
+     "q": "Ravi has 21 toy cars. He gives 1/3 of them to his sister. How many cars does he give away?",
+     "options": [],
+     "answer": "7",
+     "accept": [],
+     "hint": "Share 21 into 3 equal groups.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn5iymz44c88g",
+     "subject": "math",
+     "type": "num",
+     "q": "There are 28 children in a class. 3/4 of them have a pet. How many children have a pet?",
+     "options": [],
+     "answer": "21",
+     "accept": [],
+     "hint": "One quarter of 28 is 7.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnq8a08m6r9yg",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which is bigger: 1/2 of 10 or 1/4 of 16?",
+     "options": [
+      "1/2 of 10",
+      "1/4 of 16",
+      "They are equal",
+      "You cannot tell"
+     ],
+     "answer": "1/2 of 10",
+     "accept": [],
+     "hint": "Work out each one: 5 or 4?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1boi4lo10xmyz5",
+     "subject": "math",
+     "type": "num",
+     "q": "1/4 of a number is 6. What is the whole number?",
+     "options": [],
+     "answer": "24",
+     "accept": [],
+     "hint": "If one quarter is 6, how many sixes make four quarters?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Carta pessoal: estrutura e destinatário",
+   "questions": [
+    {
+     "id": "r1nvao401h59ye",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Numa carta pessoal, o que vem primeiro, no alto da página?",
+     "options": [
+      "o local e a data",
+      "a assinatura",
+      "a despedida",
+      "o P.S."
+     ],
+     "answer": "o local e a data",
+     "accept": [],
+     "hint": "Pense em onde e quando a carta foi escrita.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b3nj8r1s2pglq",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas é uma saudação de carta?",
+     "options": [
+      "Querida vovó,",
+      "Um beijo,",
+      "São Paulo, 10 de maio.",
+      "Sua neta, Bia"
+     ],
+     "answer": "Querida vovó,",
+     "accept": [],
+     "hint": "A saudação cumprimenta quem vai ler.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11q9qrcwi70j9",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas é uma despedida de carta?",
+     "options": [
+      "Um abraço apertado,",
+      "Querido primo,",
+      "Rio de Janeiro, 2 de junho.",
+      "Olá, tudo bem?"
+     ],
+     "answer": "Um abraço apertado,",
+     "accept": [],
+     "hint": "A despedida vem antes da assinatura.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnn9tgu1xogjp6",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama a pessoa que vai receber a carta?",
+     "options": [],
+     "answer": "destinatário",
+     "accept": [
+      "o destinatário",
+      "destinatária"
+     ],
+     "hint": "Começa com d.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cerhpf7pu123",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama a pessoa que escreve e envia a carta?",
+     "options": [],
+     "answer": "remetente",
+     "accept": [
+      "o remetente"
+     ],
+     "hint": "Começa com r.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tm6y59jn61an",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em que parte da carta contamos as novidades e o assunto principal?",
+     "options": [
+      "no corpo",
+      "na assinatura",
+      "na data",
+      "no envelope"
+     ],
+     "answer": "no corpo",
+     "accept": [],
+     "hint": "É a parte maior da carta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh0eowu17ihlp4",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Onde fica a assinatura numa carta?",
+     "options": [
+      "no final, depois da despedida",
+      "antes da saudação",
+      "junto com a data",
+      "no meio do corpo"
+     ],
+     "answer": "no final, depois da despedida",
+     "accept": [],
+     "hint": "Quem escreveu se apresenta por último.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r102ltvi1bu7029",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a forma correta de escrever o local e a data?",
+     "options": [
+      "Curitiba, 3 de abril de 2026.",
+      "3 Curitiba abril de 2026",
+      "Abril, Curitiba 3",
+      "de 2026 Curitiba abril"
+     ],
+     "answer": "Curitiba, 3 de abril de 2026.",
+     "accept": [],
+     "hint": "Primeiro a cidade, depois o dia, o mês e o ano.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri7hvi613g3nkf",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Para escrever a um amigo da mesma idade, qual saudação combina mais?",
+     "options": [
+      "Oi, Léo!",
+      "Prezado Senhor Diretor,",
+      "Excelentíssimo Senhor,",
+      "Ilustríssima Senhora,"
+     ],
+     "answer": "Oi, Léo!",
+     "accept": [],
+     "hint": "Com amigos usamos uma linguagem mais próxima.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t4vhc91kivamv",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Para escrever à diretora da escola, qual saudação é mais adequada?",
+     "options": [
+      "Prezada diretora,",
+      "E aí, beleza?",
+      "Oi, sumida!",
+      "Fala, galera!"
+     ],
+     "answer": "Prezada diretora,",
+     "accept": [],
+     "hint": "Com pessoas que não conhecemos bem, usamos linguagem mais cuidadosa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r72yp8n6cmyyl",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase combina com uma carta para a avó?",
+     "options": [
+      "Estou com muita saudade da senhora!",
+      "Solicito providências urgentes.",
+      "Segue o relatório anual.",
+      "Atenciosamente, departamento de vendas."
+     ],
+     "answer": "Estou com muita saudade da senhora!",
+     "accept": [],
+     "hint": "Pense em carinho e proximidade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vzmhfz4n8unh",
+     "subject": "pt",
+     "type": "short",
+     "q": "Que sinal de pontuação costuma vir logo depois da saudação, como em \"Querido tio___\"?",
+     "options": [],
+     "answer": "vírgula",
+     "accept": [
+      "virgula",
+      "a vírgula",
+      ","
+     ],
+     "hint": "É um sinal pequeno, usado para pausas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wbzkqu1n0c73m",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que significa P.S. no fim de uma carta?",
+     "options": [
+      "algo que a pessoa lembrou de escrever depois da assinatura",
+      "o nome do carteiro",
+      "a data da carta",
+      "o endereço do destinatário"
+     ],
+     "answer": "algo que a pessoa lembrou de escrever depois da assinatura",
+     "accept": [],
+     "hint": "Vem depois de tudo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r163rjvw1ecx1fy",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas partes NÃO faz parte de uma carta pessoal?",
+     "options": [
+      "sumário com capítulos",
+      "saudação",
+      "despedida",
+      "assinatura"
+     ],
+     "answer": "sumário com capítulos",
+     "accept": [],
+     "hint": "Pense em um livro, não em uma carta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gccdb1wjtpo0",
+     "subject": "pt",
+     "type": "open",
+     "q": "Escreva uma saudação e uma frase de abertura para uma carta a um primo que mora longe.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Comece com 'Querido…' e pergunte como ele está.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y6s4r9zbcee4",
+     "subject": "pt",
+     "type": "open",
+     "q": "Por que a linguagem de uma carta para um amigo é diferente da linguagem de uma carta para a diretora da escola?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em proximidade e respeito.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_leit": {
+   "topic": "Ideia central em textos de divulgação científica",
+   "questions": [
+    {
+     "id": "r1vb0x1wqwwozu",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que é a ideia central de um texto?",
+     "options": [
+      "a informação mais importante, o assunto principal",
+      "a última palavra do texto",
+      "o nome de quem escreveu",
+      "a figura da página"
+     ],
+     "answer": "a informação mais importante, o assunto principal",
+     "accept": [],
+     "hint": "É sobre o que o texto fala o tempo todo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1erkzkcibewi4",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual destes é um texto de divulgação científica?",
+     "options": [
+      "um artigo explicando por que o céu é azul",
+      "uma receita de bolo",
+      "um convite de aniversário",
+      "uma história de fadas"
+     ],
+     "answer": "um artigo explicando por que o céu é azul",
+     "accept": [],
+     "hint": "Ele explica um fato da ciência para o público.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13wpepuorqcx8",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia: \"As abelhas são muito importantes para as plantas. Quando voam de flor em flor, levam o pólen e ajudam as plantas a formar frutos e sementes.\" Qual é o assunto principal?",
+     "options": [
+      "a importância das abelhas para as plantas",
+      "a cor das flores",
+      "como fazer mel em casa",
+      "o tamanho das sementes"
+     ],
+     "answer": "a importância das abelhas para as plantas",
+     "accept": [],
+     "hint": "Leia a primeira frase com atenção.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8f26n6fxymk2",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia de novo: \"As abelhas são muito importantes para as plantas. Quando voam de flor em flor, levam o pólen e ajudam as plantas a formar frutos e sementes.\" Que informação ajuda a explicar a ideia central?",
+     "options": [
+      "As abelhas levam o pólen de flor em flor.",
+      "As abelhas são amarelas.",
+      "As flores são bonitas.",
+      "O mel é doce."
+     ],
+     "answer": "As abelhas levam o pólen de flor em flor.",
+     "accept": [],
+     "hint": "Procure a frase que explica o porquê.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1389soo1qckrct",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Leia: \"Os polvos são animais marinhos muito espertos. Eles conseguem abrir potes, mudar de cor para se esconder e encontrar saídas de labirintos.\" Qual é a ideia central?",
+     "options": [
+      "Os polvos são animais muito espertos.",
+      "Os polvos têm oito braços.",
+      "Os polvos moram em potes.",
+      "Os polvos são perigosos."
+     ],
+     "answer": "Os polvos são animais muito espertos.",
+     "accept": [],
+     "hint": "As outras frases dão exemplos de quê?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bdtr9i3wb5aj",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Leia: \"Os polvos são animais marinhos muito espertos. Eles conseguem abrir potes, mudar de cor para se esconder e encontrar saídas de labirintos.\" Que animal é o assunto do texto?",
+     "options": [],
+     "answer": "polvo",
+     "accept": [
+      "o polvo",
+      "polvos",
+      "os polvos"
+     ],
+     "hint": "Aparece logo no começo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1btex75lqbz1j",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Em muitos textos informativos, onde costuma aparecer a ideia central?",
+     "options": [
+      "no título e no primeiro parágrafo",
+      "só na última vírgula",
+      "nas figuras apenas",
+      "no nome do autor"
+     ],
+     "answer": "no título e no primeiro parágrafo",
+     "accept": [],
+     "hint": "Olhe o começo do texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h29x1obi9q99",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual título combina melhor com um texto sobre como as plantas usam a luz do sol para fazer seu alimento?",
+     "options": [
+      "Como as plantas se alimentam",
+      "Meu cachorro bagunceiro",
+      "A festa da escola",
+      "Receita de suco"
+     ],
+     "answer": "Como as plantas se alimentam",
+     "accept": [],
+     "hint": "O título anuncia o assunto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5dde0uot847u",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Para que serve um texto de divulgação científica?",
+     "options": [
+      "para explicar fatos da ciência de um jeito fácil",
+      "para vender brinquedos",
+      "para contar uma piada",
+      "para convidar para uma festa"
+     ],
+     "answer": "para explicar fatos da ciência de um jeito fácil",
+     "accept": [],
+     "hint": "Pense na palavra 'divulgar', que é espalhar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlgiyxs1wmu57g",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Um texto diz: \"O coração bombeia o sangue para o corpo todo. Ele bate sem parar, até quando dormimos.\" Qual é o assunto?",
+     "options": [
+      "o coração",
+      "o sono",
+      "os ossos",
+      "a comida"
+     ],
+     "answer": "o coração",
+     "accept": [],
+     "hint": "Qual palavra aparece logo no início?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nbke2x1482h5e",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Ao ler um texto de ciência, qual atitude ajuda a encontrar as informações importantes?",
+     "options": [
+      "sublinhar as frases principais",
+      "pular o título",
+      "ler só a última linha",
+      "olhar só as cores"
+     ],
+     "answer": "sublinhar as frases principais",
+     "accept": [],
+     "hint": "Marcar o texto ajuda a lembrar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7ho5bup5s840",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Um texto sobre baleias diz que elas respiram ar, mamam quando são filhotes e têm sangue quente. Qual ideia central essas informações apoiam?",
+     "options": [
+      "As baleias são mamíferos.",
+      "As baleias são peixes.",
+      "As baleias vivem em rios.",
+      "As baleias têm penas."
+     ],
+     "answer": "As baleias são mamíferos.",
+     "accept": [],
+     "hint": "Respirar ar e mamar são características de qual grupo?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bkjyj713uhn7y",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual frase é um detalhe, e NÃO a ideia central, num texto sobre a importância da água para os seres vivos?",
+     "options": [
+      "A água ferve a 100 graus no nível do mar.",
+      "Todos os seres vivos precisam de água.",
+      "Sem água não há vida.",
+      "A água é essencial para a vida."
+     ],
+     "answer": "A água ferve a 100 graus no nível do mar.",
+     "accept": [],
+     "hint": "Qual frase fala de outra coisa?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6vlttg7e9xf2",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Num texto de ciência aparece a palavra \"polinização\" e você não sabe o que significa. O que é melhor fazer?",
+     "options": [
+      "procurar no dicionário ou no próprio texto",
+      "desistir de ler",
+      "pular o texto inteiro",
+      "inventar um significado"
+     ],
+     "answer": "procurar no dicionário ou no próprio texto",
+     "accept": [],
+     "hint": "Pense em como descobrir o significado de verdade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry39nmp1o9wq2n",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Pense num texto sobre por que precisamos escovar os dentes. Escreva, com suas palavras, qual seria a ideia central.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Uma frase só, com o assunto principal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm2kodkpt2z3a",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Por que é útil encontrar a ideia central antes de procurar os detalhes de um texto?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em entender e lembrar melhor.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "Repórteres Curiosos",
+   "premise": "Lia e Tomás cuidam da coluna de ciências do jornal da turma e, a cada semana, leem um texto de divulgação científica e aprendem a separar a ideia central dos detalhes.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O jornal que precisava de um assunto",
+     "synopsis": "Lia e Tomás ganham uma coluna no jornal da turma e descobrem, com a ajuda de um texto sobre beija-flores, o que é a ideia central.",
+     "text": "Na segunda-feira, a professora Dona Celina anunciou uma novidade: a turma do 3º ano ia ter um jornal, o Jornal Curioso. Cada dupla cuidaria de uma parte. Lia e Tomás ficaram com a coluna de ciências.\n— Ciências? Mas sobre o quê? — perguntou Tomás, coçando a cabeça.\nDona Celina entregou a eles uma revista com um texto chamado \"O pequeno campeão do voo\". Os dois leram juntos, devagar.\nO texto contava que o beija-flor é uma das menores aves do mundo, mas bate as asas tão depressa que elas parecem borrões. Dizia também que ele consegue parar no ar, como um helicóptero, e até voar para trás. No fim, explicava que, enquanto bebe o néctar das flores, o beija-flor carrega pólen de uma planta para outra.\n— Que legal! Vamos copiar tudo! — disse Tomás.\n— Não cabe — respondeu Lia, apontando o espaço pequeno da coluna. — A gente precisa descobrir o que é mais importante.\nDona Celina sorriu.\n— Isso tem nome: ideia central. É a informação principal, aquela que o texto todo quer ensinar. As outras informações são detalhes que ajudam a explicar.\nLia releu o título e o primeiro parágrafo. Depois, pegou um lápis e sublinhou uma frase: \"O beija-flor é um voador incrível.\"\n— As asas rápidas, parar no ar, voar para trás... tudo isso mostra que ele voa muito bem! — explicou ela.\nTomás arregalou os olhos.\n— Então a ideia central é que o beija-flor é um campeão do voo. E o resto são as provas!\nOs dois escreveram a primeira nota da coluna em cinco linhas. Ficou curtinha, mas dizia o essencial. Quando Dona Celina leu, colou a nota no mural e escreveu embaixo: \"Excelente começo, repórteres!\"\nNaquela tarde, Tomás saiu da escola procurando beija-flores em todos os jardins do caminho.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o nome do jornal da turma?",
+       "options": [
+        "Jornal Curioso",
+        "Folha da Escola",
+        "Gazeta das Crianças"
+       ],
+       "answer": "Jornal Curioso",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de qual coluna Lia e Tomás ficaram encarregados?",
+       "options": [
+        "ciências",
+        "esportes",
+        "piadas"
+       ],
+       "answer": "ciências",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, sobre qual ave era o texto da revista?",
+       "options": [],
+       "answer": "beija-flor",
+       "accept": [
+        "o beija-flor",
+        "beija-flores"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas coisas o beija-flor consegue fazer, segundo o texto?",
+       "options": [
+        "voar para trás",
+        "nadar debaixo d'água",
+        "correr mais que um cavalo"
+       ],
+       "answer": "voar para trás",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que eles não podiam copiar o texto todo?",
+       "options": [
+        "porque a coluna era pequena",
+        "porque a revista era emprestada",
+        "porque estava em outra língua"
+       ],
+       "answer": "porque a coluna era pequena",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Dona Celina explicou o que é a ideia central?",
+       "options": [
+        "a informação principal que o texto quer ensinar",
+        "a última frase do texto",
+        "o título da revista"
+       ],
+       "answer": "a informação principal que o texto quer ensinar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Tomás chamou as asas rápidas e o voo para trás de \"provas\"?",
+       "options": [
+        "porque eram detalhes que mostravam a ideia central",
+        "porque eram mentiras",
+        "porque eram perguntas da prova"
+       ],
+       "answer": "porque eram detalhes que mostravam a ideia central",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Tomás saiu procurando beija-flores no caminho de casa?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A fila das formigas",
+     "synopsis": "No recreio, os repórteres seguem uma fila de formigas e leem um texto que explica como elas trabalham em equipe.",
+     "text": "No recreio, Tomás quase pisou numa fila comprida de formigas que atravessava o pátio.\n— Lia, olha! Elas estão carregando pedacinhos de folha!\nLia se agachou para ver melhor. Cada formiga levava um pedaço verde maior do que ela mesma.\n— Isso dá uma notícia — disse Lia, animada.\nNa biblioteca, a bibliotecária Seu Aurélio ajudou a dupla a encontrar um texto chamado \"Uma cidade debaixo da terra\". O texto explicava que as formigas vivem em colônias, que são grupos enormes, às vezes com milhares de formigas. Em muitas colônias existe uma rainha, que põe os ovos. As operárias fazem quase todo o resto: buscam comida, limpam o formigueiro e cuidam dos filhotes. O texto contava ainda que as formigas deixam cheiros pelo caminho para mostrar às companheiras onde está a comida. E dizia que algumas formigas, como as saúvas, cortam folhas para cultivar, dentro do ninho, um fungo que serve de alimento.\n— Agora entendi a fila! Elas seguem o cheiro! — exclamou Tomás.\n— Mas qual é a ideia central? — perguntou Lia, já com o lápis na mão.\nTomás quis escrever: \"As formigas cortam folhas.\"\n— Isso é só um detalhe — disse Lia. — O texto fala da rainha, das operárias, dos cheiros... Tudo isso mostra outra coisa.\nOs dois pensaram em silêncio. Então Tomás estalou os dedos.\n— As formigas trabalham juntas, em equipe! Cada uma tem uma tarefa.\n— Isso! — concordou Lia.\nA nota da semana teve o título \"Formigas: um time que não para\". Dona Celina gostou tanto que pediu para Lia e Tomás ensinarem aos colegas o truque deles: ler o texto inteiro, perguntar \"sobre o que ele fala o tempo todo?\" e só depois escrever.\nNo dia seguinte, a fila de formigas ainda estava lá. Desta vez, ninguém pisou nela: a turma toda desviava com cuidado.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Tomás viu a fila de formigas?",
+       "options": [
+        "no pátio, durante o recreio",
+        "na cozinha de casa",
+        "no ônibus"
+       ],
+       "answer": "no pátio, durante o recreio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que as formigas carregavam?",
+       "options": [],
+       "answer": "pedaços de folha",
+       "accept": [
+        "folhas",
+        "pedacinhos de folha",
+        "folha"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem ajudou a dupla a encontrar o texto na biblioteca?",
+       "options": [
+        "Seu Aurélio",
+        "Dona Celina",
+        "a mãe de Lia"
+       ],
+       "answer": "Seu Aurélio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual é o trabalho da rainha, segundo o texto?",
+       "options": [
+        "pôr os ovos",
+        "buscar comida",
+        "limpar o formigueiro"
+       ],
+       "answer": "pôr os ovos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como as formigas mostram às companheiras onde está a comida?",
+       "options": [
+        "deixando cheiros pelo caminho",
+        "cantando",
+        "fazendo desenhos na terra"
+       ],
+       "answer": "deixando cheiros pelo caminho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia disse que \"as formigas cortam folhas\" era só um detalhe?",
+       "options": [
+        "porque o texto falava de muitas coisas que mostravam outra ideia",
+        "porque era uma informação errada",
+        "porque ela não gostava de folhas"
+       ],
+       "answer": "porque o texto falava de muitas coisas que mostravam outra ideia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a ideia central que a dupla encontrou?",
+       "options": [
+        "As formigas trabalham juntas, em equipe.",
+        "As formigas são pequenas.",
+        "As formigas gostam de recreio."
+       ],
+       "answer": "As formigas trabalham juntas, em equipe.",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a turma passou a desviar da fila de formigas?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: A Lua emprestada",
+     "synopsis": "Tomás acha que a Lua tem luz própria, mas um texto científico mostra para a dupla de onde vem o brilho dela.",
+     "text": "Numa noite de lua cheia, Tomás mandou um recado para Lia: \"A Lua acendeu bem forte hoje!\"\nNa escola, Lia riu.\n— A Lua não acende, Tomás. Acho que ela não tem luz.\n— Claro que tem! Eu vi brilhando!\nPara resolver a discussão, eles foram atrás de um texto. Encontraram um artigo chamado \"De onde vem o brilho da Lua?\".\nO artigo explicava que a Lua não produz luz própria. O que vemos é a luz do Sol batendo na Lua e sendo refletida, como acontece quando a luz bate num espelho e volta. O texto também contava que a Lua gira em volta da Terra e que, por isso, a parte iluminada que conseguimos ver muda ao longo de cerca de um mês. São as fases da Lua: nova, crescente, cheia e minguante. No fim, uma curiosidade: a Lua não tem ar para respirar, por isso os astronautas precisaram usar roupas especiais.\nTomás ficou um tempo quieto.\n— Então eu estava errado... A luz é emprestada do Sol!\n— Essa é a ideia central! — disse Lia. — O texto inteiro explica que o brilho da Lua vem do Sol.\n— E as fases? E os astronautas?\nLia pensou.\n— As fases ajudam a explicar, porque mostram que vemos só a parte que o Sol ilumina. Já a história dos astronautas é uma curiosidade. É legal, mas não é o principal.\nTomás desenhou um Sol, uma Lua e uma setinha mostrando a luz indo de um para o outro. O desenho foi junto com a nota \"A Lua brilha com luz emprestada\".\nNaquela semana, vários colegas contaram que tinham explicado a novidade para a família no jantar. E Tomás mandou outro recado para Lia, à noite: \"A Lua está refletindo bem forte hoje!",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que noite Tomás mandou o recado para Lia?",
+       "options": [
+        "numa noite de lua cheia",
+        "numa noite de chuva",
+        "na noite de Natal"
+       ],
+       "answer": "numa noite de lua cheia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Tomás achava sobre a Lua no começo?",
+       "options": [
+        "que ela tinha luz própria",
+        "que ela era feita de queijo",
+        "que ela não existia de dia"
+       ],
+       "answer": "que ela tinha luz própria",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de onde vem a luz que vemos na Lua, segundo o artigo?",
+       "options": [],
+       "answer": "do Sol",
+       "accept": [
+        "Sol",
+        "o Sol",
+        "da luz do Sol"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que o texto comparou a Lua refletindo a luz?",
+       "options": [
+        "um espelho",
+        "uma lanterna",
+        "uma vela"
+       ],
+       "answer": "um espelho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas é uma das fases da Lua citadas no texto?",
+       "options": [
+        "crescente",
+        "quadrada",
+        "dourada"
+       ],
+       "answer": "crescente",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia disse que a parte dos astronautas não era o principal?",
+       "options": [
+        "porque era só uma curiosidade",
+        "porque era falsa",
+        "porque estava no título"
+       ],
+       "answer": "porque era só uma curiosidade",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que Tomás aprendeu com o texto?",
+       "options": [
+        "ele mudou o recado para \"está refletindo bem forte\"",
+        "ele parou de olhar a Lua",
+        "ele brigou com Lia"
+       ],
+       "answer": "ele mudou o recado para \"está refletindo bem forte\"",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Tomás aceitou que estava errado sem ficar bravo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A chuva que já foi mar",
+     "synopsis": "Num dia chuvoso, a dupla descobre que a água da chuva faz uma longa viagem e escolhe a ideia central de um texto sobre o ciclo da água.",
+     "text": "Choveu tanto na quarta-feira que o recreio foi dentro da sala. Lia olhava as gotas escorrendo no vidro.\n— De onde vem tanta água? — perguntou ela.\nDona Celina entregou um texto com o título \"A grande viagem da água\".\nO texto explicava que a água do nosso planeta está sempre se movendo, num caminho que se repete, chamado ciclo da água. Primeiro, o calor do Sol aquece a água dos mares, rios e lagos, e ela vira vapor, subindo para o céu. Isso é a evaporação. Lá no alto, onde é mais frio, o vapor forma gotinhas bem pequenas que se juntam e formam as nuvens. Quando as gotas ficam pesadas, caem como chuva. A água da chuva escorre para os rios, entra no solo ou volta para o mar. E tudo começa de novo.\n— Uau! Então essa chuva aqui pode ter sido água do mar um dia! — disse Tomás, com o nariz grudado na janela.\nDesta vez, a dupla resolveu testar um novo truque. Lia escreveu uma pergunta no caderno: \"Se eu tivesse que contar este texto numa frase só, o que eu diria?\"\nTomás arriscou:\n— A água evapora.\n— Isso é só uma parte — respondeu Lia. — A evaporação, as nuvens e a chuva são as etapas. O texto fala de tudo junto.\n— Então a ideia central é que a água faz uma viagem que se repete sem parar!\nEles fizeram um desenho em forma de círculo, com setas: mar, vapor, nuvem, chuva e de volta ao mar. A nota recebeu o título \"A água nunca para de viajar\".\nQuando a chuva passou, apareceu um arco-íris. Tomás quis escrever outra nota na mesma hora, mas Lia lembrou:\n— Primeiro a gente lê um texto sobre isso. Repórter de ciências não inventa!",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o recreio foi dentro da sala?",
+       "options": [
+        "porque estava chovendo muito",
+        "porque estava muito quente",
+        "porque o pátio estava em obras"
+       ],
+       "answer": "porque estava chovendo muito",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o título do texto que Dona Celina entregou?",
+       "options": [
+        "A grande viagem da água",
+        "O dia da chuva",
+        "Nuvens de algodão"
+       ],
+       "answer": "A grande viagem da água",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chama a etapa em que a água aquecida pelo Sol vira vapor e sobe?",
+       "options": [],
+       "answer": "evaporação",
+       "accept": [
+        "a evaporação",
+        "evaporacao"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que forma as nuvens, segundo o texto?",
+       "options": [
+        "gotinhas de água que se juntam",
+        "fumaça das fábricas",
+        "pedaços de algodão"
+       ],
+       "answer": "gotinhas de água que se juntam",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual pergunta Lia escreveu para achar a ideia central?",
+       "options": [
+        "Se eu tivesse que contar este texto numa frase só, o que eu diria?",
+        "Quantas palavras tem o texto?",
+        "Quem escreveu o texto?"
+       ],
+       "answer": "Se eu tivesse que contar este texto numa frase só, o que eu diria?",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que \"a água evapora\" não era a ideia central?",
+       "options": [
+        "porque era só uma das etapas",
+        "porque estava errado",
+        "porque não estava no texto"
+       ],
+       "answer": "porque era só uma das etapas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o desenho da dupla tinha forma de círculo?",
+       "options": [
+        "porque o ciclo da água se repete sem parar",
+        "porque o papel era redondo",
+        "porque a Lua é redonda"
+       ],
+       "answer": "porque o ciclo da água se repete sem parar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia disse que \"repórter de ciências não inventa\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Luzes na praia",
+     "synopsis": "Lia volta de uma viagem à praia com uma pergunta sobre tartarugas marinhas, e a dupla descobre um texto com informações importantes.",
+     "text": "Depois de um feriado, Lia chegou à escola cheia de novidades.\n— Na praia onde eu fiquei, tinha uma placa pedindo para apagar as luzes perto da areia à noite. Por causa das tartarugas!\n— Tartarugas têm medo do escuro? — perguntou Tomás.\n— Acho que é o contrário. Vamos descobrir.\nOs dois encontraram um texto chamado \"Pequenas viajantes do mar\". O texto explicava que as tartarugas marinhas passam a vida no oceano, mas as fêmeas vão até a praia para cavar buracos na areia e botar os ovos. Depois de algumas semanas, os filhotes nascem, quase sempre à noite, e correm em direção ao mar. Para achar o caminho, eles seguem o brilho do horizonte sobre a água. Por isso, luzes fortes de casas e postes perto da praia podem confundir os filhotes, que acabam indo para o lado errado. O texto terminava dizendo que, em vários lugares, projetos de proteção cuidam dos ninhos e ensinam as pessoas a ajudar.\n— Agora a placa faz sentido! — disse Lia.\nTomás pegou o caderno.\n— Desta vez eu quero achar a ideia central sozinho.\nEle leu o título, leu o texto de novo e sublinhou as frases importantes. Depois anunciou:\n— Os filhotes de tartaruga precisam de praias escuras para chegar ao mar. E as pessoas podem ajudar.\nLia bateu palmas.\n— Perfeito! E a parte dos ovos na areia?\n— É um detalhe que explica por que os filhotes nascem na praia — respondeu Tomás, orgulhoso.\nA nota \"Apague a luz, ajude uma tartaruga\" fez tanto sucesso que a turma resolveu fazer cartazes. Alguns alunos levaram os cartazes para casa, para mostrar aos parentes que moravam perto do mar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que dizia a placa que Lia viu na praia?",
+       "options": [
+        "pedia para apagar as luzes perto da areia à noite",
+        "proibia nadar",
+        "avisava que tinha tubarão"
+       ],
+       "answer": "pedia para apagar as luzes perto da areia à noite",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde as tartarugas fêmeas botam os ovos?",
+       "options": [
+        "em buracos na areia da praia",
+        "no fundo do mar",
+        "em cima das pedras"
+       ],
+       "answer": "em buracos na areia da praia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que momento os filhotes nascem quase sempre?",
+       "options": [
+        "à noite",
+        "ao meio-dia",
+        "de manhã cedinho"
+       ],
+       "answer": "à noite",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que os filhotes seguem para achar o caminho até o mar?",
+       "options": [],
+       "answer": "o brilho do horizonte",
+       "accept": [
+        "brilho do horizonte",
+        "o brilho sobre a água",
+        "o brilho do horizonte sobre a água"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as luzes fortes perto da praia atrapalham?",
+       "options": [
+        "porque confundem os filhotes",
+        "porque esquentam a areia",
+        "porque acordam os peixes"
+       ],
+       "answer": "porque confundem os filhotes",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Tomás quis fazer desta vez?",
+       "options": [
+        "achar a ideia central sozinho",
+        "copiar o texto inteiro",
+        "desenhar uma tartaruga"
+       ],
+       "answer": "achar a ideia central sozinho",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que Tomás aprendeu a diferença entre ideia central e detalhe?",
+       "options": [
+        "ele explicou que os ovos na areia eram um detalhe",
+        "ele esqueceu o caderno",
+        "ele pediu ajuda a Dona Celina"
+       ],
+       "answer": "ele explicou que os ovos na areia eram um detalhe",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que os alunos levaram os cartazes para parentes que moravam perto do mar?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Os jardineiros da noite",
+     "synopsis": "Um morcego aparece no pátio da escola e assusta a turma, até que a dupla lê um texto que muda a opinião de todos.",
+     "text": "Certa manhã, a turma encontrou um morcego pendurado de cabeça para baixo debaixo do telhado do pátio. Algumas crianças gritaram.\n— Que medo! — disse a colega Duda, escondida atrás da porta.\nDona Celina pediu calma e chamou o zelador, que explicou que o morcego só estava descansando e iria embora sozinho à noite. Mesmo assim, muita gente continuou assustada. Lia e Tomás tiveram uma ideia: escrever sobre morcegos para o jornal.\nO texto que encontraram se chamava \"Morcegos: amigos que ninguém conhece\". Ele explicava que os morcegos são mamíferos, como nós, e são os únicos mamíferos capazes de voar de verdade. Muitos se alimentam de frutas e, ao voar de árvore em árvore, espalham as sementes pela floresta, ajudando novas plantas a nascer. Outros comem insetos, como mosquitos. O texto contava também que muitos morcegos encontram o caminho no escuro soltando sons e ouvindo o eco que volta, e que eles dormem de dia, de cabeça para baixo.\n— Então eles são jardineiros da noite! — disse Tomás.\n— Qual é a ideia central? — perguntou Lia, como sempre.\n— Que eles dormem de cabeça para baixo? — brincou Tomás.\n— Isso é só curioso!\nOs dois riram e depois pensaram com cuidado. Decidiram que a ideia central era: \"Os morcegos são animais importantes para a natureza.\" Espalhar sementes e comer insetos eram os detalhes que provavam isso.\nA nota foi lida em voz alta na sala. Quando terminou, Duda levantou a mão.\n— Eu ainda não quero pegar um morcego no colo. Mas agora eu não acho mais que ele é mau.\nNaquela noite, o morcego foi embora. No mural, alguém desenhou um morcego sorridente carregando uma fruta.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a turma encontrou o morcego?",
+       "options": [
+        "debaixo do telhado do pátio",
+        "dentro da mochila de Tomás",
+        "na biblioteca"
+       ],
+       "answer": "debaixo do telhado do pátio",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chama a colega que ficou escondida atrás da porta?",
+       "options": [],
+       "answer": "Duda",
+       "accept": [
+        "a Duda"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o zelador explicou sobre o morcego?",
+       "options": [
+        "que ele só estava descansando e iria embora à noite",
+        "que ele era perigoso",
+        "que ele estava perdido"
+       ],
+       "answer": "que ele só estava descansando e iria embora à noite",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, a que grupo de animais os morcegos pertencem, segundo o texto?",
+       "options": [
+        "mamíferos",
+        "aves",
+        "répteis"
+       ],
+       "answer": "mamíferos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como os morcegos que comem frutas ajudam a floresta?",
+       "options": [
+        "espalhando sementes",
+        "regando as plantas",
+        "cortando galhos secos"
+       ],
+       "answer": "espalhando sementes",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Tomás chamou os morcegos de \"jardineiros da noite\"?",
+       "options": [
+        "porque eles ajudam novas plantas a nascer e voam à noite",
+        "porque eles moram em jardins",
+        "porque eles usam pás"
+       ],
+       "answer": "porque eles ajudam novas plantas a nascer e voam à noite",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Duda mudou depois de ouvir a nota?",
+       "options": [
+        "passou a não achar o morcego mau",
+        "quis levar o morcego para casa",
+        "ficou com mais medo"
+       ],
+       "answer": "passou a não achar o morcego mau",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que conhecer melhor um animal pode diminuir o medo que sentimos dele?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A edição especial",
+     "synopsis": "Na feira de ciências, Lia e Tomás apresentam todas as notas do Jornal Curioso e descobrem uma ideia central que une todas elas.",
+     "text": "No fim do semestre, a escola organizou uma feira de ciências. Dona Celina pediu que Lia e Tomás montassem uma edição especial do Jornal Curioso com todas as notas da coluna.\nOs dois espalharam as folhas na mesa: o beija-flor, as formigas, a Lua, a chuva, as tartarugas e os morcegos.\n— Precisamos de um título para a capa — disse Lia. — E ele tem que mostrar a ideia central da edição inteira.\nTomás franziu a testa.\n— Mas são assuntos tão diferentes! Bicho, céu, água...\nEles releram tudo. Lia percebeu uma coisa.\n— Olha: o beija-flor leva pólen para as flores. As formigas trabalham em equipe. A chuva vem da água do mar. As tartarugas precisam de praias escuras. Os morcegos espalham sementes.\n— E a Lua precisa do Sol para brilhar! — completou Tomás. — Tudo depende de outra coisa!\n— É isso! Na natureza, tudo está ligado.\nEles escreveram o título bem grande: \"Na natureza, tudo está ligado\". Embaixo, colaram as seis notas, uma ao lado da outra, com fios de lã ligando umas às outras.\nNo dia da feira, muitas famílias pararam na mesa. Uma senhora de chapéu azul perguntou:\n— Como vocês escolheram o que escrever em cada nota?\nTomás explicou, todo sério:\n— Primeiro a gente lê o texto todo. Depois pergunta: sobre o que ele fala o tempo todo? Essa é a ideia central. O resto são detalhes que ajudam a explicar.\nLia completou:\n— E repórter de ciências não inventa!\nNo fim do dia, Dona Celina entregou aos dois um broche escrito \"Repórter Curioso\". Tomás guardou o seu no bolso, ao lado de um caderninho novo. Afinal, a próxima edição já tinha assunto: ele tinha visto um beija-flor fazendo ninho perto do portão.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que evento a escola organizou?",
+       "options": [
+        "uma feira de ciências",
+        "uma festa junina",
+        "um campeonato de futebol"
+       ],
+       "answer": "uma feira de ciências",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Dona Celina pediu para a dupla montar?",
+       "options": [
+        "uma edição especial do jornal",
+        "um vulcão de papel",
+        "uma peça de teatro"
+       ],
+       "answer": "uma edição especial do jornal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas notas a dupla tinha escrito para a coluna?",
+       "options": [],
+       "answer": "seis",
+       "accept": [
+        "6"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que usaram para ligar as notas umas às outras?",
+       "options": [
+        "fios de lã",
+        "fitas adesivas coloridas",
+        "palitos de sorvete"
+       ],
+       "answer": "fios de lã",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o título da capa da edição especial?",
+       "options": [
+        "Na natureza, tudo está ligado",
+        "Os bichos mais bonitos",
+        "A Lua e o Sol"
+       ],
+       "answer": "Na natureza, tudo está ligado",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Tomás disse que \"tudo depende de outra coisa\"?",
+       "options": [
+        "porque em todas as notas algo precisava de outra coisa",
+        "porque ele estava cansado",
+        "porque o jornal dependia da professora"
+       ],
+       "answer": "porque em todas as notas algo precisava de outra coisa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual pista mostra que a dupla vai continuar fazendo o jornal?",
+       "options": [
+        "Tomás já tinha assunto para a próxima edição",
+        "eles jogaram o caderno fora",
+        "a professora fechou o jornal"
+       ],
+       "answer": "Tomás já tinha assunto para a próxima edição",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que os fios de lã ajudaram as pessoas a entender a ideia central da edição?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
