@@ -2302,5 +2302,860 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Clube da Lupa",
+   "premise": "Nina e Rafael criam um clube de ciências na escola e, a cada episódio, investigam uma pergunta e escrevem um relato com objetivo, procedimento e conclusão.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O feijão que cresceu no escuro",
+     "synopsis": "Nina e Rafael criam o Clube da Lupa e fazem o primeiro experimento: descobrir o que acontece com feijões plantados no claro e no escuro.",
+     "text": "Na primeira reunião do Clube da Lupa, a professora Marta entregou a Nina e Rafael um caderno de capa verde.\n— Todo cientista escreve um relato — explicou ela. — Primeiro vocês anotam o objetivo, ou seja, o que querem descobrir. Depois, o procedimento: o passo a passo do que fizeram. Por último, a conclusão: o que aprenderam.\nRafael quis começar logo.\n— Objetivo: descobrir se o feijão precisa de luz para crescer!\nNina escreveu a frase no caderno, caprichando na letra.\nPara o procedimento, os dois pegaram dois copinhos com algodão molhado e colocaram três feijões em cada um. Um copo ficou na janela da sala, onde batia sol. O outro foi guardado dentro de um armário fechado. Todos os dias, na hora do recreio, eles regavam os dois copos com a mesma quantidade de água, usando uma colher.\n— Tem que ser tudo igual, menos a luz — lembrou Nina. — Senão a gente não sabe o que fez a diferença.\nDepois de uma semana, abriram o armário com muita curiosidade. Rafael tinha certeza de que os feijões do escuro nem teriam brotado. Mas eles tinham brotado, sim! Só que estavam compridos, fininhos e amarelados. Os feijões da janela eram mais baixos, firmes e bem verdes.\n— Então eu estava errado — disse Rafael, rindo. — Eles brotam no escuro, mas não ficam saudáveis.\nNina anotou a conclusão: “O feijão consegue brotar sem luz, mas precisa de luz para ficar verde e forte”.\nA professora Marta leu o relato e fez um sinal de aprovado.\n— Errar a previsão faz parte da ciência. O importante é observar com atenção e contar a verdade.\nNaquela tarde, Rafael levou o copo da janela para casa e prometeu cuidar da plantinha até ela dar flores.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como se chama o clube de Nina e Rafael?",
+       "options": [
+        "Clube da Lupa",
+        "Clube do Feijão",
+        "Clube das Estrelas"
+       ],
+       "answer": "Clube da Lupa",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde ficou o copo que recebeu luz?",
+       "options": [
+        "na janela da sala",
+        "dentro do armário",
+        "no pátio"
+       ],
+       "answer": "na janela da sala",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, qual parte do relato conta o passo a passo do que foi feito?",
+       "options": [
+        "o procedimento",
+        "o objetivo",
+        "a conclusão"
+       ],
+       "answer": "o procedimento",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos feijões foram colocados em cada copinho?",
+       "options": [],
+       "answer": "três",
+       "accept": [
+        "3",
+        "tres"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como estavam os feijões que ficaram no escuro?",
+       "options": [
+        "compridos, fininhos e amarelados",
+        "baixos, firmes e verdes",
+        "secos e sem brotar"
+       ],
+       "answer": "compridos, fininhos e amarelados",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as crianças regavam os dois copos com a mesma quantidade de água?",
+       "options": [
+        "para que só a luz fosse diferente",
+        "porque tinham pouca água",
+        "porque a professora mandou economizar"
+       ],
+       "answer": "para que só a luz fosse diferente",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a reação de Rafael mostra sobre ele?",
+       "options": [
+        "que ele aceita quando erra uma previsão",
+        "que ele ficou bravo com Nina",
+        "que ele não gosta de ciências"
+       ],
+       "answer": "que ele aceita quando erra uma previsão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a professora disse que errar a previsão faz parte da ciência?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A corrida dos cubos de gelo",
+     "synopsis": "O clube investiga se o sal faz o gelo derreter mais depressa e aprende a medir o tempo com cuidado.",
+     "text": "Era um dia muito quente, e o suco da cantina chegou cheio de gelo. Rafael reparou que a tia da cantina jogava sal grosso em cima de um saco de gelo para gelar as garrafas mais rápido.\n— Será que o sal faz o gelo derreter? — perguntou ele.\nNina abriu o caderno verde na mesma hora.\n— Objetivo: descobrir se o gelo com sal derrete mais rápido do que o gelo sem sal.\nA professora Marta conseguiu dois pratos iguais e dois cubos de gelo do mesmo tamanho, tirados da mesma forma. O procedimento foi assim: os dois pratos ficaram lado a lado, na mesma mesa, longe do sol. Em um cubo, Rafael espalhou uma colher de chá de sal. No outro, não colocou nada. Nina ligou o cronômetro da sala e, a cada cinco minutos, os dois desenhavam como estavam os cubos.\nLogo nos primeiros minutos, o cubo com sal começou a ficar cheio de buraquinhos e a soltar água. O cubo sem sal parecia quase igual.\n— O nosso está ganhando a corrida! — vibrou Rafael, torcendo pelo cubo salgado.\nDepois de vinte e cinco minutos, o cubo com sal tinha virado uma poça. O cubo sem sal ainda estava lá, menor, mas inteiro. Ele só derreteu por completo dez minutos depois.\nNa hora da conclusão, Nina pensou bastante antes de escrever.\n— A gente fez só uma vez. Será que foi sorte?\nPor isso, repetiram tudo no dia seguinte. O resultado foi parecido. Então ela escreveu: “O sal faz o gelo derreter mais depressa. Repetimos o teste duas vezes e o resultado foi o mesmo”.\nA professora contou que, em lugares onde neva, as pessoas jogam sal nas ruas para o gelo derreter e os carros não escorregarem.\n— Ciência serve para a vida real — disse Rafael, satisfeito.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Rafael viu a tia da cantina fazer?",
+       "options": [
+        "jogar sal grosso no gelo",
+        "colocar açúcar no suco",
+        "guardar o gelo na geladeira"
+       ],
+       "answer": "jogar sal grosso no gelo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde os pratos ficaram durante o experimento?",
+       "options": [
+        "lado a lado, longe do sol",
+        "um no sol e outro na sombra",
+        "dentro do congelador"
+       ],
+       "answer": "lado a lado, longe do sol",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de quantos em quantos minutos as crianças desenhavam os cubos?",
+       "options": [],
+       "answer": "cinco",
+       "accept": [
+        "5",
+        "5 minutos",
+        "cinco minutos"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como ficou o cubo com sal depois de vinte e cinco minutos?",
+       "options": [
+        "tinha virado uma poça",
+        "estava inteiro",
+        "tinha ficado maior"
+       ],
+       "answer": "tinha virado uma poça",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas vezes as crianças fizeram o teste ao todo?",
+       "options": [],
+       "answer": "duas",
+       "accept": [
+        "2",
+        "duas vezes"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nina quis repetir o experimento?",
+       "options": [
+        "para ter certeza de que o resultado não foi sorte",
+        "porque o gelo acabou",
+        "porque perdeu o caderno"
+       ],
+       "answer": "para ter certeza de que o resultado não foi sorte",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que se usa sal nas ruas em lugares onde neva?",
+       "options": [
+        "para o gelo derreter e os carros não escorregarem",
+        "para deixar as ruas mais bonitas",
+        "para as plantas crescerem"
+       ],
+       "answer": "para o gelo derreter e os carros não escorregarem",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que os dois cubos precisavam ter o mesmo tamanho?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O banquete das formigas",
+     "synopsis": "Uma trilha de formigas no pátio leva o clube a testar se elas preferem açúcar ou sal.",
+     "text": "No recreio, Nina quase pisou numa fila comprida de formigas que atravessava o pátio.\n— Para onde elas estão indo com tanta pressa? — perguntou.\nAs duas crianças seguiram a trilha até um pedaço de bolo esquecido perto do banco. Rafael teve uma ideia na hora.\n— Vamos descobrir do que elas gostam mais: de doce ou de salgado?\nNo caderno verde, Nina escreveu o objetivo: “Descobrir se as formigas do pátio preferem açúcar ou sal”.\nA professora Marta ajudou a planejar o procedimento. Eles cortaram dois quadradinhos de papelão do mesmo tamanho. Em um, colocaram uma colherinha de açúcar. No outro, a mesma quantidade de sal. Os dois papelões ficaram no chão, a um palmo de distância da trilha, um de cada lado.\n— Não podemos mexer nelas nem atrapalhar o caminho — avisou a professora. — Observar com respeito também faz parte.\nA cada dez minutos, Nina e Rafael contavam quantas formigas havia em cada papelão. Rafael ficava com o do açúcar, e Nina, com o do sal. Para não errar a conta, anotavam os números numa tabela.\nDepois de meia hora, a diferença era enorme. No papelão do açúcar, Rafael contou trinta e duas formigas. No do sal, Nina encontrou só duas, e elas pareciam estar apenas de passagem.\n— Uau! Parece uma festa ali! — riu Nina.\nNa conclusão, porém, Rafael lembrou de uma coisa que a professora tinha ensinado.\n— A gente só testou as formigas do nosso pátio. Não dá para dizer que todas as formigas do mundo são iguais.\nEntão eles escreveram: “As formigas do pátio da escola preferiram o açúcar ao sal”.\nNo fim do recreio, os dois recolheram os papelões e jogaram tudo no lixo, para que as formigas voltassem à sua rotina.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, até onde a trilha de formigas levou as crianças?",
+       "options": [
+        "a um pedaço de bolo perto do banco",
+        "a um formigueiro no jardim",
+        "à porta da cantina"
+       ],
+       "answer": "a um pedaço de bolo perto do banco",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o objetivo do experimento?",
+       "options": [
+        "descobrir se as formigas preferem açúcar ou sal",
+        "contar todas as formigas do pátio",
+        "descobrir onde fica o formigueiro"
+       ],
+       "answer": "descobrir se as formigas preferem açúcar ou sal",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde foram colocados o açúcar e o sal?",
+       "options": [
+        "em dois quadradinhos de papelão",
+        "em dois copos de plástico",
+        "direto no chão do pátio"
+       ],
+       "answer": "em dois quadradinhos de papelão",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantas formigas Rafael contou no papelão do açúcar?",
+       "options": [],
+       "answer": "trinta e duas",
+       "accept": [
+        "32"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para que as crianças usavam uma tabela?",
+       "options": [
+        "para anotar as contagens sem errar",
+        "para desenhar as formigas",
+        "para marcar o horário do recreio"
+       ],
+       "answer": "para anotar as contagens sem errar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a conclusão fala só das formigas do pátio da escola?",
+       "options": [
+        "porque só aquelas formigas foram testadas",
+        "porque as outras formigas não comem",
+        "porque a professora não gosta de formigas"
+       ],
+       "answer": "porque só aquelas formigas foram testadas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as crianças recolheram os papelões no fim?",
+       "options": [
+        "para as formigas voltarem à rotina",
+        "para usar de novo em casa",
+        "porque estava chovendo"
+       ],
+       "answer": "para as formigas voltarem à rotina",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a professora pediu para observar as formigas com respeito?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: Para onde foi a água?",
+     "synopsis": "O clube compara dois potes de água, um no sol e outro na sombra, e descobre a evaporação.",
+     "text": "Na segunda-feira, Rafael chegou intrigado.\n— Minha mãe deixou uma bacia com água no quintal na sexta. Hoje ela estava quase vazia. Ninguém derramou! Para onde foi a água?\nA professora Marta sorriu e explicou que existe um nome para isso: evaporação. A água vira vapor, que é invisível, e se mistura com o ar.\n— Mas será que o sol ajuda? — perguntou Nina.\nPronto: o Clube da Lupa tinha um novo objetivo. “Descobrir se a água evapora mais depressa no sol ou na sombra.”\nPara o procedimento, eles pegaram dois potes de vidro iguais e colocaram a mesma quantidade de água em cada um: um copo cheio. Com uma caneta, fizeram um risquinho do lado de fora, marcando a altura da água. Um pote ficou no parapeito ensolarado da janela. O outro ficou numa prateleira na sombra, dentro da sala.\nTodos os dias, logo cedo, os dois faziam um novo risquinho onde a água estava. Nina media com uma régua a distância entre as marcas, e Rafael anotava na tabela.\nNo terceiro dia, a diferença já era clara. O pote do sol tinha perdido muito mais água. No quinto dia, o nível do pote do sol estava três centímetros abaixo da primeira marca. O pote da sombra tinha baixado só um centímetro.\n— Os dois perderam água, então os dois evaporaram — observou Nina. — Mas o do sol evaporou muito mais.\nA conclusão ficou assim: “A água evapora no sol e na sombra, mas evapora mais depressa no sol, porque o calor acelera a evaporação”.\nRafael olhou pela janela, pensativo.\n— Então é por isso que as roupas secam mais rápido no varal em dia de sol!\nA professora concordou e desenhou uma estrelinha no caderno verde.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que aconteceu com a bacia de água da mãe de Rafael?",
+       "options": [
+        "ficou quase vazia",
+        "transbordou com a chuva",
+        "congelou durante a noite"
+       ],
+       "answer": "ficou quase vazia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do fenômeno em que a água vira vapor?",
+       "options": [],
+       "answer": "evaporação",
+       "accept": [
+        "evaporacao",
+        "a evaporação"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como as crianças marcaram a altura da água nos potes?",
+       "options": [
+        "com um risquinho de caneta do lado de fora",
+        "com uma fita colorida",
+        "com uma pedrinha dentro do pote"
+       ],
+       "answer": "com um risquinho de caneta do lado de fora",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde ficou o pote da sombra?",
+       "options": [
+        "numa prateleira dentro da sala",
+        "no parapeito da janela",
+        "no quintal de Rafael"
+       ],
+       "answer": "numa prateleira dentro da sala",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos centímetros o pote do sol tinha baixado no quinto dia?",
+       "options": [],
+       "answer": "3",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nina disse que os dois potes evaporaram?",
+       "options": [
+        "porque os dois perderam água",
+        "porque os dois ficaram no sol",
+        "porque os dois quebraram"
+       ],
+       "answer": "porque os dois perderam água",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual ligação Rafael fez entre o experimento e a vida real?",
+       "options": [
+        "as roupas secam mais rápido em dia de sol",
+        "a chuva cai mais à tarde",
+        "o gelo derrete no congelador"
+       ],
+       "answer": "as roupas secam mais rápido em dia de sol",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que era importante colocar a mesma quantidade de água nos dois potes?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Qual bola quica mais alto?",
+     "synopsis": "Durante a educação física, o clube organiza um teste justo para descobrir qual bola quica mais alto.",
+     "text": "Na aula de educação física, uma discussão começou no meio da quadra.\n— A bola de tênis quica mais alto! — disse um colega.\n— Nada disso, é a de borracha! — respondeu outro.\nNina e Rafael se olharam e disseram juntos:\n— Isso dá um experimento!\nO professor de educação física, que adorava uma boa pergunta, deixou o clube usar o fim da aula. O objetivo foi escrito rapidinho: “Descobrir qual bola quica mais alto: a de tênis, a de borracha ou a de pingue-pongue”.\nO procedimento precisava ser justo. Rafael colou uma fita métrica de papel na parede, do chão até um metro de altura. Cada bola seria solta da marca de um metro, sem empurrar, apenas abrindo a mão. Nina ficaria agachada, com os olhos na altura da fita, para ver até onde a bola subia no primeiro quique.\n— E vamos soltar cada bola três vezes — sugeriu Nina. — Uma vez só pode enganar.\nA bola de pingue-pongue subiu cerca de setenta centímetros nas três tentativas. A bola de tênis chegou mais ou menos a cinquenta. A bola de borracha surpreendeu todo mundo: passou dos oitenta centímetros todas as vezes.\nOs colegas que tinham começado a discussão vieram olhar a tabela.\n— Tá bom, a de borracha ganhou — admitiu o primeiro, rindo.\nNa conclusão, as crianças escreveram: “Soltando as bolas de um metro de altura, no chão da quadra, a bola de borracha quicou mais alto, depois a de pingue-pongue e por último a de tênis”.\n— Por que vocês escreveram onde soltaram? — perguntou o professor.\n— Porque num tapete o resultado poderia ser diferente — explicou Rafael.\nO professor bateu palmas. Até ele tinha aprendido algo novo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que aula começou a discussão sobre as bolas?",
+       "options": [
+        "educação física",
+        "matemática",
+        "artes"
+       ],
+       "answer": "educação física",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de que altura as bolas eram soltas?",
+       "options": [],
+       "answer": "um metro",
+       "accept": [
+        "1 metro",
+        "1 m",
+        "de um metro"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a tarefa de Nina durante o teste?",
+       "options": [
+        "observar até onde a bola subia",
+        "soltar as bolas",
+        "colar a fita na parede"
+       ],
+       "answer": "observar até onde a bola subia",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual bola quicou mais alto?",
+       "options": [
+        "a de borracha",
+        "a de tênis",
+        "a de pingue-pongue"
+       ],
+       "answer": "a de borracha",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual bola ficou em último lugar?",
+       "options": [
+        "a de tênis",
+        "a de borracha",
+        "a de pingue-pongue"
+       ],
+       "answer": "a de tênis",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que cada bola foi solta três vezes?",
+       "options": [
+        "porque uma vez só poderia enganar",
+        "porque o professor pediu silêncio",
+        "porque as bolas eram novas"
+       ],
+       "answer": "porque uma vez só poderia enganar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que as crianças escreveram na conclusão onde as bolas foram soltas?",
+       "options": [
+        "porque em outro chão o resultado poderia mudar",
+        "porque queriam encher a página",
+        "porque esqueceram o objetivo"
+       ],
+       "answer": "porque em outro chão o resultado poderia mudar",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o professor disse que também tinha aprendido algo novo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A pesquisa da fruta favorita",
+     "synopsis": "O clube faz uma pesquisa de opinião com a turma e aprende que pesquisar também é perguntar e organizar respostas.",
+     "text": "A cantina ia escolher uma fruta para servir toda sexta-feira, e a diretora pediu ajuda ao 4º ano.\n— Desta vez não tem pote, nem gelo, nem formiga — disse a professora Marta. — Vocês vão fazer uma pesquisa de opinião.\nRafael estranhou.\n— Isso também é ciência?\n— É pesquisa — respondeu ela. — E toda pesquisa precisa de objetivo, procedimento e conclusão.\nO objetivo ficou assim: “Descobrir qual é a fruta favorita dos alunos do 4º ano”.\nNo procedimento, Nina e Rafael escolheram quatro opções: banana, manga, melancia e uva. Fizeram cartõezinhos de papel com as quatro frutas e entregaram um para cada colega. Cada pessoa marcava só uma fruta e colocava o cartão numa caixa, sem mostrar para ninguém.\n— Assim ninguém copia o voto do amigo — explicou Nina.\nResponderam vinte e oito alunos. Depois, os dois abriram a caixa e contaram os votos com calma, fazendo risquinhos no quadro. O resultado foi este: manga, doze votos; melancia, nove; uva, cinco; banana, dois.\nRafael quis desenhar um gráfico de barras. Cada fruta ganhou uma coluna colorida, e a da manga ficou bem mais alta que as outras.\n— Com o gráfico, dá para entender o resultado num piscar de olhos — disse ele, orgulhoso.\nNa conclusão, Nina tomou cuidado com as palavras: “A fruta favorita dos alunos do 4º ano que responderam à pesquisa é a manga”.\n— Por que não escreveu que a manga é a fruta favorita das crianças? — perguntou a diretora.\n— Porque nós só perguntamos para a nossa turma — respondeu Nina.\nNa sexta-feira seguinte, a cantina serviu manga cortadinha, e a turma toda comemorou.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a diretora pediu ajuda ao 4º ano?",
+       "options": [
+        "para escolher a fruta das sextas-feiras",
+        "para organizar a feira de ciências",
+        "para limpar a cantina"
+       ],
+       "answer": "para escolher a fruta das sextas-feiras",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas frutas NÃO estava entre as opções?",
+       "options": [
+        "laranja",
+        "manga",
+        "uva"
+       ],
+       "answer": "laranja",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos alunos responderam à pesquisa?",
+       "options": [],
+       "answer": "28",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual fruta recebeu mais votos?",
+       "options": [],
+       "answer": "manga",
+       "accept": [
+        "a manga"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que cada aluno colocava o cartão na caixa sem mostrar?",
+       "options": [
+        "para ninguém copiar o voto do amigo",
+        "porque os cartões eram secretos da diretora",
+        "porque faltava tempo"
+       ],
+       "answer": "para ninguém copiar o voto do amigo",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para que serviu o gráfico de barras de Rafael?",
+       "options": [
+        "para entender o resultado rapidamente",
+        "para enfeitar o mural",
+        "para contar os alunos ausentes"
+       ],
+       "answer": "para entender o resultado rapidamente",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nina não escreveu que a manga é a favorita de todas as crianças?",
+       "options": [
+        "porque só a turma dela foi perguntada",
+        "porque ela não gosta de manga",
+        "porque houve empate"
+       ],
+       "answer": "porque só a turma dela foi perguntada",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que uma pesquisa de opinião também precisa de objetivo, procedimento e conclusão?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O grande dia da feira",
+     "synopsis": "Na feira de ciências, Nina e Rafael apresentam seus relatos e descobrem que um bom relato ajuda outras pessoas a repetir o experimento.",
+     "text": "Chegou o dia da feira de ciências. O Clube da Lupa montou sua mesa no fundo do pátio, com o caderno verde aberto, o copo de feijão de Rafael, agora cheio de folhas, e um cartaz enorme com o título “Seis perguntas, seis descobertas”.\nPara cada experimento, o cartaz mostrava três quadros coloridos: amarelo para o objetivo, azul para o procedimento e verde para a conclusão.\n— Assim as pessoas encontram cada parte rapidinho — explicou Nina para uma avó que passava.\nUm menino do 2º ano parou diante do quadro das formigas.\n— Eu quero fazer esse em casa! Mas como?\nRafael apontou para o quadro azul.\n— Está tudo aqui. Papelão do mesmo tamanho, a mesma quantidade de açúcar e de sal, um palmo de distância da trilha e contar a cada dez minutos.\nO menino leu devagar e sorriu.\n— Fácil! Vou repetir e ver se as formigas da minha casa são iguais às daqui.\nNina ficou emocionada.\n— Professora, foi para isso que a gente escreveu tudo direitinho, não foi?\nA professora Marta confirmou. Um bom relato permite que outra pessoa repita o experimento e confira se chega ao mesmo resultado.\nNo fim da tarde, os avaliadores da feira passaram pela mesa. Uma delas fez uma pergunta difícil:\n— Algum resultado surpreendeu vocês?\nRafael respondeu sem pensar duas vezes:\n— O do feijão! Eu tinha certeza de que ele não ia brotar no escuro. Estava errado, e foi a melhor parte.\nO Clube da Lupa não ganhou o primeiro lugar, mas recebeu uma menção especial: “Relatos claros e honestos”.\nNo caminho de volta, Nina já abria uma página nova do caderno.\n— Próxima pergunta: por que o pão fica mofado?\nRafael riu. O clube estava só começando.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o título do cartaz do Clube da Lupa?",
+       "options": [
+        "Seis perguntas, seis descobertas",
+        "Os segredos do feijão",
+        "Ciência na escola"
+       ],
+       "answer": "Seis perguntas, seis descobertas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual cor representava o procedimento no cartaz?",
+       "options": [
+        "azul",
+        "amarelo",
+        "verde"
+       ],
+       "answer": "azul",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual experimento o menino do 2º ano quis fazer em casa?",
+       "options": [
+        "o das formigas",
+        "o do gelo",
+        "o das bolas"
+       ],
+       "answer": "o das formigas",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que parte do cartaz Rafael mostrou como fazer o experimento?",
+       "options": [
+        "no quadro do procedimento",
+        "no quadro do objetivo",
+        "no título do cartaz"
+       ],
+       "answer": "no quadro do procedimento",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a professora, para que serve um bom relato?",
+       "options": [
+        "para outra pessoa repetir o experimento",
+        "para ganhar sempre o primeiro lugar",
+        "para não precisar observar"
+       ],
+       "answer": "para outra pessoa repetir o experimento",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual resultado surpreendeu Rafael?",
+       "options": [],
+       "answer": "o do feijão",
+       "accept": [
+        "feijão",
+        "o feijão"
+       ],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a menção especial mostra sobre o trabalho do clube?",
+       "options": [
+        "que os relatos eram claros e honestos",
+        "que o cartaz era o maior da feira",
+        "que eles terminaram primeiro"
+       ],
+       "answer": "que os relatos eram claros e honestos",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Rafael disse que errar a previsão do feijão foi a melhor parte?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
