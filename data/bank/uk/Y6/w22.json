@@ -2079,7 +2079,1186 @@
      "errors": []
     }
    ]
+  },
+  "pt_ort": {
+   "topic": "Letras maiúsculas e minúsculas",
+   "questions": [
+    {
+     "id": "rtj6u5z2naw49",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual palavra deve ser escrita com letra minúscula no meio de uma frase?",
+     "options": [
+      "janeiro",
+      "Brasil",
+      "Amazonas",
+      "Natal"
+     ],
+     "answer": "janeiro",
+     "accept": [],
+     "hint": "Pense nos meses do ano.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj5tmh5ntr9du",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Reescreva corretamente o nome do país: \"brasil\".",
+     "options": [],
+     "answer": "Brasil",
+     "accept": [],
+     "hint": "Nomes de países são nomes próprios.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jkzw661umz5e",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Em \"Meu primo é paulistano\", a palavra \"paulistano\" é um:",
+     "options": [
+      "gentílico",
+      "nome de país",
+      "dia da semana",
+      "mês do ano"
+     ],
+     "answer": "gentílico",
+     "accept": [],
+     "hint": "Essa palavra indica de onde a pessoa é.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3tej3bfc838m",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Corrija a frase escrevendo só a palavra errada do jeito certo: \"Meu aniversário é em Março.\"",
+     "options": [],
+     "answer": "março",
+     "accept": [],
+     "hint": "Meses do ano não são nomes próprios em português.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdpjzktkf31p0",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Complete com o nome do evento esportivo escrito corretamente: \"A ___ ___ ___ de futebol acontece a cada quatro anos.\"",
+     "options": [],
+     "answer": "Copa do Mundo",
+     "accept": [],
+     "hint": "É o nome de um evento específico; veja quais palavras importantes levam maiúscula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r115mraehrbruy",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Quantas palavras estão escritas ERRADO na frase: \"Na Segunda-feira de Julho, fomos a Manaus.\"?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+     ],
+     "answer": "2",
+     "accept": [],
+     "hint": "Confira o dia da semana e o mês.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rouwycb1s0b6ws",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Por que \"Dom Pedro\" começa com letra maiúscula em \"A estátua de Dom Pedro fica na praça\"?",
+     "options": [
+      "Faz parte do nome de uma pessoa",
+      "É um mês do ano",
+      "É um gentílico",
+      "É um dia da semana"
+     ],
+     "answer": "Faz parte do nome de uma pessoa",
+     "accept": [],
+     "hint": "Pense em quem a expressão nomeia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18r5x3j1g5qrgj",
+     "subject": "pt_ort",
+     "type": "short",
+     "q": "Escreva corretamente o dia da semana que aparece na frase: \"A feira acontece todo Sábado.\"",
+     "options": [],
+     "answer": "sábado",
+     "accept": [],
+     "hint": "Dias da semana seguem a mesma regra dos meses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hsd0w115xjx9a",
+     "subject": "pt_ort",
+     "type": "open",
+     "q": "Explique, com suas palavras, por que escrevemos \"Brasil\" com maiúscula, mas \"brasileiro\" com minúscula.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare o que cada palavra nomeia: um lugar único ou a origem de alguém.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19pgcat1oq73p6",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado.",
+     "options": [],
+     "answer": "Dezembro → dezembro; natal → Natal; são → São; Segunda-feira → segunda-feira; amazonas → Amazonas",
+     "accept": [],
+     "hint": "",
+     "text": "No dia 25 de Dezembro, a família de Lia comemorou o natal na casa da avó, em são Paulo. Na Segunda-feira seguinte, todos viajaram de avião para Manaus, onde fizeram um passeio de barco pelo rio amazonas. Lia, que é paulistana, adorou conhecer a culinária do Norte do Brasil.",
+     "errors": [
+      {
+       "wrong": "Dezembro",
+       "right": "dezembro"
+      },
+      {
+       "wrong": "natal",
+       "right": "Natal"
+      },
+      {
+       "wrong": "são",
+       "right": "São"
+      },
+      {
+       "wrong": "Segunda-feira",
+       "right": "segunda-feira"
+      },
+      {
+       "wrong": "amazonas",
+       "right": "Amazonas"
+      }
+     ]
+    },
+    {
+     "id": "r1ix0luv9otw4z",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Em qual frase o dia da semana está escrito corretamente?",
+     "options": [
+      "Hoje é domingo.",
+      "Hoje é Domingo de sol.",
+      "Hoje é Domingo e amanhã é Segunda.",
+      "Hoje, Domingo, vamos à praia."
+     ],
+     "answer": "Hoje é domingo.",
+     "accept": [],
+     "hint": "Dias da semana, em português, não são nomes próprios.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ky1q0wvuoet",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual frase escreve a data comemorativa corretamente?",
+     "options": [
+      "No Natal, visitamos os avós.",
+      "No natal, visitamos os avós em Belém.",
+      "no natal visitamos os avós.",
+      "Na Páscoa e no natal, Visitamos os avós."
+     ],
+     "answer": "No Natal, visitamos os avós.",
+     "accept": [],
+     "hint": "Datas comemorativas são tratadas como nomes próprios.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8gn5d0apdeby",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Em qual frase o nome do rio está escrito corretamente?",
+     "options": [
+      "Navegamos pelo rio Amazonas.",
+      "Navegamos pelo rio amazonas na canoa.",
+      "Navegamos, no verão, pelo Rio amazonas.",
+      "Nós navegamos pelo RIO AMAZONAS."
+     ],
+     "answer": "Navegamos pelo rio Amazonas.",
+     "accept": [],
+     "hint": "O nome específico do rio é nome próprio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r41rhhpqidk8b",
+     "subject": "pt_ort",
+     "type": "proof",
+     "q": "Caça-erros: encontre e corrija as 5 palavras escritas errado no texto sobre a Copa.",
+     "options": [],
+     "answer": "Julho → julho; brasil → Brasil; Argentinos → argentinos; Carioca → carioca; Museu → museu",
+     "accept": [],
+     "hint": "",
+     "text": "Em Julho de 2014, o brasil recebeu a Copa do Mundo de futebol. Torcedores Argentinos, franceses e japoneses lotaram os estádios. Meu tio, que é Carioca, assistiu a um jogo no Maracanã, no Rio de Janeiro. Ele guarda o ingresso até hoje, junto com um cartão-postal que comprou no Museu do bairro.",
+     "errors": [
+      {
+       "wrong": "Julho",
+       "right": "julho"
+      },
+      {
+       "wrong": "brasil",
+       "right": "Brasil"
+      },
+      {
+       "wrong": "Argentinos",
+       "right": "argentinos"
+      },
+      {
+       "wrong": "Carioca",
+       "right": "carioca"
+      },
+      {
+       "wrong": "Museu",
+       "right": "museu"
+      }
+     ]
+    },
+    {
+     "id": "r2sw9297ucu4a",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual frase escreve o gentílico corretamente?",
+     "options": [
+      "Meu avô é brasileiro.",
+      "Meu avô é Brasileiro de Minas.",
+      "Meu Avô nasceu e é Brasileiro.",
+      "O Brasileiro do meu avô é forte."
+     ],
+     "answer": "Meu avô é brasileiro.",
+     "accept": [],
+     "hint": "Gentílicos seguem a mesma regra dos meses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbnl1gn14tcomu",
+     "subject": "pt_ort",
+     "type": "mc",
+     "q": "Qual frase usa as maiúsculas corretamente?",
+     "options": [
+      "A família de Rui é paulistana e mora em São Paulo.",
+      "A família de rui é Paulistana e vive em são Paulo.",
+      "A Família de Rui é paulistana e vive no centro de São paulo.",
+      "a família do Rui é paulistana e mora em São Paulo."
+     ],
+     "answer": "A família de Rui é paulistana e mora em São Paulo.",
+     "accept": [],
+     "hint": "Verifique o início da frase, o nome da pessoa e o nome da cidade.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "As Histórias da Fogueira",
+   "premise": "Na aldeia Pedra Branca, à beira do rio Claro, Kauê escuta as histórias da avó Jaci e decide transformá-las num livro para que a voz do seu povo viaje longe — enquanto a prima Moema, que vive na cidade, descobre um jeito novo de ver o mundo.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A roda da fogueira",
+     "synopsis": "Moema, prima de Kauê que mora na cidade, chega à aldeia achando que histórias são coisa de criança, até ouvir a avó Jaci contar a história do jabuti.",
+     "text": "Na aldeia Pedra Branca, à beira do rio Claro, a noite chega devagar. Primeiro o céu fica cor de laranja, depois roxo, e então as primeiras estrelas aparecem por cima das árvores.\nKauê, de onze anos, ajudava o pai a juntar lenha para a fogueira quando o barco do tio Iberê encostou no porto. Dele desceu Moema, sua prima, que morava na cidade grande. Ela carregava uma mochila colorida e não tirava os olhos do celular.\n— Aqui não pega sinal — avisou Kauê, sorrindo.\nMoema suspirou, como se tivesse perdido alguma coisa muito importante.\nQuando a fogueira acendeu, as crianças da aldeia se sentaram em roda. A avó Jaci chegou com passos lentos, enrolada num pano bordado, e se acomodou num banquinho de madeira.\n— História de fogueira é coisa de criança pequena — cochichou Moema.\n— Escuta primeiro — respondeu Kauê.\nA avó começou a contar a história do jabuti que queria atravessar o rio. Todos os bichos riam dele, porque ele era lento. A capivara nadou rápido e se cansou no meio do caminho. O macaco pulou de galho em galho e caiu na água. O jabuti esperou a época da seca, quando o rio ficou baixinho, e atravessou caminhando pelas pedras, sem pressa.\n— Quem sabe esperar também sabe chegar — terminou a avó.\nMoema ficou em silêncio. Depois, baixinho, perguntou:\n— Vó Jaci, tem outra?\nA avó riu, e o fogo estalou como se também estivesse rindo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde fica a aldeia Pedra Branca?",
+       "options": [
+        "À beira do rio Claro",
+        "No alto de uma montanha",
+        "No centro da cidade",
+        "Perto do mar"
+       ],
+       "answer": "À beira do rio Claro",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chama a prima de Kauê que vem da cidade?",
+       "options": [],
+       "answer": "Moema",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Moema chegou à aldeia?",
+       "options": [
+        "No barco do tio Iberê",
+        "De ônibus",
+        "A pé pela floresta",
+        "De avião"
+       ],
+       "answer": "No barco do tio Iberê",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Moema suspirou?",
+       "options": [
+        "Porque o celular não tinha sinal",
+        "Porque estava com fome",
+        "Porque o barco atrasou",
+        "Porque perdeu a mochila"
+       ],
+       "answer": "Porque o celular não tinha sinal",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como o jabuti conseguiu atravessar o rio?",
+       "options": [
+        "Esperou a seca e caminhou pelas pedras",
+        "Nadou mais rápido que a capivara",
+        "Pegou carona com o macaco",
+        "Construiu uma ponte"
+       ],
+       "answer": "Esperou a seca e caminhou pelas pedras",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Moema pensava das histórias de fogueira no início?",
+       "options": [
+        "Que eram coisa de criança pequena",
+        "Que eram assustadoras",
+        "Que eram as melhores do mundo",
+        "Que eram difíceis de entender"
+       ],
+       "answer": "Que eram coisa de criança pequena",
+       "accept": [],
+       "hint": "Releia o que ela cochichou para Kauê.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o pedido final de Moema (\"Tem outra?\") mostra?",
+       "options": [
+        "Que ela mudou de opinião e gostou da história",
+        "Que ela queria ir embora",
+        "Que ela não entendeu nada",
+        "Que estava com sono"
+       ],
+       "answer": "Que ela mudou de opinião e gostou da história",
+       "accept": [],
+       "hint": "Compare o que ela disse no começo e no fim.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a avó Jaci terminou a história dizendo \"Quem sabe esperar também sabe chegar\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que o jabuti fez de diferente dos outros bichos.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O tempo do rio",
+     "synopsis": "Na pescaria com o tio Iberê, Moema aprende que na aldeia o tempo é medido pelo sol e pelo rio, e que o peixe pescado é dividido entre todos.",
+     "text": "De manhã cedo, Moema acordou com o canto dos pássaros e com Kauê chamando na porta.\n— Vamos pescar com o tio Iberê!\n— A que horas a gente volta? — perguntou ela, procurando o celular para ver o relógio.\nO tio Iberê, que já estava arrumando as linhas na canoa, achou graça.\n— Aqui a gente não olha muito para o relógio. A gente volta quando o sol estiver em cima da cabeça. E a gente pesca quando o rio deixa.\nMoema não entendeu, mas entrou na canoa. O rio estava calmo e escuro, e as árvores das margens faziam sombra na água. O tio remava sem barulho. De vez em quando, parava e olhava a superfície do rio com atenção.\n— Está vendo aquelas bolhinhas? — apontou ele. — É sinal de peixe.\nEles esperaram muito tempo. Moema ficou impaciente e começou a balançar os pés. Então se lembrou do jabuti da história da avó e respirou fundo. Pouco depois, sua linha puxou com força. Era um peixe grande e prateado!\n— Eu pesquei! — gritou ela, rindo.\nQuando o sol ficou bem no alto do céu, voltaram para a aldeia com seis peixes. Moema achou que eles iriam comer tudo em casa. Mas o tio Iberê separou os peixes e mandou Kauê levar um para cada família que não tinha ido pescar naquele dia.\n— Por que você vai dar os peixes? — perguntou Moema.\n— Hoje eu divido com eles. Amanhã, quando alguém pescar, divide comigo. Assim ninguém fica com fome — explicou o tio.\nNaquela tarde, Moema escreveu num caderninho: \"Na aldeia, o tempo é do rio. E o peixe é de todo mundo.\"",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com quem Kauê e Moema foram pescar?",
+       "options": [
+        "Com o tio Iberê",
+        "Com a avó Jaci",
+        "Com o pai de Moema",
+        "Sozinhos"
+       ],
+       "answer": "Com o tio Iberê",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo o tio, quando eles voltariam da pescaria?",
+       "options": [
+        "Quando o sol estivesse em cima da cabeça",
+        "Às cinco horas da tarde",
+        "Quando escurecesse",
+        "Depois de pescar dez peixes"
+       ],
+       "answer": "Quando o sol estivesse em cima da cabeça",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que as bolhinhas na água indicavam?",
+       "options": [
+        "Que havia peixe ali",
+        "Que ia chover",
+        "Que o rio estava sujo",
+        "Que a canoa estava furada"
+       ],
+       "answer": "Que havia peixe ali",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantos peixes eles trouxeram para a aldeia?",
+       "options": [],
+       "answer": "6",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de qual história Moema se lembrou quando ficou impaciente?",
+       "options": [
+        "Da história do jabuti",
+        "Da história da onça",
+        "De um filme da cidade",
+        "De uma música da escola"
+       ],
+       "answer": "Da história do jabuti",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o tio Iberê fez com os peixes?",
+       "options": [
+        "Dividiu com as famílias que não foram pescar",
+        "Vendeu na cidade",
+        "Guardou todos em casa",
+        "Devolveu ao rio"
+       ],
+       "answer": "Dividiu com as famílias que não foram pescar",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual valor da aldeia aparece na atitude do tio Iberê?",
+       "options": [
+        "A partilha entre todos",
+        "A competição",
+        "A pressa",
+        "O segredo"
+       ],
+       "answer": "A partilha entre todos",
+       "accept": [],
+       "hint": "Pense na explicação que ele dá a Moema.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Moema escreveu \"o tempo é do rio\" no caderninho?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Lembre como o tio decidia a hora de pescar e de voltar.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: A semente guardada",
+     "synopsis": "A avó Jaci mostra a Moema as sementes guardadas há gerações, e a aldeia inteira se reúne num mutirão para plantar a roça.",
+     "text": "Na casa da avó Jaci havia um cesto trançado que ninguém mexia sem pedir. Numa tarde de chuva fina, a avó chamou Kauê e Moema e abriu o cesto com cuidado. Dentro havia pequenos potes de barro, cada um com sementes diferentes: milho vermelho, milho amarelo, feijão rajado, sementes de abóbora.\n— Estas sementes vieram da minha avó — disse ela. — E a avó dela guardou para ela. Cada ano a gente planta, colhe e separa as melhores para o ano seguinte.\n— Por que não compra semente na loja? — quis saber Moema.\nA avó pegou um grão de milho vermelho e colocou na mão da neta.\n— Esta semente conhece a nossa terra, a nossa chuva e o nosso sol. Ela é parte da nossa história. Se a gente deixar de plantar, ela some, e um pedaço da história some junto.\nNo dia seguinte, o céu amanheceu limpo. Era dia de mutirão. Homens, mulheres, jovens e crianças foram juntos para a roça. Uns abriam as covas na terra, outros jogavam as sementes, outros cobriam com a mão. Os mais velhos cantavam, e o trabalho seguia o ritmo da música.\nMoema recebeu um punhado de sementes de abóbora. Kauê mostrou como fazer: três sementes em cada cova, nem muito fundo, nem muito raso.\n— Quem é o dono desta roça? — perguntou ela, no fim da manhã.\n— É de todo mundo — respondeu Kauê. — Todo mundo planta, todo mundo colhe.\nNa volta, cansada e com as mãos sujas de terra, Moema percebeu que nunca tinha se sentido tão útil.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a avó Jaci guardava as sementes?",
+       "options": [
+        "Em potes de barro dentro de um cesto trançado",
+        "Numa caixa de papelão",
+        "Na geladeira",
+        "Num saco plástico"
+       ],
+       "answer": "Em potes de barro dentro de um cesto trançado",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de quem a avó Jaci recebeu as sementes?",
+       "options": [
+        "Da avó dela",
+        "De uma loja da cidade",
+        "Do tio Iberê",
+        "De um vizinho"
+       ],
+       "answer": "Da avó dela",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas sementes NÃO aparece no cesto?",
+       "options": [
+        "Arroz",
+        "Milho vermelho",
+        "Feijão rajado",
+        "Abóbora"
+       ],
+       "answer": "Arroz",
+       "accept": [],
+       "hint": "Releia a lista de sementes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, como se chama o trabalho em que toda a aldeia planta junta?",
+       "options": [],
+       "answer": "mutirão",
+       "accept": [
+        "o mutirão"
+       ],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "num",
+       "q": "No capítulo, quantas sementes de abóbora Kauê mandou colocar em cada cova?",
+       "options": [],
+       "answer": "3",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de quem é a roça, segundo Kauê?",
+       "options": [
+        "De todo mundo",
+        "Só da avó Jaci",
+        "Do tio Iberê",
+        "Da escola"
+       ],
+       "answer": "De todo mundo",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a avó diz que um pedaço da história sumiria se deixassem de plantar?",
+       "options": [
+        "Porque as sementes carregam a memória dos antepassados",
+        "Porque as sementes são caras",
+        "Porque a roça ficaria feia",
+        "Porque ninguém gosta de milho"
+       ],
+       "answer": "Porque as sementes carregam a memória dos antepassados",
+       "accept": [],
+       "hint": "Pense em quantas gerações guardaram aquelas sementes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Moema se sentiu tão útil no fim do dia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que ela fez e em quem ela ajudou.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O caderno da professora",
+     "synopsis": "A professora da escola da aldeia propõe que cada aluno escreva uma história dos mais velhos, e Kauê tem medo de não conseguir colocar a voz da avó no papel.",
+     "text": "A escola da aldeia ficava numa construção de madeira, com janelas grandes que deixavam entrar o vento do rio. Ali as crianças aprendiam em duas línguas: na língua do seu povo e em português. A professora Araci, que também tinha nascido na aldeia, entrou na sala segurando uma pilha de cadernos novos.\n— Este mês, cada um vai escrever uma história contada por alguém mais velho da família — anunciou. — No fim, vamos juntar tudo num livro da aldeia.\nAs crianças comemoraram. Kauê, porém, ficou quieto. À tarde, sentado na beira do rio com Moema, ele abriu o caderno e não escreveu nada.\n— O que foi? — perguntou a prima.\n— Quando a vó conta, ela faz a voz do jabuti, ela para, ela olha para a fogueira... No papel, fica tudo parado. A história perde a vida.\nMoema pensou um pouco.\n— Na minha escola, a gente lê livros que fazem a gente rir e chorar. A palavra escrita também pode ter voz.\nNaquela noite, Kauê contou para a avó o seu medo. Ela segurou o rosto dele com as duas mãos.\n— Quando eu conto, a história vai até onde a minha voz alcança. Quando você escreve, ela vai até onde o livro for. As duas coisas são importantes.\nEntão a avó contou de novo a história do jabuti, bem devagar, e Kauê foi escrevendo. Quando ela fazia a voz do bicho, ele escrevia as falas entre travessões. Quando ela parava, ele colocava reticências. Quando ela ria, ele escrevia: \"e a avó riu\".\nNo fim, leu em voz alta. A avó fechou os olhos e sorriu:\n— Está aí. Sou eu falando.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da professora da escola da aldeia?",
+       "options": [],
+       "answer": "Araci",
+       "accept": [
+        "professora Araci"
+       ],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em quais línguas as crianças aprendiam na escola?",
+       "options": [
+        "Na língua do seu povo e em português",
+        "Só em inglês",
+        "Só em português",
+        "Em espanhol e francês"
+       ],
+       "answer": "Na língua do seu povo e em português",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora pediu aos alunos?",
+       "options": [
+        "Que escrevessem uma história contada por alguém mais velho",
+        "Que desenhassem o rio",
+        "Que decorassem um poema",
+        "Que fizessem uma prova de matemática"
+       ],
+       "answer": "Que escrevessem uma história contada por alguém mais velho",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Kauê não conseguia começar a escrever?",
+       "options": [
+        "Tinha medo de que a história perdesse a vida no papel",
+        "Não tinha lápis",
+        "Não gostava da avó",
+        "Estava doente"
+       ],
+       "answer": "Tinha medo de que a história perdesse a vida no papel",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauê usou para mostrar as pausas da avó na escrita?",
+       "options": [
+        "Reticências",
+        "Pontos de interrogação",
+        "Letras maiúsculas",
+        "Desenhos"
+       ],
+       "answer": "Reticências",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a avó, qual é a diferença entre contar e escrever uma história?",
+       "options": [
+        "Contada, vai até onde a voz alcança; escrita, vai até onde o livro for",
+        "Contada é sempre melhor",
+        "Escrita é mais fácil",
+        "Não há diferença nenhuma"
+       ],
+       "answer": "Contada, vai até onde a voz alcança; escrita, vai até onde o livro for",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a frase final da avó (\"Sou eu falando\") mostra?",
+       "options": [
+        "Que Kauê conseguiu colocar a voz dela no texto",
+        "Que ela não gostou do texto",
+        "Que ela queria ler sozinha",
+        "Que ela estava cansada"
+       ],
+       "answer": "Que Kauê conseguiu colocar a voz dela no texto",
+       "accept": [],
+       "hint": "Pense no medo que Kauê tinha no começo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha importante que as histórias dos povos indígenas sejam escritas pelos próprios indígenas?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em quem conhece melhor essas histórias e esses modos de vida.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: A noite sem lua",
+     "synopsis": "Durante uma tempestade, a luz da aldeia se apaga e Moema fica com medo, mas a avó Jaci conta como os antigos viam as estrelas.",
+     "text": "Naquela tarde, o vento mudou de direção e o céu ficou cinzento. As mulheres recolheram as roupas do varal, e os homens puxaram as canoas para longe da margem.\n— Vem chuva forte — disse o tio Iberê, olhando as nuvens.\nA tempestade chegou com trovões que faziam a casa tremer. De repente, o gerador parou e a aldeia inteira ficou no escuro. Moema agarrou o braço de Kauê.\n— Eu não gosto de escuro — confessou, com a voz trêmula.\nNa cidade, ela pensou, sempre havia alguma luz acesa: um poste, um prédio, uma tela. Ali, a escuridão era completa.\nA avó Jaci acendeu uma lamparina e chamou as crianças para perto da rede dela.\n— Os antigos diziam que o escuro não é vazio — começou. — É no escuro que as estrelas aparecem. E cada estrela é alguém que veio antes de nós e que continua olhando pela gente.\n— Mas hoje não tem estrela nenhuma — disse Moema.\n— Elas estão lá atrás das nuvens. A gente não vê, mas elas não foram embora. Igual às pessoas que a gente ama quando estão longe.\nMoema pensou na mãe, que tinha ficado na cidade trabalhando. Sentiu uma saudade apertada, mas também um pouco de conforto.\nA chuva foi diminuindo. Quando as nuvens se abriram, já tarde da noite, o céu estava coberto de estrelas, muito mais do que Moema já tinha visto na vida.\n— Olha! — gritou ela. — São milhares!\nKauê pegou o caderno e anotou, à luz da lamparina: \"A noite em que Moema fez as pazes com o escuro.\"",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem percebeu primeiro que vinha chuva forte?",
+       "options": [
+        "O tio Iberê",
+        "Moema",
+        "A professora Araci",
+        "Kauê"
+       ],
+       "answer": "O tio Iberê",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a aldeia ficou no escuro?",
+       "options": [
+        "O gerador parou durante a tempestade",
+        "Alguém desligou as luzes de propósito",
+        "Era hora de dormir",
+        "A lamparina quebrou"
+       ],
+       "answer": "O gerador parou durante a tempestade",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó acendeu para iluminar a casa?",
+       "options": [
+        "Uma lamparina",
+        "Uma fogueira",
+        "Uma lanterna de celular",
+        "Uma vela de aniversário"
+       ],
+       "answer": "Uma lamparina",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo os antigos, o que é cada estrela?",
+       "options": [
+        "Alguém que veio antes de nós",
+        "Um olho de onça",
+        "Uma gota de chuva",
+        "Um peixe do céu"
+       ],
+       "answer": "Alguém que veio antes de nós",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de quem Moema sentiu saudade?",
+       "options": [],
+       "answer": "da mãe",
+       "accept": [
+        "mãe",
+        "a mãe",
+        "sua mãe"
+       ],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Moema achava o escuro da aldeia diferente do da cidade?",
+       "options": [
+        "Na cidade sempre havia alguma luz acesa",
+        "Na cidade não chovia",
+        "Na aldeia não havia casas",
+        "Na cidade não existiam estrelas"
+       ],
+       "answer": "Na cidade sempre havia alguma luz acesa",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa dizer que Moema \"fez as pazes com o escuro\"?",
+       "options": [
+        "Ela deixou de ter tanto medo do escuro",
+        "Ela brigou com alguém no escuro",
+        "Ela apagou todas as luzes",
+        "Ela foi dormir mais cedo"
+       ],
+       "answer": "Ela deixou de ter tanto medo do escuro",
+       "accept": [],
+       "hint": "Compare como ela estava no início e no fim da noite.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a história da avó acalmou Moema?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que a avó disse sobre as estrelas e sobre as pessoas que estão longe.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A feira na cidade",
+     "synopsis": "Kauê e Moema apresentam a história do jabuti numa feira cultural na escola de Moema, e Kauê responde com calma a um comentário cheio de preconceito.",
+     "text": "No fim das férias, Kauê viajou com Moema para a cidade. A escola dela ia fazer uma feira cultural, e a professora tinha convidado Kauê para ler a história que escreveu com a avó.\nKauê nunca tinha visto tantos prédios juntos. O barulho dos carros parecia um rio que nunca dormia. Ele segurava o caderno com força, como se fosse um escudo.\nNo pátio da escola, havia barracas de comidas, músicas e trabalhos. Quando chegou a vez dele, subiu no pequeno palco. Antes que começasse, um menino da plateia falou alto:\n— Índio de verdade mora em oca, anda sem roupa e não usa celular!\nAlgumas crianças riram. Moema ficou vermelha de raiva. Kauê respirou fundo, lembrando do jabuti.\n— Eu moro numa casa de madeira — disse, com calma. — Uso celular quando tem sinal, jogo bola, vou à escola e gosto de música. E também pesco com meu tio, planto com a minha avó e falo a língua do meu povo. Ser indígena não é viver no passado. É levar a nossa história para o futuro.\nO pátio ficou em silêncio. Então Kauê abriu o caderno e leu a história do jabuti. Fez a voz do bicho, fez as pausas, riu onde a avó ria. As crianças se inclinavam para ouvir.\nQuando terminou, o pátio explodiu em aplausos. O menino que tinha falado alto se aproximou, meio sem jeito.\n— Desculpa. Eu não sabia. Tem mais histórias?\n— Tem muitas — respondeu Kauê. — E logo vão estar num livro.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Kauê foi à escola de Moema?",
+       "options": [
+        "Para ler sua história numa feira cultural",
+        "Para fazer uma prova",
+        "Para estudar lá todo dia",
+        "Para jogar futebol"
+       ],
+       "answer": "Para ler sua história numa feira cultural",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que Kauê comparou o barulho dos carros?",
+       "options": [
+        "Com um rio que nunca dormia",
+        "Com um trovão",
+        "Com o canto dos pássaros",
+        "Com uma fogueira"
+       ],
+       "answer": "Com um rio que nunca dormia",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Kauê segurava o caderno?",
+       "options": [
+        "Com força, como se fosse um escudo",
+        "Com uma mão só, distraído",
+        "Dentro da mochila",
+        "Debaixo do braço, sem cuidado"
+       ],
+       "answer": "Com força, como se fosse um escudo",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, em que tipo de casa Kauê diz que mora?",
+       "options": [
+        "Numa casa de madeira",
+        "Num prédio",
+        "Numa oca",
+        "Num barco"
+       ],
+       "answer": "Numa casa de madeira",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Kauê reagiu ao comentário do menino?",
+       "options": [
+        "Respondeu com calma e explicou como vive",
+        "Gritou com ele",
+        "Saiu do palco chorando",
+        "Fingiu que não ouviu"
+       ],
+       "answer": "Respondeu com calma e explicou como vive",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o comentário do menino mostrava:",
+       "options": [
+        "Um estereótipo sobre os povos indígenas",
+        "Um conhecimento correto sobre a aldeia",
+        "Um elogio a Kauê",
+        "Uma pergunta sobre o jabuti"
+       ],
+       "answer": "Um estereótipo sobre os povos indígenas",
+       "accept": [],
+       "hint": "Pense se a ideia do menino combinava com a vida real de Kauê.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o menino demonstrou ao pedir desculpas e perguntar por mais histórias?",
+       "options": [
+        "Que mudou de ideia e ficou curioso",
+        "Que queria zombar de novo",
+        "Que estava com pressa",
+        "Que já conhecia todas as histórias"
+       ],
+       "answer": "Que mudou de ideia e ficou curioso",
+       "accept": [],
+       "hint": "Compare a atitude dele antes e depois da leitura.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Kauê lembrou do jabuti antes de responder ao menino?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que o jabuti ensina sobre calma e paciência.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O livro da aldeia",
+     "synopsis": "As histórias de todas as crianças viram um livro feito pela aldeia, e a avó Jaci recebe o primeiro exemplar numa grande festa.",
+     "text": "Quando Kauê voltou para Pedra Branca, a aldeia estava agitada. As crianças tinham terminado suas histórias, e era hora de transformar tudo num livro.\nCada família ajudou de um jeito. As mulheres fizeram a capa com fibras de palmeira trançadas. Os jovens pintaram desenhos com tinta de urucum e jenipapo. A professora Araci passou as histórias a limpo, nas duas línguas, uma página ao lado da outra. Kauê ficou encarregado de escolher o título. Depois de muito pensar, escreveu na capa: \"As Histórias da Fogueira\".\nNo dia da festa, a aldeia inteira se reuniu no centro, perto do lugar onde todas as noites se acendia o fogo. Moema também veio, no barco do tio Iberê, trazendo a mãe pela primeira vez.\nKauê caminhou até a avó Jaci e entregou o primeiro exemplar. Ela passou os dedos devagar pela capa trançada, como quem acaricia um animal pequeno. Depois abriu numa página qualquer e encontrou a história do jabuti.\n— Agora a nossa voz pode viajar sem precisar de barco — disse ela, emocionada.\nAs crianças leram trechos em voz alta. Os mais velhos corrigiam uma palavra ou outra, rindo, e contavam detalhes que tinham ficado de fora. A professora anotava tudo: já era o começo do segundo volume.\nÀ noite, a fogueira foi acesa como sempre. A avó contou uma história nova, e dessa vez havia três crianças com cadernos no colo, escrevendo ao mesmo tempo.\nMoema se encostou em Kauê.\n— Eu volto nas próximas férias — prometeu. — Quero estar aqui quando o segundo livro ficar pronto.\nO fogo estalou, e as estrelas, lá em cima, pareciam concordar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, com o que as mulheres fizeram a capa do livro?",
+       "options": [
+        "Com fibras de palmeira trançadas",
+        "Com papel de presente",
+        "Com couro",
+        "Com plástico"
+       ],
+       "answer": "Com fibras de palmeira trançadas",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quais tintas os jovens usaram nos desenhos?",
+       "options": [
+        "Urucum e jenipapo",
+        "Guache e aquarela",
+        "Tinta de caneta",
+        "Carvão e giz"
+       ],
+       "answer": "Urucum e jenipapo",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como a professora organizou as histórias no livro?",
+       "options": [
+        "Nas duas línguas, uma página ao lado da outra",
+        "Só em português",
+        "Só na língua do povo",
+        "Em inglês"
+       ],
+       "answer": "Nas duas línguas, uma página ao lado da outra",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, qual foi o título que Kauê escolheu para o livro?",
+       "options": [],
+       "answer": "As Histórias da Fogueira",
+       "accept": [
+        "Histórias da Fogueira"
+       ],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quem recebeu o primeiro exemplar do livro?",
+       "options": [],
+       "answer": "a avó Jaci",
+       "accept": [
+        "avó Jaci",
+        "Jaci",
+        "a avó",
+        "vó Jaci"
+       ],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora começou a anotar durante a festa?",
+       "options": [
+        "Detalhes para um segundo volume",
+        "A lista de convidados",
+        "O cardápio da festa",
+        "As notas dos alunos"
+       ],
+       "answer": "Detalhes para um segundo volume",
+       "accept": [],
+       "hint": "Volte ao trecho do capítulo que fala disso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó quis dizer com \"a nossa voz pode viajar sem precisar de barco\"?",
+       "options": [
+        "Que o livro levará as histórias do povo para longe",
+        "Que ela vai fazer uma viagem",
+        "Que o barco do tio quebrou",
+        "Que ela não gosta de rios"
+       ],
+       "answer": "Que o livro levará as histórias do povo para longe",
+       "accept": [],
+       "hint": "Lembre o que ela disse a Kauê no capítulo 4 sobre contar e escrever.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que, no fim, havia três crianças escrevendo enquanto a avó contava a história?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que o livro despertou nas outras crianças da aldeia.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
