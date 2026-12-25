@@ -3086,5 +3086,917 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Jornal Ponte e os Números que Falam",
+   "premise": "Quatro amigos do oitavo ano que fazem o jornal da escola aprendem, edição por edição, a ler e criar infográficos honestos, juntando texto, imagem e dados.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: O gráfico do lixo",
+     "synopsis": "A equipe do Jornal Ponte faz seu primeiro infográfico, sobre o desperdício na cantina, e descobre que os números precisam de contexto.",
+     "text": "Na segunda-feira, a professora Helena entrou na sala do jornal da escola com uma pilha de papéis e um sorriso desafiador. — Este semestre, o Jornal Ponte vai ter uma novidade — anunciou. — Cada edição terá um infográfico. Texto, imagem e números trabalhando juntos.\nLara, que adorava escrever, torceu o nariz. Para ela, um bom texto bastava. Téo, que desenhava em qualquer canto de caderno, quase pulou da cadeira. Iara, a mais quieta do grupo, apenas abriu a planilha que sempre levava no tablet. Caio perguntou se infográfico era só um gráfico com enfeites.\n— Não — respondeu a professora. — Um infográfico conta uma história. Os dados são as provas, as imagens ajudam a ver e o texto explica o que importa. Para a primeira edição, quero saber: quanto alimento a nossa cantina joga fora?\nDurante uma semana, o grupo pesou as sobras dos pratos depois do almoço. Iara anotou tudo: segunda, 12 quilos; terça, 10; quarta, 18; quinta, 9; sexta, 11. Téo desenhou um prato enorme dividido em fatias coloridas, cada uma mostrando um tipo de alimento: arroz, feijão, salada, carne e fruta.\nNa hora de montar a página, porém, surgiu uma discussão. Lara queria um título dramático: \"A escola é campeã do desperdício!\". Iara balançou a cabeça.\n— Os números não dizem isso. Não comparamos com nenhuma outra escola.\n— Mas quarta-feira foi um desastre — insistiu Lara. — Dezoito quilos!\nCaio, curioso, foi até o cardápio pendurado na porta da cantina e voltou com a resposta. — Quarta foi dia de sopa de legumes. Muita gente pegou e não comeu.\nFoi aí que Lara percebeu algo. O número sozinho mostrava o tamanho do problema, mas era a informação do cardápio que explicava o porquê. Ela escreveu uma legenda curta embaixo do gráfico de barras: \"Na quarta-feira, dia de sopa, o desperdício foi o maior da semana.\"\nTéo acrescentou um pequeno ícone de tigela sobre a barra mais alta, e o título mudou para algo mais justo: \"Para onde vai a comida que sobra?\". No canto da página, Iara colocou a fonte: \"Pesagem feita pela equipe do jornal, de segunda a sexta\".\nQuando a edição saiu, uma pequena multidão se formou em frente ao mural. Alunos do sexto ano apontavam para a tigela desenhada e comentavam que talvez a sopa precisasse de mais tempero. A cozinheira, dona Rosa, leu tudo com atenção e anotou algo num caderninho.\nNo fim do dia, Lara admitiu, meio sem graça: — Acho que um texto sozinho não teria feito tanta gente parar.\nTéo sorriu. Iara já estava pensando no próximo tema, e Caio, no caminho para casa, contava a todo mundo que agora sabia a diferença entre um gráfico e um infográfico.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual novidade a professora Helena anuncia para o jornal?",
+       "options": [
+        "Um infográfico em cada edição",
+        "Uma coluna de piadas",
+        "Uma página de esportes",
+        "Uma entrevista por semana"
+       ],
+       "answer": "Um infográfico em cada edição",
+       "accept": [],
+       "hint": "Releia a fala dela no primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos quilos de comida sobraram na quarta-feira?",
+       "options": [],
+       "answer": "18",
+       "accept": [
+        "18 quilos",
+        "dezoito",
+        "dezoito quilos",
+        "18 kg"
+       ],
+       "hint": "Procure a lista de pesos que Iara anotou.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Téo desenhou para mostrar os tipos de alimento?",
+       "options": [
+        "Um prato dividido em fatias coloridas",
+        "Uma linha do tempo",
+        "Um mapa da escola",
+        "Uma tabela de preços"
+       ],
+       "answer": "Um prato dividido em fatias coloridas",
+       "accept": [],
+       "hint": "Veja o que ele fez enquanto Iara anotava os pesos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Iara discorda do título \"A escola é campeã do desperdício!\"?",
+       "options": [
+        "Porque não compararam com outras escolas",
+        "Porque o título era muito longo",
+        "Porque não gostava da palavra escola",
+        "Porque os números estavam errados"
+       ],
+       "answer": "Porque não compararam com outras escolas",
+       "accept": [],
+       "hint": "Para ser campeão, é preciso comparar com quem?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que informação explicou o desperdício maior na quarta-feira?",
+       "options": [
+        "O cardápio, que mostrava dia de sopa",
+        "A previsão do tempo",
+        "O número de alunos que faltaram",
+        "Uma balança quebrada"
+       ],
+       "answer": "O cardápio, que mostrava dia de sopa",
+       "accept": [],
+       "hint": "Veja aonde Caio foi para descobrir.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para que serve a frase que Iara coloca no canto da página?",
+       "options": [
+        "Mostrar de onde vieram os dados",
+        "Agradecer à cantina",
+        "Anunciar a próxima edição",
+        "Explicar o desenho do prato"
+       ],
+       "answer": "Mostrar de onde vieram os dados",
+       "accept": [],
+       "hint": "Essa frase é chamada de fonte.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a reação de dona Rosa sugere?",
+       "options": [
+        "Que ela pode mudar algo no cardápio",
+        "Que ela ficou ofendida",
+        "Que ela não entendeu o infográfico",
+        "Que ela queria escrever no jornal"
+       ],
+       "answer": "Que ela pode mudar algo no cardápio",
+       "accept": [],
+       "hint": "Pense no que os alunos comentavam sobre a sopa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o infográfico fez mais gente parar do que um texto sozinho faria?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como imagem, número e legenda ajudam quem passa rápido pelo mural.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O eixo escondido",
+     "synopsis": "Um cartaz de campanha do grêmio parece mostrar um crescimento enorme, mas Iara descobre um truque no eixo do gráfico.",
+     "text": "Na semana seguinte, um cartaz novo apareceu no corredor principal. Era da chapa Avante, que concorria ao grêmio estudantil. Mostrava duas barras: uma pequenininha, com a legenda \"Participação nos clubes no ano passado\", e outra enorme, com \"Participação neste ano\". Embaixo, em letras grandes: \"Triplicamos a participação!\".\nCaio ficou impressionado. — Uau, três vezes mais gente nos clubes!\nIara chegou perto do cartaz e franziu a testa. Pegou o tablet, fotografou o gráfico e ampliou a parte da esquerda, onde ficavam os números do eixo vertical.\n— Olhem aqui. O eixo começa em 40, não em zero.\nLara não entendeu de imediato. Iara explicou com paciência: no ano anterior, 45 alunos participavam dos clubes; neste ano, 55. Como as barras começavam no 40, a primeira tinha apenas cinco unidades de altura e a segunda, quinze. Visualmente, parecia o triplo. Na verdade, o aumento tinha sido de dez alunos.\n— Isso é mentira? — perguntou Téo.\n— Os números estão certos — respondeu Iara. — O problema é o desenho. Ele engana o olho de quem passa correndo.\nO grupo levou o assunto à professora Helena, que propôs um exercício. Cada um redesenharia o gráfico de um jeito honesto. Téo fez barras começando do zero, e a diferença ficou pequena, mas visível. Caio calculou a porcentagem: dez a mais sobre quarenta e cinco dava um aumento de cerca de 22%. Lara escreveu um parágrafo explicando que crescer 22% já era uma boa notícia e não precisava de exagero.\n— Vamos publicar isso como acusação? — perguntou Caio, um pouco nervoso. A eleição estava próxima, e ninguém queria briga.\nA professora sugeriu outro caminho: uma seção chamada \"Leia o gráfico com lupa\", que ensinaria os leitores a desconfiar de eixos cortados, escalas estranhas e títulos que prometem mais do que os dados mostram. O cartaz da chapa apareceria como exemplo, ao lado da versão corrigida, sem adjetivos.\nAntes de publicar, Lara foi conversar com os integrantes da Avante. Explicou o que tinham notado e mostrou o redesenho. A candidata, uma menina do nono ano chamada Júlia, ficou vermelha, depois riu. — A gente só queria que o cartaz chamasse atenção. Nem pensamos no eixo.\nNo dia seguinte, o cartaz foi trocado. As barras agora começavam no zero, e a frase dizia: \"Mais 10 colegas nos clubes. Vamos chegar a 70?\". Era menos espetacular, mas muita gente parou para ler, e alguns até perguntaram como entrar no clube de robótica.\nQuando a seção \"Leia o gráfico com lupa\" saiu, Iara recebeu um bilhete anônimo na caixa do jornal: \"Obrigado. Agora eu olho o eixo de tudo.\" Ela guardou o papel dentro da capinha do tablet, como quem guarda um prêmio.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o cartaz da chapa Avante afirmava?",
+       "options": [
+        "Triplicamos a participação!",
+        "Dobramos o recreio!",
+        "Mais livros na biblioteca!",
+        "Menos lição de casa!"
+       ],
+       "answer": "Triplicamos a participação!",
+       "accept": [],
+       "hint": "Releia as letras grandes embaixo das barras.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que número começava o eixo vertical do cartaz?",
+       "options": [],
+       "answer": "40",
+       "accept": [
+        "quarenta"
+       ],
+       "hint": "Iara ampliou a parte da esquerda do gráfico.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantos alunos participavam dos clubes neste ano?",
+       "options": [
+        "55",
+        "45",
+        "135",
+        "40"
+       ],
+       "answer": "55",
+       "accept": [],
+       "hint": "Iara compara o ano anterior com este ano.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o gráfico parecia mostrar o triplo?",
+       "options": [
+        "Porque as barras não começavam no zero",
+        "Porque os números estavam errados",
+        "Porque as cores eram diferentes",
+        "Porque havia três barras"
+       ],
+       "answer": "Porque as barras não começavam no zero",
+       "accept": [],
+       "hint": "Pense na altura de cada barra a partir de onde o eixo começa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de quantos por cento, aproximadamente, foi o aumento calculado por Caio?",
+       "options": [],
+       "answer": "22%",
+       "accept": [
+        "22",
+        "22 %",
+        "22 por cento",
+        "cerca de 22%"
+       ],
+       "hint": "Dez a mais sobre quarenta e cinco.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora sugere a seção \"Leia o gráfico com lupa\" em vez de uma acusação?",
+       "options": [
+        "Para ensinar os leitores sem criar briga na eleição",
+        "Porque o cartaz não era importante",
+        "Porque Iara pediu segredo",
+        "Porque não havia espaço no jornal"
+       ],
+       "answer": "Para ensinar os leitores sem criar briga na eleição",
+       "accept": [],
+       "hint": "Lembre-se do nervosismo de Caio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o bilhete anônimo mostra sobre o efeito da seção?",
+       "options": [
+        "Que ela mudou o jeito de alguns leitores olharem gráficos",
+        "Que alguém ficou bravo com Iara",
+        "Que a chapa perdeu a eleição",
+        "Que o jornal teria uma nova editora"
+       ],
+       "answer": "Que ela mudou o jeito de alguns leitores olharem gráficos",
+       "accept": [],
+       "hint": "O que o leitor diz que passou a fazer?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o novo cartaz, mesmo menos espetacular, fez as pessoas pararem para ler?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em confiança e na pergunta que o cartaz faz ao leitor.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: Água em gotas",
+     "synopsis": "A equipe cria um pictograma sobre o consumo de água em casa, mas um corte na impressão quase muda toda a mensagem.",
+     "text": "Para a terceira edição, o tema escolhido foi o consumo de água em casa. Vinte famílias de alunos do oitavo ano aceitaram participar. Durante uma semana, anotaram quanto tempo passavam no banho, quantas vezes lavavam a louça e se deixavam a torneira aberta ao escovar os dentes. Com a ajuda do professor de Ciências, o grupo transformou os minutos em litros aproximados.\nIara organizou a média por pessoa em uma tabela. Banho: 80 litros por dia. Lavar a louça: 60 litros. Escovar os dentes com a torneira aberta: 15 litros. Escovar com a torneira fechada: 2 litros.\n— Tabela é chato — disse Téo. — Ninguém vai ler.\nEle teve a ideia de um pictograma: cada gota desenhada representaria 10 litros. O banho ganhou oito gotas enfileiradas; a louça, seis; a escovação com torneira aberta, uma gota e meia. Para a escovação com torneira fechada, Téo desenhou só um pedacinho minúsculo de gota, quase um ponto.\nNo primeiro rascunho, porém, ele tinha feito diferente: uma única gota para cada atividade, mas de tamanhos variados. A gota do banho era gigante, ocupando meia página. Iara percebeu o problema logo.\n— Quando a gota fica duas vezes mais alta, ela também fica duas vezes mais larga. A área quadruplica. O leitor vai achar que a diferença é muito maior do que é.\nPor isso Téo trocou para gotas iguais, repetidas. Contar ficou fácil, e a comparação, justa.\nLara escreveu o texto de apoio: \"Fechar a torneira enquanto escova os dentes pode economizar mais de 10 litros por pessoa a cada dia, segundo as medições das famílias participantes.\"\nTudo parecia pronto. Mas na manhã da publicação, a impressora da escola cortou a margem de baixo da página. E foi justamente ali que estava a legenda: \"Cada gota = 10 litros\".\nNa hora do intervalo, Caio ouviu dois alunos do sétimo ano conversando em frente ao mural.\n— Oito litros no banho? Que pouco! Eu achava que gastava muito mais.\nCaio correu para a sala do jornal. — A legenda sumiu! Estão lendo cada gota como um litro!\nSem a legenda, o infográfico dizia o contrário do que deveria: fazia o consumo parecer pequeno. O grupo reimprimiu a página em dez minutos, desta vez com a legenda no alto, logo abaixo do título, em letras maiores.\nDepois do susto, a professora Helena reuniu a equipe. — Hoje vocês aprenderam que, num infográfico, nenhuma parte é enfeite. Título, legenda, fonte e imagem trabalham juntos. Se um deles some, a mensagem muda.\nNaquela noite, Lara reparou que tinha fechado a torneira enquanto escovava os dentes sem nem pensar. Mandou uma mensagem para o grupo: \"Acho que o pictograma funcionou até comigo.\" Téo respondeu com o desenho de uma gota sorrindo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantas famílias participaram da pesquisa?",
+       "options": [
+        "Vinte",
+        "Dez",
+        "Oito",
+        "Quinze"
+       ],
+       "answer": "Vinte",
+       "accept": [],
+       "hint": "Veja o começo do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos litros cada gota do pictograma representava?",
+       "options": [],
+       "answer": "10",
+       "accept": [
+        "10 litros",
+        "dez",
+        "dez litros"
+       ],
+       "hint": "Procure a ideia de Téo para o pictograma.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quantas gotas o banho recebeu no pictograma?",
+       "options": [
+        "Oito",
+        "Seis",
+        "Uma e meia",
+        "Dez"
+       ],
+       "answer": "Oito",
+       "accept": [],
+       "hint": "Divida os litros do banho pelo valor de cada gota.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema das gotas de tamanhos diferentes no primeiro rascunho?",
+       "options": [
+        "A área crescia demais e exagerava as diferenças",
+        "As cores ficavam apagadas",
+        "Não cabiam todas as atividades",
+        "Pareciam lágrimas"
+       ],
+       "answer": "A área crescia demais e exagerava as diferenças",
+       "accept": [],
+       "hint": "Releia a explicação de Iara sobre altura e largura.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que parte do infográfico a impressora cortou?",
+       "options": [
+        "A legenda",
+        "O título",
+        "A fonte",
+        "O texto de Lara"
+       ],
+       "answer": "A legenda",
+       "accept": [],
+       "hint": "O que estava na margem de baixo da página?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que os alunos do sétimo ano entenderam errado?",
+       "options": [
+        "Que o banho gastava só oito litros",
+        "Que a louça gastava mais que o banho",
+        "Que escovar os dentes não gasta água",
+        "Que a pesquisa era falsa"
+       ],
+       "answer": "Que o banho gastava só oito litros",
+       "accept": [],
+       "hint": "Veja o que Caio ouviu no intervalo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a mensagem final de Lara sugere?",
+       "options": [
+        "Que o infográfico mudou até o hábito dela",
+        "Que ela queria parar de escrever",
+        "Que a legenda ainda estava errada",
+        "Que ela discordava de Téo"
+       ],
+       "answer": "Que o infográfico mudou até o hábito dela",
+       "accept": [],
+       "hint": "O que ela fez sem pensar naquela noite?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a professora diz que, num infográfico, nenhuma parte é enfeite?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Lembre-se do que aconteceu quando uma única parte sumiu.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: A linha do tempo da escola",
+     "synopsis": "Para os cinquenta anos da escola, o grupo monta uma linha do tempo e descobre uma foto com a data errada.",
+     "text": "A Escola Ponte ia completar cinquenta anos, e a diretora pediu ao jornal um infográfico especial: uma linha do tempo para o saguão de entrada. O grupo passou dias na sala de arquivos, entre caixas empoeiradas, álbuns de fotografias e atas escritas à mão.\nIara listou os marcos principais: 1975, fundação, com apenas três salas; 1976, inauguração da biblioteca; 1990, construção da quadra coberta; 2010, abertura do laboratório de Ciências; 2024, criação da horta.\nTéo desenhou uma linha horizontal comprida e distribuiu os cinco marcos com a mesma distância entre eles. Ficou bonito e organizado. Iara, porém, mediu com a régua e franziu a testa.\n— Entre 1975 e 1976 passou um ano. Entre 1976 e 1990, catorze. No seu desenho, os dois espaços são iguais.\n— E daí? — perguntou Téo. — Todo mundo vai ler as datas.\n— Nem todo mundo lê as datas — disse Lara, que começava a entender como os leitores olhavam o mural. — Muita gente só olha o desenho.\nDepois de discutirem, decidiram usar uma escala: cada centímetro valeria um ano. A linha ficou com cinquenta centímetros, e o grande vazio entre a biblioteca e a quadra apareceu claramente. Lara aproveitou o espaço para escrever uma pergunta: \"O que aconteceu nesses catorze anos?\". Era um convite para os ex-alunos contarem suas histórias.\nEnquanto escolhiam as fotos, Caio encontrou uma imagem em preto e branco com a legenda \"Festa junina de 1980\". Estava perfeita para preencher o vazio. Mas, ao olhar de perto, ele viu ao fundo o telhado arredondado da quadra coberta.\n— Esperem. Se a quadra só foi construída em 1990, esta foto não pode ser de 1980.\nO grupo decidiu procurar alguém que soubesse. Seu Álvaro, que trabalhara na portaria da escola por mais de trinta anos, olhou a foto e riu.\n— Essa festa foi em 1992. Eu lembro, choveu tanto que a quadra nova salvou a festa. Alguém escreveu a data errada no álbum.\nLara anotou a história. Iara corrigiu a legenda e acrescentou, em letras pequenas: \"Data confirmada por depoimento de funcionário\". Téo colocou a foto no lugar certo da linha, logo depois da quadra, com um pequeno guarda-chuva desenhado ao lado.\nNo dia da festa de aniversário, a linha do tempo ocupava toda a parede do saguão. Ex-alunos de cabelos brancos paravam diante do vazio entre 1976 e 1990 e escreviam lembranças em papeizinhos colados ali: o primeiro campeonato de xadrez, a professora que ensinava música no pátio, a árvore que caiu num temporal.\nNo fim da tarde, o espaço vazio estava cheio de cores. Iara olhou para a parede e disse, satisfeita: — Agora a linha do tempo conta uma história que não estava em nenhum arquivo.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a diretora pediu um infográfico especial?",
+       "options": [
+        "Porque a escola ia completar cinquenta anos",
+        "Porque a biblioteca ia fechar",
+        "Porque haveria uma eleição",
+        "Porque chegaram alunos novos"
+       ],
+       "answer": "Porque a escola ia completar cinquenta anos",
+       "accept": [],
+       "hint": "Veja a primeira frase do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, em que ano foi construída a quadra coberta?",
+       "options": [],
+       "answer": "1990",
+       "accept": [
+        "em 1990"
+       ],
+       "hint": "Procure a lista de marcos de Iara.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o problema da primeira linha do tempo de Téo?",
+       "options": [
+        "Os marcos tinham a mesma distância, mesmo com intervalos diferentes",
+        "As datas estavam fora de ordem",
+        "Faltava a fundação",
+        "As fotos eram coloridas demais"
+       ],
+       "answer": "Os marcos tinham a mesma distância, mesmo com intervalos diferentes",
+       "accept": [],
+       "hint": "O que Iara mediu com a régua?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quanto tempo valia cada centímetro na nova escala?",
+       "options": [],
+       "answer": "um ano",
+       "accept": [
+        "1 ano",
+        "1",
+        "um"
+       ],
+       "hint": "A linha ficou com cinquenta centímetros para cinquenta anos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que pista mostrou que a foto não era de 1980?",
+       "options": [
+        "O telhado da quadra coberta ao fundo",
+        "Uma placa com a data",
+        "As roupas das pessoas",
+        "A cor da fotografia"
+       ],
+       "answer": "O telhado da quadra coberta ao fundo",
+       "accept": [],
+       "hint": "Veja o que Caio notou ao olhar de perto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o grupo procurou seu Álvaro?",
+       "options": [
+        "Para confirmar a data da foto com alguém que viveu a época",
+        "Para pedir dinheiro para a festa",
+        "Para pintar a parede",
+        "Para abrir a sala de arquivos"
+       ],
+       "answer": "Para confirmar a data da foto com alguém que viveu a época",
+       "accept": [],
+       "hint": "Quanto tempo ele trabalhou na escola?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lara escreve uma pergunta no espaço vazio da linha?",
+       "options": [
+        "Para convidar os ex-alunos a contar suas histórias",
+        "Para esconder um erro",
+        "Para testar a impressora",
+        "Para preencher espaço sem motivo"
+       ],
+       "answer": "Para convidar os ex-alunos a contar suas histórias",
+       "accept": [],
+       "hint": "Pense em quem visitaria a festa de aniversário.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o espaço vazio acabou se tornando a parte mais interessante da linha do tempo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Compare o que estava nos arquivos com o que os visitantes trouxeram.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O infográfico que viralizou",
+     "synopsis": "Uma imagem cheia de números se espalha pelos grupos de mensagens, e a equipe investiga se ela merece confiança.",
+     "text": "Numa quinta-feira à noite, o grupo de mensagens da turma explodiu. Alguém tinha compartilhado uma imagem colorida, cheia de ícones, com o título: \"Celular antes de dormir rouba 3 horas de sono!\". Havia um relógio derretendo, um gráfico de pizza e o selo de um tal \"Instituto Mundial do Descanso\".\nEm poucas horas, a imagem chegou aos grupos de pais. Na sexta de manhã, metade da turma contava que tinha perdido o celular para a gaveta da cozinha.\nCaio entrou na sala do jornal agitado. — Precisamos falar disso na próxima edição. Todo mundo está compartilhando!\nLara concordou, mas Iara levantou a mão. — Antes de repetir, vamos checar.\nEla projetou a imagem na parede, e o grupo começou a examinar cada parte, como detetives.\nPrimeiro, o gráfico de pizza. Mostrava como os jovens usavam o celular à noite: redes sociais, 60%; vídeos, 40%; jogos, 20%. Caio somou em voz alta. — Dá 120%! Uma pizza não pode ter mais de 100%.\nDepois, a fonte. Téo pesquisou o nome do instituto e não encontrou nenhum site, nenhum endereço, nenhuma publicação. O selo, ampliado, parecia ter sido feito às pressas, com letras tortas.\nPor fim, a data. Não havia nenhuma. Nem quantas pessoas tinham sido pesquisadas, nem em que país.\n— Então é tudo mentira? — perguntou Lara. — Celular antes de dormir faz bem?\nA professora Helena, que ouvia de longe, entrou na conversa. — Cuidado com o pulo para o outro extremo. Uma imagem falsa não prova que o contrário é verdade. Existem estudos sérios sobre telas e sono. O problema é que esta imagem não mostra nenhum deles.\nO grupo decidiu escrever um texto diferente. Em vez de \"Notícia falsa!\", o título seria uma pergunta: \"Como saber se um infográfico merece confiança?\". Téo desenhou uma lupa sobre a imagem viral, com setas apontando os problemas: soma impossível, fonte que não existe, ausência de data e de amostra.\nAo lado, Iara montou uma lista de verificação com quatro perguntas: Quem fez? Quando? Com quantas pessoas? Os números fecham?\nLara foi além. Entrevistou a enfermeira da escola, que explicou de forma simples por que é bom ter uma rotina tranquila antes de dormir, sem prometer números mágicos. A conversa entrou num quadro ao lado do infográfico.\nNa segunda-feira, a lista de quatro perguntas foi parar nos mesmos grupos de mensagens por onde a imagem falsa tinha passado. Um pai escreveu: \"Vou usar isso antes de compartilhar qualquer coisa\".\nCaio, que tinha sido o primeiro a se empolgar, confessou ao grupo: — Eu ia compartilhar sem pensar. Ainda bem que a Iara levantou a mão.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era o título da imagem que viralizou?",
+       "options": [
+        "Celular antes de dormir rouba 3 horas de sono!",
+        "Café da manhã melhora as notas!",
+        "Água gelada faz mal!",
+        "Jogos deixam a turma mais esperta!"
+       ],
+       "answer": "Celular antes de dormir rouba 3 horas de sono!",
+       "accept": [],
+       "hint": "Veja o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quanto dava a soma das porcentagens do gráfico de pizza?",
+       "options": [],
+       "answer": "120%",
+       "accept": [
+        "120",
+        "120 %",
+        "120 por cento",
+        "cento e vinte por cento"
+       ],
+       "hint": "Some redes sociais, vídeos e jogos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Téo descobriu ao pesquisar o instituto?",
+       "options": [
+        "Que não havia site, endereço nem publicação",
+        "Que era uma universidade famosa",
+        "Que o instituto tinha fechado",
+        "Que ficava em outro país"
+       ],
+       "answer": "Que não havia site, endereço nem publicação",
+       "accept": [],
+       "hint": "Releia a parte sobre a fonte.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que informações faltavam na imagem?",
+       "options": [
+        "A data e o número de pessoas pesquisadas",
+        "O título e as cores",
+        "Os ícones e as setas",
+        "O desenho do relógio"
+       ],
+       "answer": "A data e o número de pessoas pesquisadas",
+       "accept": [],
+       "hint": "Veja o que o grupo verificou por último.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora Helena quer dizer com \"o pulo para o outro extremo\"?",
+       "options": [
+        "Que uma imagem falsa não prova que o contrário é verdade",
+        "Que celular faz bem ao sono",
+        "Que todos os infográficos são falsos",
+        "Que não se deve falar de sono"
+       ],
+       "answer": "Que uma imagem falsa não prova que o contrário é verdade",
+       "accept": [],
+       "hint": "Pense na pergunta que Lara tinha acabado de fazer.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual destas é uma pergunta da lista de verificação de Iara?",
+       "options": [
+        "Os números fecham?",
+        "Qual é a cor favorita do autor?",
+        "Quantas curtidas teve?",
+        "Quem compartilhou primeiro?"
+       ],
+       "answer": "Os números fecham?",
+       "accept": [],
+       "hint": "A lista tinha quatro perguntas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o título escolhido foi uma pergunta e não \"Notícia falsa!\"?",
+       "options": [
+        "Para ensinar os leitores a checar sozinhos",
+        "Porque não tinham certeza de nada",
+        "Porque perguntas são mais curtas",
+        "Porque a professora proibiu exclamações"
+       ],
+       "answer": "Para ensinar os leitores a checar sozinhos",
+       "accept": [],
+       "hint": "Veja o que Iara colocou ao lado do desenho de Téo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a confissão de Caio no final é importante para a história?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como qualquer pessoa pode compartilhar algo sem checar.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: O mapa da excursão",
+     "synopsis": "O grupo prepara um guia de uma página para a excursão e descobre que o texto e o mapa não diziam a mesma coisa.",
+     "text": "O oitavo ano ia fazer uma excursão a um parque estadual na serra, e a coordenação pediu ao jornal um guia em uma única página. Precisava caber dobrado na mochila e responder às perguntas de sempre: o que levar, por onde andar, a que horas sair.\nIara recebeu do parque um mapa das trilhas e uma tabela com as médias de chuva e temperatura do mês. Téo ficou com o mapa. Lara, com os textos. Caio, com a tarefa mais chata, segundo ele: conferir tudo.\nO mapa mostrava três trilhas, cada uma com uma cor e um símbolo: a Trilha da Cachoeira, azul, com uma gotinha; a Trilha do Mirante, vermelha, com um triângulo; a Trilha das Bromélias, verde, com uma folha. No canto, havia uma escala: um traço de dois centímetros equivalia a um quilômetro.\nLara escreveu no rascunho: \"A Trilha do Mirante tem 3 km e é perfeita para quem quer uma caminhada leve.\"\nCaio pegou um barbante e acompanhou a linha vermelha do mapa, curva por curva. Depois esticou o barbante sobre a régua: seis centímetros.\n— Seis centímetros são três quilômetros, certo — disse ele. — Mas olhem: a trilha não é circular. Termina no mirante. Quem vai precisa voltar pelo mesmo caminho. São seis quilômetros no total.\nLara olhou de novo e viu também, perto da linha vermelha, pequenas setas. Ela consultou a legenda: cada setinha marcava um trecho íngreme.\n— Então não é leve coisa nenhuma — admitiu ela, apagando a frase.\nEnquanto isso, Iara analisava a tabela do clima. As chuvas daquele mês costumavam cair no fim da tarde, quase todos os dias. A temperatura de manhã cedo era baixa, mas subia bastante até o meio-dia.\nJuntando as informações, o grupo montou o guia. No centro, o mapa redesenhado por Téo, com os ícones maiores e a distância de ida e volta escrita ao lado de cada trilha. Embaixo, um gráfico de linha simples mostrando a temperatura ao longo do dia, com uma nuvem de chuva desenhada sobre o horário das 16 horas. Lara escreveu frases curtas, ligadas às imagens: \"Mirante: 6 km ida e volta, com subidas fortes. Saia cedo.\" \"Leve casaco para a manhã e capa de chuva para a tarde.\" \"Esteja de volta ao ônibus antes das 15h30.\"\nNa excursão, os professores perceberam a diferença. Ninguém passou frio sem casaco, e todos estavam no ônibus quando as primeiras gotas caíram, às quatro e pouco da tarde. Alguns colegas, cansados depois de subir até o mirante, agradeceram a Caio por ter avisado das subidas.\nDe volta à escola, Lara pendurou o guia amassado no mural. — Aprendi uma coisa — disse. — Um mapa sem texto deixa dúvidas. Um texto sem mapa pode estar errado. Os dois juntos são mais difíceis de enganar.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a coordenação pediu ao jornal?",
+       "options": [
+        "Um guia da excursão em uma única página",
+        "Um álbum de fotos",
+        "Uma entrevista com o guarda do parque",
+        "Um mapa da escola"
+       ],
+       "answer": "Um guia da excursão em uma única página",
+       "accept": [],
+       "hint": "Veja o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual símbolo marcava a Trilha do Mirante?",
+       "options": [
+        "Um triângulo vermelho",
+        "Uma gotinha azul",
+        "Uma folha verde",
+        "Uma estrela amarela"
+       ],
+       "answer": "Um triângulo vermelho",
+       "accept": [],
+       "hint": "Releia a descrição das três trilhas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quanto valia um traço de dois centímetros na escala do mapa?",
+       "options": [
+        "Um quilômetro",
+        "Dois quilômetros",
+        "Meio quilômetro",
+        "Dez quilômetros"
+       ],
+       "answer": "Um quilômetro",
+       "accept": [],
+       "hint": "Olhe o que havia no canto do mapa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a Trilha do Mirante somava 6 km e não 3 km?",
+       "options": [
+        "Porque era preciso voltar pelo mesmo caminho",
+        "Porque o mapa estava errado",
+        "Porque havia um desvio obrigatório",
+        "Porque Caio mediu duas vezes"
+       ],
+       "answer": "Porque era preciso voltar pelo mesmo caminho",
+       "accept": [],
+       "hint": "A trilha era circular?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que as pequenas setas perto da linha vermelha indicavam?",
+       "options": [
+        "Trechos íngremes",
+        "Pontos de água",
+        "Banheiros",
+        "O sentido do vento"
+       ],
+       "answer": "Trechos íngremes",
+       "accept": [],
+       "hint": "Lara consultou a legenda.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que o guia mandava estar de volta ao ônibus antes das 15h30?",
+       "options": [
+        "Porque a chuva costumava cair no fim da tarde",
+        "Porque o parque fechava ao meio-dia",
+        "Porque o ônibus quebraria",
+        "Porque fazia muito frio à tarde"
+       ],
+       "answer": "Porque a chuva costumava cair no fim da tarde",
+       "accept": [],
+       "hint": "Veja o que Iara descobriu na tabela do clima.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lara quer dizer com \"os dois juntos são mais difíceis de enganar\"?",
+       "options": [
+        "Que texto e mapa se conferem um ao outro",
+        "Que mapas sempre mentem",
+        "Que textos são mais importantes que mapas",
+        "Que é melhor viajar em dupla"
+       ],
+       "answer": "Que texto e mapa se conferem um ao outro",
+       "accept": [],
+       "hint": "Lembre como o erro do rascunho foi descoberto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a tarefa que Caio chamou de \"mais chata\" foi tão importante na história?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que teria acontecido na excursão sem a conferência.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A feira dos infográficos",
+     "synopsis": "Na Feira do Conhecimento, o grupo cria seu infográfico mais completo e uma visitante mostra que ainda faltava pensar em todos os leitores.",
+     "text": "No fim do semestre, a escola organizou a Feira do Conhecimento, e o Jornal Ponte ganhou um estande inteiro. A professora Helena lançou o último desafio: — Desta vez, quero um infográfico feito do zero por vocês, sobre um assunto escolhido pelos leitores.\nFizeram uma votação no mural, e o tema vencedor foi a horta da escola. Os alunos queriam saber o que se plantava ali, quanto se colhia e para onde ia a colheita.\nCada integrante assumiu uma parte, mas agora todos sabiam um pouco do trabalho dos outros. Iara pesou as colheitas de três meses: 14 quilos de alface, 9 de cenoura, 6 de tomate-cereja e 3 de manjericão. Téo desenhou um canteiro visto de cima, com cada espécie ocupando uma fileira. Caio conferiu as contas e encontrou um detalhe: os pesos estavam em quilos, mas a legenda dizia gramas. Corrigiram na hora.\nA grande surpresa foi Lara. Em vez de só escrever, ela teve a ideia central: um fluxo com setas, mostrando o caminho da comida da semente até o prato da cantina, passando pela composteira e voltando à terra. — Um ciclo — explicou. — Os números mostram quanto; as setas mostram como.\nNa manhã da feira, o infográfico estava pendurado num painel grande, colorido e cheio de detalhes. Os primeiros visitantes elogiaram. Mas, no meio da manhã, uma menina do sexto ano, chamada Nina, ficou parada na frente do painel, apertando os olhos.\n— Eu não consigo ler as letrinhas verdes — disse, timidamente. — Elas somem no fundo amarelo.\nTéo sentiu o rosto esquentar. Tinha escolhido as cores porque eram bonitas, sem pensar em quem leria. Iara lembrou de algo que tinha lido: cores com pouco contraste dificultam a leitura para muita gente, e algumas pessoas não distinguem bem certos tons.\nO grupo não hesitou. Com cartolina branca, canetas pretas grossas e fita adesiva, refizeram os rótulos mais importantes ali mesmo, em letras maiores. Lara acrescentou pequenos símbolos ao lado de cada cultura, para que não fosse preciso depender só da cor para saber o que era alface ou cenoura.\nNina voltou depois do almoço e leu tudo em voz alta, do começo ao fim. No final, sorriu. — Agora dá para entender que a casca do tomate vira terra de novo.\nNo encerramento da feira, a professora Helena reuniu o grupo. — No começo do semestre, vocês achavam que infográfico era um gráfico com enfeites. E agora?\nCaio respondeu primeiro: — É uma conversa com o leitor. Se ele não entende, a culpa não é dele.\nLara completou: — E cada parte precisa contar a verdade: o número, a imagem, a palavra.\nQuando o estande foi desmontado, Iara guardou o bilhete anônimo da segunda edição junto com a cartolina de Nina. No caminho para casa, já havia uma nova mensagem no grupo do jornal, enviada por Téo: \"Ideia para o próximo semestre: e se a gente fizesse um infográfico que se mexe?\"",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi o tema escolhido pelos leitores?",
+       "options": [
+        "A horta da escola",
+        "A cantina",
+        "O transporte escolar",
+        "A biblioteca"
+       ],
+       "answer": "A horta da escola",
+       "accept": [],
+       "hint": "Veja o resultado da votação no mural.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, quantos quilos de alface foram colhidos em três meses?",
+       "options": [],
+       "answer": "14",
+       "accept": [
+        "14 quilos",
+        "catorze",
+        "quatorze",
+        "14 kg"
+       ],
+       "hint": "Procure os pesos que Iara anotou.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que erro Caio encontrou na legenda?",
+       "options": [
+        "Dizia gramas em vez de quilos",
+        "Faltava a fonte",
+        "O título estava errado",
+        "As datas estavam trocadas"
+       ],
+       "answer": "Dizia gramas em vez de quilos",
+       "accept": [],
+       "hint": "Pense na unidade de medida dos pesos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a ideia central de Lara para o infográfico?",
+       "options": [
+        "Um fluxo com setas mostrando o ciclo da comida",
+        "Uma tabela de preços",
+        "Um gráfico de pizza",
+        "Uma linha do tempo da horta"
+       ],
+       "answer": "Um fluxo com setas mostrando o ciclo da comida",
+       "accept": [],
+       "hint": "Ela fala em \"um ciclo\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Nina não conseguia ler os rótulos?",
+       "options": [
+        "As letras verdes tinham pouco contraste com o fundo amarelo",
+        "As letras estavam em outra língua",
+        "O painel estava alto demais",
+        "A sala estava escura"
+       ],
+       "answer": "As letras verdes tinham pouco contraste com o fundo amarelo",
+       "accept": [],
+       "hint": "Releia a fala tímida de Nina.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lara acrescenta símbolos ao lado de cada cultura?",
+       "options": [
+        "Para que ninguém precisasse depender só da cor",
+        "Para enfeitar o painel",
+        "Para esconder um erro",
+        "Para ocupar um espaço vazio"
+       ],
+       "answer": "Para que ninguém precisasse depender só da cor",
+       "accept": [],
+       "hint": "Lembre o que Iara disse sobre distinguir tons.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a frase de Caio, \"se ele não entende, a culpa não é dele\", mostra sobre o grupo?",
+       "options": [
+        "Que aprenderam a pensar no leitor",
+        "Que desistiram dos infográficos",
+        "Que culpavam Nina",
+        "Que achavam os leitores desatentos"
+       ],
+       "answer": "Que aprenderam a pensar no leitor",
+       "accept": [],
+       "hint": "Compare com o que pensavam no começo do semestre.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Iara guarda o bilhete anônimo junto com a cartolina de Nina?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que esses dois papéis têm em comum: ambos vieram de leitores.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
