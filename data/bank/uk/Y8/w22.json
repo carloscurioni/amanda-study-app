@@ -3997,6 +3997,879 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "The Second Chapter",
+   "premise": "Thirteen-year-old Leo helps out in his grandmother’s bookshop in a rainy harbour town. Each week an object or a visitor prompts Nana Rosa to tell a story from a different corner of the world, and Leo slowly learns how a place can shape a story.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Lantern from Marrakech",
+     "synopsis": "On a wet Saturday, a tin lantern in Nana Rosa's bookshop leads her to tell Leo a story about a boy in a Moroccan market square.",
+     "text": "Rain hammered on the windows of The Second Chapter, the little bookshop Nana Rosa had run for thirty years. Leo, who was thirteen and bored, was supposed to be dusting the shelves. Instead he was staring at a tin lantern on the top shelf, its sides punched with hundreds of tiny star-shaped holes.\n“Where did that come from?” he asked.\nNana Rosa put down her tea. “Marrakech,” she said. “And it comes with a story. Every object in this shop does. Sit.”\nLeo sat on the step-ladder, and his grandmother began.\nIn the city of Marrakech, in Morocco, there is a great square where storytellers have gathered for hundreds of years. When the sun goes down, the air fills with smoke from food stalls, the beat of drums and the voices of people calling out their wares. A boy called Karim sold lanterns there with his uncle. Every evening he lit them one by one, and the light spilled out through the little holes so that patterns of stars danced across the ground.\nKarim loved the storytellers more than anything. He would sneak away from the stall to sit at the edge of a circle of listeners, where an old man with a white beard told tales of clever merchants and desert journeys. The old man never wrote anything down. “A story lives in the mouth and the ear,” he liked to say, “not on paper.”\nOne night the market was so crowded that Karim lost sight of his uncle. The square, which felt so familiar in daylight, became a maze of moving bodies, sizzling grills and shouting voices. Karim felt panic rise in his chest. Then he remembered the lanterns. His uncle always hung the largest one, the one shaped like a crescent moon, high above their stall.\nKarim climbed onto a low wall and searched the sea of lights. Hundreds of lamps glowed across the square, but only one threw crescent shapes onto the walls behind it. He jumped down and followed the moons until he found his uncle, who was pretending not to have been worried at all.\nThe next evening, Karim sat in the storyteller’s circle again. When the old man finished, Karim stood up, his knees shaking, and told the story of the boy who found his way home by following the moon. The crowd laughed and clapped. The old man nodded slowly, as if Karim had passed a test.\nNana Rosa stopped. The rain had softened to a patter.\n“Is that true?” Leo asked.\n“The lantern is true,” she said, smiling. “The rest is true in the way stories are true.”\nLeo looked up at the lantern. Somehow, the bookshop seemed a little less boring than it had an hour ago.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is the name of Nana Rosa’s bookshop?",
+       "options": [
+        "The Second Chapter",
+        "The Story Suitcase",
+        "The Crescent Moon",
+        "The Rainy Page"
+       ],
+       "answer": "The Second Chapter",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, in which city is Karim’s market square?",
+       "options": [],
+       "answer": "Marrakech",
+       "accept": [
+        "Marrakesh"
+       ],
+       "hint": "Nana Rosa names the city before the story begins.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Karim sell with his uncle?",
+       "options": [
+        "Lanterns",
+        "Spices",
+        "Carpets",
+        "Books"
+       ],
+       "answer": "Lanterns",
+       "accept": [],
+       "hint": "Think about the object on the top shelf.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does the old storyteller keep his stories?",
+       "options": [
+        "He remembers and tells them aloud",
+        "He writes them in a notebook",
+        "He reads them from old books",
+        "He records them on tape"
+       ],
+       "answer": "He remembers and tells them aloud",
+       "accept": [],
+       "hint": "Remember what he says about the mouth and the ear.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what shape does the largest lantern have?",
+       "options": [],
+       "answer": "Crescent moon",
+       "accept": [
+        "a crescent moon",
+        "moon",
+        "crescent"
+       ],
+       "hint": "Karim follows this shape across the walls.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does the crowded market at night affect Karim?",
+       "options": [
+        "It turns a familiar place into a confusing maze",
+        "It makes him feel sleepy and calm",
+        "It helps him sell more lanterns",
+        "It makes the storytellers go home"
+       ],
+       "answer": "It turns a familiar place into a confusing maze",
+       "accept": [],
+       "hint": "Compare how the square feels in daylight and at night.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the old man’s slow nod most likely show?",
+       "options": [
+        "He approves of Karim as a new storyteller",
+        "He is falling asleep",
+        "He disagrees with Karim’s story",
+        "He wants Karim to go back to work"
+       ],
+       "answer": "He approves of Karim as a new storyteller",
+       "accept": [],
+       "hint": "Think about the phrase ‘as if Karim had passed a test’.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the setting of a busy night market is important to Karim’s story?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how the lights and crowds create both the problem and the solution.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: The Winter Without Sun",
+     "synopsis": "A Norwegian traveller buys a book of maps, and Nana Rosa tells Leo about a girl in the far north waiting for the sun to return.",
+     "text": "The following Saturday, a tall woman in a thick wool jumper came into the shop and bought an old atlas. As she paid, she told Nana Rosa she was from the north of Norway.\nWhen she had gone, Leo asked, “Is it true that in some places the sun doesn’t rise at all in winter?”\n“It is,” said Nana Rosa. “Far enough north, above the Arctic Circle, there are weeks in the middle of winter when the sun stays below the horizon. People call it the polar night. Which reminds me of Ingrid.”\nLeo grinned and pulled up the step-ladder.\nIngrid lived in a small fishing village on the coast of northern Norway, where red wooden houses stood between the dark mountains and the sea. In summer, the sun never seemed to set; children played football at midnight. But in winter, the days shrank until there were no days at all, only a long blue twilight around noon and then darkness again.\nIngrid hated the dark. She missed the colours of summer and the warmth on her face. Her grandfather, who mended fishing nets by the light of a lamp, told her not to wish the winter away. “The dark has its own gifts,” he said. “You only have to look for them.”\nIngrid did not believe him. Every morning she marked another day on the calendar, counting down to the date when the sun would peep over the mountains again.\nOne evening her grandfather woke her and wrapped her in a blanket. “Come outside,” he whispered. The snow crunched under their boots and the cold stung her cheeks. Then Ingrid looked up and gasped. Across the sky rippled curtains of green light, twisting and folding like silk in the wind. The northern lights danced above the village for an hour, and Ingrid forgot to feel cold.\nAfter that, she began to notice other gifts of the dark: the candles in every window, the friends who gathered in warm kitchens, the stars so bright she could almost touch them.\nAt last the day came. The whole village climbed the hill behind the harbour and waited. A thin line of gold appeared above the mountains, and for a few minutes the sun touched their faces. People cheered and hugged. Ingrid cheered too, but she also felt something she had not expected: a small sadness that the dark season was ending.\nNana Rosa closed her eyes for a moment. Outside, the streetlights were already on, though it was only four o’clock.\n“So the dark made her appreciate the light?” said Leo.\n“And the light made her appreciate the dark,” said Nana Rosa. “Where you live changes what you notice.”\nLeo looked at the grey street outside. He wondered what gifts his own town was hiding.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the Norwegian woman buy?",
+       "options": [
+        "An old atlas",
+        "A tin lantern",
+        "A wool jumper",
+        "A cookbook"
+       ],
+       "answer": "An old atlas",
+       "accept": [],
+       "hint": "It is a book full of maps.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what do people call the weeks when the sun stays below the horizon?",
+       "options": [],
+       "answer": "Polar night",
+       "accept": [
+        "the polar night"
+       ],
+       "hint": "Nana Rosa explains this before telling the story.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Ingrid’s grandfather do by lamplight?",
+       "options": [
+        "Mends fishing nets",
+        "Carves wood",
+        "Writes letters",
+        "Bakes bread"
+       ],
+       "answer": "Mends fishing nets",
+       "accept": [],
+       "hint": "Remember that Ingrid lives in a fishing village.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Ingrid count down to the sun’s return?",
+       "options": [
+        "She marks days on a calendar",
+        "She lights a candle each night",
+        "She ties knots in a string",
+        "She counts stars"
+       ],
+       "answer": "She marks days on a calendar",
+       "accept": [],
+       "hint": "Look at what she does every morning.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what colour are the lights that ripple across the sky?",
+       "options": [],
+       "answer": "Green",
+       "accept": [],
+       "hint": "Think about the northern lights described in the story.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Ingrid’s attitude to winter change?",
+       "options": [
+        "She starts to notice good things about the dark",
+        "She hates it even more",
+        "She decides to move south",
+        "She stops going outside"
+       ],
+       "answer": "She starts to notice good things about the dark",
+       "accept": [],
+       "hint": "Look at the paragraph after the northern lights.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why might Ingrid feel ‘a small sadness’ when the sun returns?",
+       "options": [
+        "She has come to love the dark season’s gifts",
+        "She is too cold to enjoy it",
+        "She wanted to stay in bed",
+        "The sun is too bright for her eyes"
+       ],
+       "answer": "She has come to love the dark season’s gifts",
+       "accept": [],
+       "hint": "Think about what she discovered during the winter.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Nana Rosa says ‘Where you live changes what you notice’?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what Ingrid noticed because of the long northern winter.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: The Seed Keeper",
+     "synopsis": "A dried seed pod falls out of a donated book, and Nana Rosa tells Leo a story about a girl in the Kenyan highlands who plants trees before the rains.",
+     "text": "Leo was sorting a box of donated books when something rattled inside a gardening guide. He shook it, and a dry brown seed pod fell onto the counter.\n“Ah,” said Nana Rosa, picking it up gently. “A tree seed. That makes me think of Wanjiru.”\nLeo had stopped pretending he didn’t want to hear. He sat down at once.\nWanjiru lived on a farm in the highlands of Kenya, where green hills rolled away towards the horizon and the red earth stained her bare feet. Her family grew maize and beans, and like every farming family, they watched the sky. In the highlands, the year was shaped by the rains. When the long rains came, the land turned green almost overnight. When they were late, everyone worried.\nOn the hill behind the farm, the slopes were bare. Years earlier, many trees had been cut down for firewood, and now, when heavy rain fell, it washed the soil down the hillside into the river, turning the water brown.\nWanjiru’s grandmother kept a tin of seeds under her bed. Some were from trees that had grown on the hill when she was a girl. “A tree holds the soil like a hand holds water,” she told Wanjiru. “Without trees, the hill forgets how to keep its gifts.”\nThat year, Wanjiru decided to plant the seeds. Her brothers laughed. “Trees take years to grow,” they said. “You’ll be grown up before they’re taller than you.”\nWanjiru ignored them. Every afternoon after school, she carried water in a yellow jerrycan from the stream and dug small holes along the slope. She planted the seeds in rows, just as her grandmother showed her, and placed stones around each one so the water would not run away.\nThen she waited for the rains. The sky stayed a hard blue for weeks. The ground cracked. Wanjiru kept carrying water, even when her arms ached and her friends were playing.\nAt last, one afternoon, thunder rolled across the valley. Rain poured down so hard it bounced off the roofs. Wanjiru ran to the hill and watched the water soak into the soil around her seeds instead of rushing past them.\nA few weeks later, tiny green shoots appeared. Her brothers stopped laughing. By the next year, they were helping her plant a second row.\nNana Rosa turned the seed pod over in her palm. “Some stories are about one great moment,” she said. “This one is about doing a small thing every day.”\n“Like dusting the shelves?” Leo said, raising an eyebrow.\n“Exactly like dusting the shelves,” said Nana Rosa, and handed him the cloth.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where does Leo find the seed pod?",
+       "options": [
+        "Inside a gardening guide",
+        "Under the counter",
+        "In the tin lantern",
+        "In his coat pocket"
+       ],
+       "answer": "Inside a gardening guide",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, in which country does Wanjiru live?",
+       "options": [],
+       "answer": "Kenya",
+       "accept": [],
+       "hint": "Nana Rosa names the highlands of this country.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what crops does Wanjiru’s family grow?",
+       "options": [
+        "Maize and beans",
+        "Rice and tea",
+        "Wheat and potatoes",
+        "Coffee and bananas"
+       ],
+       "answer": "Maize and beans",
+       "accept": [],
+       "hint": "Look at the paragraph about the family farm.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why is the hill behind the farm bare?",
+       "options": [
+        "Trees were cut down for firewood",
+        "A fire burned the trees",
+        "Animals ate all the plants",
+        "The soil was always rocky"
+       ],
+       "answer": "Trees were cut down for firewood",
+       "accept": [],
+       "hint": "Think about what happened years earlier.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what colour is the jerrycan Wanjiru carries?",
+       "options": [],
+       "answer": "Yellow",
+       "accept": [],
+       "hint": "Look at the paragraph about her afternoons after school.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the grandmother mean by ‘A tree holds the soil like a hand holds water’?",
+       "options": [
+        "Tree roots stop the soil from washing away",
+        "Trees need a lot of water",
+        "Trees are as strong as people",
+        "Soil is better than water"
+       ],
+       "answer": "Tree roots stop the soil from washing away",
+       "accept": [],
+       "hint": "Think about what happens to the soil when heavy rain falls on bare slopes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the brothers’ change in behaviour suggest?",
+       "options": [
+        "They now respect Wanjiru’s work",
+        "They want to cut the trees down",
+        "They are still jealous of her",
+        "They prefer playing with friends"
+       ],
+       "answer": "They now respect Wanjiru’s work",
+       "accept": [],
+       "hint": "Look at what they do the following year.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the long wait for the rains makes Wanjiru’s story more powerful?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how the dry weather tests her patience and effort.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: A Thousand Paper Birds",
+     "synopsis": "A Japanese student leaves a paper crane on the counter, and Nana Rosa tells Leo about a boy in Kyoto folding cranes for his grandfather.",
+     "text": "On Wednesday after school, a student with a backpack came in looking for a Japanese–English dictionary. While Nana Rosa searched the shelves, the student quietly folded a receipt into a tiny paper crane and left it on the counter as a thank-you.\nLeo picked it up carefully. Its wings were perfectly sharp.\n“In Japan,” said Nana Rosa, “there is an old tradition that if you fold a thousand paper cranes, you may be granted a wish. People sometimes fold them for someone who is ill, to wish them well. Let me tell you about Haruto.”\nHaruto lived in Kyoto, an old city full of wooden temples, stone paths and quiet gardens where the moss grew thick and soft. In spring, the cherry trees along the canal burst into pale pink blossom, and families spread blankets beneath them to eat and talk. Haruto’s grandfather loved those afternoons more than anything.\nBut that spring, his grandfather was in hospital, recovering from an operation. He was tired and could not walk far. “I will miss the blossoms this year,” he said sadly. “They only last a week or two.”\nHaruto decided to fold a thousand cranes. He used every scrap of coloured paper he could find: old wrapping paper, pages from magazines, the backs of school worksheets. At first his folds were clumsy and his cranes looked more like crumpled ducks. His older sister showed him how to press each crease firmly with his thumbnail. By the hundredth crane, his fingers knew the steps without thinking.\nHe folded on the bus, at breakfast and before bed. He strung the cranes on threads in groups of forty, the way his sister said people often did. His classmates heard what he was doing and brought paper, and some of them folded cranes too.\nThe blossoms began to fall. Haruto counted: eight hundred and twelve. He knew he could not finish in time for the cherry trees. So instead, he collected fallen petals in a paper bag and took them to the hospital with all the cranes he had.\nHis grandfather opened the bag and laughed with surprise as pink petals drifted onto the blanket. Then he saw the strings of cranes, hundreds of them, in every colour. He did not say anything for a long time.\n“You did not make a thousand,” he said at last, his voice soft. “But you brought me the spring.”\nHaruto folded the last cranes by his grandfather’s bed, and they finished the thousandth one together.\nLeo turned the little crane in his fingers. “Can you teach me to fold one?” he asked.\nNana Rosa reached for a scrap of paper. “I thought you’d never ask.”",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the student look for in the shop?",
+       "options": [
+        "A Japanese–English dictionary",
+        "A book of maps",
+        "A gardening guide",
+        "A cookbook"
+       ],
+       "answer": "A Japanese–English dictionary",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, in which city does Haruto live?",
+       "options": [],
+       "answer": "Kyoto",
+       "accept": [],
+       "hint": "Nana Rosa describes its temples and gardens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, according to the tradition, what might folding a thousand cranes bring?",
+       "options": [
+        "A wish",
+        "A prize",
+        "A new friend",
+        "Good grades"
+       ],
+       "answer": "A wish",
+       "accept": [],
+       "hint": "Nana Rosa explains this before the story starts.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why is Haruto’s grandfather sad?",
+       "options": [
+        "He will miss the cherry blossoms",
+        "He has lost his glasses",
+        "Haruto has moved away",
+        "He cannot read anymore"
+       ],
+       "answer": "He will miss the cherry blossoms",
+       "accept": [],
+       "hint": "Look at what he says in the hospital.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, how many cranes has Haruto folded when the blossoms start to fall?",
+       "options": [],
+       "answer": "812",
+       "accept": [
+        "eight hundred and twelve",
+        "eight hundred twelve"
+       ],
+       "hint": "Haruto counts them in the paragraph about the falling blossoms.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Haruto’s sister teach him?",
+       "options": [
+        "To press each crease firmly",
+        "To use only white paper",
+        "To fold faster with scissors",
+        "To glue the wings on"
+       ],
+       "answer": "To press each crease firmly",
+       "accept": [],
+       "hint": "His first cranes looked like crumpled ducks.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the grandfather mean by ‘you brought me the spring’?",
+       "options": [
+        "Haruto gave him the feeling of the blossom season",
+        "Haruto brought him a calendar",
+        "Haruto planted a tree in the hospital",
+        "Haruto made the weather warmer"
+       ],
+       "answer": "Haruto gave him the feeling of the blossom season",
+       "accept": [],
+       "hint": "Think about the petals in the paper bag.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the short life of the cherry blossoms matters so much in this story?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about time, the hospital stay and Haruto’s race to finish.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: The Weaver of the Mountains",
+     "synopsis": "A woven scarf from Peru reminds Nana Rosa of a girl high in the Andes who learns that every pattern tells a story.",
+     "text": "Leo found the scarf in the lost property basket. It was woven in bright reds, oranges and deep blues, with rows of tiny zigzags and diamond shapes.\n“That isn’t lost,” said Nana Rosa. “That’s mine. It was a gift from a friend in Peru. Do you see the patterns? In the Andes, many weavers say each one has a meaning.” She wrapped it around her shoulders. “Let me tell you about Killa.”\nKilla lived in a village high in the Andes mountains of Peru, so high that visitors from the coast felt dizzy and out of breath when they arrived. The air was thin and cold, the sky was an enormous blue, and snow-capped peaks rose on every side. Her family kept alpacas, and their soft wool was spun into yarn and dyed with plants and minerals from the hills.\nKilla’s mother was the best weaver in the village. She sat on the ground with her loom tied to a post at one end and a strap around her waist at the other, leaning back to keep the threads tight. As she worked, patterns grew under her fingers: zigzags for the mountain paths, diamonds for the fields, a shape like an eye for the lakes that shone between the peaks.\nKilla wanted to weave, but she was impatient. Her first attempt was loose and crooked, and she threw it on the ground in frustration. “It’s too slow,” she complained. “In the market town they sell scarves made by machines. They’re faster and cheaper.”\nHer mother did not argue. Instead, she unrolled an old, faded cloth from a chest. “Your great-grandmother made this,” she said. “Look.” She pointed to the patterns one by one. Here was the river where the family had always washed their wool. Here was the mountain the village believed protected them. Here, in a corner, was a small figure of an alpaca with a crooked leg. “That was her favourite animal,” her mother said, laughing. “It limped all its life, and she loved it anyway.”\nKilla stared. The cloth was not just a cloth. It was a map, a diary and a family story all at once.\nSlowly, she began again. This time she wove the path from their house to her school, the peak she could see from her window, and a small, wobbly pattern for her little brother. It took her weeks. Her fingers grew sore. But when she finished, the cloth told the story of her life in the mountains, and no machine in the world could have made it.\nNana Rosa ran her fingers over the zigzags on her scarf. “A machine can copy a pattern,” she said. “It can’t copy a place.”\nLeo looked at the shelves around him and wondered what patterns he would weave for his own street.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where does Leo find the scarf?",
+       "options": [
+        "In the lost property basket",
+        "On the top shelf",
+        "Inside an atlas",
+        "Under the counter"
+       ],
+       "answer": "In the lost property basket",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, which animals does Killa’s family keep?",
+       "options": [],
+       "answer": "Alpacas",
+       "accept": [
+        "alpaca"
+       ],
+       "hint": "Their soft wool is spun into yarn.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how do visitors from the coast feel when they reach the village?",
+       "options": [
+        "Dizzy and out of breath",
+        "Hot and thirsty",
+        "Sleepy and bored",
+        "Hungry and cold"
+       ],
+       "answer": "Dizzy and out of breath",
+       "accept": [],
+       "hint": "Think about how high the village is.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do the zigzag patterns represent?",
+       "options": [
+        "Mountain paths",
+        "Rivers",
+        "Fields",
+        "Lakes"
+       ],
+       "answer": "Mountain paths",
+       "accept": [],
+       "hint": "Look at the description of her mother’s weaving.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who made the old, faded cloth?",
+       "options": [],
+       "answer": "Killa’s great-grandmother",
+       "accept": [
+        "her great-grandmother",
+        "great-grandmother",
+        "great grandmother"
+       ],
+       "hint": "Her mother takes it out of a chest.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Killa first want to give up weaving?",
+       "options": [
+        "She thinks it is too slow",
+        "She is allergic to wool",
+        "Her mother refuses to teach her",
+        "She has no loom"
+       ],
+       "answer": "She thinks it is too slow",
+       "accept": [],
+       "hint": "Look at what she complains about.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Killa realise when she studies the old cloth?",
+       "options": [
+        "It records her family’s history and place",
+        "It is worth a lot of money",
+        "It was made by a machine",
+        "It is badly made"
+       ],
+       "answer": "It records her family’s history and place",
+       "accept": [],
+       "hint": "Think about the words ‘a map, a diary and a family story’.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Nana Rosa says a machine ‘can’t copy a place’?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about the personal patterns Killa wove from her own life.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Rooftop in the Rain",
+     "synopsis": "A sudden storm traps a customer in the shop, and Nana Rosa tells Leo about two neighbours in Mumbai brought together by the monsoon.",
+     "text": "It was raining so hard that a delivery driver ducked into the shop just to wait for it to stop. Water streamed down the windows, and the gutters outside gurgled like rivers.\n“This is nothing,” the driver laughed, shaking out his jacket. “You should see the monsoon in Mumbai.”\nAfter he left, Leo turned to his grandmother. “Go on, then. I know there’s a story.”\nNana Rosa smiled. “There is. It’s about Priya and Mr Desai.”\nPriya lived on the fifth floor of an apartment block in Mumbai, a huge city on the west coast of India, where trains, taxis and millions of people moved through the streets day and night. For most of the year it was hot and dusty. But every June, the monsoon arrived. Dark clouds rolled in from the sea, and rain fell in heavy sheets for days, sometimes flooding the streets so that buses crawled through water up to their wheels.\nPriya loved the first monsoon rain. The whole city seemed to breathe out. Children danced in the downpour, and the smell of wet earth rose from every patch of ground.\nOn the top floor of her building lived Mr Desai, an elderly man who kept to himself. The children thought he was grumpy because he never smiled and always told them to stop running on the stairs. He spent most of his time on the roof, where he kept rows of pots full of tomatoes, chillies and herbs.\nOne afternoon, as the first storm of the season rolled in, Priya heard a crash above her. She ran up the stairs and found Mr Desai on the roof, struggling to drag his heavy pots under a plastic shelter before the wind knocked them over. The rain was already lashing down.\nWithout thinking, Priya grabbed a pot and helped. Together they moved every plant to safety, slipping and laughing as the water soaked them to the skin. When they finished, Mr Desai looked at her, dripping and breathless, and for the first time, he smiled.\n“My wife planted the first of these,” he said quietly. “Every monsoon, I am afraid I will lose them.”\nAfter that, Priya visited the rooftop garden every week. Mr Desai taught her how to save seeds and when to water. When the monsoon ended, he gave her a pot of her own, with a small chilli plant inside. The other children stopped calling him grumpy. Some of them even came to help.\nNana Rosa paused. The rain outside was finally easing.\n“So the storm made them friends,” said Leo.\n“The storm gave them a reason,” she said. “They did the rest themselves.”\nLeo noticed that Mrs Patel from the café next door was struggling with her umbrella. Before he could think about it, he was out of the door to help.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does the delivery driver come into the shop?",
+       "options": [
+        "To wait for the rain to stop",
+        "To buy a book",
+        "To deliver a parcel",
+        "To ask for directions"
+       ],
+       "answer": "To wait for the rain to stop",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, in which city does Priya live?",
+       "options": [],
+       "answer": "Mumbai",
+       "accept": [],
+       "hint": "The driver mentions the monsoon there.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, in which month does the monsoon usually arrive?",
+       "options": [
+        "June",
+        "December",
+        "March",
+        "September"
+       ],
+       "answer": "June",
+       "accept": [],
+       "hint": "Look at the description of Priya’s city.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Desai grow on the roof?",
+       "options": [
+        "Tomatoes, chillies and herbs",
+        "Roses and lilies",
+        "Mangoes and bananas",
+        "Rice and wheat"
+       ],
+       "answer": "Tomatoes, chillies and herbs",
+       "accept": [],
+       "hint": "Look at the paragraph that introduces him.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what kind of plant does Mr Desai give Priya?",
+       "options": [],
+       "answer": "A chilli plant",
+       "accept": [
+        "chilli",
+        "chili",
+        "chilli plant",
+        "chili plant"
+       ],
+       "hint": "It comes in a pot of her own at the end of the monsoon.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do the children think Mr Desai is grumpy?",
+       "options": [
+        "He never smiles and tells them off",
+        "He shouts at the rain",
+        "He refuses to share food",
+        "He plays loud music"
+       ],
+       "answer": "He never smiles and tells them off",
+       "accept": [],
+       "hint": "Look at how he behaves on the stairs.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why are the plants so precious to Mr Desai?",
+       "options": [
+        "His wife planted the first of them",
+        "He sells them for money",
+        "They are very rare",
+        "He won a prize for them"
+       ],
+       "answer": "His wife planted the first of them",
+       "accept": [],
+       "hint": "Look at what he says after the storm.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Leo goes out to help the woman from the café at the end?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what he has just learned from Priya’s story.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: The Story of Here",
+     "synopsis": "Leo decides to write his own story set in his rainy town, and discovers that every place, even an ordinary one, can shape a tale.",
+     "text": "On the last Saturday of the month, Nana Rosa found Leo at the counter, chewing his pen over a blank notebook.\n“Homework?” she asked.\n“Sort of,” said Leo. “Our English teacher wants us to write a short story where the setting really matters. Everyone in my class is writing about jungles or space stations.” He sighed. “But I keep thinking about your stories. They weren’t exciting because of dragons or explosions. They were exciting because of where they happened.”\n“And where will yours happen?”\nLeo looked out of the window at the grey harbour, the gulls arguing on the railings and the fishing boats rocking in the drizzle. “Here,” he said. “But nothing ever happens here.”\nNana Rosa laughed so loudly that a customer looked up from the poetry shelf. “Nothing happened in Ingrid’s village either, until the sky turned green. Nothing happened on Mr Desai’s roof until the storm came.”\nLeo thought about it. What made his town different? It rained almost every day. The harbour smelled of salt and diesel. In autumn, fog rolled in so thick that the lighthouse on the point flashed all afternoon. Everyone knew everyone, and gossip travelled faster than the buses.\nSlowly, an idea took shape. He began to write.\nHis story was about a girl called Elsie whose father was a lighthouse keeper, long ago, before the lights became automatic. One foggy night, the lamp failed, and a small fishing boat was heading towards the rocks. Elsie could not fix the lamp, so she ran down to the harbour and lit every lantern she could find, lining them along the sea wall so the fishermen could follow the lights home.\nLeo wrote about the fog that swallowed sound, the cold stones under Elsie’s hands, the smell of wet rope. He made the rain and the harbour part of the danger and part of the rescue. When he read it back, he realised the story could not have happened anywhere else.\nHe showed it to Nana Rosa. She read it twice, very slowly, the way she read books she loved.\n“Lanterns,” she said at last, glancing at the tin lantern from Marrakech on the top shelf.\nLeo went red. “I might have borrowed a few ideas.”\n“Every storyteller does,” she said. “Karim borrowed from the old man. Killa borrowed from her great-grandmother. What matters is that you made it belong to here.”\nThe following week, Leo’s teacher wrote at the bottom of his story: ‘A powerful sense of place.’ Leo didn’t mention that to anyone, but when he got home, he went straight to the shop.\n“Nana,” he said, picking up the duster without being asked, “tell me another one.”",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what has Leo’s English teacher asked the class to write?",
+       "options": [
+        "A short story where the setting matters",
+        "A poem about the weather",
+        "A report on lighthouses",
+        "A letter to a grandparent"
+       ],
+       "answer": "A short story where the setting matters",
+       "accept": [],
+       "hint": "Look at what Leo explains to Nana Rosa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what are most of Leo’s classmates writing about?",
+       "options": [
+        "Jungles or space stations",
+        "Dragons and castles",
+        "Football matches",
+        "Their families"
+       ],
+       "answer": "Jungles or space stations",
+       "accept": [],
+       "hint": "Leo mentions this with a sigh.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the girl in Leo’s story?",
+       "options": [],
+       "answer": "Elsie",
+       "accept": [],
+       "hint": "Her father is a lighthouse keeper.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Elsie guide the fishing boat home?",
+       "options": [
+        "She lines lanterns along the sea wall",
+        "She fixes the lighthouse lamp",
+        "She rows out to meet it",
+        "She rings a loud bell"
+       ],
+       "answer": "She lines lanterns along the sea wall",
+       "accept": [],
+       "hint": "Think about the object Nana Rosa glances at.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what does the teacher write at the bottom of Leo’s story?",
+       "options": [],
+       "answer": "A powerful sense of place",
+       "accept": [
+        "powerful sense of place"
+       ],
+       "hint": "Look near the end of the chapter.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Leo think at first that his town is a bad setting?",
+       "options": [
+        "He thinks nothing ever happens there",
+        "It is too dangerous",
+        "He has never been to the harbour",
+        "It is too sunny"
+       ],
+       "answer": "He thinks nothing ever happens there",
+       "accept": [],
+       "hint": "Look at what he says while looking out of the window.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Nana Rosa suggest about borrowing ideas?",
+       "options": [
+        "It is fine if you make the story your own",
+        "It is always cheating",
+        "Only famous writers can do it",
+        "It ruins a good story"
+       ],
+       "answer": "It is fine if you make the story your own",
+       "accept": [],
+       "hint": "Think about the examples of Karim and Killa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Leo picks up the duster without being asked at the end?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how his feelings about the shop have changed since Chapter 1.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }
