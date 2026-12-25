@@ -1804,7 +1804,1925 @@
      "errors": []
     }
    ]
+  },
+  "math": {
+   "topic": "Angle facts on lines and at a point",
+   "questions": [
+    {
+     "id": "ro5916l1wdz9j0",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which of these angles is acute?",
+     "options": [
+      "35°",
+      "95°",
+      "180°",
+      "200°"
+     ],
+     "answer": "35°",
+     "accept": [],
+     "hint": "Acute angles are smaller than a right angle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t0y8n38f5x9a",
+     "subject": "math",
+     "type": "mc",
+     "q": "An angle measures 120°. What type of angle is it?",
+     "options": [
+      "Acute",
+      "Obtuse",
+      "Reflex",
+      "Right"
+     ],
+     "answer": "Obtuse",
+     "accept": [],
+     "hint": "Compare it with 90° and 180°.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r159obw19hzmvs",
+     "subject": "math",
+     "type": "mc",
+     "q": "An angle measures 250°. What type of angle is it?",
+     "options": [
+      "Acute",
+      "Obtuse",
+      "Reflex",
+      "Straight"
+     ],
+     "answer": "Reflex",
+     "accept": [],
+     "hint": "It is bigger than a straight line.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw5sty4iff8mg",
+     "subject": "math",
+     "type": "short",
+     "q": "What instrument do we use to measure and draw angles accurately?",
+     "options": [],
+     "answer": "protractor",
+     "accept": [
+      "a protractor"
+     ],
+     "hint": "It is usually a clear semicircle or circle marked in degrees.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfx7k08dans",
+     "subject": "math",
+     "type": "num",
+     "q": "What do the angles on a straight line add up to, in degrees?",
+     "options": [],
+     "answer": "180",
+     "accept": [],
+     "hint": "Think of half a full turn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18lecsy16fe5o6",
+     "subject": "math",
+     "type": "num",
+     "q": "What do the angles around a point add up to, in degrees?",
+     "options": [],
+     "answer": "360",
+     "accept": [],
+     "hint": "Think of a full turn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqk9hdn6w4gbi",
+     "subject": "math",
+     "type": "num",
+     "q": "Two angles lie on a straight line. One of them is 65°. Find the other angle in degrees.",
+     "options": [],
+     "answer": "115",
+     "accept": [],
+     "hint": "Subtract from the total for a straight line.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rghzzm91184wqr",
+     "subject": "math",
+     "type": "num",
+     "q": "Three angles meet at a point. Two of them are 100° and 140°. Find the third angle in degrees.",
+     "options": [],
+     "answer": "120",
+     "accept": [],
+     "hint": "Add the two you know, then subtract from a full turn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1glekgllg22tz",
+     "subject": "math",
+     "type": "mc",
+     "q": "Two straight lines cross. What is always true about vertically opposite angles?",
+     "options": [
+      "They are equal",
+      "They add up to 90°",
+      "They add up to 360°",
+      "One is always reflex"
+     ],
+     "answer": "They are equal",
+     "accept": [],
+     "hint": "Look at the angles facing each other across the crossing point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sc0fe5mvyj66",
+     "subject": "math",
+     "type": "num",
+     "q": "Two straight lines cross. One of the angles formed is 48°. What is the angle vertically opposite it, in degrees?",
+     "options": [],
+     "answer": "48",
+     "accept": [],
+     "hint": "Opposite angles at a crossing match.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhdggo7tc1fqy",
+     "subject": "math",
+     "type": "num",
+     "q": "Two straight lines cross. One of the angles formed is 48°. What is the size of an angle next to it (on the same straight line), in degrees?",
+     "options": [],
+     "answer": "132",
+     "accept": [],
+     "hint": "Adjacent angles here sit on a straight line.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18lule0meo9m0",
+     "subject": "math",
+     "type": "num",
+     "q": "A reflex angle and a 70° angle together make a full turn around a point. What is the reflex angle in degrees?",
+     "options": [],
+     "answer": "290",
+     "accept": [],
+     "hint": "A full turn is 360°.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18hnakr6rm05a",
+     "subject": "math",
+     "type": "num",
+     "q": "Angles x, 2x and 3x lie together on a straight line. Find x.",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "Collect the x terms and set them equal to the straight-line total.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlkyrwh107zrb3",
+     "subject": "math",
+     "type": "num",
+     "q": "Two angles on a straight line are (3x + 10)° and (2x + 20)°. Find the value of x.",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "Form an equation: the two expressions add up to 180.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i6r3hxjq3x1j",
+     "subject": "math",
+     "type": "mc",
+     "q": "Mia measures an obtuse angle with a protractor and writes 50°. What is the most likely correct size of the angle?",
+     "options": [
+      "40°",
+      "130°",
+      "230°",
+      "310°"
+     ],
+     "answer": "130°",
+     "accept": [],
+     "hint": "She may have read the wrong scale. An obtuse angle is between 90° and 180°.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uup5ksnqkswi",
+     "subject": "math",
+     "type": "open",
+     "q": "Two straight lines cross, making angles a and b next to each other, and c opposite a. Explain, using angles on a straight line, why a = c.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Write what a + b and b + c each equal.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Formação de palavras: derivação",
+   "questions": [
+    {
+     "id": "r19xaxpj19e35ss",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é derivação?",
+     "options": [
+      "Formar uma palavra nova a partir de uma palavra primitiva, acrescentando ou retirando elementos",
+      "Juntar duas palavras inteiras para formar outra",
+      "Trocar uma palavra por um sinônimo",
+      "Dividir uma palavra em sílabas"
+     ],
+     "answer": "Formar uma palavra nova a partir de uma palavra primitiva, acrescentando ou retirando elementos",
+     "accept": [],
+     "hint": "Pense em como \"feliz\" vira \"felicidade\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ak9qb01v3pfzq",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na palavra \"infeliz\", o elemento \"in-\" é:",
+     "options": [
+      "um prefixo",
+      "um sufixo",
+      "o radical",
+      "uma desinência"
+     ],
+     "answer": "um prefixo",
+     "accept": [],
+     "hint": "Observe se ele vem antes ou depois do radical.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2ggt07b0syv0",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na palavra \"felizmente\", o elemento \"-mente\" é:",
+     "options": [
+      "um prefixo",
+      "um sufixo",
+      "o radical",
+      "uma vogal temática"
+     ],
+     "answer": "um sufixo",
+     "accept": [],
+     "hint": "Ele aparece no fim da palavra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r158vx11ba2mig",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é o radical da palavra \"pedreiro\"?",
+     "options": [
+      "pedr-",
+      "-eiro",
+      "pedrei-",
+      "-ro"
+     ],
+     "answer": "pedr-",
+     "accept": [],
+     "hint": "O radical é a parte que carrega o sentido básico e se repete em \"pedra\" e \"pedregulho\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1atsi8q4xno5b",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas palavras é primitiva?",
+     "options": [
+      "flor",
+      "florista",
+      "floricultura",
+      "florido"
+     ],
+     "answer": "flor",
+     "accept": [],
+     "hint": "A palavra primitiva não vem de outra palavra da língua.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rai6w3ycp70m",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual palavra foi formada por prefixação?",
+     "options": [
+      "desfazer",
+      "sapateiro",
+      "alegria",
+      "casinha"
+     ],
+     "answer": "desfazer",
+     "accept": [],
+     "hint": "Procure um elemento acrescentado ANTES do radical.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7o5lmt1ol69q2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual palavra foi formada por sufixação?",
+     "options": [
+      "jardineiro",
+      "refazer",
+      "desligar",
+      "infiel"
+     ],
+     "answer": "jardineiro",
+     "accept": [],
+     "hint": "Procure um elemento acrescentado DEPOIS do radical.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ef0ciirnfocf",
+     "subject": "pt",
+     "type": "short",
+     "q": "Acrescente o sufixo \"-eiro\" à palavra \"leite\" e escreva a palavra formada.",
+     "options": [],
+     "answer": "leiteiro",
+     "accept": [],
+     "hint": "Retire a vogal final antes de juntar o sufixo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxyndovi3vbbm",
+     "subject": "pt",
+     "type": "short",
+     "q": "Use um prefixo de negação para formar o antônimo de \"possível\".",
+     "options": [],
+     "answer": "impossível",
+     "accept": [
+      "impossivel"
+     ],
+     "hint": "Antes de \"p\", o prefixo \"in-\" muda de forma.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x6xse51mb0n5c",
+     "subject": "pt",
+     "type": "short",
+     "q": "Acrescente o prefixo \"re-\" ao verbo \"ler\". Que palavra se forma?",
+     "options": [],
+     "answer": "reler",
+     "accept": [],
+     "hint": "O prefixo \"re-\" indica repetição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x7zz6gsxgkxm",
+     "subject": "pt",
+     "type": "mc",
+     "q": "A palavra \"infelizmente\" foi formada por:",
+     "options": [
+      "prefixação e sufixação",
+      "parassíntese",
+      "composição por justaposição",
+      "derivação regressiva"
+     ],
+     "answer": "prefixação e sufixação",
+     "accept": [],
+     "hint": "Verifique se \"infeliz\" e \"felizmente\" existem sozinhas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmyvxro1sojtj9",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destas palavras foi formada por parassíntese (prefixo e sufixo acrescentados ao mesmo tempo)?",
+     "options": [
+      "entristecer",
+      "infelizmente",
+      "desleal",
+      "beleza"
+     ],
+     "answer": "entristecer",
+     "accept": [],
+     "hint": "Teste: \"entriste\" e \"tristecer\" existem? Se nenhuma existe, os afixos entraram juntos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r57dkiv4845d2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"construção\", o sufixo \"-ção\" transformou:",
+     "options": [
+      "um verbo em substantivo",
+      "um substantivo em adjetivo",
+      "um adjetivo em advérbio",
+      "um verbo em adjetivo"
+     ],
+     "answer": "um verbo em substantivo",
+     "accept": [],
+     "hint": "Pense na palavra de origem: construir.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1psn0vc1uv2mlm",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual palavra foi formada por derivação regressiva, isto é, pela redução de um verbo?",
+     "options": [
+      "o choro",
+      "o chorão",
+      "a choradeira",
+      "o chorinho"
+     ],
+     "answer": "o choro",
+     "accept": [],
+     "hint": "Procure a palavra que ficou MENOR que o verbo \"chorar\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r177mc9119135h1",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"desonesto\", que sentido o prefixo \"des-\" acrescenta?",
+     "options": [
+      "negação",
+      "repetição",
+      "posição anterior",
+      "excesso"
+     ],
+     "answer": "negação",
+     "accept": [],
+     "hint": "Compare \"honesto\" com \"desonesto\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwrr7wbbij1dw",
+     "subject": "pt",
+     "type": "open",
+     "q": "Forme uma palavra derivada de \"leal\" usando um prefixo e outra usando um sufixo. Indique o afixo usado em cada uma.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em alguém que não é leal e na qualidade de quem é leal.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_leit": {
+   "topic": "O menino do dedo verde (Maurice Druon): símbolos e valores",
+   "questions": [
+    {
+     "id": "rm78hzp3f3ffn",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual é o dom especial de Tistu em \"O menino do dedo verde\"?",
+     "options": [
+      "Fazer plantas e flores nascerem onde encosta o polegar",
+      "Conversar com os animais",
+      "Ficar invisível",
+      "Voar sobre a cidade"
+     ],
+     "answer": "Fazer plantas e flores nascerem onde encosta o polegar",
+     "accept": [],
+     "hint": "Pense no título do livro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r136uj1fyu4rlz",
+     "subject": "pt_leit",
+     "type": "short",
+     "q": "Qual é o nome do menino protagonista de \"O menino do dedo verde\"?",
+     "options": [],
+     "answer": "Tistu",
+     "accept": [],
+     "hint": "É um nome curto, de duas sílabas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y0fe9a1anbnc6",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Quem ajuda Tistu a perceber que ele tem o polegar verde?",
+     "options": [
+      "O velho jardineiro",
+      "Um médico do hospital",
+      "Um soldado",
+      "O diretor da escola"
+     ],
+     "answer": "O velho jardineiro",
+     "accept": [],
+     "hint": "Pense em quem entende de plantas na casa de Tistu.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtxnxl1qbhff",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que a fábrica do pai de Tistu produz?",
+     "options": [
+      "Canhões e armas",
+      "Brinquedos",
+      "Tecidos",
+      "Pães e doces"
+     ],
+     "answer": "Canhões e armas",
+     "accept": [],
+     "hint": "Isso torna a história ainda mais irônica quando chega a guerra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vr2j15194f6tv",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que acontecia com Tistu na escola, no começo da história?",
+     "options": [
+      "Ele adormecia durante as aulas",
+      "Ele era o primeiro da turma",
+      "Ele brigava com os colegas",
+      "Ele fugia todos os dias"
+     ],
+     "answer": "Ele adormecia durante as aulas",
+     "accept": [],
+     "hint": "Por isso a família decide que ele vai aprender de outro jeito.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13vhy4m1o85dnd",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Que lugares tristes Tistu enche de flores?",
+     "options": [
+      "A prisão, o hospital e o bairro pobre",
+      "A praia, o circo e o teatro",
+      "O banco, a loja e o mercado",
+      "O estádio, a piscina e o parque de diversões"
+     ],
+     "answer": "A prisão, o hospital e o bairro pobre",
+     "accept": [],
+     "hint": "Pense em lugares onde as pessoas sofrem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r135q97m1xpqimm",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que acontece com os canhões quando começa a guerra?",
+     "options": [
+      "Flores crescem dentro deles e eles não conseguem disparar",
+      "Eles explodem sozinhos",
+      "Eles são vendidos para outro país",
+      "Eles ficam maiores"
+     ],
+     "answer": "Flores crescem dentro deles e eles não conseguem disparar",
+     "accept": [],
+     "hint": "Lembre-se do que Tistu sabe fazer com o polegar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r127l4g5yyehiw",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que é um símbolo numa narrativa?",
+     "options": [
+      "Um elemento concreto que representa uma ideia abstrata",
+      "O nome do capítulo",
+      "A fala de um personagem",
+      "O lugar onde a história acontece"
+     ],
+     "answer": "Um elemento concreto que representa uma ideia abstrata",
+     "accept": [],
+     "hint": "Pense numa pomba branca representando a paz.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12hxfc1jrdajv",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "No livro, as flores simbolizam principalmente:",
+     "options": [
+      "a vida, a esperança e a paz",
+      "a riqueza da família",
+      "o medo e a tristeza",
+      "a guerra e a força"
+     ],
+     "answer": "a vida, a esperança e a paz",
+     "accept": [],
+     "hint": "Veja o que as flores mudam em cada lugar onde nascem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbhf75x1eadsxc",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "No livro, os canhões simbolizam:",
+     "options": [
+      "a guerra e a destruição",
+      "a alegria e a festa",
+      "a natureza",
+      "a amizade"
+     ],
+     "answer": "a guerra e a destruição",
+     "accept": [],
+     "hint": "Pense para que eles servem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rczh1rbb43hvw",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Por que é irônico que Tistu faça flores nascerem nos canhões?",
+     "options": [
+      "Porque a riqueza da própria família vem da fabricação dessas armas",
+      "Porque ele não gosta de flores",
+      "Porque os canhões eram de brinquedo",
+      "Porque o jardineiro proibiu"
+     ],
+     "answer": "Porque a riqueza da própria família vem da fabricação dessas armas",
+     "accept": [],
+     "hint": "Ironia é quando algo acontece ao contrário do esperado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s5hvqiicnmjv",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Quando Tistu faz flores crescerem na prisão, que ideia a história transmite?",
+     "options": [
+      "Até um lugar duro e triste pode ganhar esperança",
+      "Os presos devem ser esquecidos",
+      "As flores são perigosas",
+      "A prisão deve ficar mais escura"
+     ],
+     "answer": "Até um lugar duro e triste pode ganhar esperança",
+     "accept": [],
+     "hint": "Compare o lugar antes e depois das flores.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rymagjy1f00n7x",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "O que Tistu revela ser no final da história?",
+     "options": [
+      "Um anjo",
+      "Um rei",
+      "Um mágico de circo",
+      "Um soldado"
+     ],
+     "answer": "Um anjo",
+     "accept": [],
+     "hint": "O final acontece quando ele sobe muito alto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xiqr9f1fl4sdk",
+     "subject": "pt_leit",
+     "type": "mc",
+     "q": "Qual valor é defendido por Tistu ao longo do livro?",
+     "options": [
+      "A paz",
+      "A vingança",
+      "A competição",
+      "O lucro"
+     ],
+     "answer": "A paz",
+     "accept": [],
+     "hint": "Pense no que ele faz para impedir a guerra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcmmrop1qxmdhc",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Por que você acha que a história escolheu uma criança para enfrentar a guerra?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como as crianças veem o mundo e no que os adultos às vezes esquecem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iqhl6n164im5y",
+     "subject": "pt_leit",
+     "type": "open",
+     "q": "Se você pudesse escolher um símbolo para representar a paz hoje, qual seria? Explique sua escolha.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense num objeto concreto e na ideia que ele traria.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "sci": {
+   "topic": "Human reproduction",
+   "questions": [
+    {
+     "id": "r1y0823c1exilsu",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is the male gamete called?",
+     "options": [
+      "Sperm cell",
+      "Egg cell",
+      "Zygote",
+      "Placenta"
+     ],
+     "answer": "Sperm cell",
+     "accept": [],
+     "hint": "It is the cell with a tail that swims.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq9g3anukl4o4",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is the female gamete called?",
+     "options": [
+      "Egg cell (ovum)",
+      "Sperm cell",
+      "Embryo",
+      "Foetus"
+     ],
+     "answer": "Egg cell (ovum)",
+     "accept": [],
+     "hint": "It is released from an ovary.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ooln4q1lzwmnm",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Where are egg cells produced in the female reproductive system?",
+     "options": [
+      "Ovaries",
+      "Uterus",
+      "Cervix",
+      "Vagina"
+     ],
+     "answer": "Ovaries",
+     "accept": [],
+     "hint": "There are two of them, one on each side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rel2oge3792jw",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Where are sperm cells produced in the male reproductive system?",
+     "options": [
+      "Testes",
+      "Sperm duct",
+      "Urethra",
+      "Bladder"
+     ],
+     "answer": "Testes",
+     "accept": [],
+     "hint": "They are held in the scrotum.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xdnck31ru2jxo",
+     "subject": "sci",
+     "type": "short",
+     "q": "What is the name for the joining of the nucleus of a sperm cell with the nucleus of an egg cell?",
+     "options": [],
+     "answer": "fertilisation",
+     "accept": [
+      "fertilization"
+     ],
+     "hint": "It begins the development of a new individual.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ek7b4c333fwb",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Where does fertilisation usually take place?",
+     "options": [
+      "In the oviduct (fallopian tube)",
+      "In the ovary",
+      "In the bladder",
+      "In the cervix"
+     ],
+     "answer": "In the oviduct (fallopian tube)",
+     "accept": [],
+     "hint": "It is the tube the egg travels along towards the uterus.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r88wrct1vn3pwp",
+     "subject": "sci",
+     "type": "mc",
+     "q": "In which organ does the foetus develop?",
+     "options": [
+      "Uterus",
+      "Ovary",
+      "Stomach",
+      "Oviduct"
+     ],
+     "answer": "Uterus",
+     "accept": [],
+     "hint": "It is also called the womb.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ezz2td5o4gn",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is the main job of the placenta?",
+     "options": [
+      "To exchange substances between the mother's blood and the foetus's blood",
+      "To produce egg cells",
+      "To protect the foetus from bumps",
+      "To push the baby out at birth"
+     ],
+     "answer": "To exchange substances between the mother's blood and the foetus's blood",
+     "accept": [],
+     "hint": "Think of oxygen and nutrients going one way and waste going the other.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15t2jeatbsvdv",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What connects the foetus to the placenta?",
+     "options": [
+      "The umbilical cord",
+      "The oviduct",
+      "The cervix",
+      "The sperm duct"
+     ],
+     "answer": "The umbilical cord",
+     "accept": [],
+     "hint": "After birth, it leaves the belly button.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9oiiu8g47xvd",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What does the amniotic fluid do?",
+     "options": [
+      "Cushions and protects the foetus",
+      "Carries oxygen in red blood cells",
+      "Digests food for the foetus",
+      "Produces hormones for the father"
+     ],
+     "answer": "Cushions and protects the foetus",
+     "accept": [],
+     "hint": "The foetus floats in it inside a bag.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlqhowg1j82eyl",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is a fertilised egg cell called just after fertilisation?",
+     "options": [
+      "Zygote",
+      "Foetus",
+      "Gamete",
+      "Ovum"
+     ],
+     "answer": "Zygote",
+     "accept": [],
+     "hint": "It is a single cell that will divide many times.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4zjam6120jz2l",
+     "subject": "sci",
+     "type": "num",
+     "q": "A typical human pregnancy lasts about how many weeks?",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "It is roughly nine months.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "roa7vy41eq2o71",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Which tube carries sperm from the testes towards the urethra?",
+     "options": [
+      "Sperm duct",
+      "Oviduct",
+      "Ureter",
+      "Umbilical cord"
+     ],
+     "answer": "Sperm duct",
+     "accept": [],
+     "hint": "Its name tells you what it carries.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11azxgh1l6uo6h",
+     "subject": "sci",
+     "type": "mc",
+     "q": "If an egg is not fertilised, the lining of the uterus breaks down and leaves the body. What is this called?",
+     "options": [
+      "Menstruation (a period)",
+      "Ovulation",
+      "Fertilisation",
+      "Implantation"
+     ],
+     "answer": "Menstruation (a period)",
+     "accept": [],
+     "hint": "It is part of a roughly monthly cycle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl2hf6g9pprhn",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Why is smoking during pregnancy harmful to the foetus?",
+     "options": [
+      "Harmful substances can cross the placenta into the foetus's blood",
+      "Smoke enters the uterus through the mouth",
+      "It makes the umbilical cord longer",
+      "It changes the foetus's gametes immediately"
+     ],
+     "answer": "Harmful substances can cross the placenta into the foetus's blood",
+     "accept": [],
+     "hint": "Think about what the placenta lets through.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16kt5r24chs67",
+     "subject": "sci",
+     "type": "open",
+     "q": "Explain how a sperm cell is adapted for its job, using its tail and its mitochondria.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about movement and the energy needed for it.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_leit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Girassol do Muro",
+   "premise": "Em Vila Serena, um muro antigo divide a cidade em dois bairros. Lia, de doze anos, planta um girassol junto ao muro e, por uma rachadura, conhece Davi, do outro lado. Em sete episódios, sementes, barquinhos, um sino calado, uma canção, um rio e uma pipa viram símbolos da paz que os dois ajudam a reconstruir.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: A rachadura",
+     "synopsis": "Lia planta uma semente de girassol junto ao muro que divide Vila Serena e conhece, por uma rachadura, um menino do outro lado.",
+     "text": "Em Vila Serena havia um muro cinzento que cortava a cidade em duas, como uma cicatriz. Do lado de cá ficava o Bairro do Sol; do lado de lá, o Bairro da Lua. Ninguém com menos de cinquenta anos lembrava direito por que o muro tinha sido construído. Os adultos só repetiam: \"Eles são diferentes de nós\", e isso parecia bastar.\nLia tinha doze anos e morava na última casa da rua, tão perto do muro que a sombra dele entrava pela janela do quarto todas as tardes. Ela não gostava daquela sombra. Parecia que o muro queria entrar também.\nNum domingo, arrumando o sótão, Lia encontrou uma lata enferrujada que tinha sido da avó Rosa. Dentro havia sementes embrulhadas em papel, e num dos pacotes estava escrito, com letra tremida: \"Girassol. Planta onde faltar luz.\"\nLia pensou imediatamente no muro.\nNa manhã seguinte, antes da escola, ela cavou um buraquinho bem rente à parede cinzenta, colocou a semente e cobriu com terra. Regou com o resto da água da garrafa. O vizinho, seu Olavo, olhou por cima da cerca e balançou a cabeça.\n— Ali não nasce nada, menina. É só sombra e cimento.\nMas nasceu. Uma semana depois, um broto verde apareceu, e ele crescia de um jeito estranho: em vez de procurar o sol do lado de cá, inclinava-se para uma rachadura fina no muro, por onde passava um fio de luz.\nCuriosa, Lia ajoelhou-se e espiou pela fenda. Do outro lado, um olho castanho espiava de volta. Ela deu um pulo para trás.\n— Quem está aí? — perguntou, com o coração disparado.\n— Davi — respondeu uma voz de menino. — E você é a pessoa que plantou o girassol? Do meu lado também apareceu uma folha saindo da rachadura.\nLia ficou em silêncio. Sempre tinha ouvido que as pessoas do Bairro da Lua eram mal-educadas e perigosas. Mas a voz de Davi parecia simplesmente a voz de alguém de doze anos, meio tímido, meio curioso.\n— Você também acha estranho ter um muro no meio da cidade? — arriscou ela.\n— Acho. Minha avó diz que antes dava para atravessar a praça inteira correndo.\nOs dois conversaram até o sino da escola soar ao longe. Combinaram de voltar no dia seguinte, no mesmo horário, para ver o girassol crescer.\nNaquela noite, Lia olhou a sombra do muro na parede do quarto e percebeu que ela já não parecia tão grande. Afinal, até o cimento mais duro tinha uma rachadura, e por uma rachadura podiam passar luz, raízes e palavras.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o muro cinzento faz com Vila Serena?",
+       "options": [
+        "Divide a cidade em dois bairros",
+        "Protege a cidade do mar",
+        "Cerca a escola",
+        "Guarda a fábrica"
+       ],
+       "answer": "Divide a cidade em dois bairros",
+       "accept": [],
+       "hint": "Volte ao primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia encontra as sementes?",
+       "options": [
+        "Numa lata da avó, no sótão",
+        "Na feira",
+        "No jardim da escola",
+        "Na casa de seu Olavo"
+       ],
+       "answer": "Numa lata da avó, no sótão",
+       "accept": [],
+       "hint": "Procure o que ela fazia no domingo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que tipo de semente Lia planta junto ao muro?",
+       "options": [],
+       "answer": "girassol",
+       "accept": [
+        "girassóis",
+        "semente de girassol"
+       ],
+       "hint": "Está escrito no pacote da avó.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que seu Olavo diz sobre o lugar onde Lia plantou?",
+       "options": [
+        "Que ali não nasce nada",
+        "Que ali é proibido plantar",
+        "Que ali nascem as melhores flores",
+        "Que o muro vai cair"
+       ],
+       "answer": "Que ali não nasce nada",
+       "accept": [],
+       "hint": "Releia a fala do vizinho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, para onde o broto cresce?",
+       "options": [
+        "Em direção à rachadura no muro",
+        "Em direção à janela de Lia",
+        "Para baixo da terra",
+        "Para o telhado"
+       ],
+       "answer": "Em direção à rachadura no muro",
+       "accept": [],
+       "hint": "Ele procura um fio de luz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia se surpreende com a voz de Davi?",
+       "options": [
+        "Porque esperava alguém perigoso, mas ouviu um menino comum",
+        "Porque ele falava outra língua",
+        "Porque ele era muito mais velho",
+        "Porque ele estava gritando"
+       ],
+       "answer": "Porque esperava alguém perigoso, mas ouviu um menino comum",
+       "accept": [],
+       "hint": "Compare o que ela ouvia dos adultos com o que percebe.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a rachadura no muro pode simbolizar?",
+       "options": [
+        "A possibilidade de aproximação entre os dois lados",
+        "O perigo de o muro cair",
+        "A tristeza de Lia",
+        "A riqueza da cidade"
+       ],
+       "answer": "A possibilidade de aproximação entre os dois lados",
+       "accept": [],
+       "hint": "Veja o que passa pela rachadura no último parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que a sombra do muro parece menor para Lia no fim do capítulo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que mudou dentro dela depois de conhecer Davi.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: Barquinhos de papel",
+     "synopsis": "Lia e Davi descobrem um canal que passa por baixo do muro e começam a trocar mensagens em barquinhos de papel.",
+     "text": "O girassol crescia, mas a rachadura era estreita demais para uma conversa longa. Davi tinha uma voz baixa, e o vento levava metade das palavras. Lia vivia perguntando \"O quê?\", e Davi vivia repetindo.\nFoi Davi quem teve a ideia.\n— Você conhece o canal de água que passa atrás da padaria? — perguntou ele numa tarde. — Ele vem do rio, passa por baixo do muro e chega ao meu lado por uma grade.\nLia conhecia. Era um canal antigo, de pedras cobertas de musgo, onde as crianças às vezes jogavam folhas para ver quem chegava primeiro à grade.\n— E se a gente mandasse mensagens? — continuou Davi. — Em barquinhos de papel.\nNa manhã seguinte, Lia dobrou o primeiro barquinho com uma folha do caderno de matemática. Dentro escreveu: \"Bom dia, Bairro da Lua. Aqui no Sol está chovendo. E aí?\" Colocou o barquinho na água e ficou olhando ele balançar, desviar de uma pedra, quase virar e, por fim, sumir no túnel escuro debaixo do muro.\nEsperou o dia inteiro sem resposta. À noite, já achava que o barco tinha afundado.\nNo dia seguinte, um barquinho azul chegou descendo pelo canal no sentido contrário, empurrado por uma corrente fraca que Davi tinha descoberto perto da grade. Dentro estava escrito: \"Aqui também choveu. Minha mãe disse que é a mesma nuvem. Engraçado, né?\"\nLia riu sozinha. A mesma nuvem. Nunca tinha pensado nisso.\nOs barquinhos viraram rotina. Davi contava que tocava flauta e que tinha medo de cachorro grande. Lia contava que adorava desenhar mapas e que odiava couve-flor. Descobriram que a professora de cada um tinha passado o mesmo livro de poemas e que os dois gostavam do mesmo poema, aquele que falava de um pássaro que não sabia de fronteiras.\nUm dia, porém, o irmão mais velho de Lia, Caio, encontrou um barquinho azul na mochila dela.\n— Isso veio do Bairro da Lua? — perguntou, franzindo a testa. — Você está maluca? Eles não são como a gente.\nLia segurou o barquinho com força.\n— Caio, você já conversou com alguém de lá?\nEle abriu a boca, fechou de novo e não respondeu. Saiu do quarto resmungando, mas não contou nada para os pais.\nNaquela noite, Lia escreveu uma mensagem mais longa do que todas as outras. Contou a Davi sobre o irmão e terminou assim: \"Acho que as pessoas têm medo do que não conhecem. Mas papel atravessa muro. Talvez as palavras também atravessem gente.\"\nEla dobrou o barquinho com cuidado e o deixou na água. A corrente o levou devagar, como quem carrega algo precioso.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que conversar pela rachadura era difícil?",
+       "options": [
+        "Porque era estreita e o vento levava as palavras",
+        "Porque era proibido falar alto",
+        "Porque Davi não ouvia bem",
+        "Porque estava sempre escuro"
+       ],
+       "answer": "Porque era estreita e o vento levava as palavras",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem tem a ideia de usar o canal?",
+       "options": [
+        "Davi",
+        "Lia",
+        "Caio",
+        "A avó Rosa"
+       ],
+       "answer": "Davi",
+       "accept": [],
+       "hint": "Veja quem faz a pergunta sobre a padaria.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia escreve na primeira mensagem?",
+       "options": [
+        "Que no Bairro do Sol estava chovendo",
+        "Que o girassol tinha morrido",
+        "Que o muro ia cair",
+        "Que ela estava de férias"
+       ],
+       "answer": "Que no Bairro do Sol estava chovendo",
+       "accept": [],
+       "hint": "Procure o texto do primeiro barquinho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, de que cor é o barquinho que chega com a resposta de Davi?",
+       "options": [],
+       "answer": "azul",
+       "accept": [
+        "azul claro"
+       ],
+       "hint": "Procure a descrição do barquinho que desce o canal.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia e Davi descobrem que têm em comum?",
+       "options": [
+        "Gostam do mesmo poema",
+        "Têm o mesmo professor",
+        "Moram na mesma rua",
+        "Têm o mesmo cachorro"
+       ],
+       "answer": "Gostam do mesmo poema",
+       "accept": [],
+       "hint": "Leia o parágrafo sobre a rotina dos barquinhos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Caio reage ao encontrar o barquinho azul?",
+       "options": [
+        "Fica desconfiado, mas não conta nada aos pais",
+        "Joga o barquinho no lixo",
+        "Escreve uma resposta para Davi",
+        "Conta tudo para a escola"
+       ],
+       "answer": "Fica desconfiado, mas não conta nada aos pais",
+       "accept": [],
+       "hint": "Veja o que ele faz depois da pergunta de Lia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a frase \"é a mesma nuvem\" sugere?",
+       "options": [
+        "Que os dois lados do muro compartilham o mesmo mundo",
+        "Que vai chover para sempre",
+        "Que a mãe de Davi não gosta de chuva",
+        "Que as nuvens são perigosas"
+       ],
+       "answer": "Que os dois lados do muro compartilham o mesmo mundo",
+       "accept": [],
+       "hint": "A nuvem não sabe onde fica o muro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Caio não consegue responder à pergunta de Lia?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que ele percebe sobre a própria opinião.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O sino calado",
+     "synopsis": "Lia descobre a história do sino da praça, que tocava para os dois bairros e está em silêncio desde que o muro foi construído.",
+     "text": "No meio de Vila Serena, bem onde o muro passava, havia uma torre velha com um sino de bronze. A torre ficava exatamente em cima da linha: metade da base no Bairro do Sol, metade no Bairro da Lua. Por isso, ninguém cuidava dela. O sino estava coberto de ferrugem e ninhos de pombo, e a corda tinha apodrecido havia muito tempo.\nNuma tarde de sábado, Lia foi visitar a tia-avó Celina, a pessoa mais velha da família. Ela morava num apartamento cheio de plantas e fotografias amareladas. Lia apontou para uma foto onde aparecia a torre, limpa e cercada de gente sorrindo.\n— Tia, o sino já tocou alguma vez?\nOs olhos de Celina brilharam.\n— Tocava todos os dias ao meio-dia, querida. E nas festas da colheita tocava sem parar. Quando ele tocava, as pessoas dos dois lados da praça paravam o que estavam fazendo e dividiam o almoço nas mesas compridas. Ninguém perguntava de que rua você era.\n— E por que parou?\nCelina suspirou.\n— Houve uma briga feia sobre a água do rio, num verão muito seco. Cada lado achava que o outro estava ficando com mais. Os ânimos esquentaram, construíram o muro \"só por um tempo\"... e o tempo foi ficando. A primeira coisa que deixou de funcionar foi o sino. Ninguém queria subir na torre para tocá-lo, porque a escada ficava do outro lado para metade da cidade.\nLia voltou para casa pensando naquilo. Mandou um barquinho para Davi contando a história. A resposta chegou no dia seguinte: \"Minha avó contou quase igual! Ela disse que o sino era o coração da cidade. Será que ainda funciona?\"\nNa semana seguinte, os dois foram até a torre, cada um pelo seu lado. A porta de Lia estava trancada, mas a de Davi só estava emperrada. Ele subiu os degraus cheios de poeira até o alto e gritou lá de cima, por uma janelinha que dava para os dois bairros:\n— Lia! O sino está inteiro! Só falta a corda!\nLia correu para casa, pegou um rolo de corda de varal da mãe e voltou. Davi baixou um barbante pela janelinha do lado dela, ela amarrou a corda, e ele puxou.\nNão tocaram o sino naquele dia. Davi achou que, se ele tocasse de repente, os adultos iam ficar assustados e trancar a torre de vez. Combinaram esperar o momento certo.\nMas, à noite, deitada na cama, Lia imaginou o som do bronze atravessando o muro, entrando pelas janelas das duas metades da cidade ao mesmo tempo. Pela primeira vez, ela entendeu que um sino não pertence a um lado. O som não sabe onde termina uma rua e começa outra.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde fica a torre do sino?",
+       "options": [
+        "Exatamente em cima da linha do muro",
+        "Dentro da escola de Lia",
+        "No alto de um morro",
+        "Do lado da padaria"
+       ],
+       "answer": "Exatamente em cima da linha do muro",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem conta a história do sino para Lia?",
+       "options": [
+        "A tia-avó Celina",
+        "Seu Olavo",
+        "Caio",
+        "A professora"
+       ],
+       "answer": "A tia-avó Celina",
+       "accept": [],
+       "hint": "Veja quem Lia visita no sábado.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que as pessoas faziam quando o sino tocava?",
+       "options": [
+        "Paravam e dividiam o almoço nas mesas compridas",
+        "Fechavam as janelas",
+        "Iam para a escola",
+        "Corriam para casa"
+       ],
+       "answer": "Paravam e dividiam o almoço nas mesas compridas",
+       "accept": [],
+       "hint": "Procure a resposta de Celina.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual foi a causa da briga que levou ao muro?",
+       "options": [
+        "A água do rio num verão seco",
+        "Um jogo de futebol",
+        "A eleição do prefeito",
+        "A venda da torre"
+       ],
+       "answer": "A água do rio num verão seco",
+       "accept": [],
+       "hint": "Celina explica o que aconteceu num verão.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que faltava para o sino poder tocar?",
+       "options": [],
+       "answer": "a corda",
+       "accept": [
+        "corda",
+        "uma corda"
+       ],
+       "hint": "Davi grita isso lá do alto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que Lia e Davi decidem não tocar o sino logo?",
+       "options": [
+        "Para não assustar os adultos e evitar que trancassem a torre",
+        "Porque o sino estava quebrado",
+        "Porque estava chovendo",
+        "Porque Caio os viu"
+       ],
+       "answer": "Para não assustar os adultos e evitar que trancassem a torre",
+       "accept": [],
+       "hint": "Veja o que Davi pensa depois de amarrar a corda.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o sino simboliza para a cidade?",
+       "options": [
+        "A união e a memória de quando os dois lados viviam juntos",
+        "O poder de um bairro sobre o outro",
+        "O medo da guerra",
+        "A riqueza da família de Lia"
+       ],
+       "answer": "A união e a memória de quando os dois lados viviam juntos",
+       "accept": [],
+       "hint": "A avó de Davi o chama de \"coração da cidade\".",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o muro, construído \"só por um tempo\", acabou ficando?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que acontece quando as pessoas param de conversar.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: Duas canções",
+     "synopsis": "Durante o desfile do Dia do Bairro, Lia percebe que os dois lados cantam a mesma melodia, cada um achando que ela é só sua.",
+     "text": "Todo ano, no mesmo dia de outubro, os dois bairros faziam o seu desfile. Cada um do seu lado do muro, cada um com suas bandeiras: amarelas no Bairro do Sol, prateadas no Bairro da Lua. Havia tambores, fantasias e uma disputa silenciosa para ver qual lado fazia mais barulho.\nNaquele ano, Caio tinha sido escolhido para tocar o bumbo na frente do desfile. Ele treinou semanas e estava orgulhoso.\n— Este ano a gente vai abafar o som deles — dizia, batendo com as baquetas na mesa da cozinha.\nLia foi assistir com os pais. Quando a banda do Bairro do Sol começou a tocar o hino do bairro, todo mundo cantou junto, com a mão no peito. Era uma canção antiga sobre um rio que corria entre colinas, sobre o pão dividido e as mãos dadas.\nFoi então que, do outro lado do muro, a banda do Bairro da Lua começou a tocar também. E Lia ficou paralisada.\nEra a mesma melodia.\nAs palavras mudavam um pouco, e o ritmo era mais lento, mas a música era idêntica. Os dois lados cantavam sobre o mesmo rio, as mesmas colinas, o mesmo pão. Só que ninguém parecia perceber, porque cada lado cantava mais alto para não ouvir o outro. Os tambores batiam com força, e as duas canções se misturavam no ar sobre o muro, brigando como dois gatos.\nLia puxou a manga da mãe.\n— Mãe, eles estão cantando a nossa música!\nA mãe franziu a testa, prestou atenção por alguns segundos e ficou séria.\n— Deve ser coincidência, filha. Ou eles copiaram.\nMas Lia não achava que era coincidência. Naquela noite, escreveu para Davi. A resposta veio rápida: \"Meu pai disse a mesma coisa: que VOCÊS copiaram. Mas minha avó riu e disse que a canção é mais velha que o muro. Era cantada na praça, quando o sino tocava.\"\nLia levou a mensagem para Caio. Ele leu, resmungou, leu de novo. Depois pegou o violão velho do pai e começou a tocar a melodia devagar, do jeito lento do Bairro da Lua.\n— É mais bonita assim — admitiu, quase sem querer.\n— Os dois jeitos são bonitos — disse Lia. — O problema não é a música. É que cada um quer cantar mais alto que o outro.\nCaio ficou um tempo quieto, girando a baqueta entre os dedos.\n— No ano que vem — disse ele, por fim —, talvez eu toque o bumbo mais devagar. Só para ouvir o que vem do outro lado.\nLia sorriu. Não era muito, mas era um começo. Às vezes, para fazer as pazes, a primeira coisa a fazer é baixar o volume.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de que cor são as bandeiras do Bairro do Sol?",
+       "options": [
+        "Amarelas",
+        "Prateadas",
+        "Azuis",
+        "Vermelhas"
+       ],
+       "answer": "Amarelas",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, que instrumento Caio toca no desfile?",
+       "options": [
+        "Bumbo",
+        "Flauta",
+        "Violino",
+        "Trompete"
+       ],
+       "answer": "Bumbo",
+       "accept": [],
+       "hint": "Ele treinou com baquetas na mesa da cozinha.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia descobre ao ouvir a banda do Bairro da Lua?",
+       "options": [
+        "Que eles tocam a mesma melodia do Bairro do Sol",
+        "Que eles tocam muito melhor",
+        "Que eles não sabem cantar",
+        "Que eles pararam de tocar"
+       ],
+       "answer": "Que eles tocam a mesma melodia do Bairro do Sol",
+       "accept": [],
+       "hint": "Veja por que Lia fica paralisada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que ninguém percebe que as canções são iguais?",
+       "options": [
+        "Porque cada lado canta mais alto para não ouvir o outro",
+        "Porque a música é muito rápida",
+        "Porque está chovendo forte",
+        "Porque todos estão dormindo"
+       ],
+       "answer": "Porque cada lado canta mais alto para não ouvir o outro",
+       "accept": [],
+       "hint": "Procure a parte sobre os tambores.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como a mãe de Lia explica a semelhança?",
+       "options": [
+        "Diz que deve ser coincidência ou cópia",
+        "Diz que é a mesma canção antiga",
+        "Diz que Lia ouviu errado",
+        "Diz que vai perguntar ao prefeito"
+       ],
+       "answer": "Diz que deve ser coincidência ou cópia",
+       "accept": [],
+       "hint": "Releia a fala da mãe.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, segundo a avó de Davi, qual é a origem da canção?",
+       "options": [
+        "É mais velha que o muro e era cantada na praça",
+        "Foi criada pelo Bairro da Lua",
+        "Foi criada pelo Bairro do Sol",
+        "Veio de outro país"
+       ],
+       "answer": "É mais velha que o muro e era cantada na praça",
+       "accept": [],
+       "hint": "Leia a mensagem de Davi.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que a ideia de \"baixar o volume\" representa?",
+       "options": [
+        "Estar disposto a ouvir o outro lado",
+        "Ter vergonha da própria música",
+        "Desistir do desfile",
+        "Tocar mal de propósito"
+       ],
+       "answer": "Estar disposto a ouvir o outro lado",
+       "accept": [],
+       "hint": "Pense no que Caio decide fazer no ano seguinte.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que os dois bairros preferiam acreditar que o outro lado tinha copiado a canção?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que seria preciso admitir se a canção fosse de todos.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O rio que secou",
+     "synopsis": "Uma seca faz o rio baixar e os dois bairros se acusam, até Lia e Davi descobrirem a verdadeira causa rio acima.",
+     "text": "O verão chegou quente e sem chuva. Em poucas semanas, o canal dos barquinhos virou um fio de água, e o rio que atravessava Vila Serena baixou tanto que dava para ver as pedras do fundo.\nNo Bairro do Sol, as pessoas começaram a dizer que o Bairro da Lua estava desviando a água. No Bairro da Lua, diziam exatamente o contrário. Em pouco tempo, já havia cartazes nas janelas: \"DEVOLVAM NOSSA ÁGUA!\", escritos com as mesmas palavras dos dois lados do muro.\nLia não conseguia mais mandar barquinhos. Ela e Davi voltaram a conversar pela rachadura, ao lado do girassol, que agora estava da altura de Lia e murchava com o calor. Todas as manhãs, ela dividia com ele um pouco da água do seu copo.\n— Meu pai acha que vocês construíram uma represa — disse Davi.\n— O meu acha que são vocês — respondeu Lia. — Mas ninguém foi olhar.\nFicaram em silêncio. Então os dois falaram ao mesmo tempo:\n— E se a gente fosse olhar?\nNo sábado bem cedo, cada um saiu do seu bairro e seguiu o leito do rio para fora da cidade, rio acima. Fora de Vila Serena não havia muro, e eles se encontraram pela primeira vez cara a cara, numa curva cheia de pedras. Davi era mais baixo do que Lia imaginava e usava um chapéu de palha grande demais. Os dois riram, sem jeito, e depois apertaram as mãos.\nCaminharam juntos por quase uma hora. E, perto de uma cachoeira pequena, encontraram a resposta: uma enorme pilha de galhos, troncos e lixo, trazida pela última tempestade do inverno, tinha bloqueado o rio. A maior parte da água estava escapando por um lado e se espalhando num brejo, longe da cidade.\n— Não foi ninguém — disse Davi, espantado. — Foi a natureza... e o descuido de todo mundo.\n— E tem tronco demais para nós dois — disse Lia, olhando a pilha. — Vai precisar de muita gente.\nEles tiraram fotos com a câmera velha de Davi, anotaram o caminho num dos mapas de Lia e voltaram para a cidade. Lia mostrou tudo a Caio e aos pais; Davi mostrou aos seus.\nNo começo, os adultos não queriam acreditar. Era mais fácil culpar o vizinho do que aceitar que o problema era de todos. Mas as fotos estavam ali, e o mapa também.\nNaquela noite, os pais de Lia conversaram baixinho na cozinha por muito tempo. Lia ouviu o pai dizer:\n— Se for verdade, sozinhos não vamos conseguir.\nLia sorriu no escuro. Pela primeira vez, alguém da sua casa tinha dito \"sozinhos\" como se fosse um problema, e não uma escolha.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que acontece com o rio no verão?",
+       "options": [
+        "Baixa tanto que dá para ver as pedras do fundo",
+        "Transborda e alaga a cidade",
+        "Muda de cor",
+        "Congela"
+       ],
+       "answer": "Baixa tanto que dá para ver as pedras do fundo",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, de quem cada bairro desconfia?",
+       "options": [
+        "Cada um acha que o outro está desviando a água",
+        "Os dois culpam o prefeito",
+        "Os dois culpam as crianças",
+        "Ninguém culpa ninguém"
+       ],
+       "answer": "Cada um acha que o outro está desviando a água",
+       "accept": [],
+       "hint": "Veja o que dizem os cartazes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que Lia faz pelo girassol durante a seca?",
+       "options": [
+        "Divide com ele a água do seu copo",
+        "Muda o girassol de lugar",
+        "Cobre o girassol com um pano",
+        "Corta o girassol"
+       ],
+       "answer": "Divide com ele a água do seu copo",
+       "accept": [],
+       "hint": "Procure o parágrafo da conversa na rachadura.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde Lia e Davi se encontram cara a cara pela primeira vez?",
+       "options": [
+        "Numa curva do rio, fora da cidade",
+        "Na torre do sino",
+        "Na escola",
+        "Na praça"
+       ],
+       "answer": "Numa curva do rio, fora da cidade",
+       "accept": [],
+       "hint": "Fora de Vila Serena não havia muro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, o que Davi usa na cabeça quando encontra Lia?",
+       "options": [],
+       "answer": "chapéu de palha",
+       "accept": [
+        "um chapéu de palha",
+        "chapéu"
+       ],
+       "hint": "É grande demais para ele.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, qual era a verdadeira causa da falta de água?",
+       "options": [
+        "Uma pilha de galhos, troncos e lixo bloqueando o rio",
+        "Uma represa do Bairro da Lua",
+        "Uma represa do Bairro do Sol",
+        "Uma fábrica que usava a água"
+       ],
+       "answer": "Uma pilha de galhos, troncos e lixo bloqueando o rio",
+       "accept": [],
+       "hint": "Veja o que eles encontram perto da cachoeira.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que o rio passa a simbolizar na história?",
+       "options": [
+        "Um bem comum que só pode ser cuidado por todos juntos",
+        "A riqueza de um só bairro",
+        "O perigo de nadar",
+        "A tristeza de Lia"
+       ],
+       "answer": "Um bem comum que só pode ser cuidado por todos juntos",
+       "accept": [],
+       "hint": "Pense na frase do pai de Lia no final.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que era \"mais fácil culpar o vizinho\" do que aceitar que o problema era de todos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que cada lado teria de fazer se aceitasse a verdade.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: A pomba sobre o muro",
+     "synopsis": "Para convencer as duas metades da cidade a trabalharem juntas, Lia e Davi fazem voar uma pipa em forma de pomba com uma mensagem para todos.",
+     "text": "As fotos do rio bloqueado começaram a circular, mas Vila Serena continuava dividida. No Bairro do Sol, os adultos se reuniram e decidiram limpar o rio \"sozinhos, para mostrar que não precisamos de ninguém\". No Bairro da Lua, decidiram a mesma coisa.\nOs dois grupos foram até a cachoeira em dias diferentes. Cada um puxou alguns galhos, se cansou e voltou para casa. A pilha quase não diminuiu. Os troncos maiores precisavam de dezenas de pessoas puxando ao mesmo tempo, de um lado e do outro do rio.\n— Eles ainda não entenderam — escreveu Davi num bilhete que passou pela rachadura, enrolado como um canudo.\nLia passou a tarde pensando. Precisava de uma mensagem que todo mundo visse ao mesmo tempo, dos dois lados. Algo que passasse por cima do muro.\nFoi Caio quem deu a ideia, sem querer, enquanto consertava a pipa antiga dele.\n— Pipa — disse Lia, de repente. — Uma pipa enorme!\nDurante três dias, Lia, Caio e Davi trabalharam, cada um do seu lado. Lia desenhou o molde: uma pomba branca de asas abertas. Caio cortou as varetas de bambu. Davi conseguiu um lençol velho e o passou, dobrado, pelo canal quase seco. Pela rachadura do muro, os três combinavam cada detalhe.\nNas asas, Lia pintou em letras grandes e azuis: \"O RIO É DE TODOS. A CACHOEIRA ESPERA POR NÓS. SÁBADO, AO NASCER DO SOL.\"\nNo fim da tarde de quinta-feira, o vento soprou forte. Caio correu pela rua segurando a linha, e a pomba subiu, balançou, quase caiu no telhado de seu Olavo e, por fim, ganhou altura. Voou acima do muro, acima da torre do sino, branca contra o céu alaranjado.\nDos dois lados, as pessoas foram saindo de casa. Crianças apontavam. Adultos protegiam os olhos com a mão para ler as palavras. No Bairro da Lua, Davi soltou uma segunda linha amarrada à cauda, para que a pipa ficasse firme, segura pelos dois lados ao mesmo tempo.\nDurante alguns minutos, ninguém disse nada. Era estranho ver uma única coisa no céu presa por mãos dos dois bairros.\nEntão seu Olavo, o mesmo vizinho que tinha dito que no muro não nascia nada, tirou o chapéu e falou alto, para quem quisesse ouvir:\n— Eu tenho uma carroça e duas cordas fortes. Sábado eu vou.\nDo outro lado do muro, alguém gritou de volta:\n— Eu tenho um machado!\n— E eu, um caminhão!\nAs vozes foram se somando, de lá e de cá, até ninguém saber mais de que lado vinha cada uma. A pomba continuava lá em cima, tranquila, como se sempre tivesse sabido que o céu não tem muro.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que cada bairro decide fazer primeiro com o rio?",
+       "options": [
+        "Limpá-lo sozinho, sem ajuda do outro",
+        "Esperar a chuva",
+        "Construir outro muro",
+        "Pedir ajuda a outra cidade"
+       ],
+       "answer": "Limpá-lo sozinho, sem ajuda do outro",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a pilha quase não diminui?",
+       "options": [
+        "Porque os troncos grandes precisavam de muitas pessoas ao mesmo tempo",
+        "Porque choveu de novo",
+        "Porque ninguém foi até lá",
+        "Porque as ferramentas quebraram"
+       ],
+       "answer": "Porque os troncos grandes precisavam de muitas pessoas ao mesmo tempo",
+       "accept": [],
+       "hint": "Veja o que aconteceu quando cada grupo foi sozinho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "short",
+       "q": "No capítulo, que forma tem a pipa que Lia desenha?",
+       "options": [],
+       "answer": "pomba",
+       "accept": [
+        "uma pomba",
+        "pomba branca"
+       ],
+       "hint": "É um pássaro branco de asas abertas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como Davi faz o lençol chegar ao lado de Lia?",
+       "options": [
+        "Pelo canal quase seco",
+        "Jogando por cima do muro",
+        "Pela torre do sino",
+        "Pelo correio"
+       ],
+       "answer": "Pelo canal quase seco",
+       "accept": [],
+       "hint": "Procure o parágrafo sobre os três dias de trabalho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que está escrito nas asas da pipa?",
+       "options": [
+        "Que o rio é de todos e um convite para sábado",
+        "O nome de Lia e de Davi",
+        "Um aviso de perigo",
+        "O hino do bairro"
+       ],
+       "answer": "Que o rio é de todos e um convite para sábado",
+       "accept": [],
+       "hint": "Releia as letras azuis.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem é o primeiro adulto a oferecer ajuda?",
+       "options": [
+        "Seu Olavo",
+        "O pai de Lia",
+        "A tia-avó Celina",
+        "A mãe de Davi"
+       ],
+       "answer": "Seu Olavo",
+       "accept": [],
+       "hint": "É o vizinho do primeiro capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que significa a pipa ser segura por mãos dos dois bairros?",
+       "options": [
+        "Que juntos eles conseguem algo que sozinhos não conseguiriam",
+        "Que os bairros estão disputando a pipa",
+        "Que a pipa era pesada demais",
+        "Que Davi não confiava em Caio"
+       ],
+       "answer": "Que juntos eles conseguem algo que sozinhos não conseguiriam",
+       "accept": [],
+       "hint": "Pense no que isso tem a ver com os troncos do rio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que Lia escolheu uma pomba, e não outro desenho, para a pipa?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que a pomba branca costuma representar.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A porta no muro",
+     "synopsis": "Depois de limparem juntos o rio, os moradores de Vila Serena decidem abrir uma porta no muro, e o sino volta a tocar.",
+     "text": "No sábado, ao nascer do sol, a curva do rio estava cheia de gente. Vieram carroças, um caminhão, cordas, machados, luvas e garrafas de café. As pessoas do Bairro do Sol chegaram por um caminho, as do Bairro da Lua por outro, e por alguns minutos ficaram paradas, cada grupo de um lado da água, se olhando como quem não sabe o que fazer com as mãos.\nFoi a tia-avó Celina quem quebrou o silêncio. Ela atravessou as pedras com a ajuda de uma bengala, chegou até uma senhora do Bairro da Lua e a abraçou com força.\n— Marisa! Você ainda faz aquele bolo de fubá?\n— Faço, Celina! — respondeu a outra, rindo e chorando ao mesmo tempo. — Trouxe um, inclusive.\nEram amigas de infância. Não se viam havia quase quarenta anos.\nDepois disso, ficou mais fácil. Os homens e mulheres se dividiram em equipes misturadas. Para cada tronco, uma corda ia para a margem direita e outra para a margem esquerda, e todos puxavam juntos, contando em voz alta. Caio e um rapaz do Bairro da Lua descobriram que torciam para o mesmo time. Seu Olavo emprestou suas luvas para um menino que não tinha. Lia e Davi carregavam galhos pequenos e café.\nQuando o último tronco rolou para fora, a água represada desceu com um barulho alegre, rindo pelas pedras, voltando ao seu caminho em direção à cidade. Todos aplaudiram, molhados e cansados, sem saber direito quem era de onde.\nNa semana seguinte, houve uma reunião na praça, dos dois lados do muro. Pela primeira vez, alguém sugeriu o que antes parecia impossível:\n— E se a gente abrisse uma porta?\nNinguém propôs derrubar o muro inteiro de uma vez. Havia medos antigos, e medos antigos não desaparecem num sábado. Mas uma porta, sim. Uma porta larga, que ficasse aberta durante o dia.\nEscolheram o lugar com cuidado: exatamente onde estava a rachadura, ao lado do girassol. Quando os pedreiros abriram a passagem, tiveram de trabalhar em volta da planta, que agora tinha dois metros e uma flor enorme e dourada virada para os dois lados ao mesmo tempo.\nNo dia em que a porta foi inaugurada, Lia e Davi subiram juntos a escada da torre. Seguraram a corda de varal, olharam um para o outro e puxaram.\nO sino tocou.\nO som de bronze desceu pela torre e se espalhou por Vila Serena inteira, entrando pelas janelas das duas metades da cidade ao mesmo tempo. Lá embaixo, as pessoas pararam o que estavam fazendo. Alguém começou a cantar a velha canção do rio, e as duas versões, a rápida e a lenta, se encontraram no meio da praça e, finalmente, viraram uma só.",
+     "questions": [
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como os dois grupos se comportam quando chegam ao rio?",
+       "options": [
+        "Ficam parados, cada um de um lado, sem saber o que fazer",
+        "Começam a brigar",
+        "Vão embora",
+        "Começam a trabalhar imediatamente"
+       ],
+       "answer": "Ficam parados, cada um de um lado, sem saber o que fazer",
+       "accept": [],
+       "hint": "Releia o primeiro parágrafo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem quebra o silêncio entre os grupos?",
+       "options": [
+        "A tia-avó Celina",
+        "Seu Olavo",
+        "Caio",
+        "O pai de Davi"
+       ],
+       "answer": "A tia-avó Celina",
+       "accept": [],
+       "hint": "Ela atravessa as pedras de bengala.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, quem é Marisa?",
+       "options": [
+        "Uma amiga de infância de Celina",
+        "A mãe de Lia",
+        "A professora de Davi",
+        "A dona do caminhão"
+       ],
+       "answer": "Uma amiga de infância de Celina",
+       "accept": [],
+       "hint": "Veja quanto tempo elas ficaram sem se ver.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, como as equipes puxam os troncos?",
+       "options": [
+        "Com cordas nas duas margens, puxando juntas",
+        "Com um trator só",
+        "Cada bairro puxa de um dia",
+        "Quebrando os troncos com pedras"
+       ],
+       "answer": "Com cordas nas duas margens, puxando juntas",
+       "accept": [],
+       "hint": "Procure o parágrafo das equipes misturadas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, onde a porta no muro é aberta?",
+       "options": [
+        "Onde ficava a rachadura, ao lado do girassol",
+        "Embaixo da torre do sino",
+        "Atrás da padaria",
+        "Na frente da escola"
+       ],
+       "answer": "Onde ficava a rachadura, ao lado do girassol",
+       "accept": [],
+       "hint": "Os pedreiros têm de trabalhar em volta de uma planta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, por que a cidade decide abrir uma porta em vez de derrubar o muro inteiro?",
+       "options": [
+        "Porque ainda havia medos antigos que não somem de uma vez",
+        "Porque não havia dinheiro",
+        "Porque o prefeito proibiu",
+        "Porque o muro era muito bonito"
+       ],
+       "answer": "Porque ainda havia medos antigos que não somem de uma vez",
+       "accept": [],
+       "hint": "Releia o parágrafo da reunião na praça.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "mc",
+       "q": "No capítulo, o que as duas versões da canção virando uma só simbolizam?",
+       "options": [
+        "A reconciliação dos dois bairros",
+        "O fim da música na cidade",
+        "A vitória do Bairro do Sol",
+        "O cansaço das pessoas"
+       ],
+       "answer": "A reconciliação dos dois bairros",
+       "accept": [],
+       "hint": "Pense no que a canção representava desde o capítulo 4.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_leit",
+       "type": "open",
+       "q": "Por que você acha que o girassol foi deixado no lugar quando a porta foi aberta?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em tudo o que o girassol representou desde o primeiro capítulo.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
