@@ -1029,6 +1029,2490 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Programming practice: modular design with functions and validation",
+   "questions": [
+    {
+     "id": "r1wfcphj1jdaxy7",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is a subroutine?",
+     "options": [
+      "A named block of code that performs a specific task",
+      "A type of variable",
+      "A hardware component",
+      "An error in a program"
+     ],
+     "answer": "A named block of code that performs a specific task",
+     "accept": [],
+     "hint": "Think about how a big program is split into smaller parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpu5z9vzon3ry",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main difference between a function and a procedure?",
+     "options": [
+      "A function returns a value",
+      "A procedure returns a value",
+      "A function cannot take parameters",
+      "A procedure must be recursive"
+     ],
+     "answer": "A function returns a value",
+     "accept": [],
+     "hint": "Consider what comes back to the calling code.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ro4rzkxhq5bne",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a benefit of modular design?",
+     "options": [
+      "Each module can be tested separately",
+      "The program always runs faster",
+      "No variables are needed",
+      "Validation becomes unnecessary"
+     ],
+     "answer": "Each module can be tested separately",
+     "accept": [],
+     "hint": "Smaller parts are easier to check one at a time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qkkgr51ay2q74",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A value passed into a subroutine when it is called is known as a:",
+     "options": [
+      "parameter (argument)",
+      "constant",
+      "record",
+      "library"
+     ],
+     "answer": "parameter (argument)",
+     "accept": [],
+     "hint": "It appears in brackets after the subroutine name.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fxh3s1xbblj7",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A variable declared inside a function that can only be used there is a:",
+     "options": [
+      "local variable",
+      "global variable",
+      "constant",
+      "array"
+     ],
+     "answer": "local variable",
+     "accept": [],
+     "hint": "Think about scope.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r125r9rnkwb52b",
+     "subject": "comp",
+     "type": "short",
+     "q": "A program checks that an age entered is between 0 and 120. Name this type of validation check.",
+     "options": [],
+     "answer": "range check",
+     "accept": [
+      "range"
+     ],
+     "hint": "The value must fall inside limits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r44zxsd7tv52m",
+     "subject": "comp",
+     "type": "short",
+     "q": "A program rejects a password with fewer than 8 characters. Name this type of validation check.",
+     "options": [],
+     "answer": "length check",
+     "accept": [
+      "length"
+     ],
+     "hint": "Count the characters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl5rmrg1wykytd",
+     "subject": "comp",
+     "type": "short",
+     "q": "A program refuses to continue if a name field is left empty. Name this type of validation check.",
+     "options": [],
+     "answer": "presence check",
+     "accept": [
+      "presence"
+     ],
+     "hint": "Has anything been entered at all?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg4ugos1o9xvfq",
+     "subject": "comp",
+     "type": "short",
+     "q": "A program checks that a code follows the pattern of two letters followed by four digits. Name this type of validation check.",
+     "options": [],
+     "answer": "format check",
+     "accept": [
+      "format",
+      "pattern check"
+     ],
+     "hint": "The pattern of characters matters, not the value.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r776o0r1n3xu3m",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which check confirms the data type of an input, e.g. that an age is a whole number?",
+     "options": [
+      "type check",
+      "length check",
+      "presence check",
+      "check digit"
+     ],
+     "answer": "type check",
+     "accept": [],
+     "hint": "Integer, string, real…",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg7oit21kzfb7u",
+     "subject": "comp",
+     "type": "num",
+     "q": "FUNCTION Double(n) RETURN n * 2 ENDFUNCTION. What is output by OUTPUT Double(Double(3))?",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "Work from the inner call outwards.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sxcsfaxfwao2",
+     "subject": "comp",
+     "type": "short",
+     "q": "FUNCTION IsValid(age) RETURN age >= 0 AND age <= 120 ENDFUNCTION. What does IsValid(130) return?",
+     "options": [],
+     "answer": "FALSE",
+     "accept": [
+      "False",
+      "false"
+     ],
+     "hint": "Test both conditions joined by AND.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl7nzxi17s2o98",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which loop is most suitable for asking a user to re-enter data until it is valid?",
+     "options": [
+      "A condition-controlled loop (e.g. REPEAT…UNTIL)",
+      "A count-controlled FOR loop with 3 repeats",
+      "A single IF statement",
+      "No loop is needed"
+     ],
+     "answer": "A condition-controlled loop (e.g. REPEAT…UNTIL)",
+     "accept": [],
+     "hint": "You do not know in advance how many attempts will be needed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfov5ep3bgjt3",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A program accepts whole numbers from 1 to 100. Which value is boundary test data?",
+     "options": [
+      "100",
+      "50",
+      "250",
+      "abc"
+     ],
+     "answer": "100",
+     "accept": [],
+     "hint": "Look at the edge of the accepted range.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t80auagir1ue",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain two benefits of using subroutines when a team writes a large program.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about reuse, testing and sharing the work.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15ruxax1i2zh18",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe how a function could validate a password that must be between 8 and 20 characters long, and what it should return.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mention the length, the comparison and the returned value.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Paper 1 practice: multiple-choice techniques",
+   "questions": [
+    {
+     "id": "r1m1txqr1m616no",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In a multiple-choice question, what is the best first step after reading the question?",
+     "options": [
+      "Read all the options before choosing",
+      "Pick the first option that looks familiar",
+      "Choose the longest option",
+      "Skip to the next question"
+     ],
+     "answer": "Read all the options before choosing",
+     "accept": [],
+     "hint": "Several options may look right at first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rafsl81tueam7",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which would shift the demand curve for a normal good to the right?",
+     "options": [
+      "A rise in consumers' incomes",
+      "A rise in the good's own price",
+      "A fall in consumers' incomes",
+      "A rise in the cost of production"
+     ],
+     "answer": "A rise in consumers' incomes",
+     "accept": [],
+     "hint": "Eliminate anything that causes a movement along the curve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gyjqay1ju96sb",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A rise in the price of a good leads to which change on its supply curve?",
+     "options": [
+      "An extension of supply",
+      "A shift of supply to the left",
+      "A contraction of supply",
+      "A shift of supply to the right"
+     ],
+     "answer": "An extension of supply",
+     "accept": [],
+     "hint": "A change in the good's own price causes a movement, not a shift.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hoyc5u1s81bqa",
+     "subject": "econ",
+     "type": "mc",
+     "q": "The price of a good rises by 10% and quantity demanded falls by 20%. Demand is:",
+     "options": [
+      "price elastic",
+      "price inelastic",
+      "unitary elastic",
+      "perfectly inelastic"
+     ],
+     "answer": "price elastic",
+     "accept": [],
+     "hint": "Compare the size of the two percentage changes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqaf8q31e04jyw",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Opportunity cost is best defined as:",
+     "options": [
+      "the next best alternative given up",
+      "the money price of a good",
+      "the total cost of production",
+      "the cost of all alternatives"
+     ],
+     "answer": "the next best alternative given up",
+     "accept": [],
+     "hint": "Only one alternative is counted.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1to0q1wy504or",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A point inside a production possibility curve shows:",
+     "options": [
+      "unemployed or inefficiently used resources",
+      "economic growth",
+      "an unattainable output",
+      "full employment"
+     ],
+     "answer": "unemployed or inefficiently used resources",
+     "accept": [],
+     "hint": "The economy could produce more of both goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x92pwwhtpzfk",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A government sets a maximum price below the equilibrium price. What is the result?",
+     "options": [
+      "A shortage",
+      "A surplus",
+      "No change",
+      "A rise in supply"
+     ],
+     "answer": "A shortage",
+     "accept": [],
+     "hint": "Compare quantity demanded and quantity supplied at the lower price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "reb96p711otfyc",
+     "subject": "econ",
+     "type": "mc",
+     "q": "An indirect tax on producers will cause the supply curve to:",
+     "options": [
+      "shift to the left",
+      "shift to the right",
+      "become vertical",
+      "stay the same"
+     ],
+     "answer": "shift to the left",
+     "accept": [],
+     "hint": "Costs of supplying the good rise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r28c50z5gk8qb",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which index is commonly used to measure inflation?",
+     "options": [
+      "Consumer Prices Index",
+      "Human Development Index",
+      "Gini coefficient",
+      "Balance of payments"
+     ],
+     "answer": "Consumer Prices Index",
+     "accept": [],
+     "hint": "It tracks the price of a basket of goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrvaaz81a17g5o",
+     "subject": "econ",
+     "type": "num",
+     "q": "A country has 2 million unemployed people and a labour force of 40 million. What is the unemployment rate (%)?",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Divide unemployed by labour force, then multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvwru328fhyc8",
+     "subject": "econ",
+     "type": "num",
+     "q": "A firm sells 250 units at a price of $4 each. What is its total revenue in dollars?",
+     "options": [],
+     "answer": "1000",
+     "accept": [],
+     "hint": "Revenue = price × quantity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1llaptwoh4mz6",
+     "subject": "econ",
+     "type": "short",
+     "q": "On a demand and supply diagram, what name is given to the price where the two curves cross?",
+     "options": [],
+     "answer": "equilibrium price",
+     "accept": [
+      "equilibrium",
+      "market price",
+      "market-clearing price"
+     ],
+     "hint": "It is where the market clears.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wdgt7ifxsvhs",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an example of a negative externality?",
+     "options": [
+      "Noise from a factory affecting local residents",
+      "A worker's wage",
+      "A firm's profit",
+      "A consumer's satisfaction from a meal"
+     ],
+     "answer": "Noise from a factory affecting local residents",
+     "accept": [],
+     "hint": "Look for a cost to a third party.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1neeb8y1cbxlsr",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an example of contractionary fiscal policy?",
+     "options": [
+      "Raising income tax",
+      "Cutting interest rates",
+      "Increasing government spending",
+      "Lowering the exchange rate"
+     ],
+     "answer": "Raising income tax",
+     "accept": [],
+     "hint": "Fiscal policy uses taxes and government spending.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hajpaql36ctw",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A depreciation of a country's currency is most likely to make its exports:",
+     "options": [
+      "cheaper for foreign buyers",
+      "more expensive for foreign buyers",
+      "illegal",
+      "unchanged in price abroad"
+     ],
+     "answer": "cheaper for foreign buyers",
+     "accept": [],
+     "hint": "Foreigners need less of their own currency to buy the same amount.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15uusyb6xknt3",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain how an elimination strategy can help you answer a multiple-choice question when you are unsure of the answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about crossing out options you know are wrong.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Analysing rhetoric in famous speeches",
+   "questions": [
+    {
+     "id": "r885q041jd2zg5",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which rhetorical appeal is based on the speaker's credibility or character?",
+     "options": [
+      "ethos",
+      "pathos",
+      "logos",
+      "bathos"
+     ],
+     "answer": "ethos",
+     "accept": [],
+     "hint": "Why should the audience trust the speaker?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h61ubvt6390l",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which rhetorical appeal targets the audience's emotions?",
+     "options": [
+      "pathos",
+      "ethos",
+      "logos",
+      "kairos"
+     ],
+     "answer": "pathos",
+     "accept": [],
+     "hint": "Think of feelings such as pity, anger or hope.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tgeebqgpob3o",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which rhetorical appeal uses facts, statistics and reasoning?",
+     "options": [
+      "logos",
+      "pathos",
+      "ethos",
+      "hyperbole"
+     ],
+     "answer": "logos",
+     "accept": [],
+     "hint": "It appeals to logic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rem1w2w18phj4j",
+     "subject": "en",
+     "type": "short",
+     "q": "A speaker says: 'We need courage, we need unity, we need action.' Name the technique of grouping ideas in threes.",
+     "options": [],
+     "answer": "tricolon",
+     "accept": [
+      "rule of three",
+      "triad",
+      "triple"
+     ],
+     "hint": "It is often called the 'rule of…'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc3ty8qwdbnay",
+     "subject": "en",
+     "type": "mc",
+     "q": "Repeating the same word or phrase at the start of successive sentences is called:",
+     "options": [
+      "anaphora",
+      "alliteration",
+      "antithesis",
+      "ellipsis"
+     ],
+     "answer": "anaphora",
+     "accept": [],
+     "hint": "Look at the beginning of each sentence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mzpzu1i6ml41",
+     "subject": "en",
+     "type": "mc",
+     "q": "'We choose not comfort, but courage.' Which technique is used here?",
+     "options": [
+      "antithesis",
+      "onomatopoeia",
+      "personification",
+      "simile"
+     ],
+     "answer": "antithesis",
+     "accept": [],
+     "hint": "Two opposing ideas are placed side by side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ozvyekv92u3r",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why might a speaker use 'we' and 'our' throughout a speech?",
+     "options": [
+      "To create a sense of unity with the audience",
+      "To sound more formal and distant",
+      "To avoid giving opinions",
+      "To confuse the audience"
+     ],
+     "answer": "To create a sense of unity with the audience",
+     "accept": [],
+     "hint": "Think about inclusive language.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nyy5d61hct36a",
+     "subject": "en",
+     "type": "short",
+     "q": "'Ninety per cent of our rivers are now polluted.' Which rhetorical appeal does this statistic mainly use?",
+     "options": [],
+     "answer": "logos",
+     "accept": [
+      "logic",
+      "logical appeal"
+     ],
+     "hint": "Facts and numbers support the argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11rvhnq13ni7t8",
+     "subject": "en",
+     "type": "short",
+     "q": "'As a nurse for twenty years, I have seen the damage first-hand.' Which rhetorical appeal is this?",
+     "options": [],
+     "answer": "ethos",
+     "accept": [
+      "credibility"
+     ],
+     "hint": "The speaker refers to their own experience and authority.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jjhkzg16k8klf",
+     "subject": "en",
+     "type": "short",
+     "q": "'Imagine a child shivering alone in the dark, waiting for help that never comes.' Which rhetorical appeal is this?",
+     "options": [],
+     "answer": "pathos",
+     "accept": [
+      "emotional appeal",
+      "emotion"
+     ],
+     "hint": "How does the image make you feel?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb6nvc31y0ut13",
+     "subject": "en",
+     "type": "mc",
+     "q": "'This is the most important decision in the history of humanity.' This exaggeration is an example of:",
+     "options": [
+      "hyperbole",
+      "understatement",
+      "metaphor",
+      "statistic"
+     ],
+     "answer": "hyperbole",
+     "accept": [],
+     "hint": "Is it literally true?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gl3tcc1lkt66d",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a rhetorical question?",
+     "options": [
+      "A question asked for effect, not to get an answer",
+      "A question the audience must answer aloud",
+      "A question with two answers",
+      "A question asked at the end of a speech only"
+     ],
+     "answer": "A question asked for effect, not to get an answer",
+     "accept": [],
+     "hint": "The answer is usually implied.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg6o7i610znc2x",
+     "subject": "en",
+     "type": "mc",
+     "q": "A speech ends with 'Join us tomorrow. Stand up. Be counted.' What is this final section called?",
+     "options": [
+      "a call to action",
+      "a counter-argument",
+      "an anecdote",
+      "a statistic"
+     ],
+     "answer": "a call to action",
+     "accept": [],
+     "hint": "The speaker tells the audience what to do next.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv8iik01gemvcc",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the most likely effect of a very short sentence after several long ones in a speech?",
+     "options": [
+      "It creates emphasis and impact",
+      "It makes the speech sound unfinished",
+      "It reduces the speaker's credibility",
+      "It slows the pace down"
+     ],
+     "answer": "It creates emphasis and impact",
+     "accept": [],
+     "hint": "Contrast in length draws attention.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yx8a3g3rrrr9",
+     "subject": "en",
+     "type": "open",
+     "q": "Evaluate the impact of the anaphora in: 'We will rebuild. We will recover. We will rise.' on an audience.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider rhythm, confidence and how the ideas build.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjiixm94nijj",
+     "subject": "en",
+     "type": "open",
+     "q": "A speaker gives a personal story (anecdote) before presenting statistics. Explain why this structure might persuade an audience more effectively.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about combining pathos and logos.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "Context and AO2: exploring deeper meanings",
+   "questions": [
+    {
+     "id": "r71wfvm1t2ntiw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In GCSE English Literature, AO2 assesses your ability to:",
+     "options": [
+      "analyse the writer's use of language, form and structure",
+      "show knowledge of context",
+      "use accurate spelling and grammar",
+      "compare two texts"
+     ],
+     "answer": "analyse the writer's use of language, form and structure",
+     "accept": [],
+     "hint": "It focuses on the writer's methods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb9ikge1pc19sb",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which assessment objective focuses on the relationship between texts and their contexts?",
+     "options": [
+      "AO3",
+      "AO1",
+      "AO2",
+      "AO4"
+     ],
+     "answer": "AO3",
+     "accept": [],
+     "hint": "It is not about methods or spelling.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gih6lz1sgb7z2",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does 'bolted-on context' mean in an essay?",
+     "options": [
+      "Historical facts added without linking them to the text's meaning",
+      "Context woven into analysis of a quotation",
+      "A quotation that is too long",
+      "A conclusion that repeats the introduction"
+     ],
+     "answer": "Historical facts added without linking them to the text's meaning",
+     "accept": [],
+     "hint": "Think of something attached that does not really fit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sgpfwk1nedjqm",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which sentence integrates context most effectively?",
+     "options": [
+      "The storm mirrors the social upheaval of the period, suggesting the characters' secure world is collapsing.",
+      "The novel was written in the nineteenth century.",
+      "The writer lived in a big city.",
+      "At the time, many people were poor. The storm is described in detail."
+     ],
+     "answer": "The storm mirrors the social upheaval of the period, suggesting the characters' secure world is collapsing.",
+     "accept": [],
+     "hint": "Look for a link between the context and an interpretation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwnqwk4xzg50r",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "When the weather reflects a character's mood (e.g. rain when a character grieves), what is the technique called?",
+     "options": [],
+     "answer": "pathetic fallacy",
+     "accept": [],
+     "hint": "The setting seems to share human feelings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r133n7pulzy7z1",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "Placing two contrasting ideas or images close together for effect is called…",
+     "options": [],
+     "answer": "juxtaposition",
+     "accept": [],
+     "hint": "Think of contrast by placement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17rfzvywa4eq0",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A wilting rose appears repeatedly as a relationship fails. The rose is best described as:",
+     "options": [
+      "a symbol",
+      "an oxymoron",
+      "a stage direction",
+      "a rhyme scheme"
+     ],
+     "answer": "a symbol",
+     "accept": [],
+     "hint": "It stands for something beyond itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sxyrrxf3v91",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In literary analysis, 'structure' refers to:",
+     "options": [
+      "how a text is organised and sequenced",
+      "the meaning of individual words",
+      "the author's biography",
+      "the historical period"
+     ],
+     "answer": "how a text is organised and sequenced",
+     "accept": [],
+     "hint": "Think of the order of events, stanzas or scenes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl5qcjm1n2osqa",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "When the audience knows something a character does not, the technique is called…",
+     "options": [],
+     "answer": "dramatic irony",
+     "accept": [],
+     "hint": "It creates tension in plays.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dw9ivpdcwnbi",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "A group of words linked by a common theme, such as 'blade', 'wound' and 'battle', is called a…",
+     "options": [],
+     "answer": "semantic field",
+     "accept": [
+      "lexical field"
+     ],
+     "hint": "They all relate to one area of meaning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bqmohn1fkwe56",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which connotation is most likely for the word 'crimson' in a description of a battlefield?",
+     "options": [
+      "blood and violence",
+      "calm and peace",
+      "youth and innocence",
+      "wealth and luxury"
+     ],
+     "answer": "blood and violence",
+     "accept": [],
+     "hint": "Think about what the colour suggests in this setting.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bn22st1m02251",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which phrase is the most precise way to begin AO2 analysis?",
+     "options": [
+      "The writer's use of the verb 'shattered' suggests…",
+      "This quote shows a lot of things…",
+      "The writer uses good words…",
+      "In this part, things happen…"
+     ],
+     "answer": "The writer's use of the verb 'shattered' suggests…",
+     "accept": [],
+     "hint": "Name the method and zoom in on a word.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvke3ku16yjlvs",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A poem written during wartime uses a repetitive, marching rhythm. Using context, the rhythm most likely suggests:",
+     "options": [
+      "the relentless, mechanical nature of war",
+      "a peaceful countryside walk",
+      "a love song",
+      "a children's game with no deeper meaning"
+     ],
+     "answer": "the relentless, mechanical nature of war",
+     "accept": [],
+     "hint": "Link form to the period in which it was written.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rorri3w1reps17",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A novel's narrator speaks directly to the reader using 'I'. This form is:",
+     "options": [
+      "first-person narration",
+      "third-person omniscient",
+      "free verse",
+      "a soliloquy"
+     ],
+     "answer": "first-person narration",
+     "accept": [],
+     "hint": "Who is telling the story?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15bzlqxty88l",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain how knowing that a story is set in a society with strict class divisions could deepen your interpretation of a locked gate that appears in it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Link the symbol to barriers, exclusion or power.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhosstfom87zp",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Rewrite this bolted-on point so that context supports the interpretation: 'People were very religious at the time. The character prays.'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Connect the context to what the prayer reveals about the character.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fmath": {
+   "topic": "Roots of quadratic equations: α and β, sum and product",
+   "questions": [
+    {
+     "id": "r1xwt7e7172kgeh",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "For ax² + bx + c = 0 with roots α and β, which expression gives αβ?",
+     "options": [
+      "c/a",
+      "−b/a",
+      "b/a",
+      "−c/a"
+     ],
+     "answer": "c/a",
+     "accept": [],
+     "hint": "Compare a(x − α)(x − β) with ax² + bx + c.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjlbyr61nefyjh",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of 2x² − 6x + 3 = 0 are α and β. Find α + β.",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Use −b/a.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rox5whb109oqrw",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of 2x² − 6x + 3 = 0 are α and β. Find αβ as a fraction.",
+     "options": [],
+     "answer": "3/2",
+     "accept": [],
+     "hint": "Use c/a.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g2u1vv1vyy1zr",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of 2x² − 6x + 3 = 0 are α and β. Find α² + β².",
+     "options": [],
+     "answer": "6",
+     "accept": [],
+     "hint": "Write α² + β² in terms of (α + β) and αβ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10jjhq11x5u3mw",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of 2x² − 6x + 3 = 0 are α and β. Find 1/α + 1/β.",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Combine into a single fraction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rq3pyg1mm1gu1",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of 2x² − 6x + 3 = 0 are α and β. Find α/β + β/α.",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Use a common denominator αβ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnnyvayccp34u",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of x² + 5x − 2 = 0 are α and β. Find α² + β².",
+     "options": [],
+     "answer": "29",
+     "accept": [],
+     "hint": "Use (α + β)² − 2αβ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ma7hb1dl2hy5",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of x² + 5x − 2 = 0 are α and β. Find (α − β)².",
+     "options": [],
+     "answer": "33",
+     "accept": [],
+     "hint": "Use (α + β)² − 4αβ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bdhg1p2e8iwy",
+     "subject": "fmath",
+     "type": "num",
+     "q": "The roots of x² + 5x − 2 = 0 are α and β. Find α³ + β³.",
+     "options": [],
+     "answer": "-155",
+     "accept": [],
+     "hint": "Use (α + β)³ − 3αβ(α + β).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlwbtgq567pmn",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "The roots of x² + 5x − 2 = 0 are α and β. Which equation has roots 2α and 2β?",
+     "options": [
+      "x² + 10x − 8 = 0",
+      "x² − 10x − 8 = 0",
+      "x² + 10x − 4 = 0",
+      "x² + 5x − 8 = 0"
+     ],
+     "answer": "x² + 10x − 8 = 0",
+     "accept": [],
+     "hint": "Find the new sum and new product.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "royj9tp1p99tj3",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "The roots of x² − 4x + 1 = 0 are α and β. Which equation has roots α + 1 and β + 1?",
+     "options": [
+      "x² − 6x + 6 = 0",
+      "x² − 6x + 2 = 0",
+      "x² − 5x + 6 = 0",
+      "x² + 6x + 6 = 0"
+     ],
+     "answer": "x² − 6x + 6 = 0",
+     "accept": [],
+     "hint": "Expand (α + 1)(β + 1).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1apw716wxinnb",
+     "subject": "fmath",
+     "type": "short",
+     "q": "The roots of x² − 3x + 1 = 0 are α and β. Find the equation with roots α² and β², in the form x² + px + q = 0.",
+     "options": [],
+     "answer": "x² − 7x + 1 = 0",
+     "accept": [
+      "x^2 - 7x + 1 = 0",
+      "x²-7x+1=0",
+      "x^2-7x+1=0"
+     ],
+     "hint": "Find α² + β² and α²β².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sqfk7lz1nwl2",
+     "subject": "fmath",
+     "type": "mc",
+     "q": "The roots of 3x² − 2x − 5 = 0 are α and β. Which equation, with integer coefficients, has roots 1/α and 1/β?",
+     "options": [
+      "5x² + 2x − 3 = 0",
+      "5x² − 2x − 3 = 0",
+      "3x² + 2x − 5 = 0",
+      "5x² + 2x + 3 = 0"
+     ],
+     "answer": "5x² + 2x − 3 = 0",
+     "accept": [],
+     "hint": "Sum of new roots = (α + β)/αβ; product = 1/αβ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkcblt81halmq4",
+     "subject": "fmath",
+     "type": "short",
+     "q": "Write down a quadratic equation, in the form x² + bx + c = 0, whose roots have sum 7 and product 10.",
+     "options": [],
+     "answer": "x² − 7x + 10 = 0",
+     "accept": [
+      "x^2 - 7x + 10 = 0",
+      "x²-7x+10=0",
+      "x^2-7x+10=0"
+     ],
+     "hint": "Use x² − (sum)x + (product) = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15ln7dz1ujuolt",
+     "subject": "fmath",
+     "type": "short",
+     "q": "One root of x² + kx + 12 = 0 is three times the other. Find the possible values of k.",
+     "options": [],
+     "answer": "k = ±8",
+     "accept": [
+      "±8",
+      "8 or -8",
+      "k = 8 or k = -8",
+      "-8 or 8"
+     ],
+     "hint": "Let the roots be α and 3α and use the product first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs2aiide08a70",
+     "subject": "fmath",
+     "type": "open",
+     "q": "Show that if α and β are the roots of ax² + bx + c = 0, then α + β = −b/a.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Expand a(x − α)(x − β) and compare coefficients.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre": {
+   "topic": "Speaking: topic conversation on the wider world (Paper 3)",
+   "questions": [
+    {
+     "id": "r16qqov7ul5l11",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'In my opinion'.",
+     "options": [],
+     "answer": "à mon avis",
+     "accept": [
+      "a mon avis",
+      "À mon avis"
+     ],
+     "hint": "Avis = opinion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g9kj1m1h2247i",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'on the one hand'.",
+     "options": [],
+     "answer": "d'un côté",
+     "accept": [
+      "d'une part",
+      "d'un cote"
+     ],
+     "hint": "The keyword list includes it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r75ow4k1wuy3og",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct verb: 'Je pense que la technologie ___ très utile.'",
+     "options": [
+      "est",
+      "es",
+      "sont",
+      "être"
+     ],
+     "answer": "est",
+     "accept": [],
+     "hint": "La technologie is singular, third person.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry8kqei1em4jgw",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which article goes with 'environnement' when it is not shortened? (Its gender is…)",
+     "options": [
+      "masculine (le)",
+      "feminine (la)",
+      "plural (les)",
+      "neuter"
+     ],
+     "answer": "masculine (le)",
+     "accept": [],
+     "hint": "Think 'un environnement propre'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhu4w0571lwsz",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Question: « Que fais-tu pour protéger l'environnement ? » Which is the best answer?",
+     "options": [
+      "Je recycle le papier et je prends le bus.",
+      "J'ai quinze ans.",
+      "Il fait beau aujourd'hui.",
+      "Je m'appelle Léo."
+     ],
+     "answer": "Je recycle le papier et je prends le bus.",
+     "accept": [],
+     "hint": "The question asks what you do for the environment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17hdl7wzhvbdb",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'recycling' (noun, with article).",
+     "options": [],
+     "answer": "le recyclage",
+     "accept": [
+      "recyclage"
+     ],
+     "hint": "It is a masculine noun ending in -age.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdpvp1s7jvqrk",
+     "subject": "fre",
+     "type": "mc",
+     "q": "How do you say 'global warming' in French?",
+     "options": [
+      "le réchauffement climatique",
+      "le temps chaud",
+      "la chaleur mondiale",
+      "le soleil global"
+     ],
+     "answer": "le réchauffement climatique",
+     "accept": [],
+     "hint": "Réchauffer = to warm up.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbvzw4perupjm",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete with the subjunctive: « Il faut que nous ___ (faire) plus d'efforts. »",
+     "options": [
+      "fassions",
+      "faisons",
+      "ferons",
+      "faire"
+     ],
+     "answer": "fassions",
+     "accept": [],
+     "hint": "Il faut que is followed by the subjunctive.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12i8xgl1yec02l",
+     "subject": "fre",
+     "type": "short",
+     "q": "What does 'parce que' mean in English?",
+     "options": [],
+     "answer": "because",
+     "accept": [
+      "since"
+     ],
+     "hint": "It introduces a reason.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3m9sxtzgo4ez",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is the correct translation of 'Pollution is a big problem'?",
+     "options": [
+      "La pollution est un grand problème.",
+      "Le pollution est une grande problème.",
+      "La pollution sont un grand problème.",
+      "Pollution est grand problème."
+     ],
+     "answer": "La pollution est un grand problème.",
+     "accept": [],
+     "hint": "Check gender and agreement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm8l0ft1qx2gms",
+     "subject": "fre",
+     "type": "short",
+     "q": "What does 'les réseaux sociaux' mean in English?",
+     "options": [],
+     "answer": "social media",
+     "accept": [
+      "social networks",
+      "the social networks",
+      "the social media"
+     ],
+     "hint": "Think of apps for sharing posts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6mupnbifgrei",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete with the conditional: « Si j'étais ministre, j'___ (interdire) les sacs en plastique. »",
+     "options": [
+      "interdirais",
+      "interdis",
+      "interdirai",
+      "interdisais"
+     ],
+     "answer": "interdirais",
+     "accept": [],
+     "hint": "Si + imperfect is followed by the conditional.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzieptn1q1rjox",
+     "subject": "fre",
+     "type": "short",
+     "q": "What does 'cependant' mean in English?",
+     "options": [],
+     "answer": "however",
+     "accept": [
+      "nevertheless",
+      "yet"
+     ],
+     "hint": "It introduces a contrast.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrwkqj82pcc02",
+     "subject": "fre",
+     "type": "mc",
+     "q": "The examiner asks: « Et à l'avenir, que feras-tu ? » Which answer uses the right tense?",
+     "options": [
+      "Je prendrai le vélo plus souvent.",
+      "J'ai pris le vélo hier.",
+      "Je prenais le vélo.",
+      "Je prends le vélo maintenant."
+     ],
+     "answer": "Je prendrai le vélo plus souvent.",
+     "accept": [],
+     "hint": "The question uses the future tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1faanml1npmg7w",
+     "subject": "fre",
+     "type": "open",
+     "q": "Answer in French in 2–3 sentences: « À ton avis, la technologie est-elle positive ou négative ? » Give a reason.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use à mon avis, parce que and d'un côté / de l'autre côté.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tvdtynxnz04n",
+     "subject": "fre",
+     "type": "open",
+     "q": "Answer in French in 2–3 sentences: « Quel est le plus grand problème mondial selon toi, et pourquoi ? »",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name a problem, justify it and suggest a solution.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "geog": {
+   "topic": "Impacts of energy production (detailed specific example)",
+   "questions": [
+    {
+     "id": "r12yf2tn1raley",
+     "subject": "geog",
+     "type": "mc",
+     "q": "The Three Gorges Dam, a large hydroelectric project in China, is built on which river?",
+     "options": [
+      "Yangtze",
+      "Nile",
+      "Amazon",
+      "Mekong"
+     ],
+     "answer": "Yangtze",
+     "accept": [],
+     "hint": "It is the longest river in Asia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ndr527x1xvq1",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Approximately how many people were displaced by the Three Gorges Dam project?",
+     "options": [
+      "over 1 million",
+      "about 1,000",
+      "about 10,000",
+      "over 50 million"
+     ],
+     "answer": "over 1 million",
+     "accept": [],
+     "hint": "Many towns and villages were flooded by the reservoir.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lg5vzq1jp0zk1",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Hydroelectric power (HEP) is classed as:",
+     "options": [
+      "renewable",
+      "non-renewable",
+      "a fossil fuel",
+      "nuclear"
+     ],
+     "answer": "renewable",
+     "accept": [],
+     "hint": "It uses the water cycle.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1knm2gkzgo4h",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is an environmental impact of building a large dam?",
+     "options": [
+      "Flooding of habitats upstream",
+      "Increased acid rain",
+      "Release of radioactive waste",
+      "Fewer reservoirs"
+     ],
+     "answer": "Flooding of habitats upstream",
+     "accept": [],
+     "hint": "Think about the land behind the dam.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1guqrqk1yb76gc",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why can a dam reduce the fertility of farmland downstream?",
+     "options": [
+      "It traps sediment in the reservoir",
+      "It increases rainfall",
+      "It adds fertiliser to the river",
+      "It speeds up flooding"
+     ],
+     "answer": "It traps sediment in the reservoir",
+     "accept": [],
+     "hint": "Rivers carry nutrient-rich material.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rupirez188pufc",
+     "subject": "geog",
+     "type": "short",
+     "q": "Name the main greenhouse gas released when coal is burned in power stations.",
+     "options": [],
+     "answer": "carbon dioxide",
+     "accept": [
+      "CO2",
+      "CO₂"
+     ],
+     "hint": "Its chemical formula is CO₂.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1av85vxeck0lp",
+     "subject": "geog",
+     "type": "short",
+     "q": "Which gas released by burning coal is a major cause of acid rain?",
+     "options": [],
+     "answer": "sulphur dioxide",
+     "accept": [
+      "sulfur dioxide",
+      "SO2",
+      "SO₂"
+     ],
+     "hint": "Its formula is SO₂.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g4ubtx5ljw8u",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is a possible environmental risk of fracking for shale gas?",
+     "options": [
+      "Contamination of groundwater",
+      "Flooding of valleys",
+      "Radioactive waste storage",
+      "Coral bleaching from warm water discharge"
+     ],
+     "answer": "Contamination of groundwater",
+     "accept": [],
+     "hint": "Chemicals are pumped deep underground.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wnzf2ha5c3kv",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is a common social objection to onshore wind farms?",
+     "options": [
+      "Visual impact on the landscape",
+      "They release carbon dioxide",
+      "They need large amounts of coal",
+      "They create acid rain"
+     ],
+     "answer": "Visual impact on the landscape",
+     "accept": [],
+     "hint": "Think about how local residents see them.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rha9t9npakhti",
+     "subject": "geog",
+     "type": "short",
+     "q": "Name the long-term waste problem linked to nuclear power stations.",
+     "options": [],
+     "answer": "radioactive waste",
+     "accept": [
+      "nuclear waste"
+     ],
+     "hint": "It must be stored safely for thousands of years.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15m874m1bwk9l4",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which best defines sustainable energy use?",
+     "options": [
+      "Meeting today's energy needs without damaging the ability of future generations to meet theirs",
+      "Using as much energy as possible now",
+      "Only using coal and oil",
+      "Importing all energy"
+     ],
+     "answer": "Meeting today's energy needs without damaging the ability of future generations to meet theirs",
+     "accept": [],
+     "hint": "Think about the future.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpny8l41lgw14k",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is a social impact of building a reservoir for a large dam?",
+     "options": [
+      "Loss of homes, farmland and cultural sites",
+      "Less rainfall in the region",
+      "Higher sea levels worldwide",
+      "Increased sulphur dioxide emissions"
+     ],
+     "answer": "Loss of homes, farmland and cultural sites",
+     "accept": [],
+     "hint": "Who lived in the flooded area?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mqna7e17ic33x",
+     "subject": "geog",
+     "type": "mc",
+     "q": "In a geography exam, the command word 'evaluate' asks you to:",
+     "options": [
+      "judge the strengths and weaknesses and reach a conclusion",
+      "list facts only",
+      "draw a map",
+      "define a key term"
+     ],
+     "answer": "judge the strengths and weaknesses and reach a conclusion",
+     "accept": [],
+     "hint": "You need a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ovzoj91rsr18",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is a disadvantage of large solar farms?",
+     "options": [
+      "They take up large areas of land",
+      "They emit large amounts of carbon dioxide",
+      "They produce radioactive waste",
+      "They cause acid rain"
+     ],
+     "answer": "They take up large areas of land",
+     "accept": [],
+     "hint": "Think about space.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri65vcn1hujycg",
+     "subject": "geog",
+     "type": "open",
+     "q": "For a named energy project you have studied, evaluate its environmental and social impacts.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Give at least one positive and one negative impact and reach a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16wn2uc19qulkj",
+     "subject": "geog",
+     "type": "open",
+     "q": "Suggest two ways a country could make its energy use more sustainable and explain each.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about supply (renewables) and demand (efficiency).",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "hist": {
+   "topic": "Depth study essay: was the Weimar Republic doomed from the start?",
+   "questions": [
+    {
+     "id": "r1xhz5sm15n4gv7",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Article 48 of the Weimar Constitution allowed:",
+     "options": [
+      "the President to rule by decree in an emergency",
+      "the Chancellor to dissolve the army",
+      "states to leave Germany",
+      "women to vote for the first time"
+     ],
+     "answer": "the President to rule by decree in an emergency",
+     "accept": [],
+     "hint": "Think about emergency powers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fst3fi1ls831q",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Why did proportional representation weaken the Weimar Republic?",
+     "options": [
+      "It led to many small parties and unstable coalitions",
+      "It banned all political parties",
+      "It gave all power to one party",
+      "It stopped elections from taking place"
+     ],
+     "answer": "It led to many small parties and unstable coalitions",
+     "accept": [],
+     "hint": "Consider how governments were formed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1aqw3t07owclo",
+     "subject": "hist",
+     "type": "num",
+     "q": "In which year was the Treaty of Versailles signed?",
+     "options": [],
+     "answer": "1919",
+     "accept": [],
+     "hint": "It was signed the year after the war ended.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riazmcxli544z",
+     "subject": "hist",
+     "type": "short",
+     "q": "What name was given to the myth that Germany's army had been betrayed by politicians in 1918?",
+     "options": [],
+     "answer": "stab in the back",
+     "accept": [
+      "stab-in-the-back myth",
+      "the stab in the back",
+      "stab in the back myth"
+     ],
+     "hint": "German: Dolchstoss.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r176jh8asr0dee",
+     "subject": "hist",
+     "type": "num",
+     "q": "In which year did hyperinflation reach its peak in Germany?",
+     "options": [],
+     "answer": "1923",
+     "accept": [],
+     "hint": "It was the same year as the occupation of the Ruhr.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2wtzt38ry5lj",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Which countries occupied the Ruhr in 1923?",
+     "options": [
+      "France and Belgium",
+      "Britain and the USA",
+      "Italy and Austria",
+      "Poland and Russia"
+     ],
+     "answer": "France and Belgium",
+     "accept": [],
+     "hint": "They wanted reparations paid in goods.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r145h72f9vtit",
+     "subject": "hist",
+     "type": "short",
+     "q": "What was the name of the temporary currency introduced in 1923 to end hyperinflation?",
+     "options": [],
+     "answer": "Rentenmark",
+     "accept": [
+      "the Rentenmark"
+     ],
+     "hint": "It was backed by land and industry.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sn8nw0p2g0df",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What did the Dawes Plan of 1924 provide?",
+     "options": [
+      "American loans and a new reparations schedule",
+      "Germany's entry into the League of Nations",
+      "The end of the Weimar Constitution",
+      "The return of German colonies"
+     ],
+     "answer": "American loans and a new reparations schedule",
+     "accept": [],
+     "hint": "Think about where the money came from.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rimwlytsu83hk",
+     "subject": "hist",
+     "type": "mc",
+     "q": "The Locarno Treaties (1925) mainly:",
+     "options": [
+      "confirmed Germany's western borders",
+      "cancelled all reparations",
+      "united Germany and Austria",
+      "created the Weimar Constitution"
+     ],
+     "answer": "confirmed Germany's western borders",
+     "accept": [],
+     "hint": "They improved relations with France and Belgium.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1am2d8h1dkeha",
+     "subject": "hist",
+     "type": "num",
+     "q": "In which year did Germany join the League of Nations?",
+     "options": [],
+     "answer": "1926",
+     "accept": [],
+     "hint": "It was the year after Locarno.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16xsikl15doh6m",
+     "subject": "hist",
+     "type": "mc",
+     "q": "What did the Young Plan (1929) do?",
+     "options": [
+      "Reduced the total reparations Germany had to pay",
+      "Increased reparations",
+      "Ended all American loans immediately",
+      "Abolished the Reichstag"
+     ],
+     "answer": "Reduced the total reparations Germany had to pay",
+     "accept": [],
+     "hint": "It followed the Dawes Plan.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rldcwwo5gle7p",
+     "subject": "hist",
+     "type": "mc",
+     "q": "Why did the Wall Street Crash of 1929 hit Germany so hard?",
+     "options": [
+      "Its recovery depended on American loans",
+      "It had no industry",
+      "It had already left the League of Nations",
+      "It used the Rentenmark"
+     ],
+     "answer": "Its recovery depended on American loans",
+     "accept": [],
+     "hint": "Think about the Dawes Plan.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vje45e19px5y9",
+     "subject": "hist",
+     "type": "mc",
+     "q": "The Spartacist Uprising of 1919 was an attempt to seize power by:",
+     "options": [
+      "the extreme left (communists)",
+      "the extreme right",
+      "the army",
+      "the French"
+     ],
+     "answer": "the extreme left (communists)",
+     "accept": [],
+     "hint": "They wanted a revolution like Russia's.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tbtc841ch25q5",
+     "subject": "hist",
+     "type": "mc",
+     "q": "The Kapp Putsch of 1920 was an attempt to seize power by:",
+     "options": [
+      "the extreme right, supported by Freikorps",
+      "communist workers",
+      "the Social Democrats",
+      "the League of Nations"
+     ],
+     "answer": "the extreme right, supported by Freikorps",
+     "accept": [],
+     "hint": "It was defeated by a general strike.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8p0hr64t6poq",
+     "subject": "hist",
+     "type": "open",
+     "q": "'The Weimar Republic was doomed from the start.' Write a paragraph giving one argument for and one against this view, then a short judgement.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh constitutional weaknesses against the recovery of 1924–1929.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17umel11oci19o",
+     "subject": "hist",
+     "type": "open",
+     "q": "Explain one way Stresemann's policies strengthened the Weimar Republic.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the economy or foreign relations.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math": {
+   "topic": "Sketching quadratic graphs: roots, intercepts and turning points",
+   "questions": [
+    {
+     "id": "r1r4asj2k1zv9x",
+     "subject": "math",
+     "type": "short",
+     "q": "Write down the coordinates of the turning point of y = (x − 3)² + 2.",
+     "options": [],
+     "answer": "(3, 2)",
+     "accept": [
+      "(3,2)",
+      "3, 2"
+     ],
+     "hint": "Compare with y = (x − a)² + b.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1trnalsyv7k36",
+     "subject": "math",
+     "type": "num",
+     "q": "Write down the y-intercept of y = x² − 6x + 5.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Substitute x = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nlz3va15u09g",
+     "subject": "math",
+     "type": "short",
+     "q": "Find the roots of x² − 6x + 5 = 0.",
+     "options": [],
+     "answer": "x = 1 and x = 5",
+     "accept": [
+      "1 and 5",
+      "x=1, x=5",
+      "1, 5",
+      "5 and 1"
+     ],
+     "hint": "Factorise into two brackets.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oea92u8l4vf8",
+     "subject": "math",
+     "type": "short",
+     "q": "Write down the equation of the line of symmetry of y = x² − 6x + 5.",
+     "options": [],
+     "answer": "x = 3",
+     "accept": [
+      "x=3"
+     ],
+     "hint": "It is halfway between the roots.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "reahbzo18iiimw",
+     "subject": "math",
+     "type": "mc",
+     "q": "Write x² + 8x + 10 in the form (x + a)² + b.",
+     "options": [
+      "(x + 4)² − 6",
+      "(x + 4)² + 10",
+      "(x + 8)² − 54",
+      "(x + 4)² + 6"
+     ],
+     "answer": "(x + 4)² − 6",
+     "accept": [],
+     "hint": "Halve the coefficient of x, then subtract its square.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1q92rp5slgc19",
+     "subject": "math",
+     "type": "short",
+     "q": "Write down the coordinates of the turning point of y = x² + 8x + 10.",
+     "options": [],
+     "answer": "(−4, −6)",
+     "accept": [
+      "(-4, -6)",
+      "(-4,-6)"
+     ],
+     "hint": "Complete the square first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l9zofm2cly1e",
+     "subject": "math",
+     "type": "mc",
+     "q": "Is the turning point of y = −(x − 2)² + 7 a maximum or a minimum?",
+     "options": [
+      "maximum",
+      "minimum",
+      "neither",
+      "both"
+     ],
+     "answer": "maximum",
+     "accept": [],
+     "hint": "Look at the sign in front of the bracket.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y1kexgrlrn09",
+     "subject": "math",
+     "type": "num",
+     "q": "What is the maximum value of y = −(x − 2)² + 7?",
+     "options": [],
+     "answer": "7",
+     "accept": [],
+     "hint": "The squared term can never make y bigger.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yjaashr8q8wo",
+     "subject": "math",
+     "type": "mc",
+     "q": "How many times does y = x² + 4x + 5 cross the x-axis?",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "0",
+     "accept": [],
+     "hint": "Work out the discriminant b² − 4ac.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bw50sr736u5q",
+     "subject": "math",
+     "type": "short",
+     "q": "Write down the coordinates of the turning point of y = 2x² − 8x + 3.",
+     "options": [],
+     "answer": "(2, −5)",
+     "accept": [
+      "(2, -5)",
+      "(2,-5)"
+     ],
+     "hint": "Take out the factor of 2 first, then complete the square.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri5ecvmduvjcn",
+     "subject": "math",
+     "type": "num",
+     "q": "y = (x + 2)(x − 4). Find the x-coordinate of the turning point.",
+     "options": [],
+     "answer": "1",
+     "accept": [],
+     "hint": "Find the midpoint of the roots.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g1jv6u1668g7y",
+     "subject": "math",
+     "type": "num",
+     "q": "y = (x + 2)(x − 4). Find the minimum value of y.",
+     "options": [],
+     "answer": "-9",
+     "accept": [],
+     "hint": "Substitute the x-coordinate of the turning point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rufo53kld389o",
+     "subject": "math",
+     "type": "num",
+     "q": "y = (x + 2)(x − 4). Find the y-intercept.",
+     "options": [],
+     "answer": "-8",
+     "accept": [],
+     "hint": "Substitute x = 0.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1utc2ed15n2fec",
+     "subject": "math",
+     "type": "mc",
+     "q": "What is the shape of the graph of y = −x² + 3x + 1?",
+     "options": [
+      "An n-shaped (upside-down) parabola",
+      "A u-shaped parabola",
+      "A straight line",
+      "A circle"
+     ],
+     "answer": "An n-shaped (upside-down) parabola",
+     "accept": [],
+     "hint": "Look at the coefficient of x².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pl8iu2346owl",
+     "subject": "math",
+     "type": "mc",
+     "q": "A quadratic has turning point (3, −4) and the coefficient of x² is 1. Which equation is it?",
+     "options": [
+      "y = x² − 6x + 5",
+      "y = x² + 6x + 5",
+      "y = x² − 6x − 4",
+      "y = x² − 3x − 4"
+     ],
+     "answer": "y = x² − 6x + 5",
+     "accept": [],
+     "hint": "Start from (x − 3)² − 4 and expand.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1op7syv15rz3ny",
+     "subject": "math",
+     "type": "open",
+     "q": "Describe how you would sketch y = x² − 2x − 8, stating the roots, y-intercept and turning point.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Factorise, substitute x = 0 and use symmetry.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys": {
+   "topic": "Half-life",
+   "questions": [
+    {
+     "id": "r1u4ejwl16hdwxp",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What is the half-life of a radioactive isotope?",
+     "options": [
+      "The time taken for half the unstable nuclei in a sample to decay",
+      "Half the time it takes for all nuclei to decay",
+      "The time for the mass of the sample to double",
+      "The time for an atom to lose half its electrons"
+     ],
+     "answer": "The time taken for half the unstable nuclei in a sample to decay",
+     "accept": [],
+     "hint": "It is also the time for the count rate to halve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrx7wjl1drmd7f",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Atoms of the same element with different numbers of neutrons are called:",
+     "options": [
+      "isotopes",
+      "ions",
+      "isomers",
+      "molecules"
+     ],
+     "answer": "isotopes",
+     "accept": [],
+     "hint": "They have the same number of protons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9rudlbbkz7it",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Radioactive decay is described as random. This means:",
+     "options": [
+      "you cannot predict when a particular nucleus will decay",
+      "all nuclei decay at the same moment",
+      "decay only happens when heated",
+      "decay can be stopped"
+     ],
+     "answer": "you cannot predict when a particular nucleus will decay",
+     "accept": [],
+     "hint": "Think about one nucleus versus many.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14shwo31u6zk2d",
+     "subject": "phys",
+     "type": "num",
+     "q": "A sample has a count rate of 800 counts per second. Its half-life is 2 hours. What is the count rate after 6 hours (counts per second)?",
+     "options": [],
+     "answer": "100",
+     "accept": [],
+     "hint": "How many half-lives fit into 6 hours?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwtku1nm9upfk",
+     "subject": "phys",
+     "type": "num",
+     "q": "The count rate of a source falls from 640 to 80 counts per minute in 12 days. What is its half-life in days?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Count how many times it halves.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgsybaq1nzjpuu",
+     "subject": "phys",
+     "type": "num",
+     "q": "What fraction of the original nuclei remains after 3 half-lives? Give your answer as a fraction.",
+     "options": [],
+     "answer": "1/8",
+     "accept": [],
+     "hint": "Halve, halve and halve again.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsegtktdkr3j5",
+     "subject": "phys",
+     "type": "num",
+     "q": "A sample contains 64 g of a radioactive isotope with a half-life of 5 years. What mass of the isotope remains after 20 years (g)?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "20 ÷ 5 gives the number of half-lives.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5tewoj1tzl2h",
+     "subject": "phys",
+     "type": "num",
+     "q": "What percentage of a radioactive sample remains after 4 half-lives?",
+     "options": [],
+     "answer": "6.25",
+     "accept": [],
+     "hint": "Each half-life multiplies by 0.5.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtjn1r9abg3ui",
+     "subject": "phys",
+     "type": "num",
+     "q": "An isotope has a half-life of 10 minutes. How long, in minutes, until only 1/16 of it remains?",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "How many halvings give 1/16?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hhvh1p8o9xaw",
+     "subject": "phys",
+     "type": "num",
+     "q": "A detector measures 130 counts per second from a source; background radiation is 30 counts per second. The source's half-life is 1 hour. What will the detector read after 1 hour (counts per second)?",
+     "options": [],
+     "answer": "80",
+     "accept": [],
+     "hint": "Correct for background first, halve, then add background back.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tqgkw4xiuqeu",
+     "subject": "phys",
+     "type": "short",
+     "q": "Name the SI unit of activity, equal to one decay per second.",
+     "options": [],
+     "answer": "becquerel",
+     "accept": [
+      "Bq",
+      "becquerels"
+     ],
+     "hint": "Its symbol is Bq.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ykaoe21qwacg1",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What shape is a graph of count rate against time for a radioactive source?",
+     "options": [
+      "A curve that decreases ever more slowly (exponential decay)",
+      "A straight line going down",
+      "A straight line going up",
+      "A horizontal line"
+     ],
+     "answer": "A curve that decreases ever more slowly (exponential decay)",
+     "accept": [],
+     "hint": "Each equal time interval halves the value.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0xcg4a9h4ij",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why are isotopes used as medical tracers inside the body chosen to have a short half-life?",
+     "options": [
+      "So the patient is not exposed to radiation for long",
+      "So they are cheaper to store for years",
+      "So they stay in the body permanently",
+      "So they emit no radiation"
+     ],
+     "answer": "So the patient is not exposed to radiation for long",
+     "accept": [],
+     "hint": "Think about safety after the scan.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12kuwhd8z9150",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Heating a radioactive sample will:",
+     "options": [
+      "not change its half-life",
+      "halve its half-life",
+      "double its half-life",
+      "stop the decay"
+     ],
+     "answer": "not change its half-life",
+     "accept": [],
+     "hint": "Decay depends on the nucleus, not on temperature.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mhpbg51f2p4bg",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Carbon-14 has a half-life of about 5700 years. Why is it useful for dating ancient wood?",
+     "options": [
+      "Its half-life is long enough to measure ages of thousands of years",
+      "It never decays",
+      "It decays in seconds",
+      "It is only found in rocks"
+     ],
+     "answer": "Its half-life is long enough to measure ages of thousands of years",
+     "accept": [],
+     "hint": "Match the half-life to the age being measured.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d1stv41q4b6fu",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain why scientists cannot predict when one particular nucleus will decay but can still state the half-life of an isotope.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the behaviour of very large numbers of nuclei.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
