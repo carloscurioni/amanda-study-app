@@ -5048,5 +5048,876 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_lit",
+   "level": "",
+   "read_level": "at",
+   "title": "O Júri das Epopeias",
+   "premise": "Num clube de leitura, Iara e Bento recebem duas epopeias árcades, O Uraguai e Caramuru, e precisam defender, num júri literário, qual delas representa melhor o indígena. A cada encontro, descobrem como forma, história e política moldam o olhar dos poetas.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Dois poemas, duas formas",
+     "synopsis": "A professora Lúcia propõe um júri literário: qual epopeia árcade representa melhor o indígena? Iara fica com O Uraguai, Bento com Caramuru, e os dois descobrem que a forma dos poemas já é uma escolha.",
+     "text": "O clube de leitura se reunia às quintas-feiras, numa sala do terceiro andar onde o sol da tarde batia direto nas estantes. Naquela semana, a professora Lúcia chegou com dois livros finos debaixo do braço e um sorriso de quem prepara uma armadilha.\n— Vamos fazer um júri literário — anunciou. — Daqui a seis encontros, cada dupla defende uma tese. A pergunta é: qual das duas epopeias árcades representa melhor o indígena brasileiro?\nEla entregou O Uraguai, de Basílio da Gama, a Iara, e Caramuru, de Santa Rita Durão, a Bento. Os dois se entreolharam. Iara gostava de poesia; Bento gostava de discutir. A combinação prometia.\n— Antes de falar do conteúdo — continuou a professora —, quero que vocês leiam em voz alta um trecho de cada um e me digam o que percebem no som.\nBento abriu o Caramuru numa página qualquer e leu uma estrofe. Leu de novo, mais devagar, marcando o fim dos versos com o dedo.\n— Rima — disse. — E tem um padrão. As seis primeiras linhas alternam, e as duas últimas rimam entre si. São oito versos por estrofe.\n— Oitava rima — confirmou Lúcia. — Esquema ABABABCC. Alguém lembra de outro poema escrito assim?\n— Os Lusíadas — respondeu Iara, sem hesitar. — Dez cantos, oitava rima, versos de dez sílabas.\n— E o Caramuru também tem dez cantos — completou Bento, folheando até o fim. — Parece que o autor quis imitar o modelo de propósito.\nEntão foi a vez de Iara. Ela leu um trecho do O Uraguai e franziu a testa. Leu outro. Nenhuma palavra no fim do verso combinava com a seguinte.\n— Aqui não tem rima nenhuma. E também não tem estrofes, é um texto corrido, verso atrás de verso. Mas a música continua lá... cada verso tem o mesmo tamanho.\n— Decassílabos brancos — explicou a professora. — Versos de dez sílabas sem rima. E repare: são só cinco cantos.\nBento cruzou os braços.\n— Então o meu é o épico de verdade, e o dela é uma versão resumida.\n— Ou o dela é o que teve coragem de mudar — rebateu Iara.\nA professora riu e escreveu no quadro duas colunas. De um lado, “Caramuru: tradição, modelo camoniano”. Do outro, “O Uraguai: ruptura com o modelo”.\n— Guardem isso — disse. — A forma de um poema nunca é neutra. Quem segue o modelo à risca está dizendo uma coisa; quem o quebra está dizendo outra. Mas cuidado: inovar na forma não significa, automaticamente, pensar de um jeito novo sobre o mundo.\nIara anotou a frase no caderno e sublinhou duas vezes. Bento fingiu não se importar, mas também anotou.\nQuando o sinal tocou, a professora distribuiu a tarefa da semana seguinte.\n— Iara, você vai nos contar que guerra é essa que O Uraguai narra. E todos vão prestar atenção num detalhe: quem fala com mais dignidade no poema.\nNa saída, Bento alcançou Iara no corredor.\n— Aposto que no fim os dois poemas dizem a mesma coisa — provocou.\n— Aposto que não — respondeu ela. E os dois apertaram as mãos, selando a primeira aposta do júri.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, em que dia da semana o clube de leitura se reunia?",
+       "options": [
+        "Às quintas-feiras",
+        "Às segundas-feiras",
+        "Aos sábados",
+        "Às sextas-feiras"
+       ],
+       "answer": "Às quintas-feiras",
+       "accept": [],
+       "hint": "Veja a primeira frase.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual epopeia Bento recebe para defender?",
+       "options": [],
+       "answer": "Caramuru",
+       "accept": [
+        "O Caramuru"
+       ],
+       "hint": "A professora entrega um livro a cada um.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o esquema de rimas da oitava rima?",
+       "options": [
+        "ABABABCC",
+        "AABBCCDD",
+        "ABBAABBA",
+        "ABCABCDD"
+       ],
+       "answer": "ABABABCC",
+       "accept": [],
+       "hint": "Seis versos alternados e dois finais rimando entre si.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, quantos cantos tem O Uraguai?",
+       "options": [
+        "Cinco",
+        "Dez",
+        "Sete",
+        "Doze"
+       ],
+       "answer": "Cinco",
+       "accept": [],
+       "hint": "A professora diz o número logo depois de explicar os decassílabos brancos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, como se chamam os versos de dez sílabas sem rima?",
+       "options": [],
+       "answer": "Decassílabos brancos",
+       "accept": [
+        "versos brancos",
+        "decassílabo branco"
+       ],
+       "hint": "É o termo que a professora usa para o poema de Iara.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que poema serve de modelo para a forma do Caramuru?",
+       "options": [
+        "Os Lusíadas",
+        "A Ilíada",
+        "Marília de Dirceu",
+        "O Uraguai"
+       ],
+       "answer": "Os Lusíadas",
+       "accept": [],
+       "hint": "Iara lembra dele rapidamente.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora quer dizer com “inovar na forma não significa, automaticamente, pensar de um jeito novo”?",
+       "options": [
+        "Que um poema pode mudar a estrutura e ainda repetir ideias antigas",
+        "Que só os poemas rimados têm ideias novas",
+        "Que a forma de um poema não tem nenhuma importância",
+        "Que Basílio da Gama copiou Santa Rita Durão"
+       ],
+       "answer": "Que um poema pode mudar a estrutura e ainda repetir ideias antigas",
+       "accept": [],
+       "hint": "Pense na diferença entre a forma e as ideias de um texto.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que um poeta do século XVIII escolheria seguir o modelo de Os Lusíadas, em vez de criar uma forma nova?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em prestígio, tradição e no público leitor da época.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: A guerra nas missões",
+     "synopsis": "Iara apresenta o contexto histórico de O Uraguai e lê o encontro entre o general e os chefes Cacambo e Sepé. O clube percebe que os indígenas falam como heróis, mas são os derrotados.",
+     "text": "Iara chegou ao segundo encontro com um mapa desenhado à mão numa cartolina. No canto inferior, perto do Rio Uruguai, havia sete pontinhos vermelhos.\n— Estes são os Sete Povos das Missões — começou. — Aldeias guaranis organizadas por padres jesuítas, onde hoje fica o Rio Grande do Sul. Em 1750, Portugal e Espanha assinaram o Tratado de Madri e resolveram trocar territórios: Portugal entregava a Colônia do Sacramento e recebia a região dos Sete Povos.\n— E os guaranis? — perguntou Bento.\n— Esse é o problema. Ninguém perguntou nada a eles. Eles teriam de abandonar as terras, as plantações, as igrejas que ajudaram a construir. Muitos se recusaram. Entre 1754 e 1756, um exército português e espanhol marchou contra as missões. Foi a Guerra Guaranítica.\nA professora Lúcia acrescentou que o poema de Basílio da Gama, publicado em 1769, narra justamente essa expedição.\nIara então abriu o livro no segundo canto.\n— Esta é a minha parte preferida. Antes da batalha, os chefes indígenas Cacambo e Sepé vão até a margem do rio conversar com o general que comanda o exército.\nEla leu devagar. Cacambo falava com calma e firmeza, pedia que os europeus deixassem os guaranis em paz, lembrava que aquelas terras eram cultivadas por eles. Sepé era mais duro: dizia que não entregaria o que pertencia ao seu povo.\n— Reparem em como eles falam — disse Iara. — Não são selvagens gritando. Usam argumentos, têm orgulho, parecem heróis gregos diante das muralhas. O poeta dá a eles as falas mais bonitas da cena.\nBento folheou o próprio exemplar, que pegara emprestado na biblioteca.\n— Bonito, mas me diz uma coisa: quem vence a batalha?\nIara suspirou.\n— O exército europeu. Sepé morre lutando. Os guaranis têm arcos e flechas; do outro lado há canhões e cavalaria.\n— Então o poema admira os indígenas... e mesmo assim conta a vitória de quem os derrotou — observou Bento, mais pensativo do que provocador.\nA professora pediu que guardassem aquela tensão.\n— Na literatura, chamamos isso de ambiguidade. O texto pode sentir compaixão pelo vencido e, ao mesmo tempo, celebrar o vencedor. Para entender por que, vocês precisam perguntar: para quem esse poema foi escrito? Quem o autor queria agradar?\nUma colega do fundo da sala, Rafaela, levantou a mão.\n— E se o vilão da história não for nem o general, nem os guaranis?\nA professora sorriu de um jeito misterioso.\n— Excelente pergunta, Rafaela. Guardem-na para a semana que vem. Iara, leia os cantos três e quatro. Vocês vão conhecer o verdadeiro vilão de O Uraguai.\nNa saída, Iara enrolou o mapa com cuidado. Pela primeira vez, percebeu que aqueles sete pontinhos vermelhos eram lugares onde pessoas de verdade tinham morado, rezado e resistido. O poema era bonito; a história por trás dele era triste. E ela não sabia ainda como juntar as duas coisas na sua defesa.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Iara traz para a apresentação?",
+       "options": [
+        "Um mapa desenhado à mão numa cartolina",
+        "Uma maquete das missões",
+        "Um vídeo sobre a guerra",
+        "Uma pintura antiga"
+       ],
+       "answer": "Um mapa desenhado à mão numa cartolina",
+       "accept": [],
+       "hint": "Veja o início do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, em que ano foi assinado o Tratado de Madri?",
+       "options": [],
+       "answer": "1750",
+       "accept": [],
+       "hint": "Iara diz a data ao explicar a troca de territórios.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Portugal entregava em troca dos Sete Povos?",
+       "options": [
+        "A Colônia do Sacramento",
+        "O Rio de Janeiro",
+        "A Bahia",
+        "O Maranhão"
+       ],
+       "answer": "A Colônia do Sacramento",
+       "accept": [],
+       "hint": "É um território citado por Iara na troca.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da guerra contra as missões entre 1754 e 1756?",
+       "options": [],
+       "answer": "Guerra Guaranítica",
+       "accept": [],
+       "hint": "O nome vem do povo indígena das missões.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde acontece o encontro entre os chefes indígenas e o general?",
+       "options": [
+        "Na margem do rio",
+        "Dentro da igreja da missão",
+        "No palácio do governador",
+        "Num navio"
+       ],
+       "answer": "Na margem do rio",
+       "accept": [],
+       "hint": "Iara diz para onde Cacambo e Sepé vão antes da batalha.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Iara compara Cacambo e Sepé a heróis gregos?",
+       "options": [
+        "Porque falam com argumentos, orgulho e dignidade",
+        "Porque usam armaduras de metal",
+        "Porque vencem todas as batalhas",
+        "Porque viajam pelo mar"
+       ],
+       "answer": "Porque falam com argumentos, orgulho e dignidade",
+       "accept": [],
+       "hint": "Ela comenta a maneira como eles falam.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é a ambiguidade que a professora aponta no poema?",
+       "options": [
+        "Sentir compaixão pelos vencidos e celebrar os vencedores",
+        "Ter rima em alguns cantos e não em outros",
+        "Ser escrito em português e espanhol",
+        "Contar a guerra fora da ordem cronológica"
+       ],
+       "answer": "Sentir compaixão pelos vencidos e celebrar os vencedores",
+       "accept": [],
+       "hint": "Pense no comentário de Bento sobre quem vence a batalha.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Iara fica dividida entre a beleza do poema e a tristeza da história?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense na diferença entre admirar um texto e conhecer os fatos por trás dele.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: O vilão de batina",
+     "synopsis": "Iara lê os episódios de Cacambo e Lindoia e descobre que o vilão do poema é o padre Balda. A professora mostra como a obra serve à política do governo português contra os jesuítas.",
+     "text": "Quando o clube voltou a se reunir, Iara estava agitada. Tinha lido os cantos três e quatro duas vezes e cheio as margens do caderno de pontos de exclamação.\n— Vocês não vão acreditar — começou. — Cacambo, depois da batalha, atravessa o rio a nado, de noite, e põe fogo no acampamento inimigo. É uma cena de aventura! Mas, quando volta para a missão, em vez de ser recebido como herói, é preso e morre envenenado.\n— Pelos portugueses? — perguntou Bento.\n— Não. Pelo padre Balda, o jesuíta que manda na missão. Ele queria tirar Cacambo do caminho para colocar no lugar dele um protegido, Baldetta, e casá-lo com Lindoia, a esposa de Cacambo.\nRafaela, a colega do fundo, bateu na mesa.\n— Eu sabia! O vilão não é nem o general nem os guaranis.\nIara contou então o episódio mais famoso do poema. Lindoia, sozinha e cheia de tristeza depois da morte do marido, é encontrada num bosque, já sem vida, com uma serpente enrolada junto ao seu corpo. A cena é descrita com tanta delicadeza que um verso ficou célebre: “Tanto era bela no seu rosto a morte!”\nA sala ficou em silêncio por alguns segundos.\n— É triste e é lindo ao mesmo tempo — disse Iara, baixinho. — Lindoia é a personagem mais lírica do livro. O poema quase para a guerra para olhar para ela.\nA professora Lúcia deixou o silêncio terminar e foi até o quadro.\n— Agora vamos ler isso com olhos de historiador. Em 1759, poucos anos antes da publicação do poema, o governo português expulsou os jesuítas de Portugal e de todas as suas colônias. Os padres foram acusados de criar nas missões um poder próprio, de manipular os indígenas e de desafiar a Coroa.\nBento fez a conta nos dedos.\n— Então o poema sai dez anos depois da expulsão... e o vilão é um jesuíta. Não parece coincidência.\n— Não é — confirmou a professora. — O Uraguai tem um propósito político claro: culpar os jesuítas pela guerra. Os guaranis aparecem como pessoas nobres, mas enganadas. Os portugueses aparecem como soldados que só cumprem o dever. E todo o mal se concentra numa batina.\nIara ficou incomodada.\n— Mas então a dignidade que o poeta dá a Cacambo e a Lindoia é só um truque?\n— Não diria truque — respondeu Lúcia. — A compaixão pode ser sincera. Mas repare no papel que eles ocupam: são vítimas. Quem decide o destino deles são sempre outros, ou o padre, ou o exército. Eles quase nunca agem por conta própria até o fim.\nBento, que até então só provocava, pareceu ter uma ideia.\n— E se no Caramuru for ao contrário? E se lá o padre for o herói?\n— Leia e descubra — disse a professora. — Semana que vem é a sua vez. E prepare-se para um herói português que ganha um apelido muito barulhento.\nIara guardou o caderno devagar. Continuava achando Lindoia a personagem mais bonita que já tinha lido. Mas agora sabia que até a beleza de um poema pode estar a serviço de alguém.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Cacambo faz no acampamento inimigo?",
+       "options": [
+        "Põe fogo nele",
+        "Rouba os cavalos",
+        "Negocia a paz",
+        "Liberta prisioneiros"
+       ],
+       "answer": "Põe fogo nele",
+       "accept": [],
+       "hint": "Ele atravessa o rio a nado, de noite.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do padre jesuíta que manda na missão?",
+       "options": [],
+       "answer": "Balda",
+       "accept": [
+        "padre Balda"
+       ],
+       "hint": "É o vilão do poema, segundo Iara.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, quem é a esposa de Cacambo?",
+       "options": [],
+       "answer": "Lindoia",
+       "accept": [],
+       "hint": "É a personagem mais lírica do livro, segundo Iara.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual verso do poema Iara diz que ficou célebre?",
+       "options": [
+        "“Tanto era bela no seu rosto a morte!”",
+        "“As armas e os barões assinalados”",
+        "“Minha terra tem palmeiras”",
+        "“Amigo Lisardo, escuta o que se passa”"
+       ],
+       "answer": "“Tanto era bela no seu rosto a morte!”",
+       "accept": [],
+       "hint": "O verso fala da cena de Lindoia.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, em que ano o governo português expulsou os jesuítas?",
+       "options": [
+        "1759",
+        "1750",
+        "1769",
+        "1781"
+       ],
+       "answer": "1759",
+       "accept": [],
+       "hint": "A professora diz que foi poucos anos antes da publicação do poema.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o propósito político de O Uraguai, segundo a professora?",
+       "options": [
+        "Culpar os jesuítas pela guerra",
+        "Defender a independência do Brasil",
+        "Criticar o exército português",
+        "Elogiar o Tratado de Madri como injusto"
+       ],
+       "answer": "Culpar os jesuítas pela guerra",
+       "accept": [],
+       "hint": "Pense em quem é o vilão do poema.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora diz que Cacambo e Lindoia ocupam o papel de vítimas?",
+       "options": [
+        "Porque outros decidem o destino deles",
+        "Porque são covardes",
+        "Porque traem o próprio povo",
+        "Porque fogem da guerra"
+       ],
+       "answer": "Porque outros decidem o destino deles",
+       "accept": [],
+       "hint": "Ela fala de quem decide o que acontece com eles.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Iara diz que “até a beleza de um poema pode estar a serviço de alguém”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Relacione a cena de Lindoia com o propósito político do poema.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O filho do trovão",
+     "synopsis": "Bento apresenta Caramuru: o náufrago Diogo Álvares chega à Bahia e ganha seu apelido ao disparar uma arma de fogo. Iara repara que, neste poema, o herói é europeu e os indígenas assistem.",
+     "text": "Bento entrou na sala segurando o Caramuru como quem segura um troféu.\n— Preparem-se para um épico de verdade — anunciou, imitando a voz de um locutor. — Dez cantos, oitava rima e um herói que sobrevive a um naufrágio!\nA professora Lúcia pediu que ele começasse pelo subtítulo. Bento leu: “Poema épico do descobrimento da Bahia”. Contou que o autor era um frade, que publicou o livro em 1781, e que a história se passa no início do século XVI, bem antes da guerra das missões.\n— O herói é Diogo Álvares, um português cujo navio naufraga na costa da Bahia. Ele chega à praia quase morto e é encontrado pelos tupinambás. No começo, corre perigo. Mas então acontece a cena que dá nome ao livro.\nBento fez uma pausa dramática.\n— Diogo pega uma espingarda que salvou do naufrágio e dispara. O estrondo assusta todo mundo, um pássaro cai do céu, e os indígenas começam a gritar: “Caramuru! Caramuru!” O poema explica que o nome quer dizer “filho do trovão”.\n— Na verdade — interrompeu Rafaela, que tinha pesquisado —, alguns estudiosos dizem que a palavra tupi tem outro sentido, o nome de um peixe parecido com uma enguia.\n— Pode ser — admitiu Bento —, mas no poema é “filho do trovão”, e é isso que importa para a nossa análise.\nA professora concordou: dentro da obra, o significado escolhido pelo autor diz muito. Um homem que vira “filho do trovão” por causa de uma arma de fogo é um homem que conquista respeito pela técnica europeia.\nIara, que tinha ficado quieta, levantou a mão.\n— Posso comentar uma coisa? No meu poema, os indígenas falavam, discutiam com o general, eram personagens com voz. Aqui, pelo que você leu, eles aparecem quase como uma plateia assustada. Quem age é sempre o Diogo.\nBento abriu a boca para responder e fechou de novo. Folheou o livro.\n— É... o herói é ele. E tem outra coisa. Há trechos em que o poema descreve rituais de antropofagia de outros grupos como pura barbárie. Os indígenas que aceitam Diogo são tratados como bons; os que resistem, como selvagens.\n— E por que você acha que é assim? — perguntou a professora.\nBento pensou.\n— Porque o autor é frade. Ele quer mostrar que a chegada dos portugueses trouxe a fé cristã e a “civilização”. O Diogo é quase um missionário com espingarda.\nIara não resistiu.\n— Lembra quando você perguntou se no Caramuru o padre seria o herói? De certa forma, é isso: o herói é o projeto religioso.\nA professora escreveu no quadro: “O Uraguai: vilão jesuíta. Caramuru: herói da catequese”.\n— Vejam como dois poemas da mesma época podem olhar para a Igreja de maneiras opostas — disse. — Um serve a um governo que expulsou os jesuítas; o outro defende a missão religiosa da colonização.\nBento sentou-se, menos triunfante do que tinha entrado, mas mais interessado.\n— Ainda acho que meu poema é mais bem escrito — resmungou.\n— Talvez — respondeu Lúcia. — Mas na semana que vem quero falar das mulheres do Caramuru. Leia com atenção os cantos de Paraguaçu e de Moema.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o subtítulo do Caramuru?",
+       "options": [
+        "Poema épico do descobrimento da Bahia",
+        "Poema da guerra das missões",
+        "Cartas de um português no Brasil",
+        "Canto da conquista do Rio de Janeiro"
+       ],
+       "answer": "Poema épico do descobrimento da Bahia",
+       "accept": [],
+       "hint": "Bento lê o subtítulo a pedido da professora.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, em que ano o Caramuru foi publicado?",
+       "options": [],
+       "answer": "1781",
+       "accept": [],
+       "hint": "Bento diz a data ao apresentar o autor.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do herói português do Caramuru?",
+       "options": [],
+       "answer": "Diogo Álvares",
+       "accept": [
+        "Diogo"
+       ],
+       "hint": "Ele sobrevive a um naufrágio.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como Diogo ganha o apelido de Caramuru?",
+       "options": [
+        "Disparando uma espingarda",
+        "Vencendo uma luta corpo a corpo",
+        "Curando um chefe doente",
+        "Construindo um barco"
+       ],
+       "answer": "Disparando uma espingarda",
+       "accept": [],
+       "hint": "O estrondo assusta todo mundo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que o poema diz que significa “Caramuru”?",
+       "options": [
+        "Filho do trovão",
+        "Homem do mar",
+        "Guerreiro branco",
+        "Senhor da praia"
+       ],
+       "answer": "Filho do trovão",
+       "accept": [],
+       "hint": "Bento cita a explicação dada pelo próprio poema.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Iara percebe sobre os indígenas no Caramuru?",
+       "options": [
+        "Aparecem quase como uma plateia, sem voz",
+        "Discutem com o herói em pé de igualdade",
+        "São os narradores da história",
+        "Vencem os portugueses"
+       ],
+       "answer": "Aparecem quase como uma plateia, sem voz",
+       "accept": [],
+       "hint": "Ela compara com os personagens que falavam em O Uraguai.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como os dois poemas olham para a Igreja, segundo a professora?",
+       "options": [
+        "De maneiras opostas",
+        "Da mesma forma",
+        "Nenhum dos dois fala da Igreja",
+        "Os dois criticam os missionários"
+       ],
+       "answer": "De maneiras opostas",
+       "accept": [],
+       "hint": "Releia o que ela escreve no quadro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que o autor do Caramuru escolheu explicar o apelido como “filho do trovão”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que esse significado diz sobre a técnica e o poder dos europeus.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: Paraguaçu e Moema",
+     "synopsis": "Bento apresenta as duas personagens femininas do Caramuru. O clube compara o destino de Paraguaçu, que adota a fé e os costumes europeus, com o de Moema, que fica para trás.",
+     "text": "No quinto encontro, Bento começou sem piadas. Tinha passado a semana lendo os cantos das personagens femininas e parecia impressionado.\n— Paraguaçu é filha de um chefe tupinambá — explicou. — Ela se apaixona por Diogo, aprende a língua dele, aceita a fé cristã e é batizada. Os dois se casam e viajam juntos para a França.\n— E como o poema descreve Paraguaçu? — perguntou a professora Lúcia.\nBento procurou o trecho marcado com um papelzinho amarelo.\n— É curioso. Ela é descrita com pele clara, gestos delicados, quase como uma dama europeia. O poeta faz questão de dizer que ela é diferente das outras indígenas.\nIara anotou rápido.\n— Então a heroína indígena é premiada justamente por se parecer com uma europeia e por aceitar a religião dele.\n— Exatamente o que eu pensei — disse Bento, surpreendendo a todos ao concordar com ela. — Mas esperem, porque o episódio mais famoso é o de Moema.\nEle contou que várias jovens indígenas também amavam Diogo. Quando o navio parte para a Europa levando o casal, elas se lançam ao mar e nadam atrás da embarcação. Moema é a que vai mais longe. Nada até perder as forças, grita o nome de Diogo, acusa-o de ingratidão e, por fim, desaparece entre as ondas.\nA sala ficou quieta, como tinha ficado com Lindoia duas semanas antes.\n— Lindoia e Moema — disse Rafaela. — As duas morrem por amor e de tristeza. As duas são as cenas mais bonitas de cada poema.\n— E as duas são mulheres indígenas que ficam fora do “final feliz” europeu — completou Iara. — Paraguaçu, que se converte e vai embora com o português, sobrevive. Moema, que fica para trás, morre.\nA professora pediu que pensassem no que essas cenas faziam no poema.\n— Na epopeia, há momentos líricos que interrompem a narrativa da conquista. São pausas de emoção. Mas reparem: o lamento de Moema é uma das poucas vezes em que uma personagem indígena acusa diretamente o herói. Ela fala em ingratidão.\nBento releu o trecho em silêncio.\n— É verdade. Por alguns versos, Diogo parece menos herói. Mas o poema logo segue em frente, e a viagem continua como se nada tivesse acontecido.\n— O texto deixa escapar uma crítica e depois a abafa — observou Iara. — Igual ao meu, que tem compaixão pelos guaranis, mas celebra quem os derrotou.\nLúcia sorriu, satisfeita com a conexão.\n— Isso tem nome em análise literária: tensão interna do texto. Nenhuma obra é totalmente coerente. Às vezes as cenas mais fortes dizem algo que a ideologia do autor não controla.\nNo fim da aula, ela pediu que as duplas trouxessem, para o próximo encontro, uma tabela comparando os dois poemas em quatro pontos: forma, papel do indígena, papel da Igreja e propósito do autor.\nIara e Bento saíram juntos pela primeira vez sem discutir. No portão, Bento comentou:\n— Sabe que eu estou começando a achar que perdi a aposta?\n— Ainda não — respondeu Iara. — Falta a tabela.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, de quem Paraguaçu é filha?",
+       "options": [
+        "De um chefe tupinambá",
+        "De um capitão português",
+        "De um padre jesuíta",
+        "De um comerciante francês"
+       ],
+       "answer": "De um chefe tupinambá",
+       "accept": [],
+       "hint": "Bento explica isso logo no começo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, para onde Diogo e Paraguaçu viajam?",
+       "options": [
+        "Para a França",
+        "Para Portugal",
+        "Para a Espanha",
+        "Para a Itália"
+       ],
+       "answer": "Para a França",
+       "accept": [],
+       "hint": "O navio leva o casal à Europa.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como o poema descreve Paraguaçu?",
+       "options": [
+        "Com pele clara e gestos delicados, como uma dama europeia",
+        "Como uma guerreira feroz",
+        "Como uma feiticeira poderosa",
+        "Como uma criança assustada"
+       ],
+       "answer": "Com pele clara e gestos delicados, como uma dama europeia",
+       "accept": [],
+       "hint": "Bento lê o trecho marcado com um papel amarelo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual jovem indígena nada atrás do navio até desaparecer nas ondas?",
+       "options": [],
+       "answer": "Moema",
+       "accept": [],
+       "hint": "É o episódio mais famoso, segundo Bento.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, do que Moema acusa Diogo?",
+       "options": [
+        "De ingratidão",
+        "De covardia",
+        "De mentira sobre seu nome",
+        "De roubo"
+       ],
+       "answer": "De ingratidão",
+       "accept": [],
+       "hint": "A professora destaca essa palavra.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Rafaela percebe em comum entre Lindoia e Moema?",
+       "options": [
+        "As duas morrem por amor e tristeza e são as cenas mais bonitas",
+        "As duas se casam com portugueses",
+        "As duas viajam para a Europa",
+        "As duas são vilãs da história"
+       ],
+       "answer": "As duas morrem por amor e tristeza e são as cenas mais bonitas",
+       "accept": [],
+       "hint": "Ela compara os dois poemas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a professora chama de “tensão interna do texto”?",
+       "options": [
+        "Cenas que dizem algo que a ideologia do autor não controla",
+        "Erros de rima no poema",
+        "A divisão do livro em cantos",
+        "O uso de palavras indígenas"
+       ],
+       "answer": "Cenas que dizem algo que a ideologia do autor não controla",
+       "accept": [],
+       "hint": "Ela diz que nenhuma obra é totalmente coerente.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que o poema faz Paraguaçu sobreviver e Moema morrer?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em quem aceita os costumes europeus e quem fica para trás.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Espelhos tortos",
+     "synopsis": "As duplas montam a tabela comparativa e descobrem que, nos dois poemas, o indígena é idealizado e serve de espelho para debates europeus. Iara e Bento afinam os argumentos para o júri.",
+     "text": "A tabela ocupou o quadro inteiro. Iara e Bento tinham trabalhado nela durante o intervalo, trocando o pincel de mão a cada linha, e agora a turma podia ver os dois poemas lado a lado.\nNa linha da forma, estava escrito: “O Uraguai: cinco cantos, decassílabos brancos, sem estrofes. Caramuru: dez cantos, oitava rima, modelo de Os Lusíadas”.\nNa linha da Igreja: “O Uraguai: jesuíta como vilão. Caramuru: catequese como missão heroica”.\nNa linha do propósito: “O Uraguai: apoiar a política do governo português contra os jesuítas. Caramuru: exaltar a colonização e a fé católica”.\nA linha mais difícil era a do papel do indígena. Ali, os dois tinham discutido quase dez minutos antes de chegar a uma frase.\n— Leiam para a turma — pediu a professora Lúcia.\nIara leu a parte dela:\n— Em O Uraguai, o indígena é nobre, corajoso e trágico. Fala com dignidade, mas é vítima: enganado pelos jesuítas e vencido pelo exército. É a imagem do “bom selvagem”, alguém puro que sofre por causa da corrupção dos outros.\nBento leu a dele:\n— No Caramuru, o indígena bom é o que aceita o português e a fé cristã. Paraguaçu é o exemplo máximo. Quem resiste ou mantém costumes próprios é mostrado como bárbaro. O indígena é julgado pela distância que tem da Europa.\nRafaela levantou a mão.\n— Então nenhum dos dois mostra o indígena como ele era de verdade?\n— Essa é a conclusão que eu queria que vocês tirassem sozinhos — disse a professora. — Os dois poetas eram homens europeus ou formados na cultura europeia, escrevendo para leitores europeus. Os guaranis e os tupinambás aparecem como espelhos. Num poema, o espelho reflete a briga entre o governo e os jesuítas. No outro, reflete o desejo de justificar a colonização.\n— Espelhos tortos — murmurou Iara.\nA professora gostou tanto da expressão que a escreveu no alto do quadro.\nBento ainda não estava satisfeito.\n— Mas tem uma diferença, não tem? O Uraguai pelo menos dá voz aos chefes, deixa Cacambo discutir com o general. Isso conta alguma coisa.\n— Conta — concordou Lúcia. — E o Caramuru, por sua vez, dá a Moema um lamento que acusa o herói. Os dois têm brechas. O trabalho de vocês no júri é decidir qual brecha pesa mais.\nIara olhou para a tabela e percebeu que sua tese inicial, a de que O Uraguai era claramente melhor, já não parecia tão simples. A inovação na forma não tinha impedido que o poema servisse a um governo. E o Caramuru, mais conservador em quase tudo, guardava uma das cenas mais críticas das duas obras.\n— Vou mudar meu argumento — anunciou ela. — Não vou dizer que o meu poema é inocente. Vou dizer que ele deixa os indígenas falarem mais, mesmo que no fim os derrote.\n— E eu vou admitir que o meu é mais conservador — disse Bento —, mas defender que o lamento de Moema é a crítica mais direta das duas obras.\nA professora fechou o pincel e olhou para os dois com orgulho.\n— Agora vocês têm um júri de verdade. Semana que vem, a turma decide.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde Iara e Bento montam a tabela?",
+       "options": [
+        "No quadro",
+        "Num cartaz no corredor",
+        "Num caderno",
+        "Na tela do computador"
+       ],
+       "answer": "No quadro",
+       "accept": [],
+       "hint": "A tabela ocupou o espaço inteiro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual linha da tabela foi a mais difícil de escrever?",
+       "options": [
+        "A do papel do indígena",
+        "A da forma",
+        "A da Igreja",
+        "A do propósito"
+       ],
+       "answer": "A do papel do indígena",
+       "accept": [],
+       "hint": "Eles discutiram quase dez minutos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, que expressão Iara usa para descrever o indígena em O Uraguai, alguém puro que sofre pela corrupção dos outros?",
+       "options": [],
+       "answer": "Bom selvagem",
+       "accept": [
+        "o bom selvagem"
+       ],
+       "hint": "A expressão aparece entre aspas na fala dela.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo Bento, como o Caramuru julga o indígena?",
+       "options": [
+        "Pela distância que tem da Europa",
+        "Pela sua força na guerra",
+        "Pela sua riqueza",
+        "Pela beleza da sua língua"
+       ],
+       "answer": "Pela distância que tem da Europa",
+       "accept": [],
+       "hint": "Releia a última frase da leitura de Bento.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, que expressão de Iara a professora escreve no alto do quadro?",
+       "options": [],
+       "answer": "Espelhos tortos",
+       "accept": [],
+       "hint": "É também o título do capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a professora diz que os indígenas aparecem como “espelhos” nos poemas?",
+       "options": [
+        "Porque refletem debates e desejos dos europeus",
+        "Porque os poemas descrevem lagos e rios",
+        "Porque os indígenas imitam os portugueses",
+        "Porque os poetas eram indígenas"
+       ],
+       "answer": "Porque refletem debates e desejos dos europeus",
+       "accept": [],
+       "hint": "Pense em quem escrevia e para quem.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Iara decide mudar seu argumento?",
+       "options": [
+        "Percebe que inovar na forma não tornou o poema inocente",
+        "Descobre que O Uraguai tem rima",
+        "Quer perder a aposta de propósito",
+        "A professora proíbe a tese original"
+       ],
+       "answer": "Percebe que inovar na forma não tornou o poema inocente",
+       "accept": [],
+       "hint": "Relacione com a frase da professora no primeiro capítulo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que reconhecer os limites do próprio poema deixa o argumento de Iara mais forte?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense em como um júri reage a quem admite pontos fracos.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: O veredito",
+     "synopsis": "No dia do júri, Iara e Bento apresentam suas teses e a turma vota. A professora revela uma surpresa sobre o legado das duas epopeias, e a aposta tem um final inesperado.",
+     "text": "No dia do júri, a professora Lúcia organizou as cadeiras em semicírculo. Iara e Bento ficaram de frente para a turma, cada um com uma folha de anotações e uma garrafinha de água. Rafaela foi escolhida para cronometrar: cinco minutos para cada um.\nIara falou primeiro.\n— O Uraguai não é um poema inocente — começou, e alguns colegas se surpreenderam. — Ele foi escrito para apoiar um governo que expulsou os jesuítas, e por isso transforma um padre no grande vilão. Mas, dentro desse limite, ele faz algo raro: dá aos chefes indígenas a palavra. Cacambo e Sepé discutem com o general como iguais. Lindoia é a personagem mais delicada do livro. E a forma, sem rima e sem estrofes, rompe com o modelo antigo. Defendo que é o poema que mais se aproxima de ver o indígena como sujeito, mesmo que no fim o trate como vítima.\nRafaela levantou a mão: tempo esgotado.\nBento se levantou, ajeitou a folha e respirou fundo.\n— O Caramuru é mais conservador. Segue Os Lusíadas, celebra a catequese e premia a indígena que se converte. Não vou esconder isso. Mas quero que vocês se lembrem de Moema. Ela nada atrás do navio e, antes de desaparecer, acusa o herói de ingratidão. É a única vez, nas duas obras, em que uma personagem indígena aponta o dedo diretamente para o colonizador. Às vezes a crítica mais forte nasce justamente no poema que não queria criticar.\nA turma votou em papeizinhos dobrados. Rafaela contou em voz alta: onze votos para O Uraguai, nove para o Caramuru.\nIara sorriu, mas Bento não pareceu chateado. A professora pediu silêncio.\n— Antes de encerrar, uma surpresa. Os dois poemas tiveram um papel importante na nossa literatura. No século XIX, os escritores românticos foram buscar neles personagens como Lindoia e Moema para criar o Indianismo: romances e poemas em que o indígena vira símbolo da nação brasileira. Ou seja, as duas epopeias árcades abriram um caminho.\n— Um caminho com espelhos tortos — lembrou Iara.\n— Exatamente — disse Lúcia. — O Indianismo também idealizou o indígena. Por isso, o último exercício é este: depois de estudar como os outros falaram sobre os povos indígenas, procurem o que escritores indígenas contemporâneos escrevem sobre si mesmos. É a parte que faltava no nosso júri.\nNa saída, Bento estendeu a mão para Iara.\n— Você ganhou a votação. Mas e a aposta? Eu disse que os dois poemas diziam a mesma coisa.\nIara pensou por um momento.\n— Acho que nós dois perdemos — respondeu. — Eles não dizem a mesma coisa. Mas também não são tão diferentes quanto eu achava. Os dois olham para os indígenas de fora.\n— Empate, então?\n— Empate. Com uma condição: na semana que vem, você me empresta o seu Caramuru, e eu te empresto O Uraguai.\nBento riu e concordou. Na mochila de cada um, ia agora o poema do outro, e uma pergunta nova: o que mudaria se a história fosse contada por Cacambo, por Lindoia ou por Moema?",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como a professora organiza as cadeiras para o júri?",
+       "options": [
+        "Em semicírculo",
+        "Em fileiras",
+        "Em grupos de quatro",
+        "Em círculo fechado"
+       ],
+       "answer": "Em semicírculo",
+       "accept": [],
+       "hint": "Veja a primeira frase.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, quantos minutos cada um tem para falar?",
+       "options": [],
+       "answer": "Cinco",
+       "accept": [
+        "5",
+        "cinco minutos"
+       ],
+       "hint": "Rafaela cronometra.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o primeiro ponto que Iara admite sobre O Uraguai?",
+       "options": [
+        "Que não é um poema inocente",
+        "Que tem rimas fracas",
+        "Que é muito longo",
+        "Que não tem personagens femininas"
+       ],
+       "answer": "Que não é um poema inocente",
+       "accept": [],
+       "hint": "A primeira frase dela surpreende os colegas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o principal argumento de Bento a favor do Caramuru?",
+       "options": [
+        "O lamento de Moema é a crítica mais direta ao colonizador",
+        "O poema tem mais cantos",
+        "Diogo é um herói mais corajoso",
+        "O poema não fala de religião"
+       ],
+       "answer": "O lamento de Moema é a crítica mais direta ao colonizador",
+       "accept": [],
+       "hint": "Ele pede que a turma se lembre de uma personagem.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, quantos votos O Uraguai recebe?",
+       "options": [],
+       "answer": "Onze",
+       "accept": [
+        "11"
+       ],
+       "hint": "Rafaela conta os votos em voz alta.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como se chama o movimento romântico que buscou personagens como Lindoia e Moema?",
+       "options": [
+        "Indianismo",
+        "Arcadismo",
+        "Barroco",
+        "Modernismo"
+       ],
+       "answer": "Indianismo",
+       "accept": [],
+       "hint": "A professora conta a surpresa no fim do júri.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Iara diz que os dois perderam a aposta?",
+       "options": [
+        "Porque os poemas não dizem o mesmo, mas também não são tão diferentes",
+        "Porque a professora cancelou o júri",
+        "Porque ninguém votou",
+        "Porque os dois mudaram de livro no meio do júri"
+       ],
+       "answer": "Porque os poemas não dizem o mesmo, mas também não são tão diferentes",
+       "accept": [],
+       "hint": "Releia a resposta dela no final.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que a professora pede que os alunos leiam escritores indígenas contemporâneos?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense na ideia de quem fala sobre quem.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

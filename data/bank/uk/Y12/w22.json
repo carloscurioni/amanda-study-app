@@ -520,6 +520,1017 @@
      "errors": []
     }
    ]
+  },
+  "bus-hl": {
+   "topic": "Final accounts — HL: depreciation and intangible assets",
+   "questions": [
+    {
+     "id": "r18p1j5n1kuz9s9",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which stakeholder would be most interested in a firm's ability to repay a loan, as shown in its final accounts?",
+     "options": [
+      "Banks and other lenders",
+      "Customers",
+      "Local community",
+      "Competitors"
+     ],
+     "answer": "Banks and other lenders",
+     "accept": [],
+     "hint": "Who is owed money?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r115vr0u1u2bs7y",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which item appears first in a statement of profit or loss?",
+     "options": [
+      "Sales revenue",
+      "Gross profit",
+      "Retained profit",
+      "Dividends"
+     ],
+     "answer": "Sales revenue",
+     "accept": [],
+     "hint": "The statement starts with money earned from selling.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruecbic138dbzg",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm has sales revenue of $500,000 and cost of sales of $300,000. Calculate gross profit in $.",
+     "options": [],
+     "answer": "200000",
+     "accept": [
+      "200,000"
+     ],
+     "hint": "Gross profit = revenue − cost of sales.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r149q31k1jxx62x",
+     "subject": "bus",
+     "type": "num",
+     "q": "Gross profit is $200,000 and expenses are $120,000. Calculate profit before interest and tax in $.",
+     "options": [],
+     "answer": "80000",
+     "accept": [
+      "80,000"
+     ],
+     "hint": "Subtract the expenses from gross profit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6mbax61n9ujuw",
+     "subject": "bus",
+     "type": "num",
+     "q": "Profit before interest and tax is $80,000, interest is $10,000 and tax is $14,000. Calculate profit after interest and tax in $.",
+     "options": [],
+     "answer": "56000",
+     "accept": [
+      "56,000"
+     ],
+     "hint": "Deduct both interest and tax.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgqp70fvj9ert",
+     "subject": "bus",
+     "type": "num",
+     "q": "Profit after interest and tax is $56,000 and dividends paid are $20,000. Calculate retained profit in $.",
+     "options": [],
+     "answer": "36000",
+     "accept": [
+      "36,000"
+     ],
+     "hint": "Retained profit is what stays in the business after shareholders are paid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1icp3r11golt43",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Where does depreciation appear in the final accounts?",
+     "options": [
+      "As an expense in the statement of profit or loss and as reduced asset value in the statement of financial position",
+      "Only in the cash flow forecast",
+      "As revenue in the statement of profit or loss",
+      "As a current liability"
+     ],
+     "answer": "As an expense in the statement of profit or loss and as reduced asset value in the statement of financial position",
+     "accept": [],
+     "hint": "It affects both profit and asset values.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uzgorl1eqsm9o",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In a statement of financial position, which of these is a current asset?",
+     "options": [
+      "Inventory",
+      "Machinery",
+      "Long-term bank loan",
+      "Share capital"
+     ],
+     "answer": "Inventory",
+     "accept": [],
+     "hint": "Current assets are expected to be turned into cash within 12 months.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qsst682o3o0d",
+     "subject": "bus",
+     "type": "num",
+     "q": "A business has total assets of $900,000 and total liabilities of $350,000. Calculate equity in $.",
+     "options": [],
+     "answer": "550000",
+     "accept": [
+      "550,000"
+     ],
+     "hint": "Net assets equal equity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xcps3lrmozdd",
+     "subject": "bus",
+     "type": "num",
+     "q": "A machine costs $50,000, has a residual value of $5,000 and a useful life of 5 years. Using the straight-line method, calculate the annual depreciation in $.",
+     "options": [],
+     "answer": "9000",
+     "accept": [
+      "9,000"
+     ],
+     "hint": "(Cost − residual value) ÷ useful life.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzs9rp8fynfdz",
+     "subject": "bus",
+     "type": "num",
+     "q": "Using the same machine (annual depreciation $9,000, cost $50,000), calculate its net book value after 2 years in $.",
+     "options": [],
+     "answer": "32000",
+     "accept": [
+      "32,000"
+     ],
+     "hint": "Subtract two years of depreciation from the cost.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8cpurh40p3ci",
+     "subject": "bus",
+     "type": "num",
+     "q": "A van costs $80,000, has a residual value of $8,000 and is expected to travel 120,000 km in its life. In year 1 it travels 30,000 km. Using the units-of-output method, calculate year 1 depreciation in $.",
+     "options": [],
+     "answer": "18000",
+     "accept": [
+      "18,000"
+     ],
+     "hint": "Find depreciation per km first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj65a9c4urff4",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is an intangible asset?",
+     "options": [
+      "A patent",
+      "A delivery van",
+      "Inventory of raw materials",
+      "Cash at bank"
+     ],
+     "answer": "A patent",
+     "accept": [],
+     "hint": "It has no physical form.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14c5ute1o1pqwr",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm pays $2.5 million for a business whose net assets are worth $2.1 million. Calculate the goodwill in $.",
+     "options": [],
+     "answer": "400000",
+     "accept": [
+      "400,000"
+     ],
+     "hint": "Goodwill = price paid − net asset value.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ypw54g1wrzn9y",
+     "subject": "bus",
+     "type": "open",
+     "q": "Discuss the difficulties of valuing intangible assets such as brand names and goodwill in a statement of financial position.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider subjectivity, changing market conditions and lack of a physical form.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk4wost1m5s0qc",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one advantage of the units-of-output method compared with the straight-line method of depreciation.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about matching depreciation to actual use.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus-sl": {
+   "topic": "Final accounts: profit or loss and financial position",
+   "questions": [
+    {
+     "id": "r5insj69k7xqu",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which stakeholder would be most interested in a firm's ability to repay a loan, as shown in its final accounts?",
+     "options": [
+      "Banks and other lenders",
+      "Customers",
+      "Local community",
+      "Competitors"
+     ],
+     "answer": "Banks and other lenders",
+     "accept": [],
+     "hint": "Who is owed money?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h76ep1h2y4hv",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which item appears first in a statement of profit or loss?",
+     "options": [
+      "Sales revenue",
+      "Gross profit",
+      "Retained profit",
+      "Dividends"
+     ],
+     "answer": "Sales revenue",
+     "accept": [],
+     "hint": "The statement starts with money earned from selling.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri7b9nv1b9vall",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm has sales revenue of $500,000 and cost of sales of $300,000. Calculate gross profit in $.",
+     "options": [],
+     "answer": "200000",
+     "accept": [
+      "200,000"
+     ],
+     "hint": "Gross profit = revenue − cost of sales.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14ys41d1vhlac6",
+     "subject": "bus",
+     "type": "num",
+     "q": "Gross profit is $200,000 and expenses are $120,000. Calculate profit before interest and tax in $.",
+     "options": [],
+     "answer": "80000",
+     "accept": [
+      "80,000"
+     ],
+     "hint": "Subtract the expenses from gross profit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gvd2gblu6hdr",
+     "subject": "bus",
+     "type": "num",
+     "q": "Profit before interest and tax is $80,000, interest is $10,000 and tax is $14,000. Calculate profit after interest and tax in $.",
+     "options": [],
+     "answer": "56000",
+     "accept": [
+      "56,000"
+     ],
+     "hint": "Deduct both interest and tax.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u5w696v2pagi",
+     "subject": "bus",
+     "type": "num",
+     "q": "Profit after interest and tax is $56,000 and dividends paid are $20,000. Calculate retained profit in $.",
+     "options": [],
+     "answer": "36000",
+     "accept": [
+      "36,000"
+     ],
+     "hint": "Retained profit is what stays in the business after shareholders are paid.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxdclza1bogut",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In a statement of financial position, which of these is a current asset?",
+     "options": [
+      "Inventory",
+      "Machinery",
+      "Long-term bank loan",
+      "Share capital"
+     ],
+     "answer": "Inventory",
+     "accept": [],
+     "hint": "Current assets are expected to be turned into cash within 12 months.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r135e4q3e405u6",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is a non-current liability?",
+     "options": [
+      "A mortgage repayable over 15 years",
+      "Trade payables",
+      "Bank overdraft",
+      "Cash"
+     ],
+     "answer": "A mortgage repayable over 15 years",
+     "accept": [],
+     "hint": "Non-current means due after more than 12 months.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r50rshgj9kbu",
+     "subject": "bus",
+     "type": "num",
+     "q": "A business has total assets of $900,000 and total liabilities of $350,000. Calculate equity in $.",
+     "options": [],
+     "answer": "550000",
+     "accept": [
+      "550,000"
+     ],
+     "hint": "Net assets equal equity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ctm464v80c2",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes money owed to a business by customers who bought on credit?",
+     "options": [],
+     "answer": "Trade receivables",
+     "accept": [
+      "receivables",
+      "debtors",
+      "trade debtors"
+     ],
+     "hint": "They are the opposite of trade payables.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3djpltpj6ns",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which two items together usually make up equity for a company?",
+     "options": [
+      "Share capital and retained earnings",
+      "Cash and inventory",
+      "Loans and overdrafts",
+      "Revenue and expenses"
+     ],
+     "answer": "Share capital and retained earnings",
+     "accept": [],
+     "hint": "Think of money from owners and profit kept over time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u0qetglx2zbw",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might employees be interested in a firm's statement of profit or loss?",
+     "options": [
+      "To judge whether pay rises or job security are likely",
+      "To calculate the firm's tax rate",
+      "To check the value of the firm's buildings",
+      "To set the price of shares"
+     ],
+     "answer": "To judge whether pay rises or job security are likely",
+     "accept": [],
+     "hint": "Profitability affects workers too.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jbr07i639d4e",
+     "subject": "bus",
+     "type": "num",
+     "q": "Current assets are $120,000 and current liabilities are $80,000. Calculate working capital in $.",
+     "options": [],
+     "answer": "40000",
+     "accept": [
+      "40,000"
+     ],
+     "hint": "Working capital = current assets − current liabilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjqdnfsixb31i",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term is used for the total of the statement of financial position: total assets minus total liabilities?",
+     "options": [],
+     "answer": "Net assets",
+     "accept": [
+      "net asset value"
+     ],
+     "hint": "It is equal to equity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpsrs1sriw6b",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain why a statement of financial position is described as a \"snapshot\" while a statement of profit or loss covers a period of time.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare 'at a date' with 'over a year'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qurcbs4jbeqy",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain two reasons why shareholders would examine a company's final accounts before buying more shares.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about profit, dividends and financial stability.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem-hl": {
+   "topic": "R2.3 Dynamic equilibrium and Le Châtelier's principle",
+   "questions": [
+    {
+     "id": "rc4jirw91d3mu",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which statement describes a system at dynamic equilibrium?",
+     "options": [
+      "The forward and reverse reaction rates are equal",
+      "The concentrations of reactants and products are equal",
+      "The reactions have stopped",
+      "Only the forward reaction is occurring"
+     ],
+     "answer": "The forward and reverse reaction rates are equal",
+     "accept": [],
+     "hint": "Both reactions continue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru3fg8r7q0fum",
+     "subject": "chem",
+     "type": "short",
+     "q": "What type of system is needed for dynamic equilibrium to be established?",
+     "options": [],
+     "answer": "Closed system",
+     "accept": [
+      "closed",
+      "a closed system"
+     ],
+     "hint": "Nothing can enter or leave.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlgd35bokcirq",
+     "subject": "chem",
+     "type": "mc",
+     "q": "At equilibrium, what is true about the concentrations of reactants and products?",
+     "options": [
+      "They remain constant",
+      "They are always equal",
+      "They keep increasing",
+      "They fall to zero"
+     ],
+     "answer": "They remain constant",
+     "accept": [],
+     "hint": "Constant does not mean equal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w7lkva1u08bn7",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, what happens to the equilibrium position when pressure is increased?",
+     "options": [
+      "Shifts to the right",
+      "Shifts to the left",
+      "No change",
+      "The reaction stops"
+     ],
+     "answer": "Shifts to the right",
+     "accept": [],
+     "hint": "Count the moles of gas on each side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rro671v4of3c0",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, what happens to the yield of ammonia when temperature is increased?",
+     "options": [
+      "It decreases",
+      "It increases",
+      "It stays the same",
+      "It doubles"
+     ],
+     "answer": "It decreases",
+     "accept": [],
+     "hint": "The forward reaction is exothermic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15g999z1kj7prj",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What is the effect of adding a catalyst to a system at equilibrium?",
+     "options": [
+      "Equilibrium is reached faster but its position is unchanged",
+      "Equilibrium shifts to the right",
+      "Equilibrium shifts to the left",
+      "The value of K increases"
+     ],
+     "answer": "Equilibrium is reached faster but its position is unchanged",
+     "accept": [],
+     "hint": "A catalyst speeds up both directions equally.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r164xs85bxjqyg",
+     "subject": "chem",
+     "type": "mc",
+     "q": "In the Haber process, what happens to the equilibrium if ammonia is removed as it forms?",
+     "options": [
+      "Shifts to the right",
+      "Shifts to the left",
+      "No change",
+      "The catalyst stops working"
+     ],
+     "answer": "Shifts to the right",
+     "accept": [],
+     "hint": "The system replaces what is removed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wtb1kz1wzj89u",
+     "subject": "chem",
+     "type": "short",
+     "q": "Which metal is used as the catalyst in the Haber process?",
+     "options": [],
+     "answer": "Iron",
+     "accept": [
+      "Fe"
+     ],
+     "hint": "Its symbol is Fe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9byzm53bz4g",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is a temperature of about 450 °C used in the Haber process rather than a lower temperature?",
+     "options": [
+      "It is a compromise between a reasonable rate and an acceptable yield",
+      "It gives the highest possible yield",
+      "It increases the value of K",
+      "It is needed to melt the catalyst"
+     ],
+     "answer": "It is a compromise between a reasonable rate and an acceptable yield",
+     "accept": [],
+     "hint": "Low temperature favours yield but slows the rate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7afdvs8xa481",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For H₂(g) + I₂(g) ⇌ 2HI(g), what is the effect of increasing pressure on the equilibrium position?",
+     "options": [
+      "No change",
+      "Shifts to the right",
+      "Shifts to the left",
+      "Shifts right then left"
+     ],
+     "answer": "No change",
+     "accept": [],
+     "hint": "Compare moles of gas on each side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4hrnmh1ma5ht3",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which is the correct equilibrium constant expression for H₂(g) + I₂(g) ⇌ 2HI(g)?",
+     "options": [
+      "[HI]² / ([H₂][I₂])",
+      "[H₂][I₂] / [HI]²",
+      "2[HI] / ([H₂][I₂])",
+      "[HI] / ([H₂] + [I₂])"
+     ],
+     "answer": "[HI]² / ([H₂][I₂])",
+     "accept": [],
+     "hint": "Products over reactants, each raised to its coefficient.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wo8xty2scdr",
+     "subject": "chem",
+     "type": "mc",
+     "q": "N₂O₄(g) ⇌ 2NO₂(g), ΔH = +57 kJ mol⁻¹. N₂O₄ is colourless and NO₂ is brown. What is observed when the equilibrium mixture is heated?",
+     "options": [
+      "The mixture becomes darker brown",
+      "The mixture becomes paler",
+      "No colour change",
+      "The mixture turns colourless instantly"
+     ],
+     "answer": "The mixture becomes darker brown",
+     "accept": [],
+     "hint": "The forward reaction is endothermic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raj2jqdp3z4pt",
+     "subject": "chem",
+     "type": "mc",
+     "q": "A reaction has K = 1 × 10¹⁰ at a given temperature. What does this indicate?",
+     "options": [
+      "The equilibrium lies far to the right",
+      "The equilibrium lies far to the left",
+      "The reaction is very fast",
+      "Reactants and products are present in equal amounts"
+     ],
+     "answer": "The equilibrium lies far to the right",
+     "accept": [],
+     "hint": "A large K means products dominate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k86wkmg2bt7y",
+     "subject": "chem",
+     "type": "num",
+     "q": "For H₂(g) + I₂(g) ⇌ 2HI(g), the equilibrium concentrations are [H₂] = 0.10, [I₂] = 0.10 and [HI] = 0.70 mol dm⁻³. Calculate Kc.",
+     "options": [],
+     "answer": "49",
+     "accept": [],
+     "hint": "Square [HI] and divide by the product of the other two.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13pcev3kbyse0",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For a reaction, Kc = 49. At a certain moment the reaction quotient Q = 12.5. In which direction will the reaction proceed?",
+     "options": [
+      "Forward, towards products",
+      "Backward, towards reactants",
+      "No net change",
+      "It depends on the catalyst"
+     ],
+     "answer": "Forward, towards products",
+     "accept": [],
+     "hint": "Q must increase to reach K.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r789rmoc4t1an",
+     "subject": "chem",
+     "type": "num",
+     "q": "1.00 mol of N₂O₄ is placed in a 1.00 dm³ sealed flask: N₂O₄(g) ⇌ 2NO₂(g). At equilibrium, 0.40 mol of NO₂ is present. Calculate Kc.",
+     "options": [],
+     "answer": "0.20",
+     "accept": [
+      "0.2"
+     ],
+     "hint": "Use the 1:2 ratio to find how much N₂O₄ reacted.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem-sl": {
+   "topic": "R2.3 Dynamic equilibrium and Le Châtelier's principle",
+   "questions": [
+    {
+     "id": "r17hq0412l7ht3",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which statement describes a system at dynamic equilibrium?",
+     "options": [
+      "The forward and reverse reaction rates are equal",
+      "The concentrations of reactants and products are equal",
+      "The reactions have stopped",
+      "Only the forward reaction is occurring"
+     ],
+     "answer": "The forward and reverse reaction rates are equal",
+     "accept": [],
+     "hint": "Both reactions continue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rlis0y1feaqpv",
+     "subject": "chem",
+     "type": "short",
+     "q": "What type of system is needed for dynamic equilibrium to be established?",
+     "options": [],
+     "answer": "Closed system",
+     "accept": [
+      "closed",
+      "a closed system"
+     ],
+     "hint": "Nothing can enter or leave.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r184cuci4pa4e3",
+     "subject": "chem",
+     "type": "mc",
+     "q": "At equilibrium, what is true about the concentrations of reactants and products?",
+     "options": [
+      "They remain constant",
+      "They are always equal",
+      "They keep increasing",
+      "They fall to zero"
+     ],
+     "answer": "They remain constant",
+     "accept": [],
+     "hint": "Constant does not mean equal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16tqbsn1kjbt72",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, what happens to the equilibrium position when pressure is increased?",
+     "options": [
+      "Shifts to the right",
+      "Shifts to the left",
+      "No change",
+      "The reaction stops"
+     ],
+     "answer": "Shifts to the right",
+     "accept": [],
+     "hint": "Count the moles of gas on each side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rffak7e15ojid1",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, what happens to the yield of ammonia when temperature is increased?",
+     "options": [
+      "It decreases",
+      "It increases",
+      "It stays the same",
+      "It doubles"
+     ],
+     "answer": "It decreases",
+     "accept": [],
+     "hint": "The forward reaction is exothermic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bfa0manj2qze",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What is the effect of adding a catalyst to a system at equilibrium?",
+     "options": [
+      "Equilibrium is reached faster but its position is unchanged",
+      "Equilibrium shifts to the right",
+      "Equilibrium shifts to the left",
+      "The value of K increases"
+     ],
+     "answer": "Equilibrium is reached faster but its position is unchanged",
+     "accept": [],
+     "hint": "A catalyst speeds up both directions equally.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x7mkh6lbmwqr",
+     "subject": "chem",
+     "type": "mc",
+     "q": "In the Haber process, what happens to the equilibrium if ammonia is removed as it forms?",
+     "options": [
+      "Shifts to the right",
+      "Shifts to the left",
+      "No change",
+      "The catalyst stops working"
+     ],
+     "answer": "Shifts to the right",
+     "accept": [],
+     "hint": "The system replaces what is removed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx6p3mybu3alz",
+     "subject": "chem",
+     "type": "short",
+     "q": "Which metal is used as the catalyst in the Haber process?",
+     "options": [],
+     "answer": "Iron",
+     "accept": [
+      "Fe"
+     ],
+     "hint": "Its symbol is Fe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16tx41u1pcti4j",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is a temperature of about 450 °C used in the Haber process rather than a lower temperature?",
+     "options": [
+      "It is a compromise between a reasonable rate and an acceptable yield",
+      "It gives the highest possible yield",
+      "It increases the value of K",
+      "It is needed to melt the catalyst"
+     ],
+     "answer": "It is a compromise between a reasonable rate and an acceptable yield",
+     "accept": [],
+     "hint": "Low temperature favours yield but slows the rate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10uc9b3lf5oa2",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For H₂(g) + I₂(g) ⇌ 2HI(g), what is the effect of increasing pressure on the equilibrium position?",
+     "options": [
+      "No change",
+      "Shifts to the right",
+      "Shifts to the left",
+      "Shifts right then left"
+     ],
+     "answer": "No change",
+     "accept": [],
+     "hint": "Compare moles of gas on each side.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdg966ou94jua",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which is the correct equilibrium constant expression for H₂(g) + I₂(g) ⇌ 2HI(g)?",
+     "options": [
+      "[HI]² / ([H₂][I₂])",
+      "[H₂][I₂] / [HI]²",
+      "2[HI] / ([H₂][I₂])",
+      "[HI] / ([H₂] + [I₂])"
+     ],
+     "answer": "[HI]² / ([H₂][I₂])",
+     "accept": [],
+     "hint": "Products over reactants, each raised to its coefficient.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9stl2l1cd73rk",
+     "subject": "chem",
+     "type": "mc",
+     "q": "N₂O₄(g) ⇌ 2NO₂(g), ΔH = +57 kJ mol⁻¹. N₂O₄ is colourless and NO₂ is brown. What is observed when the equilibrium mixture is heated?",
+     "options": [
+      "The mixture becomes darker brown",
+      "The mixture becomes paler",
+      "No colour change",
+      "The mixture turns colourless instantly"
+     ],
+     "answer": "The mixture becomes darker brown",
+     "accept": [],
+     "hint": "The forward reaction is endothermic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4s05b691r9s6",
+     "subject": "chem",
+     "type": "mc",
+     "q": "A reaction has K = 1 × 10¹⁰ at a given temperature. What does this indicate?",
+     "options": [
+      "The equilibrium lies far to the right",
+      "The equilibrium lies far to the left",
+      "The reaction is very fast",
+      "Reactants and products are present in equal amounts"
+     ],
+     "answer": "The equilibrium lies far to the right",
+     "accept": [],
+     "hint": "A large K means products dominate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfvug5pty8gsz",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which change alters the value of the equilibrium constant, K?",
+     "options": [
+      "Changing the temperature",
+      "Changing the pressure",
+      "Adding a catalyst",
+      "Changing the concentration of a reactant"
+     ],
+     "answer": "Changing the temperature",
+     "accept": [],
+     "hint": "Only one factor changes K.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7mqnpjvr98q",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain, using Le Châtelier's principle, why a high pressure is used in the Haber process, and give one disadvantage of using very high pressures.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider moles of gas, then cost and safety.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryf4i2ayhnjpe",
+     "subject": "chem",
+     "type": "open",
+     "q": "State and explain the effect on the equilibrium position of increasing the concentration of N₂ in N₂(g) + 3H₂(g) ⇌ 2NH₃(g).",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "The system responds to oppose the change.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
