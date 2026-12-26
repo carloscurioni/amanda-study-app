@@ -1531,6 +1531,1025 @@
      "errors": []
     }
    ]
+  },
+  "comp-hl": {
+   "topic": "A2.3 Data transmission",
+   "questions": [
+    {
+     "id": "r14jjrug1ph89r",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In packet switching, what is a packet?",
+     "options": [
+      "A wireless frequency band",
+      "A complete file sent in one piece",
+      "A small unit of data sent across a network",
+      "A type of network cable"
+     ],
+     "answer": "A small unit of data sent across a network",
+     "accept": [],
+     "hint": "Think about what happens to a large message before it is sent.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a9u24pk2b9cd",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which part of a packet contains the destination IP address?",
+     "options": [
+      "Payload",
+      "Header",
+      "Trailer"
+     ],
+     "answer": "Header",
+     "accept": [],
+     "hint": "It is the part read by routers before the data itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13jm9g27b0fn0",
+     "subject": "comp",
+     "type": "short",
+     "q": "Name the network device that forwards packets between different networks using IP addresses.",
+     "options": [],
+     "answer": "Router",
+     "accept": [
+      "a router"
+     ],
+     "hint": "Its name comes from the word for choosing a path.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl3tzl21imyiyv",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In packet switching, packets belonging to the same message…",
+     "options": [
+      "always follow one fixed path",
+      "cannot be resent if they are lost",
+      "must all be sent at the same instant",
+      "may take different routes and arrive out of order"
+     ],
+     "answer": "may take different routes and arrive out of order",
+     "accept": [],
+     "hint": "Each router makes its own forwarding decision.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v6eih3p1ugu8",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which system translates a domain name into an IP address?",
+     "options": [],
+     "answer": "DNS",
+     "accept": [
+      "Domain Name System",
+      "the DNS"
+     ],
+     "hint": "Its three-letter abbreviation begins with D.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r36sl8e1sxtzyu",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many bits are there in an IPv4 address?",
+     "options": [],
+     "answer": "32",
+     "accept": [],
+     "hint": "It is written as four groups of 8 bits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ctu02nt4zst",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many bits are there in an IPv6 address?",
+     "options": [],
+     "answer": "128",
+     "accept": [],
+     "hint": "It is four times the length of an IPv4 address.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfzmf1g1m2eykh",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is a valid IPv4 address?",
+     "options": [
+      "256.10.4.1",
+      "192.168.1.20",
+      "10.0.0.0.1",
+      "192.168.1"
+     ],
+     "answer": "192.168.1.20",
+     "accept": [],
+     "hint": "Check the number of octets and the largest value one octet can hold.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ompw88y8d657",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Define latency.",
+     "options": [
+      "The proportion of packets with errors",
+      "The number of devices on a network",
+      "The time delay for data to travel from source to destination",
+      "The maximum amount of data transmitted per second"
+     ],
+     "answer": "The time delay for data to travel from source to destination",
+     "accept": [],
+     "hint": "It is measured in milliseconds, not bits per second.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfaru51vzlxpc",
+     "subject": "comp",
+     "type": "num",
+     "q": "A 40-megabit file is sent over a link with a bandwidth of 8 Mbps. Ignoring overheads, how many seconds does the transfer take?",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Divide the file size by the data rate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgkqgnj1t79bhl",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which transmission medium is least affected by electromagnetic interference?",
+     "options": [
+      "Wi-Fi",
+      "Fibre optic cable",
+      "Unshielded twisted pair",
+      "Coaxial cable"
+     ],
+     "answer": "Fibre optic cable",
+     "accept": [],
+     "hint": "Consider which medium does not carry an electrical signal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6rcsco1twkktu",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Compared with wired Ethernet, Wi-Fi generally offers…",
+     "options": [
+      "zero latency",
+      "no need for encryption",
+      "greater mobility but more susceptibility to interference",
+      "higher bandwidth in every situation"
+     ],
+     "answer": "greater mobility but more susceptibility to interference",
+     "accept": [],
+     "hint": "Think about walls, other devices and moving around a building.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w19iic8n29jg",
+     "subject": "comp",
+     "type": "mc",
+     "q": "During a DNS lookup where no answer is cached, which server does a recursive resolver normally contact first?",
+     "options": [
+      "The authoritative server for the domain",
+      "The user's router",
+      "A mail server",
+      "A root server"
+     ],
+     "answer": "A root server",
+     "accept": [],
+     "hint": "The lookup works from the top of the name hierarchy downwards.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o9hbqs1qx0gk7",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which transport-layer protocol reorders received packets and requests retransmission of lost ones?",
+     "options": [],
+     "answer": "TCP",
+     "accept": [
+      "Transmission Control Protocol"
+     ],
+     "hint": "It is connection-oriented, unlike UDP.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6rxob0mu3wha",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why packet switching makes more efficient use of a network than circuit switching when many users share it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider what happens to a reserved path when nobody is sending data.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rauqx6ppiqd0j",
+     "subject": "comp",
+     "type": "open",
+     "q": "Evaluate the use of fibre optic cable compared with wireless links to connect two buildings on a school campus.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh bandwidth, interference, security and installation cost before reaching a judgement.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-sl": {
+   "topic": "A2.3 Data transmission",
+   "questions": [
+    {
+     "id": "r49lunr1j1vwix",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What does 'routing' mean in a computer network?",
+     "options": [
+      "Storing data in a database",
+      "Choosing a path for packets across the network",
+      "Compressing a file",
+      "Encrypting data before sending it"
+     ],
+     "answer": "Choosing a path for packets across the network",
+     "accept": [],
+     "hint": "Think about how a packet gets from one network to another.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvg56sv8frvm9",
+     "subject": "comp",
+     "type": "short",
+     "q": "What is the name for the small units that a message is split into before it is sent across the internet?",
+     "options": [],
+     "answer": "Packets",
+     "accept": [
+      "Packet",
+      "data packets"
+     ],
+     "hint": "Routers forward these one at a time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "relripyyhxzop",
+     "subject": "comp",
+     "type": "mc",
+     "q": "When packets arrive at their destination, what happens to them?",
+     "options": [
+      "They are sent back to the sender",
+      "They are deleted immediately",
+      "They are reassembled in order using sequence numbers",
+      "They are converted into analogue sound"
+     ],
+     "answer": "They are reassembled in order using sequence numbers",
+     "accept": [],
+     "hint": "The header of each packet carries a number for this purpose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdjtq1081xij0",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is NOT normally stored in a packet header?",
+     "options": [
+      "The source IP address",
+      "A sequence number",
+      "The destination IP address",
+      "The full contents of the file"
+     ],
+     "answer": "The full contents of the file",
+     "accept": [],
+     "hint": "The header is only a small part of each packet.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hlkji1jskssw",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of an IP address?",
+     "options": [
+      "To measure network speed",
+      "To identify a device so data can be delivered to it",
+      "To give a website a memorable name",
+      "To encrypt messages"
+     ],
+     "answer": "To identify a device so data can be delivered to it",
+     "accept": [],
+     "hint": "Compare it with a postal address.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1exm0qkx6dnxw",
+     "subject": "comp",
+     "type": "short",
+     "q": "What does the abbreviation DNS stand for?",
+     "options": [],
+     "answer": "Domain Name System",
+     "accept": [
+      "Domain Name Service"
+     ],
+     "hint": "The first word relates to website names.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10hjsqenpsv7z",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why do people usually type domain names instead of IP addresses?",
+     "options": [
+      "IP addresses are secret",
+      "Domain names make data travel faster",
+      "Routers cannot read IP addresses",
+      "Domain names are easier to remember"
+     ],
+     "answer": "Domain names are easier to remember",
+     "accept": [],
+     "hint": "Think about whether you would remember a string of numbers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkhw6tz5qapbk",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is bandwidth?",
+     "options": [
+      "The number of routers on a path",
+      "The physical length of a cable",
+      "The maximum amount of data that can be transmitted per second",
+      "The delay before data arrives"
+     ],
+     "answer": "The maximum amount of data that can be transmitted per second",
+     "accept": [],
+     "hint": "It is a capacity, not a time delay.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sr5fgcleplmg",
+     "subject": "comp",
+     "type": "short",
+     "q": "In what unit is bandwidth usually measured?",
+     "options": [],
+     "answer": "bits per second",
+     "accept": [
+      "bps",
+      "Mbps",
+      "megabits per second",
+      "bit/s"
+     ],
+     "hint": "It combines a unit of data with a unit of time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xzf5ts11hv6k3",
+     "subject": "comp",
+     "type": "num",
+     "q": "A connection has a bandwidth of 2 Mbps. How many megabits can it transfer in 10 seconds?",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Multiply the rate by the time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9ntcd2bkoqlg",
+     "subject": "comp",
+     "type": "num",
+     "q": "A 100-megabit file is downloaded at 25 Mbps. Ignoring overheads, how many seconds does it take?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Divide the size by the rate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qfbtty1oakouw",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which transmission medium sends data as pulses of light?",
+     "options": [
+      "Copper twisted pair",
+      "Wi-Fi",
+      "Fibre optic cable",
+      "Coaxial cable"
+     ],
+     "answer": "Fibre optic cable",
+     "accept": [],
+     "hint": "It is made of very thin strands of glass or plastic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h82qmqdbn88a",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a disadvantage of wireless transmission compared with a wired connection?",
+     "options": [
+      "It needs more cables",
+      "It cannot be used at home",
+      "It cannot connect mobile devices",
+      "The signal can be weakened by walls and interference"
+     ],
+     "answer": "The signal can be weakened by walls and interference",
+     "accept": [],
+     "hint": "Consider what lies between a laptop and a router.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g7qee3d7nfy",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In which activity would high latency be most noticeable?",
+     "options": [
+      "An online video call",
+      "An overnight backup",
+      "Sending an email",
+      "Downloading a file to read later"
+     ],
+     "answer": "An online video call",
+     "accept": [],
+     "hint": "Look for the activity that needs an immediate response.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfqtj1i5xzrej",
+     "subject": "comp",
+     "type": "mc",
+     "q": "If one router on a packet's path fails, what usually happens in a packet-switched network?",
+     "options": [
+      "Packets are rerouted through other routers",
+      "Packets wait until the router is repaired",
+      "The whole internet stops",
+      "All data is permanently lost"
+     ],
+     "answer": "Packets are rerouted through other routers",
+     "accept": [],
+     "hint": "Networks usually have more than one possible path.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rep0tv1s61mur",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe two advantages of a wired connection over a wireless connection for a home office.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about speed, reliability and security.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-hl": {
+   "topic": "Short-run aggregate supply and macroeconomic equilibrium",
+   "questions": [
+    {
+     "id": "r1yov43zsrbcx8",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What does the short-run aggregate supply (SRAS) curve show?",
+     "options": [
+      "The relationship between inflation and unemployment",
+      "The real output firms supply at each price level while input prices are fixed",
+      "Total spending on goods and services at each price level",
+      "The economy's maximum output when all resources are fully used"
+     ],
+     "answer": "The real output firms supply at each price level while input prices are fixed",
+     "accept": [],
+     "hint": "Focus on the words 'short run' and what stays constant.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r193hlizgws869",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why does the SRAS curve slope upwards?",
+     "options": [
+      "The government increases spending when prices rise",
+      "Wages and some input costs are fixed in the short run, so a higher price level raises profitability",
+      "Higher prices reduce the costs of production",
+      "Consumers buy more when prices rise"
+     ],
+     "answer": "Wages and some input costs are fixed in the short run, so a higher price level raises profitability",
+     "accept": [],
+     "hint": "Compare what happens to firms' revenues and costs when the price level rises.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7wavwf2dhfbd",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following would shift the SRAS curve to the left?",
+     "options": [
+      "A fall in business taxes",
+      "A fall in the price of oil",
+      "A subsidy to producers",
+      "An increase in nominal wages"
+     ],
+     "answer": "An increase in nominal wages",
+     "accept": [],
+     "hint": "Look for a rise in firms' costs of production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r96aywh18uk0i8",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following would shift the SRAS curve to the right?",
+     "options": [
+      "A fall in the cost of imported raw materials",
+      "A rise in nominal wages",
+      "A rise in business taxes",
+      "A depreciation that raises import prices"
+     ],
+     "answer": "A fall in the cost of imported raw materials",
+     "accept": [],
+     "hint": "Look for something that lowers costs for firms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13b8y94l8mj3y",
+     "subject": "econ",
+     "type": "short",
+     "q": "What term describes the level of output and price level where aggregate demand equals short-run aggregate supply?",
+     "options": [],
+     "answer": "short-run equilibrium",
+     "accept": [
+      "short-run macroeconomic equilibrium",
+      "macroeconomic equilibrium",
+      "short run equilibrium"
+     ],
+     "hint": "It is a type of macroeconomic balance in the short run.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtixeje1b8mj5r",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A recessionary (deflationary) gap exists when…",
+     "options": [
+      "equilibrium real GDP is above potential output",
+      "equilibrium real GDP is below potential output",
+      "unemployment is below its natural rate",
+      "the price level is falling rapidly"
+     ],
+     "answer": "equilibrium real GDP is below potential output",
+     "accept": [],
+     "hint": "Compare actual output with full-employment output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1saq6m61ty7tnu",
+     "subject": "econ",
+     "type": "mc",
+     "q": "An inflationary gap exists when…",
+     "options": [
+      "unemployment is above its natural rate",
+      "equilibrium real GDP is below potential output",
+      "aggregate demand is falling",
+      "equilibrium real GDP is above potential output"
+     ],
+     "answer": "equilibrium real GDP is above potential output",
+     "accept": [],
+     "hint": "Think about an economy producing beyond its sustainable level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmbzcvw8qqmi3",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the AD/AS model, a negative supply shock leads to…",
+     "options": [
+      "a higher price level and higher real GDP",
+      "a higher price level and lower real GDP",
+      "no change in either variable",
+      "a lower price level and higher real GDP"
+     ],
+     "answer": "a higher price level and lower real GDP",
+     "accept": [],
+     "hint": "Shift SRAS left with AD unchanged.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1scxrw5ht0pad",
+     "subject": "econ",
+     "type": "short",
+     "q": "What term describes a situation of rising price level combined with falling real output?",
+     "options": [],
+     "answer": "stagflation",
+     "accept": [],
+     "hint": "It combines the words for stagnation and inflation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14c2b1sm742up",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an example of a negative supply shock?",
+     "options": [
+      "A cut in interest rates",
+      "A sharp rise in world oil prices",
+      "A rise in consumer confidence",
+      "A rise in exports"
+     ],
+     "answer": "A sharp rise in world oil prices",
+     "accept": [],
+     "hint": "It must affect firms' costs, not spending.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r56ca41txp7rs",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the Keynesian AS model, an increase in AD in the horizontal section of the curve causes…",
+     "options": [
+      "a fall in the price level",
+      "a rise in the price level with no rise in real GDP",
+      "a fall in real GDP",
+      "a rise in real GDP with no rise in the price level"
+     ],
+     "answer": "a rise in real GDP with no rise in the price level",
+     "accept": [],
+     "hint": "In this section there is a lot of spare capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17nf4yh1uchigj",
+     "subject": "econ",
+     "type": "num",
+     "q": "Potential GDP is $500 billion and actual real GDP is $470 billion. By what percentage of potential GDP is actual output below potential?",
+     "options": [],
+     "answer": "6",
+     "accept": [],
+     "hint": "Find the gap, then divide by potential GDP and multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlpkb271077ktm",
+     "subject": "econ",
+     "type": "mc",
+     "q": "According to the monetarist/new classical view, how does a recessionary gap close in the long run without government action?",
+     "options": [
+      "Wages and input prices fall, shifting SRAS to the right",
+      "Aggregate demand automatically rises to a new peak",
+      "Firms raise prices, shifting SRAS to the left",
+      "Potential output falls to meet actual output"
+     ],
+     "answer": "Wages and input prices fall, shifting SRAS to the right",
+     "accept": [],
+     "hint": "Think about what happens to wages when unemployment is high.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlkt2yqjodl0t",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following is NOT a determinant of SRAS?",
+     "options": [
+      "Consumer confidence",
+      "Nominal wages",
+      "Prices of raw materials",
+      "Business taxes"
+     ],
+     "answer": "Consumer confidence",
+     "accept": [],
+     "hint": "One of these affects spending rather than costs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i0591i1ygxvmd",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain, using an AD/SRAS diagram described in words, the likely effect of a large rise in the national minimum wage on the price level and real GDP.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Identify which curve shifts, in which direction, and what happens at the new equilibrium.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e3htae1hb91rs",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain why a negative supply shock creates a policy dilemma for a central bank.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider what raising and cutting interest rates would each do to inflation and to output.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-sl": {
+   "topic": "Short-run aggregate supply and macroeconomic equilibrium",
+   "questions": [
+    {
+     "id": "r1ko47p121nlox",
+     "subject": "econ",
+     "type": "mc",
+     "q": "When drawing the SRAS curve, which of the following is assumed to stay constant?",
+     "options": [
+      "Real GDP",
+      "The price level",
+      "Aggregate demand",
+      "Wages and resource prices"
+     ],
+     "answer": "Wages and resource prices",
+     "accept": [],
+     "hint": "These are the costs firms face in the short run.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rts5sm11qu3z3s",
+     "subject": "econ",
+     "type": "short",
+     "q": "What is measured on the vertical axis of an AD/AS diagram?",
+     "options": [],
+     "answer": "price level",
+     "accept": [
+      "the price level",
+      "average price level",
+      "general price level"
+     ],
+     "hint": "It is an average of all prices in the economy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r858jt12rvjg",
+     "subject": "econ",
+     "type": "short",
+     "q": "What is measured on the horizontal axis of an AD/AS diagram?",
+     "options": [],
+     "answer": "real GDP",
+     "accept": [
+      "real output",
+      "real national output",
+      "real gross domestic product"
+     ],
+     "hint": "It is total output adjusted for inflation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjwby6n1qhrp3q",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A large fall in the world price of oil would most likely…",
+     "options": [
+      "shift SRAS to the left",
+      "shift SRAS to the right",
+      "shift AD to the left",
+      "cause no change in SRAS"
+     ],
+     "answer": "shift SRAS to the right",
+     "accept": [],
+     "hint": "Oil is an input for many firms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vfk0013ja0u6",
+     "subject": "econ",
+     "type": "mc",
+     "q": "An increase in indirect taxes on goods sold by firms would…",
+     "options": [
+      "move the economy along SRAS",
+      "shift SRAS to the right",
+      "shift AD to the right",
+      "shift SRAS to the left"
+     ],
+     "answer": "shift SRAS to the left",
+     "accept": [],
+     "hint": "Firms treat these taxes like an extra cost.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri0z4io11fybup",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A government subsidy to producers would…",
+     "options": [
+      "shift SRAS to the right",
+      "shift AD to the left",
+      "shift SRAS to the left",
+      "reduce potential output"
+     ],
+     "answer": "shift SRAS to the right",
+     "accept": [],
+     "hint": "A subsidy lowers firms' costs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wm3wuu1qm5c7r",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If aggregate demand increases and SRAS does not change, in the short run…",
+     "options": [
+      "both the price level and real GDP fall",
+      "the price level rises and real GDP falls",
+      "the price level and real GDP both rise",
+      "the price level falls and real GDP rises"
+     ],
+     "answer": "the price level and real GDP both rise",
+     "accept": [],
+     "hint": "Shift AD right along an upward-sloping SRAS.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry59306mhnxlo",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A recessionary gap is associated with…",
+     "options": [
+      "labour shortages",
+      "strong demand-pull inflation",
+      "unemployment above its natural rate",
+      "output above potential"
+     ],
+     "answer": "unemployment above its natural rate",
+     "accept": [],
+     "hint": "Output below potential means resources are unused.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru3d0un18bwg8y",
+     "subject": "econ",
+     "type": "mc",
+     "q": "An inflationary gap is associated with…",
+     "options": [
+      "unemployment above its natural rate",
+      "falling prices",
+      "unemployment below its natural rate and upward pressure on prices",
+      "spare capacity in factories"
+     ],
+     "answer": "unemployment below its natural rate and upward pressure on prices",
+     "accept": [],
+     "hint": "The economy is producing beyond its sustainable level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4kphpu1u3uwhw",
+     "subject": "econ",
+     "type": "short",
+     "q": "What is the term for a sudden, unexpected event that shifts the SRAS curve, such as a drought?",
+     "options": [],
+     "answer": "supply shock",
+     "accept": [
+      "a supply shock",
+      "negative supply shock"
+     ],
+     "hint": "The event affects the supply side of the economy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvbe93l1qw09hv",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A severe drought destroys much of a country's harvest. What is the most likely effect?",
+     "options": [
+      "SRAS shifts to the right",
+      "LRAS shifts to the right",
+      "SRAS shifts to the left",
+      "AD shifts to the right"
+     ],
+     "answer": "SRAS shifts to the left",
+     "accept": [],
+     "hint": "Food and farm products become more costly to produce.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb7o9n51c2in3p",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is the likely effect of a negative supply shock on unemployment?",
+     "options": [
+      "It rises",
+      "It stays the same",
+      "It falls",
+      "It becomes zero"
+     ],
+     "answer": "It rises",
+     "accept": [],
+     "hint": "Think about what happens to real output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w3myfr1os1nun",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which statement is correct?",
+     "options": [
+      "Both cause shifts of SRAS",
+      "A change in the price level shifts SRAS; a change in costs causes a movement along SRAS",
+      "Neither affects SRAS",
+      "A change in the price level causes a movement along SRAS; a change in costs shifts SRAS"
+     ],
+     "answer": "A change in the price level causes a movement along SRAS; a change in costs shifts SRAS",
+     "accept": [],
+     "hint": "The price level is on one of the axes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9zzvo51iic0h6",
+     "subject": "econ",
+     "type": "num",
+     "q": "Equilibrium real GDP is $820 billion and potential GDP is $800 billion. How large is the output gap, in billions of dollars?",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Find the difference between the two values.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rupbwws7dhwi9",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A new technology lowers firms' production costs. In the AD/AS model, the short-run effect is…",
+     "options": [
+      "a lower price level and higher real GDP",
+      "a higher price level and lower real GDP",
+      "a higher price level and higher real GDP",
+      "no change"
+     ],
+     "answer": "a lower price level and higher real GDP",
+     "accept": [],
+     "hint": "Shift SRAS right with AD unchanged.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb24g9e12i6vyi",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain two reasons why the SRAS curve might shift to the left.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about different costs that firms face.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
