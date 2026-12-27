@@ -1702,6 +1702,2563 @@
      "errors": []
     }
    ]
+  },
+  "comp-sl": {
+   "topic": "Command terms and extended-response technique",
+   "questions": [
+    {
+     "id": "r1ms9vlu1ad68uy",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which command term asks you to give a specific name, value or other brief answer without explanation?",
+     "options": [
+      "state",
+      "explain",
+      "evaluate",
+      "discuss"
+     ],
+     "answer": "state",
+     "accept": [],
+     "hint": "It is the shortest kind of answer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nucw5uko6uby",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which command term asks you to give a detailed account including reasons or causes?",
+     "options": [
+      "explain",
+      "identify",
+      "list",
+      "state"
+     ],
+     "answer": "explain",
+     "accept": [],
+     "hint": "Think 'why' and 'how'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16vyipxc6dn8l",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A question says «Evaluate the use of a linked list for this queue». What must your answer include?",
+     "options": [
+      "strengths and limitations leading to a judgement",
+      "only a definition of a linked list",
+      "a single advantage",
+      "a code listing with no comment"
+     ],
+     "answer": "strengths and limitations leading to a judgement",
+     "accept": [],
+     "hint": "Evaluation always ends with a conclusion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrzfj1710m8418",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which command term asks you to produce a trace table or diagram from given information?",
+     "options": [
+      "construct",
+      "define",
+      "state",
+      "outline"
+     ],
+     "answer": "construct",
+     "accept": [],
+     "hint": "You build a representation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16g83hd1ho0ndu",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which command term asks you to provide an answer from a number of possibilities?",
+     "options": [
+      "identify",
+      "evaluate",
+      "discuss",
+      "explain"
+     ],
+     "answer": "identify",
+     "accept": [],
+     "hint": "Pick one out.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvlh7r61syhejs",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which command term asks for the precise meaning of a word or phrase?",
+     "options": [],
+     "answer": "define",
+     "accept": [
+      "Define"
+     ],
+     "hint": "It is an AO1 term often used for key vocabulary.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7ish7zaazrgc",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A 4-mark «explain» question usually expects…",
+     "options": [
+      "linked points, each developed with a reason",
+      "one keyword",
+      "a single sentence",
+      "a full program"
+     ],
+     "answer": "linked points, each developed with a reason",
+     "accept": [],
+     "hint": "Marks often go to a point plus its development.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjiuaezztf671",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is the best first step before writing an extended answer?",
+     "options": [
+      "underline the command term and key context",
+      "start writing code immediately",
+      "copy the question out",
+      "write the conclusion first"
+     ],
+     "answer": "underline the command term and key context",
+     "accept": [],
+     "hint": "Know what you are being asked to do.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr4k8v31b9tb8q",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In a scenario question about a hospital booking system, a strong answer should…",
+     "options": [
+      "refer to the hospital context throughout",
+      "stay completely general",
+      "avoid technical terms",
+      "repeat the question"
+     ],
+     "answer": "refer to the hospital context throughout",
+     "accept": [],
+     "hint": "Examiners reward application to the scenario.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u6y5xm1btpjpc",
+     "subject": "comp",
+     "type": "short",
+     "q": "What document lists the points an examiner awards marks for?",
+     "options": [],
+     "answer": "mark scheme",
+     "accept": [
+      "markscheme",
+      "a mark scheme",
+      "the mark scheme"
+     ],
+     "hint": "You can use one to self-assess past papers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raen6oq1x074cz",
+     "subject": "comp",
+     "type": "num",
+     "q": "A question is worth 6 marks and the paper gives 1.5 minutes per mark. How many minutes should you spend on it?",
+     "options": [],
+     "answer": "9",
+     "accept": [],
+     "hint": "Multiply marks by minutes per mark.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k4f6q119f6a46",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which command term asks you to break something down to bring out its essential elements?",
+     "options": [
+      "analyse",
+      "state",
+      "list",
+      "define"
+     ],
+     "answer": "analyse",
+     "accept": [],
+     "hint": "Think of separating parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17i6fpo1ylhkub",
+     "subject": "comp",
+     "type": "mc",
+     "q": "When self-assessing with a mark scheme, what should you do with a point you missed?",
+     "options": [
+      "note it and rewrite your answer to include it",
+      "ignore it",
+      "give yourself the mark anyway",
+      "delete the whole answer"
+     ],
+     "answer": "note it and rewrite your answer to include it",
+     "accept": [],
+     "hint": "Self-assessment is for improving.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xnnadpuf5xjh",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which phrase best signals a judgement at the end of an «evaluate» answer?",
+     "options": [
+      "On balance, …",
+      "Firstly, …",
+      "For example, …",
+      "Also, …"
+     ],
+     "answer": "On balance, …",
+     "accept": [],
+     "hint": "It weighs both sides.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hufxggvt574y",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why answering «describe» with only a list of keywords might lose marks.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what «describe» asks for beyond naming.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l5665j19wznr",
+     "subject": "comp",
+     "type": "open",
+     "q": "Outline how you would use a mark scheme to improve a weak 6-mark answer about network security.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider comparing, identifying gaps and rewriting.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-hl": {
+   "topic": "Paper 2 data response technique — HL: Paper 3 policy question technique",
+   "questions": [
+    {
+     "id": "r4ui3lia8nhz2",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A Paper 2 question asks you to «Define the term price elasticity of demand (indicated in bold in the text)». How many marks does a full definition usually earn?",
+     "options": [
+      "2",
+      "6",
+      "10",
+      "15"
+     ],
+     "answer": "2",
+     "accept": [],
+     "hint": "Definitions are short questions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12oe815u9inc3",
+     "subject": "econ",
+     "type": "num",
+     "q": "Price rises from $4 to $5 and quantity demanded falls from 200 to 150 units. Calculate PED (give the absolute value, to 1 decimal place).",
+     "options": [],
+     "answer": "1.0",
+     "accept": [],
+     "hint": "Percentage change in quantity divided by percentage change in price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17rzmbe1x3489r",
+     "subject": "econ",
+     "type": "num",
+     "q": "A good's price is $20 and a specific tax of $5 is imposed. The new market price is $23. How much of the tax per unit is paid by consumers (in $)?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Compare the new price with the old price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11vrgwric6muf",
+     "subject": "econ",
+     "type": "num",
+     "q": "Nominal GDP is $500 billion and the GDP deflator is 125. Calculate real GDP in $ billion.",
+     "options": [],
+     "answer": "400",
+     "accept": [],
+     "hint": "Real GDP = nominal GDP ÷ deflator × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yx7g9v182kojy",
+     "subject": "econ",
+     "type": "num",
+     "q": "The marginal propensity to consume is 0.8. Calculate the value of the multiplier.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Multiplier = 1 ÷ (1 − MPC).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5chjhm1edmn38",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the 15-mark Paper 2 question, which is essential for top marks?",
+     "options": [
+      "references to the text/data and economic theory",
+      "only theory with no text references",
+      "only quotations from the text",
+      "a list of definitions"
+     ],
+     "answer": "references to the text/data and economic theory",
+     "accept": [],
+     "hint": "The question asks you to use the text AND your knowledge.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rso4u4tv2itxp",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What does «Using an appropriate diagram, explain…» require?",
+     "options": [
+      "a correctly labelled diagram plus a written explanation referring to it",
+      "only a diagram",
+      "only a written explanation",
+      "a table of data"
+     ],
+     "answer": "a correctly labelled diagram plus a written explanation referring to it",
+     "accept": [],
+     "hint": "Marks are split between both parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h8trx612h8705",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which command term in the 15-mark question asks you to weigh up and reach a conclusion?",
+     "options": [
+      "evaluate",
+      "define",
+      "outline",
+      "calculate"
+     ],
+     "answer": "evaluate",
+     "accept": [],
+     "hint": "It ends in a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r143rwsk728u1h",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In HL Paper 3, a policy recommendation question asks you to…",
+     "options": [
+      "recommend a policy, justify it and consider its limitations",
+      "only define a policy",
+      "only draw a diagram",
+      "list every possible policy"
+     ],
+     "answer": "recommend a policy, justify it and consider its limitations",
+     "accept": [],
+     "hint": "A recommendation needs reasons and evaluation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jzeqddhvofr8",
+     "subject": "econ",
+     "type": "num",
+     "q": "Fixed costs are $1,200 and variable cost per unit is $8. Calculate total cost (in $) of producing 50 units.",
+     "options": [],
+     "answer": "1600",
+     "accept": [],
+     "hint": "TC = FC + (AVC × Q).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfrhmjvxhw9rx",
+     "subject": "econ",
+     "type": "num",
+     "q": "Exports are $80 billion and imports are $95 billion. Calculate the balance of trade in goods and services (in $ billion).",
+     "options": [],
+     "answer": "-15",
+     "accept": [],
+     "hint": "Exports minus imports.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15y9dpx1qw0tvu",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a good way to manage time in Paper 2?",
+     "options": [
+      "allocate time according to marks and leave enough for the 15-mark question",
+      "spend most time on the 2-mark questions",
+      "answer the 15-mark question in five minutes",
+      "skip all calculations"
+     ],
+     "answer": "allocate time according to marks and leave enough for the 15-mark question",
+     "accept": [],
+     "hint": "The extended question carries the most marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n51h3314ivv8j",
+     "subject": "econ",
+     "type": "short",
+     "q": "In a calculation question, what should you always show as well as the final answer?",
+     "options": [],
+     "answer": "working",
+     "accept": [
+      "your working",
+      "the working",
+      "workings"
+     ],
+     "hint": "Partial marks can be awarded for it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1herxl8pqi0to",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which phrase best shows you are using the text in an extended answer?",
+     "options": [
+      "«As paragraph 3 states, unemployment rose to 9%…»",
+      "«Economists think…»",
+      "«In general…»",
+      "«It is obvious that…»"
+     ],
+     "answer": "«As paragraph 3 states, unemployment rose to 9%…»",
+     "accept": [],
+     "hint": "Refer to a specific place and figure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rct7eneq9ad40",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain why a policy recommendation in Paper 3 should consider stakeholders who may be harmed by the policy.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what evaluation means in economics.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r126y5p1hvik6j",
+     "subject": "econ",
+     "type": "open",
+     "q": "Using information from a text about rising fuel prices, outline how you would structure a 15-mark answer evaluating a subsidy for public transport.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think: definitions, diagram, text references, evaluation, conclusion.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-sl": {
+   "topic": "Paper 2 technique: data response and the 15-mark question",
+   "questions": [
+    {
+     "id": "r1amfttj19gw1ke",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A Paper 2 question says «Define the term inflation». A full definition should be…",
+     "options": [
+      "precise and use correct economic terms",
+      "a long paragraph with examples",
+      "just one word",
+      "a diagram"
+     ],
+     "answer": "precise and use correct economic terms",
+     "accept": [],
+     "hint": "Definitions earn marks for accuracy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbgtsdh197ctfy",
+     "subject": "econ",
+     "type": "num",
+     "q": "Price falls from $10 to $8 and quantity demanded rises from 100 to 130. Calculate PED (absolute value, to 1 decimal place).",
+     "options": [],
+     "answer": "1.5",
+     "accept": [],
+     "hint": "%ΔQ ÷ %ΔP.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xfm3kjaeaf5c",
+     "subject": "econ",
+     "type": "num",
+     "q": "A firm sells 400 units at $15 each. Calculate total revenue (in $).",
+     "options": [],
+     "answer": "6000",
+     "accept": [],
+     "hint": "TR = P × Q.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7t1v18nia9yq",
+     "subject": "econ",
+     "type": "num",
+     "q": "The CPI rises from 120 to 126. Calculate the inflation rate (%).",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "(New − old) ÷ old × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y1bae1trxnjk",
+     "subject": "econ",
+     "type": "num",
+     "q": "A country's labour force is 50 million and 4 million people are unemployed. Calculate the unemployment rate (%).",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Unemployed ÷ labour force × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxm9xrm1ilrirn",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is the main aim of the 15-mark question on Paper 2?",
+     "options": [
+      "evaluate using both the text and economic theory",
+      "list definitions",
+      "only perform calculations",
+      "only draw diagrams"
+     ],
+     "answer": "evaluate using both the text and economic theory",
+     "accept": [],
+     "hint": "It combines the information given with your knowledge.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r111b2dhe6xdq5",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which feature makes a diagram earn full marks?",
+     "options": [
+      "correct axes, labels, curves and equilibrium",
+      "bright colours",
+      "a title only",
+      "being very large"
+     ],
+     "answer": "correct axes, labels, curves and equilibrium",
+     "accept": [],
+     "hint": "Accuracy of labelling matters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sy9p8s74ul1n",
+     "subject": "econ",
+     "type": "short",
+     "q": "In a calculation question, what should you include alongside the final answer?",
+     "options": [],
+     "answer": "working",
+     "accept": [
+      "your working",
+      "workings",
+      "the working"
+     ],
+     "hint": "Even a wrong answer can earn method marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4xbjho16cu3i1",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which sentence best uses the text?",
+     "options": [
+      "«The text shows exports fell by 12% (paragraph 2), which…»",
+      "«Exports are generally important.»",
+      "«Everyone knows trade matters.»",
+      "«I think exports fell.»"
+     ],
+     "answer": "«The text shows exports fell by 12% (paragraph 2), which…»",
+     "accept": [],
+     "hint": "Specific references beat vague ones.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rubw3y714mh5e8",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If you run out of time in the 15-mark question, what is the best option?",
+     "options": [
+      "write a brief evaluation and conclusion in note form",
+      "leave it blank",
+      "rewrite the definitions",
+      "start the question again"
+     ],
+     "answer": "write a brief evaluation and conclusion in note form",
+     "accept": [],
+     "hint": "Some evaluation earns more than none.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r935gbp1vrgnac",
+     "subject": "econ",
+     "type": "num",
+     "q": "A question paper lasts 105 minutes and has 40 marks. Roughly how many minutes per mark is that (to 1 decimal place)?",
+     "options": [],
+     "answer": "2.6",
+     "accept": [],
+     "hint": "Divide minutes by marks.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o1r0n8c94gyl",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which command term means «give a brief account»?",
+     "options": [
+      "outline",
+      "evaluate",
+      "discuss",
+      "calculate"
+     ],
+     "answer": "outline",
+     "accept": [],
+     "hint": "It is shorter than explain.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq2fj6adud4s6",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an example of evaluation in an extended answer?",
+     "options": [
+      "considering short-run versus long-run effects",
+      "stating the definition",
+      "drawing the axes",
+      "copying a figure from the text"
+     ],
+     "answer": "considering short-run versus long-run effects",
+     "accept": [],
+     "hint": "Evaluation weighs effects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjt8k3y10pwzbv",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What should end a 15-mark answer?",
+     "options": [
+      "a supported conclusion",
+      "a new diagram",
+      "a definition",
+      "a question"
+     ],
+     "answer": "a supported conclusion",
+     "accept": [],
+     "hint": "Evaluation requires a judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r55jw3w3aqecg",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain why referring to specific data from the text improves an extended response.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what examiners are checking.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4than01c4i55w",
+     "subject": "econ",
+     "type": "open",
+     "q": "Outline two strategies for managing time across the sections of Paper 2.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about marks per question and order of answering.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-hl": {
+   "topic": "Feedback and rewriting",
+   "questions": [
+    {
+     "id": "rw1aapq1dpvv7r",
+     "subject": "en",
+     "type": "mc",
+     "q": "Your teacher writes «PEE chain broken» next to a paragraph. What is most likely missing?",
+     "options": [
+      "a clear link between evidence and explanation",
+      "a title",
+      "spelling corrections",
+      "a word count"
+     ],
+     "answer": "a clear link between evidence and explanation",
+     "accept": [],
+     "hint": "Point, Evidence, Explain must connect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1upp3sb1ux0t3o",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which revision best fixes the comment «too much description of the text»?",
+     "options": [
+      "replace retelling with analysis of how meaning is created",
+      "add more quotations",
+      "make the paragraph longer",
+      "remove the topic sentence"
+     ],
+     "answer": "replace retelling with analysis of how meaning is created",
+     "accept": [],
+     "hint": "Analysis explains 'how', not just 'what'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryf6du21otcp1b",
+     "subject": "en",
+     "type": "mc",
+     "q": "Weak: «The writer uses imagery.» Which rewrite is strongest?",
+     "options": [
+      "«The image of the 'rusting gate' suggests the family's slow decline.»",
+      "«The writer uses lots of imagery.»",
+      "«Imagery is a technique.»",
+      "«There is imagery in line 4.»"
+     ],
+     "answer": "«The image of the 'rusting gate' suggests the family's slow decline.»",
+     "accept": [],
+     "hint": "Name the evidence and its effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rme3kad1iphgsv",
+     "subject": "en",
+     "type": "short",
+     "q": "What is the term for the opening sentence of a paragraph that states its main idea?",
+     "options": [],
+     "answer": "topic sentence",
+     "accept": [
+      "a topic sentence",
+      "the topic sentence"
+     ],
+     "hint": "It controls the whole paragraph.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xg4i66yvvggw",
+     "subject": "en",
+     "type": "mc",
+     "q": "Feedback says «be more tentative». Which phrase helps?",
+     "options": [
+      "«This could suggest…»",
+      "«This proves…»",
+      "«Obviously…»",
+      "«Everyone agrees…»"
+     ],
+     "answer": "«This could suggest…»",
+     "accept": [],
+     "hint": "Modal verbs open up interpretation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r193plaz1g11t9r",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the best way to track progress across several essays?",
+     "options": [
+      "keep a log of feedback targets and check them off when achieved",
+      "throw away marked work",
+      "only look at the final grade",
+      "rewrite every essay from scratch each time"
+     ],
+     "answer": "keep a log of feedback targets and check them off when achieved",
+     "accept": [],
+     "hint": "Patterns show what to work on.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xzb6231mdmn8t",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which criterion of IB Language and Literature assessment focuses on organisation?",
+     "options": [
+      "coherence and focus of the response",
+      "spelling only",
+      "length",
+      "handwriting"
+     ],
+     "answer": "coherence and focus of the response",
+     "accept": [],
+     "hint": "Think about structure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1423bm31cv45yx",
+     "subject": "en",
+     "type": "mc",
+     "q": "Feedback says «analysis is too generalised». What should you add?",
+     "options": [
+      "close reading of specific words and their connotations",
+      "a longer introduction",
+      "more plot summary",
+      "a bibliography"
+     ],
+     "answer": "close reading of specific words and their connotations",
+     "accept": [],
+     "hint": "Zoom in on language.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri2sy5z1xthzue",
+     "subject": "en",
+     "type": "short",
+     "q": "Which word describes connecting phrases such as «however» and «furthermore» used to link ideas?",
+     "options": [],
+     "answer": "connectives",
+     "accept": [
+      "transitions",
+      "discourse markers",
+      "linking words",
+      "connectives"
+     ],
+     "hint": "They guide the reader between ideas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "reng0d9vgy923",
+     "subject": "en",
+     "type": "mc",
+     "q": "Weak: «In conclusion, the text is good.» Which rewrite is strongest?",
+     "options": [
+      "«Ultimately, the text exposes how silence can be a form of resistance.»",
+      "«In conclusion, I liked it.»",
+      "«To sum up, the text has techniques.»",
+      "«That is my essay.»"
+     ],
+     "answer": "«Ultimately, the text exposes how silence can be a form of resistance.»",
+     "accept": [],
+     "hint": "A conclusion returns to the central argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2nep54l9jj30",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why is rewriting a weak paragraph more useful than simply reading the feedback?",
+     "options": [
+      "it puts the advice into practice so it is remembered",
+      "it takes less time",
+      "teachers require long essays",
+      "it changes the grade automatically"
+     ],
+     "answer": "it puts the advice into practice so it is remembered",
+     "accept": [],
+     "hint": "Doing beats reading.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gz8pdban3ac6",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which feedback target relates to language accuracy?",
+     "options": [
+      "vary sentence structures and check punctuation",
+      "link to global issue",
+      "analyse authorial choices",
+      "add context"
+     ],
+     "answer": "vary sentence structures and check punctuation",
+     "accept": [],
+     "hint": "Think about the criterion on language.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3c4bpxvt2101",
+     "subject": "en",
+     "type": "mc",
+     "q": "A paragraph analyses three techniques briefly. Feedback: «depth over breadth». What should you do?",
+     "options": [
+      "focus on one or two techniques and develop them fully",
+      "add two more techniques",
+      "delete all quotations",
+      "write in bullet points"
+     ],
+     "answer": "focus on one or two techniques and develop them fully",
+     "accept": [],
+     "hint": "Quality beats quantity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i8cbp293eak4",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which shows the effect on the reader most precisely?",
+     "options": [
+      "«The fragmented syntax mirrors the speaker's panic, unsettling the reader.»",
+      "«This makes the reader feel things.»",
+      "«This is effective.»",
+      "«The reader reads it.»"
+     ],
+     "answer": "«The fragmented syntax mirrors the speaker's panic, unsettling the reader.»",
+     "accept": [],
+     "hint": "Name a specific effect and link it to the technique.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ka4sdf13dq4bc",
+     "subject": "en",
+     "type": "open",
+     "q": "Rewrite this weak sentence to make it analytical: «The poet uses a metaphor about a storm.»",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name the metaphor's meaning and its effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2a2pws16qtruu",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how you would turn a teacher's comment «link to the global issue» into a concrete improvement in your next paragraph.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about where and how you would mention the global issue.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-sl": {
+   "topic": "Feedback and rewriting",
+   "questions": [
+    {
+     "id": "r1i8952w199kb60",
+     "subject": "en",
+     "type": "mc",
+     "q": "What does the feedback comment «develop your point» usually mean?",
+     "options": [
+      "explain further why the evidence supports your idea",
+      "add a new topic",
+      "shorten the paragraph",
+      "remove the quotation"
+     ],
+     "answer": "explain further why the evidence supports your idea",
+     "accept": [],
+     "hint": "Go deeper, not wider.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s50ytn15vqxf3",
+     "subject": "en",
+     "type": "mc",
+     "q": "Weak: «The advert uses colour.» Which rewrite is strongest?",
+     "options": [
+      "«The advert's cold blue palette creates a sense of calm trust in the brand.»",
+      "«The advert has many colours.»",
+      "«Colour is used a lot.»",
+      "«The advert is colourful and nice.»"
+     ],
+     "answer": "«The advert's cold blue palette creates a sense of calm trust in the brand.»",
+     "accept": [],
+     "hint": "Specific feature + effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rybwrqgo6odv1",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase helps you embed a quotation smoothly?",
+     "options": [
+      "«The narrator describes the city as 'a sleeping giant', suggesting…»",
+      "«Quote: 'a sleeping giant'.»",
+      "«Here is a quote.»",
+      "«'a sleeping giant' end quote»"
+     ],
+     "answer": "«The narrator describes the city as 'a sleeping giant', suggesting…»",
+     "accept": [],
+     "hint": "Make the quotation part of your sentence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1enq3yp34ypbg",
+     "subject": "en",
+     "type": "mc",
+     "q": "Feedback says «avoid narrative retelling». What should you do?",
+     "options": [
+      "comment on choices the writer makes",
+      "describe the plot in more detail",
+      "add more events",
+      "list characters"
+     ],
+     "answer": "comment on choices the writer makes",
+     "accept": [],
+     "hint": "Focus on 'how', not 'what happens'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "risfwiph0w6ao",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the best response to feedback «weak introduction»?",
+     "options": [
+      "state a clear thesis and the text's context",
+      "start with a dictionary definition",
+      "ask the reader a question only",
+      "write 'In this essay I will…' only"
+     ],
+     "answer": "state a clear thesis and the text's context",
+     "accept": [],
+     "hint": "An introduction sets up your argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pgm2ojadtwn8",
+     "subject": "en",
+     "type": "short",
+     "q": "What is a one-sentence statement of the main argument of an essay called?",
+     "options": [],
+     "answer": "thesis",
+     "accept": [
+      "thesis statement",
+      "a thesis",
+      "the thesis"
+     ],
+     "hint": "It usually goes at the end of the introduction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bu8c1xfmbwo9",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why should you keep earlier drafts after rewriting?",
+     "options": [
+      "to compare them and see your progress",
+      "to hand in both",
+      "they are worth extra marks",
+      "there is no reason"
+     ],
+     "answer": "to compare them and see your progress",
+     "accept": [],
+     "hint": "Tracking progress needs a record.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3wq4u112y6esg",
+     "subject": "en",
+     "type": "mc",
+     "q": "A teacher notes «repetition of 'shows'». Which alternative verb fits analysis?",
+     "options": [
+      "conveys",
+      "goes",
+      "has",
+      "does"
+     ],
+     "answer": "conveys",
+     "accept": [],
+     "hint": "Choose precise analytical verbs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c99los1f4ej5i",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is a SMART target from feedback?",
+     "options": [
+      "«In my next essay, every paragraph will analyse one specific word choice.»",
+      "«Write better.»",
+      "«Get a 7.»",
+      "«Try harder.»"
+     ],
+     "answer": "«In my next essay, every paragraph will analyse one specific word choice.»",
+     "accept": [],
+     "hint": "Specific and measurable.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rntupgb1ecy3qz",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main purpose of a paragraph's final sentence?",
+     "options": [
+      "to link back to the question or thesis",
+      "to introduce a new quotation",
+      "to repeat the first sentence word for word",
+      "to end with a joke"
+     ],
+     "answer": "to link back to the question or thesis",
+     "accept": [],
+     "hint": "Keep the argument connected.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1akufjd2uj3c8",
+     "subject": "en",
+     "type": "mc",
+     "q": "Feedback: «use subject terminology». Which sentence does this best?",
+     "options": [
+      "«The use of anaphora in 'We will…' builds a collective voice.»",
+      "«The writer repeats words.»",
+      "«The words are the same.»",
+      "«It sounds good.»"
+     ],
+     "answer": "«The use of anaphora in 'We will…' builds a collective voice.»",
+     "accept": [],
+     "hint": "Name the technique precisely.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzb96t1wbr4og",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which order is best for rewriting a weak paragraph?",
+     "options": [
+      "read feedback, identify the problem, rewrite, compare with the original",
+      "rewrite, then read feedback",
+      "delete and start a new topic",
+      "only fix spelling"
+     ],
+     "answer": "read feedback, identify the problem, rewrite, compare with the original",
+     "accept": [],
+     "hint": "Diagnose before treating.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r102mroz3ngowg",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the most useful way to record recurring feedback?",
+     "options": [
+      "a checklist of targets you review before each essay",
+      "memorising your grades",
+      "a list of essay titles",
+      "nothing"
+     ],
+     "answer": "a checklist of targets you review before each essay",
+     "accept": [],
+     "hint": "Use it at the planning stage.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c34e39zyyixl",
+     "subject": "en",
+     "type": "open",
+     "q": "Rewrite this weak sentence to make it analytical: «The article is persuasive.»",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name a specific technique and its effect on the reader.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t60y8r10janza",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain why tracking your feedback targets over a term can improve your final exam performance.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about patterns and habits.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ozwdw3gpice4",
+     "subject": "en",
+     "type": "short",
+     "q": "What do we call the evidence copied word-for-word from a text?",
+     "options": [],
+     "answer": "quotation",
+     "accept": [
+      "quote",
+      "a quotation",
+      "quotations"
+     ],
+     "hint": "It goes inside inverted commas.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-hl": {
+   "topic": "Feedback and rewriting",
+   "questions": [
+    {
+     "id": "r1l7ql8ytt1c06",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Feedback says «more focus on authorial choices». Which sentence responds best?",
+     "options": [
+      "«The author's choice to withhold the narrator's name heightens her isolation.»",
+      "«The narrator has no name.»",
+      "«The story is about a lonely woman.»",
+      "«I felt sad.»"
+     ],
+     "answer": "«The author's choice to withhold the narrator's name heightens her isolation.»",
+     "accept": [],
+     "hint": "Mention the writer's decision and its purpose.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwv4xcp39klzk",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Weak: «The novel has a lot of symbolism.» Which rewrite is strongest?",
+     "options": [
+      "«The recurring cracked mirror symbolises the protagonist's divided self.»",
+      "«There are symbols everywhere.»",
+      "«Symbolism is used often.»",
+      "«The symbols are interesting.»"
+     ],
+     "answer": "«The recurring cracked mirror symbolises the protagonist's divided self.»",
+     "accept": [],
+     "hint": "Identify a specific symbol and its meaning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb1wxqu1ejmu3z",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What literary term describes a narrator whose account the reader cannot fully trust?",
+     "options": [],
+     "answer": "unreliable narrator",
+     "accept": [
+      "unreliable",
+      "an unreliable narrator"
+     ],
+     "hint": "Their version of events may be biased.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlt8f0k11p5d9w",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which phrase best introduces an alternative interpretation?",
+     "options": [
+      "«Alternatively, the ending could be read as…»",
+      "«This is the only meaning.»",
+      "«Obviously…»",
+      "«Clearly the author means…»"
+     ],
+     "answer": "«Alternatively, the ending could be read as…»",
+     "accept": [],
+     "hint": "Show awareness of multiple readings.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru6pyblbpxy2e",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Feedback says «integrate context, don't bolt it on». What does this mean?",
+     "options": [
+      "link context directly to how it shapes a specific moment in the text",
+      "add a separate paragraph of history",
+      "remove all context",
+      "write context in the conclusion only"
+     ],
+     "answer": "link context directly to how it shapes a specific moment in the text",
+     "accept": [],
+     "hint": "Context should explain meaning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nftb2t1t2dk0v",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Your Paper 1 analysis lacks structure. What is the best fix?",
+     "options": [
+      "organise paragraphs around ideas rather than line-by-line order",
+      "write one long paragraph",
+      "follow the text line by line",
+      "use bullet points"
+     ],
+     "answer": "organise paragraphs around ideas rather than line-by-line order",
+     "accept": [],
+     "hint": "Thematic structure supports an argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rli7d3zzva4o",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the term for a story-wide central idea, such as loss or power?",
+     "options": [],
+     "answer": "theme",
+     "accept": [
+      "a theme",
+      "themes"
+     ],
+     "hint": "It is what the text explores.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lllg225cf9bq",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which verb is most precise for literary analysis?",
+     "options": [
+      "evokes",
+      "gets",
+      "says",
+      "has"
+     ],
+     "answer": "evokes",
+     "accept": [],
+     "hint": "Choose verbs that describe effects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1006punzzich4",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which feedback target is most measurable?",
+     "options": [
+      "«Use at least one embedded quotation per paragraph.»",
+      "«Be more literary.»",
+      "«Improve.»",
+      "«Write like a critic.»"
+     ],
+     "answer": "«Use at least one embedded quotation per paragraph.»",
+     "accept": [],
+     "hint": "You can check it easily.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r199ikukltwdwm",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A paragraph only discusses plot. Which addition improves it most?",
+     "options": [
+      "analysis of how narrative perspective shapes the event",
+      "more plot detail",
+      "a summary of the next chapter",
+      "a personal anecdote"
+     ],
+     "answer": "analysis of how narrative perspective shapes the event",
+     "accept": [],
+     "hint": "Move from 'what' to 'how'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c6un187wclvi",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In a comparative essay, feedback says «compare throughout». What should you change?",
+     "options": [
+      "discuss both texts within each paragraph",
+      "write about text A, then text B separately",
+      "only mention text B in the conclusion",
+      "drop one text"
+     ],
+     "answer": "discuss both texts within each paragraph",
+     "accept": [],
+     "hint": "Integrated comparison scores higher.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xg2ioptgkmjh",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which comparative connective signals difference?",
+     "options": [
+      "whereas",
+      "similarly",
+      "likewise",
+      "also"
+     ],
+     "answer": "whereas",
+     "accept": [],
+     "hint": "It contrasts two ideas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpw3p9gvbhbi9",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How can you track progress in literary essays across the year?",
+     "options": [
+      "record criterion marks and targets after each essay",
+      "only keep the highest mark",
+      "stop reading feedback",
+      "compare with classmates' grades"
+     ],
+     "answer": "record criterion marks and targets after each essay",
+     "accept": [],
+     "hint": "Criteria show which skills are improving.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17k61bmbbe9wq",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which sentence shows the strongest analysis of form?",
+     "options": [
+      "«The sonnet's volta in line 9 shifts grief into acceptance.»",
+      "«It is a poem with lines.»",
+      "«The poem has 14 lines.»",
+      "«It rhymes.»"
+     ],
+     "answer": "«The sonnet's volta in line 9 shifts grief into acceptance.»",
+     "accept": [],
+     "hint": "Link a feature of form to meaning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rikksbil9fmh9",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Rewrite this weak sentence to analyse it: «The setting is dark and gloomy.»",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name a detail of the setting and what it suggests about character or theme.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtjukb1wuppq0",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain how you would act on the feedback «your argument loses focus in the middle paragraphs».",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about topic sentences and links back to the thesis.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-sl": {
+   "topic": "Feedback and rewriting",
+   "questions": [
+    {
+     "id": "rasd0eqpxzd1j",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Feedback says «quote, then analyse». Which response follows this?",
+     "options": [
+      "«The 'hollow laugh' suggests his happiness is false.»",
+      "«He laughs.»",
+      "«He has a hollow laugh. Next…»",
+      "«There is a laugh in the text.»"
+     ],
+     "answer": "«The 'hollow laugh' suggests his happiness is false.»",
+     "accept": [],
+     "hint": "Evidence followed by interpretation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f4jhf21f6wy7i",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Weak: «The character changes.» Which rewrite is strongest?",
+     "options": [
+      "«Through her final refusal, the once timid heroine reveals new self-respect.»",
+      "«The character is different at the end.»",
+      "«She changes a lot.»",
+      "«There is change.»"
+     ],
+     "answer": "«Through her final refusal, the once timid heroine reveals new self-respect.»",
+     "accept": [],
+     "hint": "Show how and with what evidence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp2fwm719kc154",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What term describes a hint of events to come later in a story?",
+     "options": [],
+     "answer": "foreshadowing",
+     "accept": [
+      "foreshadow"
+     ],
+     "hint": "It prepares the reader.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xlrxccikxbbg",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which literary device gives human qualities to non-human things?",
+     "options": [
+      "personification",
+      "alliteration",
+      "hyperbole",
+      "onomatopoeia"
+     ],
+     "answer": "personification",
+     "accept": [],
+     "hint": "Think of 'person'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdinw7b1crqsw0",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Feedback says «avoid 'I think'». Which alternative is better?",
+     "options": [
+      "«This suggests…»",
+      "«I believe strongly…»",
+      "«In my opinion…»",
+      "«I feel…»"
+     ],
+     "answer": "«This suggests…»",
+     "accept": [],
+     "hint": "Keep an academic voice.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10urwj61umz8dh",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Your essay uses quotations that are too long. What is the best fix?",
+     "options": [
+      "choose short, precise quotations and embed them",
+      "quote whole paragraphs",
+      "remove all quotations",
+      "paraphrase everything"
+     ],
+     "answer": "choose short, precise quotations and embed them",
+     "accept": [],
+     "hint": "A few key words are enough.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pjqi6t1r9kzr2",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is a strong topic sentence for a paragraph on imagery?",
+     "options": [
+      "«Images of decay convey the town's moral corruption.»",
+      "«In this paragraph I will talk about imagery.»",
+      "«There is imagery.»",
+      "«Imagery is a literary device.»"
+     ],
+     "answer": "«Images of decay convey the town's moral corruption.»",
+     "accept": [],
+     "hint": "It makes a claim about meaning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg421oh1ov8l2z",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the term for the attitude of a writer towards the subject, such as bitter or playful?",
+     "options": [],
+     "answer": "tone",
+     "accept": [
+      "the tone"
+     ],
+     "hint": "It can be described with adjectives.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw0rg7h1mrdezp",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is the best reason to rewrite a paragraph after feedback?",
+     "options": [
+      "to practise the improvement in a real piece of writing",
+      "to make the essay longer",
+      "to change the topic",
+      "to avoid future essays"
+     ],
+     "answer": "to practise the improvement in a real piece of writing",
+     "accept": [],
+     "hint": "Practice builds the skill.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrx9rs9wja7vm",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which target best addresses the comment «limited range of vocabulary»?",
+     "options": [
+      "learn and use five new analytical verbs",
+      "use longer words everywhere",
+      "use a thesaurus for every word",
+      "write in capitals"
+     ],
+     "answer": "learn and use five new analytical verbs",
+     "accept": [],
+     "hint": "Be precise and achievable.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rno7f49pz3u4j",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which sentence explains an effect on the reader?",
+     "options": [
+      "«The short sentences build tension, making the reader anxious.»",
+      "«The sentences are short.»",
+      "«There are some sentences.»",
+      "«The reader reads quickly.»"
+     ],
+     "answer": "«The short sentences build tension, making the reader anxious.»",
+     "accept": [],
+     "hint": "Technique + effect.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb34tls1tr5fw5",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What should you check first when you get a marked essay back?",
+     "options": [
+      "the comments linked to each criterion",
+      "only the final grade",
+      "the length",
+      "the font"
+     ],
+     "answer": "the comments linked to each criterion",
+     "accept": [],
+     "hint": "Criteria tell you what to improve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rolvfkd1nn69q2",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which word means a contrast between expectation and reality?",
+     "options": [
+      "irony",
+      "simile",
+      "rhyme",
+      "setting"
+     ],
+     "answer": "irony",
+     "accept": [],
+     "hint": "It often surprises the reader.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6fv5kvzxoswl",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is the best way to show progress over time?",
+     "options": [
+      "compare an early essay with a recent one against the same criteria",
+      "count the number of pages",
+      "ask a friend for a grade",
+      "only look at the last essay"
+     ],
+     "answer": "compare an early essay with a recent one against the same criteria",
+     "accept": [],
+     "hint": "Use the same yardstick.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19ygu1vjs27g5",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Rewrite this weak sentence to analyse it: «The poem is about the sea.»",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "What does the sea represent, and how does the poet show it?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mmtchu5x31xh",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain one target you would set after the comment «good ideas, but evidence is missing», and how you would meet it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about quotations in each paragraph.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre-hl": {
+   "topic": "Timed practice: Paper 2 listening",
+   "questions": [
+    {
+     "id": "r1a659k8sg49a8",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript extract: «Le train pour Lyon partira avec vingt minutes de retard en raison d'un incident technique.» Why is the train late?",
+     "options": [
+      "a technical incident",
+      "bad weather",
+      "a strike",
+      "too many passengers"
+     ],
+     "answer": "a technical incident",
+     "accept": [],
+     "hint": "Look for «en raison de».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kn96hj11cub76",
+     "subject": "fre",
+     "type": "num",
+     "q": "Transcript extract: «Le concert commence à vingt heures trente.» At what time (24-hour, hhmm without colon) does the concert start?",
+     "options": [],
+     "answer": "2030",
+     "accept": [],
+     "hint": "Vingt = 20, trente = 30.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8x28lzhz918w",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript extract: «Je ne suis pas contre les réseaux sociaux, mais j'en limite l'usage.» What is the speaker's attitude?",
+     "options": [
+      "balanced: uses them but limits use",
+      "completely against them",
+      "very enthusiastic",
+      "indifferent"
+     ],
+     "answer": "balanced: uses them but limits use",
+     "accept": [],
+     "hint": "Notice «pas contre… mais».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k3g0id1r9902e",
+     "subject": "fre",
+     "type": "short",
+     "q": "Transcript extract: «Il faut réserver au moins trois jours à l'avance.» How many days in advance must you book? (answer in English, a number)",
+     "options": [],
+     "answer": "three",
+     "accept": [
+      "3",
+      "three days",
+      "3 days"
+     ],
+     "hint": "«au moins» means at least.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvmk16avc4h2g",
+     "subject": "fre",
+     "type": "mc",
+     "q": "In the listening paper, what should you do before the recording starts?",
+     "options": [
+      "read the questions and predict likely vocabulary",
+      "close your eyes",
+      "start writing answers randomly",
+      "translate every question fully"
+     ],
+     "answer": "read the questions and predict likely vocabulary",
+     "accept": [],
+     "hint": "Use the reading time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7teatt3i0hb4",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which note-taking habit helps most in a listening exam?",
+     "options": [
+      "write keywords and numbers, not full sentences",
+      "write every word heard",
+      "write nothing until the end",
+      "draw pictures only"
+     ],
+     "answer": "write keywords and numbers, not full sentences",
+     "accept": [],
+     "hint": "Speed matters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vh4wn21qhfb8c",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «Autrefois, je prenais la voiture ; maintenant, je vais au travail à vélo.» How does the speaker travel now?",
+     "options": [
+      "by bike",
+      "by car",
+      "on foot",
+      "by bus"
+     ],
+     "answer": "by bike",
+     "accept": [],
+     "hint": "«maintenant» signals the present.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18bt07ll9qxec",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate the French word «écoute» (as in «compréhension de l'écoute») into English.",
+     "options": [],
+     "answer": "listening",
+     "accept": [
+      "listen"
+     ],
+     "hint": "Think of the Paper 2 skill.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpp8jdv4t4w8o",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «Selon le sondage, près de la moitié des jeunes lisent moins qu'avant.» What proportion of young people read less?",
+     "options": [
+      "almost half",
+      "a quarter",
+      "most",
+      "very few"
+     ],
+     "answer": "almost half",
+     "accept": [],
+     "hint": "«la moitié» = half; «près de» = nearly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rglu56gspyj9c",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which distractor is common in listening questions?",
+     "options": [
+      "a speaker mentions an option and then rejects it",
+      "the recording is silent",
+      "questions are in a different order every time",
+      "the answer is spelled out"
+     ],
+     "answer": "a speaker mentions an option and then rejects it",
+     "accept": [],
+     "hint": "Listen to the whole sentence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1df0elkwpm2jb",
+     "subject": "fre",
+     "type": "num",
+     "q": "Transcript: «Le billet coûte quinze euros, mais les étudiants paient la moitié.» How much do students pay, in euros (decimal point)?",
+     "options": [],
+     "answer": "7.5",
+     "accept": [],
+     "hint": "Half of fifteen.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry91vyc8k1msh",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «J'aurais aimé étudier la médecine, mais j'ai choisi le droit.» What did the speaker choose to study?",
+     "options": [
+      "law",
+      "medicine",
+      "both",
+      "neither"
+     ],
+     "answer": "law",
+     "accept": [],
+     "hint": "«j'aurais aimé» expresses a wish not fulfilled.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1451cx3k59l04",
+     "subject": "fre",
+     "type": "mc",
+     "q": "After the second hearing, what should you do with gaps in your notes?",
+     "options": [
+      "make an informed guess using context",
+      "leave all gaps blank",
+      "copy from the question",
+      "change correct answers"
+     ],
+     "answer": "make an informed guess using context",
+     "accept": [],
+     "hint": "An attempt can still score.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rwbwxf1es3zus",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «L'association a été fondée il y a dix ans pour protéger les forêts locales.» What is the association's aim?",
+     "options": [
+      "to protect local forests",
+      "to plant crops",
+      "to build houses",
+      "to organise concerts"
+     ],
+     "answer": "to protect local forests",
+     "accept": [],
+     "hint": "Listen after «pour».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryyexozmz4xag",
+     "subject": "fre",
+     "type": "open",
+     "q": "Explain two techniques you would use to improve your note-taking during Paper 2 listening.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about abbreviations and focusing on key information.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ros22a6pdcdh7",
+     "subject": "fre",
+     "type": "open",
+     "q": "Explain how reviewing a completed listening paper with the transcript can help you improve.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about identifying why answers were missed.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre-sl": {
+   "topic": "Timed practice: Paper 2 listening",
+   "questions": [
+    {
+     "id": "r1wah01m1puvhgr",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript extract: «La piscine est fermée le lundi.» When is the pool closed?",
+     "options": [
+      "on Mondays",
+      "on Sundays",
+      "every day",
+      "in the evening"
+     ],
+     "answer": "on Mondays",
+     "accept": [],
+     "hint": "«lundi» is a day of the week.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vyudvq1ofo6rx",
+     "subject": "fre",
+     "type": "num",
+     "q": "Transcript extract: «Le magasin ouvre à neuf heures.» At what hour does the shop open?",
+     "options": [],
+     "answer": "9",
+     "accept": [],
+     "hint": "«neuf» is a number.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rr08xc1munt",
+     "subject": "fre",
+     "type": "short",
+     "q": "Transcript extract: «Je préfère le thé au café.» What drink does the speaker prefer? (answer in English)",
+     "options": [],
+     "answer": "tea",
+     "accept": [
+      "tea"
+     ],
+     "hint": "«préférer A à B» = prefer A to B.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10yi5t1ir5ohk",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «Il fait froid et il pleut depuis ce matin.» What is the weather like?",
+     "options": [
+      "cold and rainy",
+      "hot and sunny",
+      "windy and dry",
+      "snowy"
+     ],
+     "answer": "cold and rainy",
+     "accept": [],
+     "hint": "«froid» and «pleut».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrm0etmkm640w",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «Mon frère a dix-sept ans et il veut devenir pilote.» What job does the brother want?",
+     "options": [
+      "pilot",
+      "doctor",
+      "teacher",
+      "chef"
+     ],
+     "answer": "pilot",
+     "accept": [],
+     "hint": "Listen for «devenir».",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pedbl91adhrfd",
+     "subject": "fre",
+     "type": "num",
+     "q": "Transcript: «Le trajet dure une heure et quart.» How many minutes does the journey last?",
+     "options": [],
+     "answer": "75",
+     "accept": [],
+     "hint": "Une heure = 60 minutes; un quart = 15.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i51skl1wa8xax",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is the best use of the reading time before a listening task?",
+     "options": [
+      "read the questions and underline key words",
+      "rest",
+      "write a story",
+      "translate the instructions"
+     ],
+     "answer": "read the questions and underline key words",
+     "accept": [],
+     "hint": "Know what to listen for.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jxxvwe1nwflxh",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is a useful abbreviation strategy when taking notes?",
+     "options": [
+      "use symbols like ↑ for «augmenter»",
+      "write full sentences",
+      "write in capitals",
+      "avoid numbers"
+     ],
+     "answer": "use symbols like ↑ for «augmenter»",
+     "accept": [],
+     "hint": "Save time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq4o56z6yp4qt",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «Je n'aime pas du tout le sport, sauf la natation.» Which sport does the speaker like?",
+     "options": [
+      "swimming",
+      "football",
+      "tennis",
+      "none"
+     ],
+     "answer": "swimming",
+     "accept": [],
+     "hint": "«sauf» means except.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18aeqjoq13ihq",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate «prise de notes» into English.",
+     "options": [],
+     "answer": "note-taking",
+     "accept": [
+      "note taking",
+      "taking notes"
+     ],
+     "hint": "It is a listening skill.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ceg154ln9zo5",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «On se retrouve devant la bibliothèque.» Where will they meet?",
+     "options": [
+      "in front of the library",
+      "inside the bookshop",
+      "behind the school",
+      "at the station"
+     ],
+     "answer": "in front of the library",
+     "accept": [],
+     "hint": "«devant» = in front of.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ou4x84116zixc",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «Avant, j'habitais à Paris ; maintenant j'habite à Nice.» Where does the speaker live now?",
+     "options": [
+      "Nice",
+      "Paris",
+      "both",
+      "neither"
+     ],
+     "answer": "Nice",
+     "accept": [],
+     "hint": "«maintenant» = now.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17kfkpzzkjw1n",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Why should you listen to the whole sentence before answering?",
+     "options": [
+      "the speaker may change or correct information",
+      "it is required by law",
+      "sentences are always short",
+      "the first word is always the answer"
+     ],
+     "answer": "the speaker may change or correct information",
+     "accept": [],
+     "hint": "Watch out for distractors.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7sfncdbdj595",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Transcript: «Le festival a lieu en juillet.» When does the festival take place?",
+     "options": [
+      "in July",
+      "in June",
+      "in August",
+      "in January"
+     ],
+     "answer": "in July",
+     "accept": [],
+     "hint": "«juillet» is a month.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxn5p5oltz1ck",
+     "subject": "fre",
+     "type": "open",
+     "q": "Describe one strategy you use to check your answers after the recording finishes.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about grammar, spelling and logic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj6rvmr19lj41e",
+     "subject": "fre",
+     "type": "open",
+     "q": "Explain why practising complete listening papers under timed conditions is useful.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about stamina and pace.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "geog-hl": {
+   "topic": "Perspectives and possibility in geographical arguments",
+   "questions": [
+    {
+     "id": "rhntyn61sj1jfb",
+     "subject": "geog",
+     "type": "mc",
+     "q": "In IB Geography, what does «perspectives» refer to?",
+     "options": [
+      "different views held by people and groups about an issue",
+      "the scale of a map",
+      "physical processes only",
+      "population data"
+     ],
+     "answer": "different views held by people and groups about an issue",
+     "accept": [],
+     "hint": "It is one of the course's key concepts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry293uvnovbro",
+     "subject": "geog",
+     "type": "short",
+     "q": "What term describes an individual or group with an interest in a decision, such as a dam project?",
+     "options": [],
+     "answer": "stakeholder",
+     "accept": [
+      "stakeholders",
+      "a stakeholder"
+     ],
+     "hint": "They have a 'stake' in the outcome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ayrw0a1caj7sz",
+     "subject": "geog",
+     "type": "mc",
+     "q": "A new mine is proposed near a rainforest. Which stakeholder is most likely to oppose it?",
+     "options": [
+      "an environmental NGO",
+      "a mining company",
+      "a national treasury",
+      "a construction supplier"
+     ],
+     "answer": "an environmental NGO",
+     "accept": [],
+     "hint": "Think about who loses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r52qwk2hwv6by",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which stakeholder is most likely to support a new airport runway?",
+     "options": [
+      "airline companies",
+      "residents under the flight path",
+      "wildlife groups",
+      "local farmers losing land"
+     ],
+     "answer": "airline companies",
+     "accept": [],
+     "hint": "Who benefits economically?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm0j70m14apdtn",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What does «possibility» mean as a geographical concept?",
+     "options": [
+      "alternative future outcomes that could occur",
+      "an event that has already happened",
+      "a fixed physical boundary",
+      "a type of map projection"
+     ],
+     "answer": "alternative future outcomes that could occur",
+     "accept": [],
+     "hint": "Think about futures and scenarios.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mdoyrjk0nqk0",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which is the best way to show balance in a geographical argument?",
+     "options": [
+      "consider evidence for and against before concluding",
+      "only present one side",
+      "avoid evidence",
+      "list facts without a conclusion"
+     ],
+     "answer": "consider evidence for and against before concluding",
+     "accept": [],
+     "hint": "Weigh both sides.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r29g44hgu0un",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which sentence shows the strongest use of perspective?",
+     "options": [
+      "«While farmers value the reservoir for irrigation, displaced villagers see it as a loss of heritage.»",
+      "«The reservoir is good.»",
+      "«People have opinions.»",
+      "«Some like it.»"
+     ],
+     "answer": "«While farmers value the reservoir for irrigation, displaced villagers see it as a loss of heritage.»",
+     "accept": [],
+     "hint": "Name groups and their reasons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l9s51b1bnur6z",
+     "subject": "geog",
+     "type": "short",
+     "q": "What term describes the levels at which an issue can be studied, from local to global?",
+     "options": [],
+     "answer": "scale",
+     "accept": [
+      "scales",
+      "spatial scale"
+     ],
+     "hint": "Another key IB Geography concept.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18sk1jkjki4c8",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which phrase best introduces a counter-argument?",
+     "options": [
+      "«However, critics argue that…»",
+      "«Therefore…»",
+      "«In addition…»",
+      "«For example…»"
+     ],
+     "answer": "«However, critics argue that…»",
+     "accept": [],
+     "hint": "It signals the opposite view.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0r5sr1mjonog",
+     "subject": "geog",
+     "type": "mc",
+     "q": "What makes a future scenario more convincing in an essay?",
+     "options": [
+      "supporting it with trends and data",
+      "making it dramatic",
+      "ignoring uncertainty",
+      "using only opinion"
+     ],
+     "answer": "supporting it with trends and data",
+     "accept": [],
+     "hint": "Possibility should be evidence-based.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1155rom162yyyv",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which term describes a long-term approach balancing economic, social and environmental needs?",
+     "options": [
+      "sustainability",
+      "urbanisation",
+      "globalisation",
+      "deforestation"
+     ],
+     "answer": "sustainability",
+     "accept": [],
+     "hint": "Think of future generations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt6jrom12tlxrq",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Why might government and local community perspectives differ on tourism development?",
+     "options": [
+      "government may focus on national income, communities on local impacts",
+      "they always agree",
+      "communities never benefit",
+      "governments ignore income"
+     ],
+     "answer": "government may focus on national income, communities on local impacts",
+     "accept": [],
+     "hint": "Consider scale of interest.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vf70qy1p1xxvl",
+     "subject": "geog",
+     "type": "mc",
+     "q": "Which word best describes a conclusion that depends on circumstances?",
+     "options": [
+      "contingent",
+      "absolute",
+      "irrelevant",
+      "fixed"
+     ],
+     "answer": "contingent",
+     "accept": [],
+     "hint": "«It depends on…»",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13lrw9m100xyux",
+     "subject": "geog",
+     "type": "mc",
+     "q": "In a 16-mark essay, where should your final judgement be?",
+     "options": [
+      "in a conclusion that answers the question directly",
+      "only in the introduction",
+      "nowhere",
+      "in a footnote"
+     ],
+     "answer": "in a conclusion that answers the question directly",
+     "accept": [],
+     "hint": "Examiners look for a clear judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqnsa631vyn7g1",
+     "subject": "geog",
+     "type": "open",
+     "q": "Discuss two contrasting stakeholder perspectives on building a large hydroelectric dam.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about energy users and people living in the valley.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r77rbun1dy8p7w",
+     "subject": "geog",
+     "type": "open",
+     "q": "Explain why considering different possible futures is important when evaluating climate adaptation strategies.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about uncertainty and planning.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
