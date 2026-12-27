@@ -5094,6 +5094,2429 @@
      "errors": []
     }
    ]
+  },
+  "math-hl": {
+   "topic": "Radians, unit circle and identities incl. compound angles (SL 3.4–3.6, AHL 3.10)",
+   "questions": [
+    {
+     "id": "rzz1vr713qqbce",
+     "subject": "math",
+     "type": "mc",
+     "q": "Convert 150° to radians.",
+     "options": [
+      "5π/6",
+      "3π/4",
+      "2π/3",
+      "7π/6"
+     ],
+     "answer": "5π/6",
+     "accept": [],
+     "hint": "Multiply degrees by π/180.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lzcdqfydwwx5",
+     "subject": "math",
+     "type": "num",
+     "q": "A sector has radius 8 cm and angle 0.75 radians. Find the arc length in cm.",
+     "options": [],
+     "answer": "6",
+     "accept": [],
+     "hint": "Arc length = rθ when θ is in radians.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cs9q6y52qfnf",
+     "subject": "math",
+     "type": "num",
+     "q": "A sector has radius 6 cm and angle π/3. Find its area in cm², correct to 3 significant figures.",
+     "options": [],
+     "answer": "18.8",
+     "accept": [],
+     "hint": "Area = ½r²θ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw9ayhz1dzatxw",
+     "subject": "math",
+     "type": "short",
+     "q": "Write down the exact value of cos(2π/3).",
+     "options": [],
+     "answer": "-1/2",
+     "accept": [
+      "-0.5",
+      "−1/2",
+      "−0.5"
+     ],
+     "hint": "Which quadrant is 2π/3 in, and what is its reference angle?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e20mb21tlxkre",
+     "subject": "math",
+     "type": "mc",
+     "q": "Find the exact value of sin(7π/6).",
+     "options": [
+      "-1/2",
+      "1/2",
+      "-√3/2",
+      "√3/2"
+     ],
+     "answer": "-1/2",
+     "accept": [],
+     "hint": "7π/6 is in the third quadrant, where sine is negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a23uo31mqnrse",
+     "subject": "math",
+     "type": "num",
+     "q": "Given that sin θ = 3/5, find the exact value of cos 2θ. Give your answer as a fraction.",
+     "options": [],
+     "answer": "7/25",
+     "accept": [],
+     "hint": "Use cos 2θ = 1 − 2sin²θ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv335ws15gknga",
+     "subject": "math",
+     "type": "short",
+     "q": "Given that sin θ = 3/5 and π/2 < θ < π, find the exact value of tan θ.",
+     "options": [],
+     "answer": "-3/4",
+     "accept": [
+      "−3/4",
+      "-0.75"
+     ],
+     "hint": "Find cos θ first using sin²θ + cos²θ = 1, and think about its sign.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f6l50t16wx43r",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which expression is identical to cos 2x?",
+     "options": [
+      "1 − 2sin²x",
+      "2sin²x − 1",
+      "1 − 2cos²x",
+      "cos²x + sin²x"
+     ],
+     "answer": "1 − 2sin²x",
+     "accept": [],
+     "hint": "Start from cos 2x = cos²x − sin²x and replace cos²x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2vjpqo899yuw",
+     "subject": "math",
+     "type": "short",
+     "q": "Use a compound angle identity to find the exact value of sin 75°.",
+     "options": [],
+     "answer": "(√6+√2)/4",
+     "accept": [
+      "(√2+√6)/4",
+      "(√6 + √2)/4",
+      "(√2 + √6)/4"
+     ],
+     "hint": "Write 75° as 45° + 30°.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6u9xgk1c9lihh",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which identity is correct?",
+     "options": [
+      "cos(A − B) = cos A cos B + sin A sin B",
+      "cos(A − B) = cos A cos B − sin A sin B",
+      "cos(A − B) = sin A cos B − cos A sin B",
+      "cos(A − B) = cos A − cos B"
+     ],
+     "answer": "cos(A − B) = cos A cos B + sin A sin B",
+     "accept": [],
+     "hint": "Check by putting A = B: the result must be cos 0 = 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry84swl1hiv0k4",
+     "subject": "math",
+     "type": "short",
+     "q": "Find the exact value of tan 15°, simplifying fully.",
+     "options": [],
+     "answer": "2 − √3",
+     "accept": [
+      "2-√3",
+      "2−√3"
+     ],
+     "hint": "Use tan(45° − 30°) and rationalise the denominator.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k69e5b1wrd3n3",
+     "subject": "math",
+     "type": "num",
+     "q": "How many solutions does cos 2x = 0 have for 0 ≤ x ≤ 2π?",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "If 0 ≤ x ≤ 2π, what interval does 2x lie in?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riwf0xq22uleg",
+     "subject": "math",
+     "type": "short",
+     "q": "Simplify sin 2x / (1 + cos 2x) to a single trigonometric function.",
+     "options": [],
+     "answer": "tan x",
+     "accept": [
+      "tanx"
+     ],
+     "hint": "Replace 1 + cos 2x using a double angle identity in terms of cos x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0pv651lni70l",
+     "subject": "math",
+     "type": "mc",
+     "q": "Solve 2cos²x − cos x − 1 = 0 for 0 ≤ x < 2π.",
+     "options": [
+      "0, 2π/3, 4π/3",
+      "π/3, 5π/3",
+      "0, π/3, 5π/3",
+      "2π/3, 4π/3"
+     ],
+     "answer": "0, 2π/3, 4π/3",
+     "accept": [],
+     "hint": "Factorise as a quadratic in cos x.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6elsatln87ld",
+     "subject": "math",
+     "type": "open",
+     "q": "Show that (cos x + sin x)² ≡ 1 + sin 2x.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Expand the bracket, then use a Pythagorean identity and a double angle identity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jvm76y35eu9n",
+     "subject": "math",
+     "type": "short",
+     "q": "Given that tan A = 1/2 and tan B = 1/3, where A and B are acute, find the exact value of A + B in radians.",
+     "options": [],
+     "answer": "π/4",
+     "accept": [
+      "pi/4"
+     ],
+     "hint": "Find tan(A + B) using the compound angle formula.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "math-sl": {
+   "topic": "The normal distribution and standardisation (SL 4.9, 4.12)",
+   "questions": [
+    {
+     "id": "r1hkx6vdkm8ejw",
+     "subject": "math",
+     "type": "mc",
+     "q": "Which statement is NOT true for a normal distribution?",
+     "options": [
+      "It is symmetrical about the mean",
+      "The mean, median and mode are equal",
+      "The total area under the curve is 1",
+      "It is skewed to the right"
+     ],
+     "answer": "It is skewed to the right",
+     "accept": [],
+     "hint": "Think about the shape of the bell curve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs6fi2x8gu1u7",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(50, 4²). Approximately what percentage of values lie between 46 and 54? Give your answer to the nearest whole number.",
+     "options": [],
+     "answer": "68",
+     "accept": [],
+     "hint": "46 and 54 are each one standard deviation from the mean.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhomoyn9d5y3n",
+     "subject": "math",
+     "type": "mc",
+     "q": "Approximately 95% of values in a normal distribution lie within:",
+     "options": [
+      "μ ± 2σ",
+      "μ ± σ",
+      "μ ± 3σ",
+      "μ ± 0.5σ"
+     ],
+     "answer": "μ ± 2σ",
+     "accept": [],
+     "hint": "Recall the 68–95–99.7 rule.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14e4dhk1d4caii",
+     "subject": "math",
+     "type": "num",
+     "q": "A value x = 72 comes from a distribution with mean 60 and standard deviation 8. Find its z-score.",
+     "options": [],
+     "answer": "1.5",
+     "accept": [],
+     "hint": "z = (x − μ)/σ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3fhy4ixv57ul",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(100, 15²). Write down P(X < 100).",
+     "options": [],
+     "answer": "0.5",
+     "accept": [],
+     "hint": "Where is the mean on a symmetrical curve?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5ih9tpyu1xkm",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(30, 5²). Find the value of x that has a z-score of −2.",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Rearrange z = (x − μ)/σ to make x the subject.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mehpyb2xhta1",
+     "subject": "math",
+     "type": "short",
+     "q": "Write down the distribution of Z, the standardised normal variable, in the form N(a, b).",
+     "options": [],
+     "answer": "N(0, 1)",
+     "accept": [
+      "N(0,1)",
+      "N (0, 1)"
+     ],
+     "hint": "What are the mean and variance after standardising?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xmc1ujqhyis2",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(20, 3²). Given that P(Z < 1) = 0.8413, find P(X > 23).",
+     "options": [],
+     "answer": "0.1587",
+     "accept": [],
+     "hint": "Standardise 23 first, then use the complement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r34qt8m8ojspn",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(20, 3²). Given that P(Z < 1) = 0.8413, find P(17 < X < 23).",
+     "options": [],
+     "answer": "0.6826",
+     "accept": [],
+     "hint": "Use symmetry: find the area in each tail and subtract from 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb6czkm1t2eojs",
+     "subject": "math",
+     "type": "num",
+     "q": "Heights of students are normally distributed with mean 165 cm and standard deviation 6 cm. Find the probability that a student is shorter than 170 cm, correct to 3 significant figures.",
+     "options": [],
+     "answer": "0.798",
+     "accept": [],
+     "hint": "Use the normal cdf function on your GDC.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl2dsywk5fr9p",
+     "subject": "math",
+     "type": "num",
+     "q": "Masses of bags of rice are normally distributed with mean 500 g and standard deviation 4 g. Find the probability that a bag weighs more than 508 g, correct to 3 significant figures.",
+     "options": [],
+     "answer": "0.0228",
+     "accept": [],
+     "hint": "How many standard deviations above the mean is 508 g?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruwc5kf1remmdq",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(70, 10²). Find k such that P(X < k) = 0.9, correct to 3 significant figures.",
+     "options": [],
+     "answer": "82.8",
+     "accept": [],
+     "hint": "Use the inverse normal function with area 0.9.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16hcebg1damj9x",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(μ, 5²) and P(X < 40) = 0.2. Find μ, correct to 3 significant figures.",
+     "options": [],
+     "answer": "44.2",
+     "accept": [],
+     "hint": "Find the z-value for an area of 0.2, then use z = (x − μ)/σ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnil9ps571oec",
+     "subject": "math",
+     "type": "num",
+     "q": "X ~ N(50, σ²) and P(X > 56) = 0.1. Find σ, correct to 3 significant figures.",
+     "options": [],
+     "answer": "4.68",
+     "accept": [],
+     "hint": "P(X > 56) = 0.1 means P(X < 56) = 0.9. Find the z-value.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc7bd6j3m17sv",
+     "subject": "math",
+     "type": "mc",
+     "q": "If the standard deviation of a normal distribution increases while the mean stays the same, the curve becomes:",
+     "options": [
+      "lower and wider",
+      "higher and narrower",
+      "shifted to the right",
+      "shifted to the left"
+     ],
+     "answer": "lower and wider",
+     "accept": [],
+     "hint": "The total area must stay equal to 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11809xj156a2nz",
+     "subject": "math",
+     "type": "open",
+     "q": "Explain why you must standardise to the Z distribution when the mean or standard deviation of a normal distribution is unknown.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "The inverse normal on a GDC needs μ and σ. Which distribution has known parameters?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys-hl": {
+   "topic": "A.5 Galilean and special relativity: postulates and Lorentz transformations (HL)",
+   "questions": [
+    {
+     "id": "r5b7318r42ap5",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A frame S′ moves with velocity v along the x-axis relative to frame S. Which is the Galilean transformation for position?",
+     "options": [
+      "x′ = x − vt",
+      "x′ = x + vt",
+      "x′ = γ(x − vt)",
+      "x′ = x − ct"
+     ],
+     "answer": "x′ = x − vt",
+     "accept": [],
+     "hint": "Galilean transformations contain no Lorentz factor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r195dl4j1fjv1he",
+     "subject": "phys",
+     "type": "num",
+     "q": "A train moves at 20 m s⁻¹. A passenger walks forward at 1.5 m s⁻¹ relative to the train. Using Galilean relativity, find the passenger's speed relative to the ground in m s⁻¹.",
+     "options": [],
+     "answer": "21.5",
+     "accept": [],
+     "hint": "In Galilean relativity, velocities simply add.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7233rjdbrbeh",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Einstein's first postulate of special relativity states that:",
+     "options": [
+      "the laws of physics are the same in all inertial reference frames",
+      "time is the same in all reference frames",
+      "mass increases with speed",
+      "nothing can accelerate"
+     ],
+     "answer": "the laws of physics are the same in all inertial reference frames",
+     "accept": [],
+     "hint": "It is about the laws of physics, not a particular quantity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfk1m4i1iy2vai",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Einstein's second postulate states that:",
+     "options": [
+      "the speed of light in a vacuum is the same for all inertial observers",
+      "light needs a medium to travel through",
+      "the speed of light depends on the speed of the source",
+      "light slows down in moving frames"
+     ],
+     "answer": "the speed of light in a vacuum is the same for all inertial observers",
+     "accept": [],
+     "hint": "This postulate is about one constant speed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqb3qo018on2k3",
+     "subject": "phys",
+     "type": "mc",
+     "q": "An inertial reference frame is one that:",
+     "options": [
+      "moves with constant velocity",
+      "is accelerating",
+      "is rotating",
+      "is always at rest relative to the Earth"
+     ],
+     "answer": "moves with constant velocity",
+     "accept": [],
+     "hint": "In such a frame, Newton's first law holds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rluuazhjazou",
+     "subject": "phys",
+     "type": "num",
+     "q": "Calculate the Lorentz factor γ for a speed of 0.6c.",
+     "options": [],
+     "answer": "1.25",
+     "accept": [],
+     "hint": "γ = 1/√(1 − v²/c²).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvqy61hy60yex",
+     "subject": "phys",
+     "type": "num",
+     "q": "Calculate the Lorentz factor γ for a speed of 0.8c, to 2 decimal places.",
+     "options": [],
+     "answer": "1.67",
+     "accept": [],
+     "hint": "Find 1 − 0.8² first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv0oefn7m12qc",
+     "subject": "phys",
+     "type": "num",
+     "q": "An object has a Lorentz factor of 2. Find its speed as a fraction of c, to 3 significant figures.",
+     "options": [],
+     "answer": "0.866",
+     "accept": [],
+     "hint": "Rearrange γ = 1/√(1 − v²/c²) to find v/c.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1usqay21ai3ozy",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In Galilean relativity, time is:",
+     "options": [
+      "absolute — the same for all observers",
+      "different for each moving observer",
+      "dependent on the speed of light",
+      "only measurable at rest"
+     ],
+     "answer": "absolute — the same for all observers",
+     "accept": [],
+     "hint": "Look at the Galilean equation t′ = t.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7hshh0qva0a2",
+     "subject": "phys",
+     "type": "num",
+     "q": "Two events happen at the same place in frame S, 4.0 μs apart. Frame S′ moves at 0.6c relative to S. Using Δt′ = γ(Δt − vΔx/c²), find Δt′ in μs.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Since Δx = 0, only γΔt remains.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1d1l61rxgi7rl",
+     "subject": "phys",
+     "type": "num",
+     "q": "In frame S, an event occurs at x = 4.0 ly and t = 5.0 y. Frame S′ moves at 0.6c along x. Find x′ in light-years.",
+     "options": [],
+     "answer": "1.25",
+     "accept": [],
+     "hint": "Use x′ = γ(x − vt), with v = 0.6 ly per year.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qccu5oq9vfx3",
+     "subject": "phys",
+     "type": "num",
+     "q": "In frame S, an event occurs at x = 4.0 ly and t = 5.0 y. Frame S′ moves at 0.6c along x. Find t′ in years.",
+     "options": [],
+     "answer": "3.25",
+     "accept": [],
+     "hint": "Use t′ = γ(t − vx/c²); in these units, c = 1 ly per year.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf60voqajhfir",
+     "subject": "phys",
+     "type": "num",
+     "q": "A spaceship moves at 0.5c relative to Earth and fires a probe forward at 0.5c relative to the ship. Find the probe's speed relative to Earth as a fraction of c.",
+     "options": [],
+     "answer": "0.8",
+     "accept": [],
+     "hint": "Use u = (u′ + v)/(1 + u′v/c²).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhypqud373ru9",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A spaceship moving at 0.9c relative to Earth shines a light forward. What speed does an Earth observer measure for the light?",
+     "options": [
+      "c",
+      "1.9c",
+      "0.1c",
+      "0.9c"
+     ],
+     "answer": "c",
+     "accept": [],
+     "hint": "Think about the second postulate.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvaexqe13txfxy",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain why Galilean transformations are inconsistent with Einstein's second postulate.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "What would Galilean velocity addition predict for light emitted from a moving source?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y2d793x39hq3",
+     "subject": "phys",
+     "type": "num",
+     "q": "A spaceship moves at 0.8c relative to Earth and fires a probe backwards at 0.5c relative to the ship. Find the probe's velocity relative to Earth as a fraction of c.",
+     "options": [],
+     "answer": "0.5",
+     "accept": [],
+     "hint": "Moving backwards means u′ is negative in the relativistic velocity addition formula.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "phys-sl": {
+   "topic": "Practical: speed of sound and refractive index",
+   "questions": [
+    {
+     "id": "rp3gn9q1irqvri",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In a resonance tube closed at one end, the first resonance occurs when the air column length is approximately:",
+     "options": [
+      "λ/4",
+      "λ/2",
+      "λ",
+      "2λ"
+     ],
+     "answer": "λ/4",
+     "accept": [],
+     "hint": "There is a node at the closed end and an antinode at the open end.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r193cbdv8i22er",
+     "subject": "phys",
+     "type": "num",
+     "q": "A 512 Hz tuning fork gives a first resonance in a closed tube at 0.17 m. Ignoring the end correction, find the speed of sound in m s⁻¹, to 3 significant figures.",
+     "options": [],
+     "answer": "348",
+     "accept": [],
+     "hint": "λ = 4L, then v = fλ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "radgzwy3zdq7a",
+     "subject": "phys",
+     "type": "num",
+     "q": "With a 520 Hz tuning fork, the first two resonance lengths are 0.16 m and 0.49 m. Find the speed of sound in m s⁻¹, to 3 significant figures.",
+     "options": [],
+     "answer": "343",
+     "accept": [],
+     "hint": "The difference between successive resonance lengths is λ/2.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rus5v041f1vsvj",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why is the difference between two resonance lengths used to find the wavelength?",
+     "options": [
+      "It removes the effect of the end correction",
+      "It makes the tuning fork louder",
+      "It reduces the temperature of the air",
+      "It doubles the frequency"
+     ],
+     "answer": "It removes the effect of the end correction",
+     "accept": [],
+     "hint": "The end correction is added to both lengths.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xwyqrb1aj864q",
+     "subject": "phys",
+     "type": "short",
+     "q": "What name is given to the small extra distance beyond the open end of a tube where the antinode actually forms?",
+     "options": [],
+     "answer": "end correction",
+     "accept": [
+      "the end correction"
+     ],
+     "hint": "It corrects the measured length at the open end.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlg7o3q1gyi1fk",
+     "subject": "phys",
+     "type": "mc",
+     "q": "At the closed end of a resonance tube there is always a displacement:",
+     "options": [
+      "node",
+      "antinode",
+      "maximum",
+      "crest"
+     ],
+     "answer": "node",
+     "accept": [],
+     "hint": "Air molecules cannot move into the closed end.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6oku011ks3niz",
+     "subject": "phys",
+     "type": "num",
+     "q": "Light passes from air into glass. The angle of incidence is 40° and the angle of refraction is 25°. Find the refractive index of the glass, to 3 significant figures.",
+     "options": [],
+     "answer": "1.52",
+     "accept": [],
+     "hint": "n = sin i / sin r.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r171sdd9enfbed",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In a refraction experiment, a graph of sin i (y-axis) against sin r (x-axis) is plotted. The refractive index is equal to:",
+     "options": [
+      "the gradient",
+      "the y-intercept",
+      "the area under the line",
+      "1/gradient"
+     ],
+     "answer": "the gradient",
+     "accept": [],
+     "hint": "Compare the line with sin i = n sin r.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18mjytff4m6uk",
+     "subject": "phys",
+     "type": "num",
+     "q": "Light enters glass of refractive index 1.5 from air at an angle of incidence of 30°. Find the angle of refraction in degrees, to 3 significant figures.",
+     "options": [],
+     "answer": "19.5",
+     "accept": [],
+     "hint": "sin r = sin i / n.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1aq1x1hxq3hhc",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What is the best way to reduce random error when finding the refractive index of a glass block?",
+     "options": [
+      "Take readings over a range of angles and plot a graph",
+      "Use only one angle of incidence",
+      "Use a brighter room",
+      "Use a thicker pencil line"
+     ],
+     "answer": "Take readings over a range of angles and plot a graph",
+     "accept": [],
+     "hint": "A line of best fit averages out scatter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wiy9or4s1oiw",
+     "subject": "phys",
+     "type": "num",
+     "q": "A length is measured as 0.170 ± 0.002 m. Find the percentage uncertainty, to 2 significant figures.",
+     "options": [],
+     "answer": "1.2",
+     "accept": [],
+     "hint": "Percentage uncertainty = (absolute uncertainty ÷ value) × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rui78ke1awogyc",
+     "subject": "phys",
+     "type": "num",
+     "q": "The speed of sound is found using v = 4Lf. The percentage uncertainty in L is 1.2% and in f is 0.5%. Find the percentage uncertainty in v.",
+     "options": [],
+     "answer": "1.7",
+     "accept": [],
+     "hint": "When quantities are multiplied, add their percentage uncertainties.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qcct651p48t7n",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which of these causes a systematic error in the resonance tube experiment?",
+     "options": [
+      "Ignoring the end correction",
+      "Repeating each measurement three times",
+      "Using a tuning fork of known frequency",
+      "Recording readings in a table"
+     ],
+     "answer": "Ignoring the end correction",
+     "accept": [],
+     "hint": "A systematic error shifts every result in the same direction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18x8r3e6fb438",
+     "subject": "phys",
+     "type": "short",
+     "q": "Which type of error is reduced by repeating measurements and averaging?",
+     "options": [],
+     "answer": "random error",
+     "accept": [
+      "random",
+      "random errors"
+     ],
+     "hint": "It is the type that causes scatter in both directions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcopxu5g9gsr0",
+     "subject": "phys",
+     "type": "num",
+     "q": "Light travels in glass of refractive index 1.5. Taking c = 3.00 × 10⁸ m s⁻¹, find the speed of light in the glass, in units of 10⁸ m s⁻¹.",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "n = c / v.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlbb71h8x5vuv",
+     "subject": "phys",
+     "type": "open",
+     "q": "Suggest one improvement to the resonance tube experiment and explain how it improves the reliability or accuracy of the result.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how the resonance position is found, or how the end correction is handled.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-hl": {
+   "topic": "Health and well-being: explaining depression — HL: culture and health",
+   "questions": [
+    {
+     "id": "rcvbpf01adxisn",
+     "subject": "psych",
+     "type": "mc",
+     "q": "To diagnose major depressive disorder using DSM-5, at least one symptom must be:",
+     "options": [
+      "depressed mood or loss of interest or pleasure",
+      "sleeping more than usual",
+      "weight loss",
+      "difficulty concentrating"
+     ],
+     "answer": "depressed mood or loss of interest or pleasure",
+     "accept": [],
+     "hint": "These are the two core symptoms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re1wujy7s6y32",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Research finds that people with depression have lower levels of certain neurotransmitters. Why can this not show that low neurotransmitter levels cause depression?",
+     "options": [
+      "The evidence is correlational",
+      "The samples are always too large",
+      "Neurotransmitters cannot be measured",
+      "The research uses only animals"
+     ],
+     "answer": "The evidence is correlational",
+     "accept": [],
+     "hint": "Could the depression itself change neurotransmitter levels?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhrkdh4zqllm8",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A longitudinal birth-cohort study found that a particular serotonin transporter gene variant increased the risk of depression mainly when people had experienced stressful life events. This supports:",
+     "options": [
+      "a gene–environment interaction",
+      "a purely genetic explanation",
+      "a purely cognitive explanation",
+      "the idea that stress has no effect"
+     ],
+     "answer": "a gene–environment interaction",
+     "accept": [],
+     "hint": "Neither factor alone explained the result.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kbvrc01hgr9n6",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes negative beliefs about the self, the world and the future?",
+     "options": [],
+     "answer": "cognitive triad",
+     "accept": [
+      "the cognitive triad",
+      "negative cognitive triad"
+     ],
+     "hint": "It has three parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16t1mzl11m02by",
+     "subject": "psych",
+     "type": "short",
+     "q": "What are spontaneous, unhelpful thoughts such as 'I always fail' called in cognitive theory?",
+     "options": [],
+     "answer": "negative automatic thoughts",
+     "accept": [
+      "automatic thoughts",
+      "NATs",
+      "negative automatic thought"
+     ],
+     "hint": "They appear without effort and are negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mdbanfzbsm7m",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In sociocultural research, social factors that make a person more likely to become depressed after a severe life event are called:",
+     "options": [
+      "vulnerability factors",
+      "protective factors",
+      "neurotransmitters",
+      "schemas"
+     ],
+     "answer": "vulnerability factors",
+     "accept": [],
+     "hint": "They increase a person's risk.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yi9uqn1uyhrzx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why might reported prevalence rates of depression differ between countries?",
+     "options": [
+      "Differences in diagnostic practices and willingness to report symptoms",
+      "All countries use identical health systems",
+      "Depression only exists in some countries",
+      "Prevalence is never measured"
+     ],
+     "answer": "Differences in diagnostic practices and willingness to report symptoms",
+     "accept": [],
+     "hint": "Think about who gets diagnosed, not only who has symptoms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhwqogx10qt43i",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes expressing psychological distress mainly through physical symptoms such as fatigue or pain?",
+     "options": [],
+     "answer": "somatisation",
+     "accept": [
+      "somatization"
+     ],
+     "hint": "It comes from the Greek word for 'body'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14bt8we112al60",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A culture-bound syndrome is:",
+     "options": [
+      "a pattern of symptoms recognised mainly within a specific culture",
+      "a disorder found equally in every culture",
+      "a purely genetic disorder",
+      "a side effect of medication"
+     ],
+     "answer": "a pattern of symptoms recognised mainly within a specific culture",
+     "accept": [],
+     "hint": "The key word is 'bound'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dayiymv6pg11",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Studying depression from within a culture, using that culture's own concepts and categories, is called:",
+     "options": [
+      "an emic approach",
+      "an etic approach",
+      "a biological approach",
+      "a meta-analysis"
+     ],
+     "answer": "an emic approach",
+     "accept": [],
+     "hint": "The opposite approach applies universal categories from outside.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qs5z5znzjcm8",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes applying a diagnostic category developed in one culture to another culture where it may not fit?",
+     "options": [],
+     "answer": "category fallacy",
+     "accept": [
+      "the category fallacy"
+     ],
+     "hint": "It is a mistake (fallacy) about categories.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xbn7lgt274co",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A clinician misinterprets a normal expression of grief in another culture as a symptom of depression. This is an example of:",
+     "options": [
+      "cultural bias",
+      "inter-rater reliability",
+      "gender bias",
+      "a placebo effect"
+     ],
+     "answer": "cultural bias",
+     "accept": [],
+     "hint": "The clinician's own cultural norms shape the judgement.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6esmnk1oz1m4b",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In cultures where mental illness carries strong stigma, self-report surveys may underestimate prevalence because:",
+     "options": [
+      "people may be less willing to report symptoms",
+      "depression cannot occur there",
+      "questionnaires are always invalid",
+      "everyone receives treatment"
+     ],
+     "answer": "people may be less willing to report symptoms",
+     "accept": [],
+     "hint": "Think about social desirability.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnecs0u15csnwj",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Patients in one country mostly report fatigue, poor sleep and pain rather than sadness. This most directly challenges:",
+     "options": [
+      "the universal validity of Western diagnostic criteria",
+      "the existence of neurotransmitters",
+      "the use of twin studies",
+      "the cognitive triad's three parts"
+     ],
+     "answer": "the universal validity of Western diagnostic criteria",
+     "accept": [],
+     "hint": "Would a checklist focused on mood detect these patients?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18rsv1x10oc8sr",
+     "subject": "psych",
+     "type": "open",
+     "q": "Discuss how cultural factors may influence the diagnosis of depression.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider symptom expression, stigma and the clinician's own culture, and give a balanced conclusion.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r50160u176rjxk",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate the use of twin studies to investigate the role of genetics in depression.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare MZ and DZ concordance, then think about shared environments.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-sl": {
+   "topic": "Health and well-being: explaining depression",
+   "questions": [
+    {
+     "id": "r1ka5ono1mehaj6",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What does the term 'anhedonia' mean?",
+     "options": [
+      "Loss of interest or pleasure",
+      "Excessive worry",
+      "Hearing voices",
+      "Fear of open spaces"
+     ],
+     "answer": "Loss of interest or pleasure",
+     "accept": [],
+     "hint": "'An-' means 'without'; 'hedonia' relates to pleasure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmlddl41yrmko9",
+     "subject": "psych",
+     "type": "num",
+     "q": "According to DSM-5, for how many weeks must symptoms of major depressive disorder be present, at minimum?",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "It is a short but continuous period.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzavovv15umrdn",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The monoamine hypothesis suggests that depression is linked to:",
+     "options": [
+      "low levels of serotonin and noradrenaline",
+      "high levels of dopamine only",
+      "an overactive immune system",
+      "a lack of vitamin C"
+     ],
+     "answer": "low levels of serotonin and noradrenaline",
+     "accept": [],
+     "hint": "Monoamines are a group of neurotransmitters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vfjj1m12u6hau",
+     "subject": "psych",
+     "type": "short",
+     "q": "Give the abbreviation for the class of antidepressants that block the reuptake of serotonin.",
+     "options": [],
+     "answer": "SSRIs",
+     "accept": [
+      "SSRI",
+      "selective serotonin reuptake inhibitors"
+     ],
+     "hint": "The letters stand for selective serotonin reuptake inhibitors.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtqk0ar13b7udm",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The cognitive triad describes negative views of:",
+     "options": [
+      "the self, the world and the future",
+      "the past, the present and the future",
+      "family, friends and school",
+      "body, mind and spirit"
+     ],
+     "answer": "the self, the world and the future",
+     "accept": [],
+     "hint": "One part is about the person, one about their surroundings, one about what is to come.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15paobu1g2gy4d",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Twin studies find a higher concordance rate for depression in identical (MZ) twins than in non-identical (DZ) twins. This suggests:",
+     "options": [
+      "genetic factors play a role",
+      "the environment plays no role",
+      "depression is caused only by stress",
+      "twins are more likely to be depressed"
+     ],
+     "answer": "genetic factors play a role",
+     "accept": [],
+     "hint": "MZ twins share almost all of their genes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iq7yn398dshd",
+     "subject": "psych",
+     "type": "short",
+     "q": "Thinking errors such as overgeneralisation and catastrophising are called cognitive ______.",
+     "options": [],
+     "answer": "distortions",
+     "accept": [
+      "distortion"
+     ],
+     "hint": "They distort the way reality is perceived.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14lp2062sgbnw",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The diathesis–stress model proposes that depression results from:",
+     "options": [
+      "a predisposition combined with environmental stress",
+      "genes alone",
+      "stress alone",
+      "diet alone"
+     ],
+     "answer": "a predisposition combined with environmental stress",
+     "accept": [],
+     "hint": "'Diathesis' means vulnerability.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3dfk8adn820b",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is an example of a sociocultural factor linked to depression?",
+     "options": [
+      "Lack of a close, confiding relationship",
+      "Low serotonin levels",
+      "Negative automatic thoughts",
+      "A specific gene variant"
+     ],
+     "answer": "Lack of a close, confiding relationship",
+     "accept": [],
+     "hint": "Sociocultural factors relate to relationships and society.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rezw5yf1yu5786",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes the proportion of a population that has a disorder during a given period?",
+     "options": [],
+     "answer": "prevalence",
+     "accept": [
+      "prevalence rate"
+     ],
+     "hint": "It is different from incidence, which counts new cases.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbqe4xu2pxj9t",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Women are diagnosed with depression approximately:",
+     "options": [
+      "twice as often as men",
+      "as often as men",
+      "half as often as men",
+      "ten times as often as men"
+     ],
+     "answer": "twice as often as men",
+     "accept": [],
+     "hint": "This gender difference is found in many countries.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qjoqd51gmhyln",
+     "subject": "psych",
+     "type": "short",
+     "q": "What is the term for the level of agreement between two clinicians who diagnose the same patient independently?",
+     "options": [],
+     "answer": "inter-rater reliability",
+     "accept": [
+      "inter rater reliability",
+      "interrater reliability"
+     ],
+     "hint": "It concerns agreement between 'raters'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1et4p0qu9a0m6",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The validity of a diagnosis refers to whether:",
+     "options": [
+      "it accurately identifies the disorder it claims to identify",
+      "two doctors agree",
+      "it is quick to carry out",
+      "it uses a questionnaire"
+     ],
+     "answer": "it accurately identifies the disorder it claims to identify",
+     "accept": [],
+     "hint": "Validity is about accuracy, reliability about consistency.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryfnc3j57wmam",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which is an example of gender bias in diagnosis?",
+     "options": [
+      "Clinicians diagnose women more readily than men with the same symptoms",
+      "Men and women receive the same questionnaire",
+      "Diagnosis uses DSM-5 criteria",
+      "A patient is interviewed twice"
+     ],
+     "answer": "Clinicians diagnose women more readily than men with the same symptoms",
+     "accept": [],
+     "hint": "Bias means the same symptoms are treated differently.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdbtkl4qvpamq",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain one limitation of the biological (neurotransmitter) explanation of depression.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about cause and effect, and about how many patients respond to medication.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry137vvktactk",
+     "subject": "psych",
+     "type": "open",
+     "q": "Evaluate the role of bias in the diagnosis of depression.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider gender and cultural bias, with an example of each and their effect on validity.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Gêneros jornalísticos: notícia, reportagem e editorial",
+   "questions": [
+    {
+     "id": "r1ybah551rv11zf",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual gênero jornalístico expressa a opinião do próprio veículo de comunicação, geralmente sem assinatura?",
+     "options": [
+      "Editorial",
+      "Notícia",
+      "Reportagem",
+      "Entrevista"
+     ],
+     "answer": "Editorial",
+     "accept": [],
+     "hint": "Pense no texto que fala em nome do jornal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9zngsi1pkc27y",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama o primeiro parágrafo de uma notícia, que apresenta as informações principais?",
+     "options": [],
+     "answer": "lide",
+     "accept": [
+      "lead",
+      "o lide"
+     ],
+     "hint": "Vem do inglês e significa 'conduzir'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh8za8w17ay20c",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O lide responde, em geral, a quais perguntas?",
+     "options": [
+      "O quê, quem, quando, onde, como e por quê",
+      "Quanto, qual e para quem",
+      "Só quem e onde",
+      "Só o quê e quando"
+     ],
+     "answer": "O quê, quem, quando, onde, como e por quê",
+     "accept": [],
+     "hint": "São seis perguntas básicas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12j0kgjlokj3",
+     "subject": "pt",
+     "type": "mc",
+     "q": "A estrutura típica da notícia, que começa pelo mais importante e termina nos detalhes, chama-se:",
+     "options": [
+      "pirâmide invertida",
+      "pirâmide comum",
+      "estrutura circular",
+      "ordem cronológica"
+     ],
+     "answer": "pirâmide invertida",
+     "accept": [],
+     "hint": "O topo é a parte mais larga.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr812bv1tgk7mf",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que diferencia a reportagem da notícia?",
+     "options": [
+      "A reportagem aprofunda o tema, com mais fontes e contexto",
+      "A reportagem é sempre mais curta",
+      "A reportagem não usa fontes",
+      "A reportagem só traz opinião"
+     ],
+     "answer": "A reportagem aprofunda o tema, com mais fontes e contexto",
+     "accept": [],
+     "hint": "Pense em tempo de apuração e profundidade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryuz9gh1b9c7jx",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual trecho expressa opinião, e não informação?",
+     "options": [
+      "É inaceitável que a cidade tenha esperado tanto pela obra.",
+      "A prefeitura anunciou ontem a reforma da praça.",
+      "A obra deve durar seis meses.",
+      "O orçamento previsto é de dois milhões de reais."
+     ],
+     "answer": "É inaceitável que a cidade tenha esperado tanto pela obra.",
+     "accept": [],
+     "hint": "Procure uma palavra que faça um julgamento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnjutn7ke3ii6",
+     "subject": "pt",
+     "type": "mc",
+     "q": "A frase logo abaixo do título, que complementa a informação, chama-se:",
+     "options": [
+      "linha fina",
+      "lide",
+      "manchete",
+      "rodapé"
+     ],
+     "answer": "linha fina",
+     "accept": [],
+     "hint": "Ela é escrita em letras menores que o título.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13oczli5kny6f",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama o título principal, em maior destaque, na primeira página de um jornal?",
+     "options": [],
+     "answer": "manchete",
+     "accept": [
+      "a manchete"
+     ],
+     "hint": "É o título que 'chama' o leitor na capa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzqpg9n1qhl35a",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual verbo introduz a fala de uma fonte da forma mais neutra?",
+     "options": [
+      "afirmou",
+      "confessou",
+      "admitiu",
+      "alegou"
+     ],
+     "answer": "afirmou",
+     "accept": [],
+     "hint": "Alguns verbos sugerem culpa ou dúvida.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt1vqmufjheh2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na notícia, o uso da 3ª pessoa e de linguagem objetiva serve principalmente para:",
+     "options": [
+      "produzir efeito de imparcialidade",
+      "mostrar a opinião do repórter",
+      "emocionar o leitor",
+      "deixar o texto mais longo"
+     ],
+     "answer": "produzir efeito de imparcialidade",
+     "accept": [],
+     "hint": "O texto parece 'falar sozinho', sem um 'eu'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri9elxe1ikxmfv",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a principal diferença entre artigo de opinião e editorial?",
+     "options": [
+      "O artigo de opinião é assinado por um autor",
+      "O editorial é sempre assinado",
+      "O artigo de opinião não argumenta",
+      "O editorial não tem tese"
+     ],
+     "answer": "O artigo de opinião é assinado por um autor",
+     "accept": [],
+     "hint": "De quem é a voz em cada texto?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbgp39n1ild4qx",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual estratégia é comum para sustentar a tese de um editorial?",
+     "options": [
+      "Usar dados, exemplos e argumentos de autoridade",
+      "Narrar uma história inventada",
+      "Evitar qualquer argumento",
+      "Usar apenas rimas"
+     ],
+     "answer": "Usar dados, exemplos e argumentos de autoridade",
+     "accept": [],
+     "hint": "O editorial quer convencer o leitor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19xqcd6mht4n8",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em 'Segundo pesquisa do instituto, 40% dos jovens leem notícias pelo celular', o uso do dado serve principalmente para:",
+     "options": [
+      "dar credibilidade à informação",
+      "expressar emoção",
+      "criar humor",
+      "ocultar a fonte"
+     ],
+     "answer": "dar credibilidade à informação",
+     "accept": [],
+     "hint": "Números e fontes passam confiança.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rczu70u10ho062",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual destes elementos costuma aparecer em uma reportagem, mas raramente em uma notícia curta?",
+     "options": [
+      "Depoimentos de várias fontes e dados de contexto",
+      "Título",
+      "Data",
+      "Verbos no passado"
+     ],
+     "answer": "Depoimentos de várias fontes e dados de contexto",
+     "accept": [],
+     "hint": "Pense no que exige mais apuração.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruxtbhb1d9faxe",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique por que a imparcialidade total no jornalismo é discutível, mesmo em notícias.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense na escolha dos fatos, das fontes e do título.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rulyxj11r2ngi2",
+     "subject": "pt",
+     "type": "open",
+     "q": "Leia: 'Mais uma vez, a cidade assiste calada ao abandono de suas bibliotecas.' Identifique duas marcas de opinião nesse trecho e explique o efeito delas.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Observe expressões de tempo e palavras que fazem julgamento.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-hl": {
+   "topic": "Oral individual: roteiro",
+   "questions": [
+    {
+     "id": "r166i9jw1nyx5bz",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "No Nível Superior (NS/HL) de Língua A: Literatura, qual é o peso do oral individual na nota final, em porcentagem?",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "No NS existe um componente a mais, o ensaio.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryksn3f17e6ooh",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destes é um dos campos de investigação sugeridos para a questão global?",
+     "options": [
+      "Cultura, identidade e comunidade",
+      "Gramática e ortografia",
+      "Biografia do autor",
+      "Resumo do enredo"
+     ],
+     "answer": "Cultura, identidade e comunidade",
+     "accept": [],
+     "hint": "A questão global trata de temas humanos amplos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rek0uzx1yz5uf3",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Quantos campos de investigação são sugeridos pelo programa para escolher a questão global?",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Inclui, por exemplo, arte, criatividade e imaginação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8uiwnu1dm73g4",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destas é uma questão global bem formulada?",
+     "options": [
+      "A forma como a desigualdade social limita as escolhas individuais",
+      "O amor",
+      "A vida do autor",
+      "O enredo do romance"
+     ],
+     "answer": "A forma como a desigualdade social limita as escolhas individuais",
+     "accept": [],
+     "hint": "Ela deve ser específica e ter relevância em larga escala.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rts1u13dwnex",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Quantos minutos dura a fala inicial do aluno no oral individual?",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "O restante do tempo é para perguntas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nqjkzrwv3rto",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O critério A do oral avalia:",
+     "options": [
+      "conhecimento, compreensão e interpretação",
+      "linguagem",
+      "foco e organização",
+      "pronúncia"
+     ],
+     "answer": "conhecimento, compreensão e interpretação",
+     "accept": [],
+     "hint": "É o critério sobre o que você sabe das obras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvoybyr3hj02v",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O critério B do oral avalia:",
+     "options": [
+      "análise e avaliação",
+      "linguagem",
+      "foco e organização",
+      "memorização"
+     ],
+     "answer": "análise e avaliação",
+     "accept": [],
+     "hint": "Como o autor constrói sentidos com recursos formais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rioj5o126xpy7",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Qual é a pontuação máxima de cada critério do oral individual?",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "São quatro critérios com o mesmo peso.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1onqnv41jq04r",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Sobre o roteiro levado para o oral, é correto dizer que:",
+     "options": [
+      "pode ser consultado, mas não pode ser um texto escrito por extenso",
+      "deve ser lido em voz alta",
+      "não pode entrar na sala",
+      "deve ter no mínimo 20 tópicos"
+     ],
+     "answer": "pode ser consultado, mas não pode ser um texto escrito por extenso",
+     "accept": [],
+     "hint": "Ele serve de apoio, não de roteiro de leitura.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjfsqtig6ugbu",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual ordem é mais lógica para organizar o roteiro?",
+     "options": [
+      "Questão global → trecho 1 e obra 1 → trecho 2 e obra 2 → conclusão",
+      "Conclusão → trecho 2 → introdução → trecho 1",
+      "Biografia do autor → resumo das obras → opinião pessoal",
+      "Trecho 1 → trecho 2 → questão global no final"
+     ],
+     "answer": "Questão global → trecho 1 e obra 1 → trecho 2 e obra 2 → conclusão",
+     "accept": [],
+     "hint": "Apresente o foco antes da análise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtquidc1fd32bn",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Ao analisar cada trecho, o que o aluno deve fazer além de comentá-lo?",
+     "options": [
+      "Relacioná-lo à obra como um todo",
+      "Recitá-lo de memória",
+      "Traduzi-lo para outra língua",
+      "Evitar falar da obra completa"
+     ],
+     "answer": "Relacioná-lo à obra como um todo",
+     "accept": [],
+     "hint": "O trecho é uma porta de entrada para a obra inteira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5ff9fa1fuwq9l",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual é a letra do critério que avalia clareza, precisão e registro da língua no oral?",
+     "options": [],
+     "answer": "D",
+     "accept": [
+      "critério D"
+     ],
+     "hint": "É o último dos quatro critérios.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r97uid61bnycjq",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a melhor estratégia para controlar o tempo de fala?",
+     "options": [
+      "Ensaiar com cronômetro e marcar no roteiro o minuto de cada parte",
+      "Falar o mais rápido possível",
+      "Improvisar tudo no dia",
+      "Pular a conclusão sempre"
+     ],
+     "answer": "Ensaiar com cronômetro e marcar no roteiro o minuto de cada parte",
+     "accept": [],
+     "hint": "O roteiro também pode ajudar a gerenciar o tempo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r146h4odtounyn",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual pergunta o professor provavelmente fará na parte final do oral?",
+     "options": [
+      "Como esse recurso formal reforça a questão global que você escolheu?",
+      "Qual é a data de nascimento do autor?",
+      "Quantas páginas tem o livro?",
+      "Você gostou da capa?"
+     ],
+     "answer": "Como esse recurso formal reforça a questão global que você escolheu?",
+     "accept": [],
+     "hint": "As perguntas buscam aprofundar a análise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cz48vpgkx964",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique por que um roteiro com 10 tópicos curtos é mais eficaz que um roteiro com 10 frases completas.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em naturalidade da fala e nas regras do oral.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18pe2r71je4hve",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Proponha uma pergunta que o professor poderia fazer comparando as duas obras e escreva como você a responderia (3–5 frases).",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em semelhanças e diferenças na forma como cada obra trata a questão global.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-sl": {
+   "topic": "Oral individual: roteiro",
+   "questions": [
+    {
+     "id": "rzvmlvm1blhskv",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Quantos tópicos, no máximo, o roteiro do oral individual pode ter?",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "É um número redondo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pglciuozlsk6",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Quantos minutos dura a fala inicial do aluno no oral individual?",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Depois dela vêm as perguntas do professor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r126fefgd86nhx",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Qual é a duração total do oral individual, em minutos?",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Some a fala do aluno e as perguntas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vmaksz1p4kcrl",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que acontece nos minutos finais do oral individual?",
+     "options": [
+      "O professor faz perguntas ao aluno",
+      "O aluno lê um poema",
+      "O aluno escreve uma redação",
+      "O professor apresenta sua análise"
+     ],
+     "answer": "O professor faz perguntas ao aluno",
+     "accept": [],
+     "hint": "É uma conversa para aprofundar a análise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xsn70ww6os6j",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O roteiro do oral deve ser composto de:",
+     "options": [
+      "tópicos curtos",
+      "um texto corrido para ler",
+      "citações de críticos",
+      "a biografia do autor"
+     ],
+     "answer": "tópicos curtos",
+     "accept": [],
+     "hint": "Ele serve para lembrar, não para ler.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10vdxie99eo47",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Qual é o número máximo de linhas de cada trecho (extrato) apresentado no oral?",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "Os trechos devem ser curtos para permitir análise detalhada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cfplxq125arjk",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Quais textos são usados no oral individual de Literatura?",
+     "options": [
+      "Um trecho de uma obra originalmente em português e um de uma obra traduzida",
+      "Dois trechos da mesma obra",
+      "Dois textos não literários",
+      "Apenas poemas"
+     ],
+     "answer": "Um trecho de uma obra originalmente em português e um de uma obra traduzida",
+     "accept": [],
+     "hint": "O oral combina obras de origens diferentes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rol4k081c6gxvb",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama o tema de relevância ampla que liga os dois trechos analisados no oral?",
+     "options": [],
+     "answer": "questão global",
+     "accept": [
+      "global issue",
+      "a questão global"
+     ],
+     "hint": "É um tema que afeta pessoas em vários contextos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rozf7ipwd2t3e",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "No Nível Médio (NM/SL), qual é o peso do oral individual na nota final, em porcentagem?",
+     "options": [],
+     "answer": "30",
+     "accept": [],
+     "hint": "No NM, o oral pesa mais do que no NS.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r58oz8s15r5zpv",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O critério C do oral avalia:",
+     "options": [
+      "foco e organização",
+      "linguagem",
+      "conhecimento das obras",
+      "análise de recursos"
+     ],
+     "answer": "foco e organização",
+     "accept": [],
+     "hint": "Pense em estrutura e coerência da fala.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raxw4et1wwvupu",
+     "subject": "pt_lit",
+     "type": "num",
+     "q": "Qual é a pontuação máxima total do oral individual?",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "São quatro critérios de 10 pontos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ff54ovwnfuli",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Como o tempo de fala costuma ser distribuído entre as obras?",
+     "options": [
+      "Aproximadamente metade para cada obra",
+      "Todo o tempo para uma só obra",
+      "Só a introdução e a conclusão",
+      "Dois terços para a biografia dos autores"
+     ],
+     "answer": "Aproximadamente metade para cada obra",
+     "accept": [],
+     "hint": "O equilíbrio entre as obras é importante.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r742agx1pcc0wt",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o melhor exemplo de tópico de roteiro?",
+     "options": [
+      "Trecho 1: metáforas de prisão → opressão social",
+      "Neste trecho, o autor utiliza diversas metáforas que demonstram claramente como a sociedade oprime os personagens",
+      "Falar do livro",
+      "Ler o trecho inteiro"
+     ],
+     "answer": "Trecho 1: metáforas de prisão → opressão social",
+     "accept": [],
+     "hint": "Um bom tópico é curto e aponta a ideia principal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13xyubbnccfk1",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a melhor forma de antecipar as perguntas do professor?",
+     "options": [
+      "Preparar justificativas para suas escolhas e exemplos extras dos textos",
+      "Decorar respostas sobre a vida dos autores",
+      "Não pensar nas perguntas",
+      "Preparar só a introdução"
+     ],
+     "answer": "Preparar justificativas para suas escolhas e exemplos extras dos textos",
+     "accept": [],
+     "hint": "As perguntas costumam aprofundar o que você disse.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13ne7gh5ewwl7",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Escreva dois tópicos de roteiro para a introdução de um oral sobre a questão global 'o papel da memória na construção da identidade'.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Os tópicos devem ser curtos e apresentar o foco da fala.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15oj3g648whcj",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique como você se prepararia para responder a perguntas sobre o trecho que analisou com menos profundidade.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em recursos formais e em ligações com a questão global.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Discurso e manifesto",
+   "questions": [
+    {
+     "id": "r113mj4b1uyatcs",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Um discurso é um texto produzido principalmente para ser:",
+     "options": [
+      "proferido oralmente para um público",
+      "lido em silêncio por uma pessoa",
+      "guardado num diário",
+      "usado como lista de compras"
+     ],
+     "answer": "proferido oralmente para um público",
+     "accept": [],
+     "hint": "Pense em formaturas e cerimônias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rncf6tnt9ba95",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Como se chama a pergunta feita sem esperar resposta, para levar o público a refletir?",
+     "options": [
+      "Pergunta retórica",
+      "Pergunta fechada",
+      "Enquete",
+      "Entrevista"
+     ],
+     "answer": "Pergunta retórica",
+     "accept": [],
+     "hint": "O orador já conhece a resposta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nuzkneaws10i",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Qual recurso aparece em 'Nós queremos escolas abertas. Nós queremos parques limpos. Nós queremos ser ouvidos.'?",
+     "options": [],
+     "answer": "anáfora",
+     "accept": [
+      "anafora"
+     ],
+     "hint": "Observe o início de cada frase.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ptwks92s1s70",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Quais são os três apelos da retórica clássica?",
+     "options": [
+      "Ethos, pathos e logos",
+      "Tese, antítese e síntese",
+      "Introdução, meio e fim",
+      "Rima, ritmo e métrica"
+     ],
+     "answer": "Ethos, pathos e logos",
+     "accept": [],
+     "hint": "São palavras gregas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m6c09016idqya",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Como se chama o apelo retórico às emoções do público?",
+     "options": [],
+     "answer": "pathos",
+     "accept": [
+      "o pathos"
+     ],
+     "hint": "A mesma raiz aparece em 'empatia'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14endk21r5nbpc",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Como se chama o apelo retórico à credibilidade e ao caráter do orador?",
+     "options": [],
+     "answer": "ethos",
+     "accept": [
+      "o ethos"
+     ],
+     "hint": "A mesma raiz aparece em 'ética'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhxpkq21o3rloy",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Em um discurso, o vocativo 'Caros colegas,' serve para:",
+     "options": [
+      "chamar e envolver o público diretamente",
+      "concluir o texto",
+      "apresentar dados",
+      "citar uma fonte"
+     ],
+     "answer": "chamar e envolver o público diretamente",
+     "accept": [],
+     "hint": "A quem o orador está se dirigindo?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnyt4q5ovyib",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Na retórica clássica, como se chama a parte final do discurso, que busca mover o público?",
+     "options": [
+      "Peroração",
+      "Exórdio",
+      "Narração",
+      "Prefácio"
+     ],
+     "answer": "Peroração",
+     "accept": [],
+     "hint": "O exórdio é a abertura.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1aub8mo1nk25c5",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual característica é típica de um manifesto?",
+     "options": [
+      "Uso da 1ª pessoa do plural e de reivindicações diretas",
+      "Narrador em 3ª pessoa e personagens",
+      "Rimas obrigatórias",
+      "Linguagem totalmente neutra"
+     ],
+     "answer": "Uso da 1ª pessoa do plural e de reivindicações diretas",
+     "accept": [],
+     "hint": "O manifesto fala em nome de um grupo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp0e8481540zyt",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual recurso aparece em 'Pedimos, exigimos, reivindicamos'?",
+     "options": [
+      "Gradação",
+      "Antítese",
+      "Metáfora",
+      "Ironia"
+     ],
+     "answer": "Gradação",
+     "accept": [],
+     "hint": "A intensidade dos verbos aumenta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hci2llnv6fl1",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual recurso aparece em 'Não queremos promessas; queremos ações'?",
+     "options": [
+      "Antítese",
+      "Anáfora",
+      "Gradação",
+      "Onomatopeia"
+     ],
+     "answer": "Antítese",
+     "accept": [],
+     "hint": "Há duas ideias em oposição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r1om8d1cgdmpr",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é o final mais eficaz para um manifesto estudantil?",
+     "options": [
+      "Junte-se a nós: assine, divulgue e participe da assembleia na sexta-feira.",
+      "Bom, era isso que eu queria dizer.",
+      "Talvez alguém concorde, talvez não.",
+      "Fim."
+     ],
+     "answer": "Junte-se a nós: assine, divulgue e participe da assembleia na sexta-feira.",
+     "accept": [],
+     "hint": "Um bom final convoca o leitor para a ação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1224a7q9tcrmp",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é uma diferença comum entre discurso e manifesto?",
+     "options": [
+      "O manifesto costuma ser escrito e assinado coletivamente; o discurso é proferido por um orador",
+      "O discurso é sempre escrito em versos",
+      "O manifesto nunca tem reivindicações",
+      "Não há nenhuma diferença"
+     ],
+     "answer": "O manifesto costuma ser escrito e assinado coletivamente; o discurso é proferido por um orador",
+     "accept": [],
+     "hint": "Pense em quem fala e como o texto chega ao público.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12xscy91liinrp",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva a abertura (exórdio) de um discurso de formatura em 2–3 frases, usando um vocativo e uma pergunta retórica.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Comece chamando o público e faça uma pergunta que leve à reflexão.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13aq39211i0ic9",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva três reivindicações para um manifesto sobre a preservação das áreas verdes da escola, usando paralelismo.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Comece as três frases com a mesma estrutura.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1omhmpl1not7vt",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual gênero expõe publicamente os princípios e as reivindicações de um grupo?",
+     "options": [
+      "Manifesto",
+      "Crônica",
+      "Conto",
+      "Verbete"
+     ],
+     "answer": "Manifesto",
+     "accept": [],
+     "hint": "É um texto que declara algo publicamente, em nome de um grupo.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
