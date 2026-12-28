@@ -3337,6 +3337,1800 @@
      "errors": []
     }
    ]
+  },
+  "phys": {
+   "topic": "Thermal radiation and consequences of thermal energy transfer",
+   "questions": [
+    {
+     "id": "r1vcxjde1sk0d0h",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which type of electromagnetic radiation is mainly emitted by all objects because of their temperature?",
+     "options": [
+      "infrared",
+      "ultraviolet",
+      "X-rays",
+      "gamma rays"
+     ],
+     "answer": "infrared",
+     "accept": [],
+     "hint": "Think about what a thermal camera detects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rllmepdwldz",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which surface is the best emitter of infrared radiation?",
+     "options": [
+      "matt black",
+      "shiny silver",
+      "matt white",
+      "shiny white"
+     ],
+     "answer": "matt black",
+     "accept": [],
+     "hint": "Good absorbers are also good emitters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx4dgcp68lglw",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which surface is the best reflector of infrared radiation?",
+     "options": [
+      "shiny silver",
+      "matt black",
+      "dull grey",
+      "rough black"
+     ],
+     "answer": "shiny silver",
+     "accept": [],
+     "hint": "Think of the inside of a vacuum flask.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtwz4vsidgrkb",
+     "subject": "phys",
+     "type": "short",
+     "q": "Thermal radiation does not need a medium. Through what can it travel that conduction and convection cannot?",
+     "options": [],
+     "answer": "a vacuum",
+     "accept": [
+      "vacuum",
+      "space",
+      "empty space"
+     ],
+     "hint": "This is how energy from the Sun reaches Earth.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qn3jg8a3bad",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Two identical cans of hot water, one painted matt black and one shiny silver, are left to cool. Which cools faster?",
+     "options": [
+      "the matt black can",
+      "the shiny silver can",
+      "both cool at the same rate",
+      "it depends only on the room size"
+     ],
+     "answer": "the matt black can",
+     "accept": [],
+     "hint": "Which surface emits infrared more effectively?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ka7a9a1ybkcn2",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why are solar water-heating panels often painted black?",
+     "options": [
+      "black surfaces are good absorbers of infrared",
+      "black surfaces reflect infrared",
+      "black paint is a good conductor",
+      "black paint stops convection"
+     ],
+     "answer": "black surfaces are good absorbers of infrared",
+     "accept": [],
+     "hint": "The panel needs to take in as much energy from the Sun as possible.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p9e86u1dwok",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In a vacuum flask, what is the main purpose of the vacuum between the walls?",
+     "options": [
+      "to reduce conduction and convection",
+      "to reduce radiation only",
+      "to increase evaporation",
+      "to make the flask lighter"
+     ],
+     "answer": "to reduce conduction and convection",
+     "accept": [],
+     "hint": "Both of these processes need particles.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc2h1t11b199px",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In a vacuum flask, what is the purpose of the silvered surfaces of the walls?",
+     "options": [
+      "to reduce energy transfer by radiation",
+      "to reduce energy transfer by conduction",
+      "to stop evaporation",
+      "to make the flask stronger"
+     ],
+     "answer": "to reduce energy transfer by radiation",
+     "accept": [],
+     "hint": "Shiny surfaces are poor emitters and good reflectors.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnykpbqh9xnvq",
+     "subject": "phys",
+     "type": "mc",
+     "q": "What is the main purpose of the stopper in a vacuum flask?",
+     "options": [
+      "to reduce convection and evaporation from the top",
+      "to reflect infrared radiation",
+      "to create the vacuum",
+      "to increase conduction"
+     ],
+     "answer": "to reduce convection and evaporation from the top",
+     "accept": [],
+     "hint": "Think about warm air and vapour escaping from the opening.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p01x1ouvu6u2",
+     "subject": "phys",
+     "type": "short",
+     "q": "Which word describes a surface that takes in infrared radiation well?",
+     "options": [],
+     "answer": "absorber",
+     "accept": [
+      "good absorber",
+      "a good absorber"
+     ],
+     "hint": "It is the opposite of a reflector.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsy8nk911lemug",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A wall radiator heats a room mainly by which process, despite its name?",
+     "options": [
+      "convection",
+      "radiation only",
+      "conduction through the air",
+      "evaporation"
+     ],
+     "answer": "convection",
+     "accept": [],
+     "hint": "Warm air near the radiator rises and cooler air takes its place.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12ckr0x1veal95",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why is a shiny foil sheet sometimes placed on the wall behind a radiator?",
+     "options": [
+      "it reflects infrared back into the room",
+      "it absorbs more infrared into the wall",
+      "it increases convection inside the wall",
+      "it conducts energy into the wall"
+     ],
+     "answer": "it reflects infrared back into the room",
+     "accept": [],
+     "hint": "What do shiny surfaces do to infrared?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5f6y921uv4wl1",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which statement about the greenhouse effect is correct?",
+     "options": [
+      "greenhouse gases absorb infrared emitted by the Earth's surface",
+      "greenhouse gases reflect all visible light back to space",
+      "greenhouse gases stop all sunlight reaching the ground",
+      "greenhouse gases only affect ultraviolet radiation"
+     ],
+     "answer": "greenhouse gases absorb infrared emitted by the Earth's surface",
+     "accept": [],
+     "hint": "The Earth's surface emits longer-wavelength radiation than the Sun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmo8su6xazxhl",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which of these is a greenhouse gas?",
+     "options": [
+      "carbon dioxide",
+      "nitrogen",
+      "oxygen",
+      "argon"
+     ],
+     "answer": "carbon dioxide",
+     "accept": [],
+     "hint": "It is released when fossil fuels burn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rj4b179dhzpo",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain why people in hot, sunny countries often paint their houses white. Use the words absorb and reflect.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare how white and dark surfaces deal with infrared from the Sun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjywc831au2pes",
+     "subject": "phys",
+     "type": "open",
+     "q": "Describe an experiment using a Leslie cube to compare the infrared emitted by different surfaces. Include how you would make it a fair test.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the detector, the distance from each face and the temperature of the water.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych": {
+   "topic": "Role of the researcher, materials and procedure",
+   "questions": [
+    {
+     "id": "r1pdfemr1vntn2a",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What are demand characteristics?",
+     "options": [
+      "cues that make participants guess the aim and change their behaviour",
+      "the number of participants needed for a study",
+      "the materials used in an experiment",
+      "the conclusions drawn by the researcher"
+     ],
+     "answer": "cues that make participants guess the aim and change their behaviour",
+     "accept": [],
+     "hint": "Think about what participants 'think is expected' of them.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lu03qm1lwtggh",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A researcher smiles more at participants in one condition. This is an example of:",
+     "options": [
+      "researcher bias",
+      "a pilot study",
+      "random allocation",
+      "a standardised procedure"
+     ],
+     "answer": "researcher bias",
+     "accept": [],
+     "hint": "The researcher's own behaviour is affecting the results.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16w2bg34rh5px",
+     "subject": "psych",
+     "type": "short",
+     "q": "What is the name for a small-scale trial run of a study carried out before the main research?",
+     "options": [],
+     "answer": "pilot study",
+     "accept": [
+      "a pilot study",
+      "pilot"
+     ],
+     "hint": "It helps find problems with materials or instructions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rte72sl1ubcynq",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why do researchers use standardised procedures?",
+     "options": [
+      "so every participant is tested in the same way",
+      "so the results are always significant",
+      "so participants know the aim",
+      "so fewer participants are needed"
+     ],
+     "answer": "so every participant is tested in the same way",
+     "accept": [],
+     "hint": "Think about fairness and repeating the study.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrp5lamj4921t",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which of these is a standardised instruction?",
+     "options": [
+      "a script read out word for word to every participant",
+      "a different explanation for each participant",
+      "telling participants the hypothesis",
+      "letting participants choose the task"
+     ],
+     "answer": "a script read out word for word to every participant",
+     "accept": [],
+     "hint": "It must be identical for everyone.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkkm67y36jmeg",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Standardised procedures mainly make a study easier to:",
+     "options": [
+      "replicate",
+      "publish",
+      "fund",
+      "shorten"
+     ],
+     "answer": "replicate",
+     "accept": [],
+     "hint": "Another researcher should be able to repeat it exactly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a790w660shvr",
+     "subject": "psych",
+     "type": "mc",
+     "q": "What is a single-blind procedure?",
+     "options": [
+      "participants do not know which condition they are in",
+      "the researcher does not know the aim",
+      "nobody knows the results",
+      "participants cannot see the materials"
+     ],
+     "answer": "participants do not know which condition they are in",
+     "accept": [],
+     "hint": "It is used to reduce demand characteristics.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13vmn5h1bhsq2h",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In a double-blind procedure, who does not know which condition each participant is in?",
+     "options": [
+      "both the participants and the researcher collecting the data",
+      "only the participants",
+      "only the researcher",
+      "only the ethics committee"
+     ],
+     "answer": "both the participants and the researcher collecting the data",
+     "accept": [],
+     "hint": "'Double' means two groups are kept unaware.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpg00mwgx8ijk",
+     "subject": "psych",
+     "type": "short",
+     "q": "A double-blind procedure is mainly used to reduce demand characteristics and which other problem?",
+     "options": [],
+     "answer": "researcher bias",
+     "accept": [
+      "investigator effects",
+      "experimenter bias",
+      "researcher effects"
+     ],
+     "hint": "It comes from the person running the study.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gzq5e4qd34dy",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A participant works out the aim of a memory study and deliberately performs badly. This is sometimes called the:",
+     "options": [
+      "'screw you' effect",
+      "pilot effect",
+      "standardisation effect",
+      "placebo effect"
+     ],
+     "answer": "'screw you' effect",
+     "accept": [],
+     "hint": "The participant is trying to spoil the results.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11l7pneszj85p",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which of these is an example of 'materials' in a psychology study?",
+     "options": [
+      "a list of 20 words to memorise",
+      "the hypothesis",
+      "the conclusion",
+      "the sample size"
+     ],
+     "answer": "a list of 20 words to memorise",
+     "accept": [],
+     "hint": "Materials are the things used to carry out the study.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re1aam1sc0zb5",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A pilot study shows that some participants did not understand an instruction. What should the researcher do?",
+     "options": [
+      "rewrite the instruction before the main study",
+      "ignore it and run the main study",
+      "remove those participants from the results",
+      "tell participants the aim"
+     ],
+     "answer": "rewrite the instruction before the main study",
+     "accept": [],
+     "hint": "The point of a pilot study is to fix problems early.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wkm1cyd52rxf",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which effect is reduced by using a cover story (a false but harmless aim) in an experiment?",
+     "options": [
+      "demand characteristics",
+      "order effects",
+      "sampling bias",
+      "floor effects"
+     ],
+     "answer": "demand characteristics",
+     "accept": [],
+     "hint": "If participants do not know the true aim, they cannot act to match it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "repup7bz2i98t",
+     "subject": "psych",
+     "type": "open",
+     "q": "Write two standardised instructions that a researcher could read to participants in a study testing whether music affects memory for a list of words.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Instructions must be clear, identical for everyone and must not reveal the hypothesis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtjt3vz162s5fn",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain one strength and one weakness of carrying out a pilot study.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what it can fix and what it costs.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcr8pr114lrrl",
+     "subject": "psych",
+     "type": "open",
+     "q": "A researcher who expects girls to do better on a puzzle task also scores the puzzles. Explain how researcher bias could affect the results and suggest one way to reduce it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Who scores the puzzles, and do they know the participants' groups?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Coerência textual e progressão temática",
+   "questions": [
+    {
+     "id": "r18jbqdgt1pczx",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é coerência textual?",
+     "options": [
+      "a relação lógica e de sentido entre as ideias de um texto",
+      "o uso correto da pontuação",
+      "a quantidade de parágrafos do texto",
+      "o uso de palavras difíceis"
+     ],
+     "answer": "a relação lógica e de sentido entre as ideias de um texto",
+     "accept": [],
+     "hint": "Pense no sentido global, não só na forma.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kwhp9z23ujeg",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual frase apresenta problema de coerência?",
+     "options": [
+      "Como estava chovendo muito, fomos à praia tomar sol.",
+      "Como estava chovendo muito, ficamos em casa.",
+      "Apesar da chuva, saímos com guarda-chuva.",
+      "Choveu tanto que a rua alagou."
+     ],
+     "answer": "Como estava chovendo muito, fomos à praia tomar sol.",
+     "accept": [],
+     "hint": "Procure a ideia que contradiz a causa apresentada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16c63msk3nja0",
+     "subject": "pt",
+     "type": "short",
+     "q": "Como se chama o princípio que exige que o texto acrescente informações novas a cada parágrafo, sem apenas repetir o já dito?",
+     "options": [],
+     "answer": "progressão temática",
+     "accept": [
+      "progressão",
+      "progressão textual"
+     ],
+     "hint": "Pense em 'avançar' o tema.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlqmol7fdt23v",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Um texto que repete a mesma ideia em todos os parágrafos, sem acrescentar nada, falha principalmente em:",
+     "options": [
+      "progressão",
+      "ortografia",
+      "concordância",
+      "acentuação"
+     ],
+     "answer": "progressão",
+     "accept": [],
+     "hint": "O texto não 'anda para frente'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v1vdgk14mgevt",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O que é informatividade?",
+     "options": [
+      "o grau de novidade e relevância das informações do texto",
+      "a quantidade de vírgulas",
+      "o tamanho das frases",
+      "o uso de linguagem informal"
+     ],
+     "answer": "o grau de novidade e relevância das informações do texto",
+     "accept": [],
+     "hint": "Pense no que o leitor ganha de novo ao ler.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl1dyf61lp243",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Marina é vegetariana e adora comer carne no almoço\", qual é o problema?",
+     "options": [
+      "contradição entre as informações",
+      "falta de pontuação",
+      "erro de concordância",
+      "uso de gíria"
+     ],
+     "answer": "contradição entre as informações",
+     "accept": [],
+     "hint": "Compare o que significa ser vegetariano com o resto da frase.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10cuacq16mvl9d",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual é a diferença básica entre coesão e coerência?",
+     "options": [
+      "coesão liga as partes pela forma; coerência garante o sentido",
+      "coesão é o sentido; coerência é a pontuação",
+      "as duas significam a mesma coisa",
+      "coesão só existe em poemas"
+     ],
+     "answer": "coesão liga as partes pela forma; coerência garante o sentido",
+     "accept": [],
+     "hint": "Uma está nos conectivos e retomadas; a outra, na lógica.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfwkqdx180wgut",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Um texto pode ter conectivos bem usados e mesmo assim ser incoerente?",
+     "options": [
+      "sim, se as ideias forem contraditórias ou sem sentido",
+      "não, conectivos sempre garantem coerência",
+      "só se for um texto narrativo",
+      "só se tiver menos de cinco linhas"
+     ],
+     "answer": "sim, se as ideias forem contraditórias ou sem sentido",
+     "accept": [],
+     "hint": "Os conectivos ligam, mas não criam sentido sozinhos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jlop2sq3u1f2",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual conectivo deixa coerente a frase: \"O time treinou muito; ___, perdeu a final.\"?",
+     "options": [
+      "no entanto",
+      "por isso",
+      "portanto",
+      "assim"
+     ],
+     "answer": "no entanto",
+     "accept": [],
+     "hint": "A segunda ideia é contrária à esperada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzkhlovvbpyqm",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual conectivo deixa coerente a frase: \"Ele estudou todos os dias; ___, foi bem na prova.\"?",
+     "options": [
+      "por isso",
+      "porém",
+      "embora",
+      "contudo"
+     ],
+     "answer": "por isso",
+     "accept": [],
+     "hint": "A segunda ideia é consequência da primeira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11usvy3htfgy9",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em uma dissertação, a tese defende que o uso de celular deve ser limitado. Qual parágrafo quebraria a coerência?",
+     "options": [
+      "um que conclui que o celular deve ser liberado sem limites",
+      "um que dá dados sobre distração em sala",
+      "um que cita o impacto no sono",
+      "um que propõe horários de uso"
+     ],
+     "answer": "um que conclui que o celular deve ser liberado sem limites",
+     "accept": [],
+     "hint": "A conclusão deve estar de acordo com a tese.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1orv7rkcfrl1n",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O conhecimento de mundo do leitor influencia a coerência porque:",
+     "options": [
+      "o leitor usa o que já sabe para construir o sentido do texto",
+      "o leitor precisa decorar o texto",
+      "o autor deve escrever só o que o leitor já sabe",
+      "o conhecimento de mundo só importa na poesia"
+     ],
+     "answer": "o leitor usa o que já sabe para construir o sentido do texto",
+     "accept": [],
+     "hint": "Coerência também depende da interpretação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11s8xt91mozx8s",
+     "subject": "pt",
+     "type": "mc",
+     "q": "\"Na manhã de ontem, à noite, Rafael acordou cedo.\" O problema de coerência está:",
+     "options": [
+      "na contradição de tempo",
+      "na falta de sujeito",
+      "no excesso de adjetivos",
+      "na pontuação final"
+     ],
+     "answer": "na contradição de tempo",
+     "accept": [],
+     "hint": "Manhã e noite podem acontecer ao mesmo tempo?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9q22jt17tdmcs",
+     "subject": "pt",
+     "type": "open",
+     "q": "Reescreva a frase \"Laura estava sem fome, então comeu três pratos de macarrão\" para torná-la coerente.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Mude o conectivo ou uma das informações.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtu2o4svmz0hz",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique, em 3 a 5 frases, por que a progressão temática é importante em um texto dissertativo-argumentativo.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no que acontece com o leitor quando o texto não avança.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ljffxs1a9xn37",
+     "subject": "pt",
+     "type": "open",
+     "q": "Leia: \"A cidade precisa de mais áreas verdes. Parques reduzem o calor. Por isso, devemos cortar as árvores das praças.\" Identifique o problema de coerência e proponha uma nova conclusão.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "A conclusão combina com os argumentos anteriores?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit": {
+   "topic": "Literatura indígena: Daniel Munduruku e Ailton Krenak",
+   "questions": [
+    {
+     "id": "r3gpl0q12opxqc",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "De qual povo indígena faz parte o escritor Daniel Munduruku?",
+     "options": [
+      "Munduruku",
+      "Krenak",
+      "Guarani",
+      "Yanomami"
+     ],
+     "answer": "Munduruku",
+     "accept": [],
+     "hint": "O nome dele já dá a pista.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18qnvcn1nb2j1d",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "De qual povo indígena faz parte o pensador e escritor Ailton Krenak?",
+     "options": [
+      "Krenak",
+      "Munduruku",
+      "Terena",
+      "Pataxó"
+     ],
+     "answer": "Krenak",
+     "accept": [],
+     "hint": "O sobrenome dele indica o povo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpskjuj112rlt3",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destes livros é de Ailton Krenak?",
+     "options": [
+      "Ideias para adiar o fim do mundo",
+      "Meu vô Apolinário",
+      "Vidas Secas",
+      "Iracema"
+     ],
+     "answer": "Ideias para adiar o fim do mundo",
+     "accept": [],
+     "hint": "É um livro de ensaios sobre a relação humana com a Terra.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i52x3tm6s965",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual destes livros é de Daniel Munduruku?",
+     "options": [
+      "Meu vô Apolinário",
+      "Ideias para adiar o fim do mundo",
+      "O Guarani",
+      "Macunaíma"
+     ],
+     "answer": "Meu vô Apolinário",
+     "accept": [],
+     "hint": "O título fala de um avô e da sabedoria dos mais velhos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx0g6031oiphb8",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em 2023, Ailton Krenak se tornou o primeiro indígena eleito para qual instituição?",
+     "options": [
+      "Academia Brasileira de Letras",
+      "Supremo Tribunal Federal",
+      "Senado Federal",
+      "Academia Brasileira de Música"
+     ],
+     "answer": "Academia Brasileira de Letras",
+     "accept": [],
+     "hint": "É a instituição ligada à literatura brasileira.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16qvxv7ukgqdo",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a transmissão de histórias e saberes pela fala, de geração em geração, tão importante nas culturas indígenas?",
+     "options": [],
+     "answer": "oralidade",
+     "accept": [
+      "tradição oral",
+      "a oralidade"
+     ],
+     "hint": "Pensa-se em 'boca' e 'voz'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryxl2dpfv15ng",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "O que significa ancestralidade nas obras indígenas?",
+     "options": [
+      "a ligação com os antepassados e seus saberes",
+      "o interesse por tecnologias novas",
+      "a vida nas grandes cidades",
+      "a imitação de autores europeus"
+     ],
+     "answer": "a ligação com os antepassados e seus saberes",
+     "accept": [],
+     "hint": "Pense em avós, bisavós e quem veio antes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r147k70yab2oww",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é uma diferença importante entre a literatura indígena contemporânea e o Indianismo do Romantismo?",
+     "options": [
+      "na literatura indígena, os próprios indígenas contam suas histórias",
+      "no Indianismo, os autores eram indígenas",
+      "a literatura indígena só fala de guerras",
+      "não há diferença entre elas"
+     ],
+     "answer": "na literatura indígena, os próprios indígenas contam suas histórias",
+     "accept": [],
+     "hint": "Pergunte-se: quem tem a voz?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8dtm6kfazkxb",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Nas obras de Ailton Krenak, a natureza costuma aparecer como:",
+     "options": [
+      "parte da humanidade, não algo separado dela",
+      "um recurso para ser explorado sem limite",
+      "um cenário sem importância",
+      "algo que deve ser evitado"
+     ],
+     "answer": "parte da humanidade, não algo separado dela",
+     "accept": [],
+     "hint": "Ele critica a ideia de separar 'humanidade' e 'Terra'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ecdrjt1djbe1e",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em \"Meu vô Apolinário\", o narrador aprende principalmente:",
+     "options": [
+      "a valorizar sua origem indígena com a sabedoria do avô",
+      "a viver longe da família",
+      "a esquecer as tradições",
+      "a competir com os colegas"
+     ],
+     "answer": "a valorizar sua origem indígena com a sabedoria do avô",
+     "accept": [],
+     "hint": "O avô ensina pela convivência e pelas histórias.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rialbhtb6pdtq",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Por que muitos livros de Daniel Munduruku são voltados a crianças e jovens?",
+     "options": [
+      "para combater preconceitos e apresentar as culturas indígenas desde cedo",
+      "porque ele só escreve histórias de aventura",
+      "porque são livros de matemática",
+      "porque não tratam de cultura"
+     ],
+     "answer": "para combater preconceitos e apresentar as culturas indígenas desde cedo",
+     "accept": [],
+     "hint": "Pense no papel educativo da literatura.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18voczjd2kkeq",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Escrever as narrativas tradicionais em livro é importante para os povos indígenas porque:",
+     "options": [
+      "ajuda a registrar e divulgar saberes sem apagar a oralidade",
+      "substitui de vez a tradição oral",
+      "torna as histórias propriedade de uma só pessoa",
+      "impede outros povos de lerem"
+     ],
+     "answer": "ajuda a registrar e divulgar saberes sem apagar a oralidade",
+     "accept": [],
+     "hint": "A escrita pode somar, não substituir.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xwjwyfg7n0jc",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual tema é central em grande parte da literatura indígena contemporânea?",
+     "options": [
+      "a relação entre os seres humanos e a Terra",
+      "a vida nas cortes europeias",
+      "viagens espaciais",
+      "a moda nas grandes cidades"
+     ],
+     "answer": "a relação entre os seres humanos e a Terra",
+     "accept": [],
+     "hint": "Pense em rios, florestas e montanhas como parentes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ecdahdxcwop",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Explique, com suas palavras, o que significa dizer que um rio ou uma montanha pode ser visto como 'parente' em algumas tradições indígenas.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em respeito, cuidado e ligação afetiva.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rirhnas1s9j8xj",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Por que é importante ler autores indígenas falando de suas próprias culturas, e não apenas obras escritas sobre eles por outros? Responda em 3 a 5 frases.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em ponto de vista, estereótipos e representação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtuqseg147aqr7",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Comente, em 3 a 5 frases, como a valorização dos mais velhos aparece na literatura indígena e o que ela ensina ao leitor de hoje.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Lembre-se do papel dos avôs e avós como guardiões das histórias.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Debate regrado e discurso político",
+   "questions": [
+    {
+     "id": "rq36962fr0vpf",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O que é um debate regrado?",
+     "options": [
+      "uma discussão organizada com regras de tempo, ordem e mediação",
+      "uma conversa livre sem regras",
+      "uma palestra de uma só pessoa",
+      "uma votação secreta"
+     ],
+     "answer": "uma discussão organizada com regras de tempo, ordem e mediação",
+     "accept": [],
+     "hint": "A palavra 'regrado' dá a pista.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rkc8l8j7u0ol",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Como se chama a resposta à réplica, dada por quem falou primeiro?",
+     "options": [],
+     "answer": "tréplica",
+     "accept": [
+      "a tréplica"
+     ],
+     "hint": "É a 'terceira' fala da sequência.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1exyitv1iclysj",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual é o papel do mediador em um debate regrado?",
+     "options": [
+      "controlar o tempo e garantir o respeito às regras",
+      "defender um dos lados",
+      "dar a nota final aos alunos",
+      "responder às perguntas no lugar dos debatedores"
+     ],
+     "answer": "controlar o tempo e garantir o respeito às regras",
+     "accept": [],
+     "hint": "Ele deve ser imparcial.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u6fi6x1wwxpb6",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual atitude é adequada em um debate regrado?",
+     "options": [
+      "esperar sua vez e criticar ideias, não pessoas",
+      "interromper o adversário para ganhar tempo",
+      "fazer ataques pessoais",
+      "falar mais alto que os outros"
+     ],
+     "answer": "esperar sua vez e criticar ideias, não pessoas",
+     "accept": [],
+     "hint": "Respeito é uma das regras básicas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mb5drx17j3onr",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "O ataque à pessoa em vez de ao argumento é uma falácia chamada:",
+     "options": [
+      "ad hominem",
+      "apelo à autoridade",
+      "generalização",
+      "falso dilema"
+     ],
+     "answer": "ad hominem",
+     "accept": [],
+     "hint": "Vem do latim 'contra a pessoa'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u9brkkaurzek",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "\"Ou aprovamos este projeto, ou a cidade vai acabar.\" Que falácia aparece aqui?",
+     "options": [
+      "falso dilema",
+      "ad hominem",
+      "apelo à autoridade",
+      "argumento por exemplo"
+     ],
+     "answer": "falso dilema",
+     "accept": [],
+     "hint": "Será que só existem essas duas opções?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p6ij6m1ntnqx8",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Ao preparar a fala de abertura de um debate, o mais importante é:",
+     "options": [
+      "apresentar a tese e os principais argumentos com clareza",
+      "contar uma piada longa",
+      "ler um texto sem relação com o tema",
+      "atacar o adversário"
+     ],
+     "answer": "apresentar a tese e os principais argumentos com clareza",
+     "accept": [],
+     "hint": "O público precisa entender sua posição logo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ggls41236u5g",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual destes é um argumento baseado em dados?",
+     "options": [
+      "Segundo uma pesquisa, 60% dos alunos dormem menos de 7 horas.",
+      "Todo mundo sabe que isso é verdade.",
+      "Meu tio disse que isso é errado.",
+      "Eu acho e pronto."
+     ],
+     "answer": "Segundo uma pesquisa, 60% dos alunos dormem menos de 7 horas.",
+     "accept": [],
+     "hint": "Procure números e fontes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7y8raa1hdb4zi",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "No discurso político, o uso de \"nós\" (\"nós vamos mudar\") serve principalmente para:",
+     "options": [
+      "criar identificação entre o orador e o público",
+      "deixar o texto mais técnico",
+      "esconder quem fala",
+      "diminuir a emoção"
+     ],
+     "answer": "criar identificação entre o orador e o público",
+     "accept": [],
+     "hint": "O ouvinte se sente parte do grupo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rojstbu1xhxpzi",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Promessas vagas, como \"vamos melhorar tudo\", são problemáticas porque:",
+     "options": [
+      "não explicam como nem quando algo será feito",
+      "são sempre ilegais",
+      "usam palavras difíceis",
+      "são longas demais"
+     ],
+     "answer": "não explicam como nem quando algo será feito",
+     "accept": [],
+     "hint": "Um bom argumento traz propostas concretas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vt5t3x18wsfdb",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Repetir uma mesma frase de efeito várias vezes em um discurso é uma estratégia de:",
+     "options": [
+      "persuasão pela repetição",
+      "argumentação por dados",
+      "citação de autoridade",
+      "refutação"
+     ],
+     "answer": "persuasão pela repetição",
+     "accept": [],
+     "hint": "A ideia é fixar a mensagem na memória.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4ic8jow5310",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Refutar um argumento significa:",
+     "options": [
+      "mostrar, com razões, que ele é fraco ou falso",
+      "concordar com ele",
+      "repeti-lo com outras palavras",
+      "ignorá-lo"
+     ],
+     "answer": "mostrar, com razões, que ele é fraco ou falso",
+     "accept": [],
+     "hint": "É uma resposta com contra-argumentos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt1m5ak1ezn87c",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Escreva uma fala de abertura de 3 a 5 frases para um debate sobre o tema: \"A escola deve proibir o celular durante as aulas?\". Escolha um lado.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Apresente a tese e pelo menos dois argumentos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p2ls491nqwnjr",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Imagine que o adversário disse: \"Jovens não sabem usar a internet com responsabilidade.\" Escreva uma réplica respeitosa de 3 a 5 frases.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Evite generalizações e ataque a ideia, não a pessoa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd65wtzo9e6op",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Explique, em 3 a 5 frases, por que é importante o cidadão analisar criticamente as estratégias de um discurso político.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em emoção, promessas e verificação de informações.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rago9mn13lgb30",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "No debate, como se chama a resposta de um debatedor a uma fala do adversário?",
+     "options": [],
+     "answer": "réplica",
+     "accept": [
+      "a réplica"
+     ],
+     "hint": "É a primeira resposta direta ao que o outro lado disse.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "sci": {
+   "topic": "Physics: pressure",
+   "questions": [
+    {
+     "id": "r1pzb6ry1jo9uqw",
+     "subject": "sci",
+     "type": "mc",
+     "q": "What is the equation that links pressure, force and area?",
+     "options": [
+      "pressure = force ÷ area",
+      "pressure = force × area",
+      "pressure = area ÷ force",
+      "pressure = force + area"
+     ],
+     "answer": "pressure = force ÷ area",
+     "accept": [],
+     "hint": "More force means more pressure; more area means less.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvu9kt10nhnl9",
+     "subject": "sci",
+     "type": "short",
+     "q": "What is the SI unit of pressure?",
+     "options": [],
+     "answer": "pascal",
+     "accept": [
+      "pascals",
+      "Pa",
+      "the pascal"
+     ],
+     "hint": "Its symbol is Pa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16nyyzr1h4gs63",
+     "subject": "sci",
+     "type": "mc",
+     "q": "One pascal is equal to:",
+     "options": [
+      "1 N/m²",
+      "1 N·m",
+      "1 kg/m³",
+      "1 J/s"
+     ],
+     "answer": "1 N/m²",
+     "accept": [],
+     "hint": "Look at the units in the equation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru4v3ilyh4qh2",
+     "subject": "sci",
+     "type": "num",
+     "q": "A force of 200 N acts on an area of 4 m². Calculate the pressure in Pa.",
+     "options": [],
+     "answer": "50",
+     "accept": [],
+     "hint": "Divide the force by the area.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eh55eh64b8hx",
+     "subject": "sci",
+     "type": "num",
+     "q": "A box weighing 600 N rests on an area of 0.5 m². Calculate the pressure it exerts in Pa.",
+     "options": [],
+     "answer": "1200",
+     "accept": [],
+     "hint": "Dividing by a number less than 1 makes the answer bigger.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19nao0ra5qt67",
+     "subject": "sci",
+     "type": "num",
+     "q": "A pressure of 2000 Pa acts on an area of 3 m². Calculate the force in N.",
+     "options": [],
+     "answer": "6000",
+     "accept": [],
+     "hint": "Rearrange: force = pressure × area.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz77d0o1ypg05j",
+     "subject": "sci",
+     "type": "num",
+     "q": "A force of 900 N produces a pressure of 300 Pa. Calculate the area in m².",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Rearrange: area = force ÷ pressure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxjlvvq18i1ot4",
+     "subject": "sci",
+     "type": "num",
+     "q": "A force of 50 N acts on an area of 10 cm². Calculate the pressure in N/cm².",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Keep the units in cm².",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eey4pbmvpzm",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Why do knives cut better when they are sharp?",
+     "options": [
+      "the small area gives a large pressure",
+      "the large area gives a large pressure",
+      "sharp knives are heavier",
+      "sharp knives have less force"
+     ],
+     "answer": "the small area gives a large pressure",
+     "accept": [],
+     "hint": "Same force, smaller area.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ny9oa1syubnz",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Why do snowshoes stop people sinking into snow?",
+     "options": [
+      "they spread the weight over a large area, reducing pressure",
+      "they increase the person's weight",
+      "they make the area smaller",
+      "they increase the pressure on the snow"
+     ],
+     "answer": "they spread the weight over a large area, reducing pressure",
+     "accept": [],
+     "hint": "Compare the area of a shoe and a snowshoe.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xdul1kwkg2wa",
+     "subject": "sci",
+     "type": "mc",
+     "q": "A drawing pin has a sharp point and a wide head. Why is the head wide?",
+     "options": [
+      "to reduce pressure on the thumb",
+      "to increase pressure on the thumb",
+      "to make the pin heavier",
+      "to increase the force"
+     ],
+     "answer": "to reduce pressure on the thumb",
+     "accept": [],
+     "hint": "Large area means low pressure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry3ifwp1jggabm",
+     "subject": "sci",
+     "type": "mc",
+     "q": "Why do tractors often have wide tyres?",
+     "options": [
+      "to reduce pressure on soft ground",
+      "to increase pressure on the ground",
+      "to go faster on roads",
+      "to reduce the tractor's weight"
+     ],
+     "answer": "to reduce pressure on soft ground",
+     "accept": [],
+     "hint": "They need to avoid sinking into fields.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1apzclc1ih867s",
+     "subject": "sci",
+     "type": "mc",
+     "q": "If the force stays the same and the area is halved, the pressure:",
+     "options": [
+      "doubles",
+      "halves",
+      "stays the same",
+      "becomes zero"
+     ],
+     "answer": "doubles",
+     "accept": [],
+     "hint": "Pressure is inversely proportional to area.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a14mts1h1elwt",
+     "subject": "sci",
+     "type": "num",
+     "q": "A person of weight 700 N stands on one foot with an area of 0.0175 m². Calculate the pressure in Pa.",
+     "options": [],
+     "answer": "40000",
+     "accept": [],
+     "hint": "Divide carefully; the area is very small.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt8cj8qeurov3",
+     "subject": "sci",
+     "type": "open",
+     "q": "Explain, using the idea of pressure, why it hurts more to be stepped on by a shoe with a narrow heel than by a flat trainer, if the person's weight is the same.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare the areas in contact with your foot.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vriqnv103plnl",
+     "subject": "sci",
+     "type": "open",
+     "q": "Describe how you could measure the pressure you exert on the floor when standing on both feet.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "You need your weight in newtons and the area of your feet.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa": {
+   "topic": "Weather and climate (hace, está, weather verbs)",
+   "questions": [
+    {
+     "id": "r1ee3q63398abb",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct translation of 'It is sunny.'",
+     "options": [
+      "Hace sol.",
+      "Es sol.",
+      "Está sol.",
+      "Tiene sol."
+     ],
+     "answer": "Hace sol.",
+     "accept": [],
+     "hint": "Many weather phrases use the verb hacer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r167gxv8f556ri",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct translation of 'It is raining.'",
+     "options": [
+      "Llueve.",
+      "Nieva.",
+      "Hace viento.",
+      "Está nublado."
+     ],
+     "answer": "Llueve.",
+     "accept": [],
+     "hint": "This verb comes from 'la lluvia'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qcbwk11ogfgal",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct translation of 'It is snowing.'",
+     "options": [
+      "Nieva.",
+      "Llueve.",
+      "Hace calor.",
+      "Hay niebla."
+     ],
+     "answer": "Nieva.",
+     "accept": [],
+     "hint": "This verb comes from 'la nieve'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tm9hf9s1i8yy",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct translation of 'It is cloudy.'",
+     "options": [
+      "Está nublado.",
+      "Hace nublado.",
+      "Es nublado.",
+      "Hay nublado."
+     ],
+     "answer": "Está nublado.",
+     "accept": [],
+     "hint": "This one uses estar, not hacer.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfa619k1yalucq",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: 'It is hot.'",
+     "options": [],
+     "answer": "Hace calor",
+     "accept": [
+      "hace calor."
+     ],
+     "hint": "Use hacer + noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uo8cp0gm827c",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: 'It is cold.'",
+     "options": [],
+     "answer": "Hace frío",
+     "accept": [
+      "Hace frio",
+      "hace frío."
+     ],
+     "hint": "Use hacer + noun.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg3met9tcriw3",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which phrase means 'It is windy'?",
+     "options": [
+      "Hace viento.",
+      "Hace sol.",
+      "Hay tormenta.",
+      "Está despejado."
+     ],
+     "answer": "Hace viento.",
+     "accept": [],
+     "hint": "'El viento' is the wind.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r29guxa1otfyv6",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Complete: 'En invierno, en los Pirineos, ___ mucho.'",
+     "options": [
+      "nieva",
+      "hace calor",
+      "hace sol",
+      "está despejado"
+     ],
+     "answer": "nieva",
+     "accept": [],
+     "hint": "Think about mountains in winter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r53m2mwvxs84v",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does 'Hace buen tiempo' mean?",
+     "options": [
+      "The weather is nice.",
+      "It is bad weather.",
+      "It is a long time.",
+      "It is very hot."
+     ],
+     "answer": "The weather is nice.",
+     "accept": [],
+     "hint": "'Buen' means good.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f9tj6321b34a",
+     "subject": "spa",
+     "type": "mc",
+     "q": "What does 'Hay tormenta' mean?",
+     "options": [
+      "There is a storm.",
+      "It is foggy.",
+      "It is sunny.",
+      "There is snow."
+     ],
+     "answer": "There is a storm.",
+     "accept": [],
+     "hint": "Think of the English word 'torment'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11jivwyw4qoc7",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct season: 'la primavera'",
+     "options": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+     ],
+     "answer": "spring",
+     "accept": [],
+     "hint": "It comes after winter.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1792xqye2y49r",
+     "subject": "spa",
+     "type": "short",
+     "q": "Translate into Spanish: 'in summer'",
+     "options": [],
+     "answer": "en verano",
+     "accept": [
+      "en el verano"
+     ],
+     "hint": "The word for summer starts with v.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rni7oi11atpgz2",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct sentence: 'Yesterday it rained.'",
+     "options": [
+      "Ayer llovió.",
+      "Ayer llueve.",
+      "Ayer lloverá.",
+      "Ayer está lloviendo."
+     ],
+     "answer": "Ayer llovió.",
+     "accept": [],
+     "hint": "You need the preterite tense.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ro0i8vnfv6p3u",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which word means 'the climate'?",
+     "options": [
+      "el clima",
+      "el tiempo",
+      "la temperatura",
+      "el cielo"
+     ],
+     "answer": "el clima",
+     "accept": [],
+     "hint": "'El tiempo' is the weather on a particular day.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fnucgr1a0a8xj",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write two sentences in Spanish describing the weather in your city in summer and in winter.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use hace, llueve or está nublado and the names of the seasons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmqjnjy14oxv2m",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write three sentences in Spanish about your favourite season, saying what the weather is like and what you do.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use 'Mi estación favorita es…' and 'porque…'.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
