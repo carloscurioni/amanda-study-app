@@ -1,0 +1,772 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y10",
+ "academic_week": 23,
+ "subjects": {
+  "bio": {
+   "topic": "Water uptake and transpiration",
+   "questions": [
+    {
+     "id": "r164t0ys16ynxhh",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which cells absorb water from the soil?",
+     "options": [
+      "root hair cells",
+      "guard cells",
+      "palisade mesophyll cells",
+      "phloem cells"
+     ],
+     "answer": "root hair cells",
+     "accept": [],
+     "hint": "Think of the cells with long, thin extensions at the root surface.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl6okqe1dumubw",
+     "subject": "bio",
+     "type": "mc",
+     "q": "By which process does water enter root hair cells?",
+     "options": [
+      "osmosis",
+      "active transport",
+      "diffusion of solutes",
+      "translocation"
+     ],
+     "answer": "osmosis",
+     "accept": [],
+     "hint": "Water moves from a dilute solution to a more concentrated one across a partially permeable membrane.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pv57sxd6k7k4",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which tissue carries water up the stem to the leaves?",
+     "options": [
+      "xylem",
+      "phloem",
+      "epidermis",
+      "cambium"
+     ],
+     "answer": "xylem",
+     "accept": [],
+     "hint": "These are hollow, dead tubes strengthened with lignin.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y5f4jh1v17fnm",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to the loss of water vapour from the leaves of a plant?",
+     "options": [],
+     "answer": "transpiration",
+     "accept": [],
+     "hint": "It is the topic of this lesson.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7fan541gtjtjo",
+     "subject": "bio",
+     "type": "short",
+     "q": "Through which pores in the leaf does most water vapour escape?",
+     "options": [],
+     "answer": "stomata",
+     "accept": [
+      "stoma",
+      "stomata (stomas)"
+     ],
+     "hint": "These pores are opened and closed by guard cells.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdedx62ndfojz",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is the correct order of the pathway of water?",
+     "options": [
+      "soil → root hair cell → xylem → mesophyll cell → stomata",
+      "soil → xylem → root hair cell → stomata → mesophyll cell",
+      "soil → phloem → root hair cell → stomata",
+      "soil → mesophyll cell → xylem → root hair cell"
+     ],
+     "answer": "soil → root hair cell → xylem → mesophyll cell → stomata",
+     "accept": [],
+     "hint": "Start in the soil and finish where water leaves the leaf.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n8yvol1cye87x",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Where does water evaporate inside a leaf?",
+     "options": [
+      "from the surfaces of mesophyll cells into air spaces",
+      "from inside the xylem vessels",
+      "from the waxy cuticle",
+      "from the phloem sieve tubes"
+     ],
+     "answer": "from the surfaces of mesophyll cells into air spaces",
+     "accept": [],
+     "hint": "The spongy layer has many air spaces.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdypju21mv9mxi",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which change would increase the rate of transpiration?",
+     "options": [
+      "an increase in air movement",
+      "an increase in humidity",
+      "a decrease in temperature",
+      "a decrease in light intensity"
+     ],
+     "answer": "an increase in air movement",
+     "accept": [],
+     "hint": "Moving air carries water vapour away from the leaf surface.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl9dmef1e8n7s4",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why does high humidity reduce the rate of transpiration?",
+     "options": [
+      "the concentration gradient of water vapour between leaf and air is smaller",
+      "the stomata are forced to close completely",
+      "the xylem vessels become blocked",
+      "the roots stop taking in water"
+     ],
+     "answer": "the concentration gradient of water vapour between leaf and air is smaller",
+     "accept": [],
+     "hint": "Think about diffusion and gradients.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tx85l18hskjn",
+     "subject": "bio",
+     "type": "short",
+     "q": "Name the apparatus used to measure the rate of water uptake by a leafy shoot.",
+     "options": [],
+     "answer": "potometer",
+     "accept": [
+      "a potometer"
+     ],
+     "hint": "Its name contains a word meaning 'drink'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry3twugevm8qp",
+     "subject": "bio",
+     "type": "num",
+     "q": "In a potometer, the air bubble moves 45 mm in 9 minutes. Calculate the rate of water uptake in mm per minute.",
+     "options": [],
+     "answer": "5",
+     "accept": [],
+     "hint": "Divide distance by time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mls0biufusil",
+     "subject": "bio",
+     "type": "num",
+     "q": "The capillary tube of a potometer has a cross-sectional area of 0.5 mm². The bubble moves 40 mm. Calculate the volume of water taken up, in mm³.",
+     "options": [],
+     "answer": "20",
+     "accept": [],
+     "hint": "Volume = cross-sectional area × distance moved.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11vlj0t1eal7rr",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A potometer actually measures water uptake. Why is this only an estimate of transpiration?",
+     "options": [
+      "some water is used by the plant, for example in photosynthesis",
+      "the bubble always moves backwards",
+      "water cannot enter the cut stem",
+      "transpiration only happens at night"
+     ],
+     "answer": "some water is used by the plant, for example in photosynthesis",
+     "accept": [],
+     "hint": "Not all the water absorbed leaves as vapour.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19y1in91b8gwi9",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain why a plant wilts on a hot, dry, windy day.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare the rate of water loss with the rate of water uptake, then think about turgor.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rseg687185lcga",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain how the transpiration pull moves water up the xylem.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the words evaporation, cohesion and column of water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rncim7x14fb39i",
+     "subject": "bio",
+     "type": "open",
+     "q": "Suggest why closing the stomata at night helps a plant, and describe one disadvantage of closing them during the day.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about water loss and about the gas the plant needs for photosynthesis.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bss": {
+   "topic": "Industrialização brasileira e distribuição espacial da indústria",
+   "questions": [
+    {
+     "id": "r31imfg164ufgh",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Antes de 1930, a indústria brasileira era formada principalmente por fábricas de…",
+     "options": [
+      "bens de consumo não duráveis, como tecidos e alimentos",
+      "automóveis e eletrodomésticos",
+      "aviões e computadores",
+      "aço e petróleo"
+     ],
+     "answer": "bens de consumo não duráveis, como tecidos e alimentos",
+     "accept": [],
+     "hint": "Pense nos produtos simples e baratos do dia a dia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpnfyb222pyc4",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual atividade gerou boa parte do capital usado nas primeiras indústrias de São Paulo?",
+     "options": [
+      "a economia do café",
+      "a mineração de ouro",
+      "a pecuária no Sul",
+      "a extração da borracha no Sul"
+     ],
+     "answer": "a economia do café",
+     "accept": [],
+     "hint": "Era o principal produto de exportação no início do século XX.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rekm6ky1g2s15k",
+     "subject": "bss",
+     "type": "short",
+     "q": "Como se chama a política de produzir no país o que antes era comprado do exterior?",
+     "options": [],
+     "answer": "substituição de importações",
+     "accept": [
+      "substituicao de importacoes",
+      "substituição das importações"
+     ],
+     "hint": "O nome diz o que é trocado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u7xhhuqquc4d",
+     "subject": "bss",
+     "type": "mc",
+     "q": "No período de 1930 a 1956, o Estado brasileiro investiu sobretudo em…",
+     "options": [
+      "indústria de base, como siderurgia e petróleo",
+      "indústria de brinquedos",
+      "turismo de luxo",
+      "indústria de software"
+     ],
+     "answer": "indústria de base, como siderurgia e petróleo",
+     "accept": [],
+     "hint": "Essas indústrias fornecem matéria-prima para as outras.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5rbffn7k7xzg",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Em que cidade foi instalada a primeira grande usina siderúrgica estatal do Brasil, na década de 1940?",
+     "options": [
+      "Volta Redonda (RJ)",
+      "Manaus (AM)",
+      "Curitiba (PR)",
+      "Recife (PE)"
+     ],
+     "answer": "Volta Redonda (RJ)",
+     "accept": [],
+     "hint": "Fica no estado do Rio de Janeiro, no vale do rio Paraíba do Sul.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtmked51s0h4uw",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual empresa estatal foi criada em 1953 para explorar o petróleo?",
+     "options": [
+      "Petrobras",
+      "Embraer",
+      "Eletrobras",
+      "Vale"
+     ],
+     "answer": "Petrobras",
+     "accept": [],
+     "hint": "O nome lembra a palavra petróleo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd2x6py13v3ie9",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O Plano de Metas (1956–1961) estimulou principalmente a vinda de…",
+     "options": [
+      "indústrias automobilísticas e de bens duráveis com capital estrangeiro",
+      "pequenas oficinas artesanais",
+      "indústrias têxteis estatais no Norte",
+      "fábricas de café solúvel no Sul"
+     ],
+     "answer": "indústrias automobilísticas e de bens duráveis com capital estrangeiro",
+     "accept": [],
+     "hint": "Seu lema era crescer “50 anos em 5”.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u477fu1umrvq1",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O chamado “tripé” da industrialização brasileira combinava capital…",
+     "options": [
+      "estatal, privado nacional e estrangeiro",
+      "agrícola, mineral e pesqueiro",
+      "municipal, estadual e federal",
+      "bancário, comercial e religioso"
+     ],
+     "answer": "estatal, privado nacional e estrangeiro",
+     "accept": [],
+     "hint": "Pense em quem investiu: o governo, empresas brasileiras e multinacionais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1amsj891071kz2",
+     "subject": "bss",
+     "type": "short",
+     "q": "Qual região brasileira concentrou a maior parte das indústrias ao longo do século XX?",
+     "options": [],
+     "answer": "Sudeste",
+     "accept": [
+      "Região Sudeste",
+      "o Sudeste"
+     ],
+     "hint": "É a região de São Paulo e Rio de Janeiro.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h8tu9814jshxg",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual fator ajuda a explicar a concentração industrial em São Paulo?",
+     "options": [
+      "mercado consumidor grande e boa infraestrutura de transporte e energia",
+      "clima frio que conserva as máquinas",
+      "ausência total de cidades",
+      "proibição de indústrias em outros estados"
+     ],
+     "answer": "mercado consumidor grande e boa infraestrutura de transporte e energia",
+     "accept": [],
+     "hint": "Indústrias procuram consumidores, mão de obra e boas estradas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1szkib3r168ws",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Na década de 1990, a abertura comercial e as privatizações fizeram com que…",
+     "options": [
+      "a indústria brasileira enfrentasse mais concorrência estrangeira",
+      "o Brasil parasse de importar produtos",
+      "todas as fábricas virassem estatais",
+      "a indústria deixasse de usar energia elétrica"
+     ],
+     "answer": "a indústria brasileira enfrentasse mais concorrência estrangeira",
+     "accept": [],
+     "hint": "Abrir o mercado significa deixar entrar mais produtos de fora.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14q74bvf7a2qe",
+     "subject": "bss",
+     "type": "short",
+     "q": "Como se chama o processo de saída de indústrias das áreas mais concentradas para outras regiões e cidades?",
+     "options": [],
+     "answer": "desconcentração industrial",
+     "accept": [
+      "desconcentração",
+      "desconcentracao industrial"
+     ],
+     "hint": "É o contrário de concentração.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs1tc8u17y51j0",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O que é a “guerra fiscal” entre os estados?",
+     "options": [
+      "a disputa por indústrias oferecendo redução ou isenção de impostos",
+      "um conflito armado entre estados",
+      "a cobrança de pedágio entre estados vizinhos",
+      "a proibição de comércio entre regiões"
+     ],
+     "answer": "a disputa por indústrias oferecendo redução ou isenção de impostos",
+     "accept": [],
+     "hint": "A palavra fiscal tem relação com impostos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wgwg4o1lsj951",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual exemplo é uma deseconomia de aglomeração na região metropolitana de São Paulo?",
+     "options": [
+      "terrenos caros e trânsito congestionado",
+      "mão de obra qualificada",
+      "proximidade do maior mercado consumidor",
+      "grande oferta de serviços bancários"
+     ],
+     "answer": "terrenos caros e trânsito congestionado",
+     "accept": [],
+     "hint": "Procure algo que aumenta os custos das empresas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8m6si1x057ct",
+     "subject": "bss",
+     "type": "mc",
+     "q": "A Zona Franca de Manaus, criada em 1967, atraiu indústrias principalmente por meio de…",
+     "options": [
+      "incentivos fiscais",
+      "petróleo barato do pré-sal",
+      "proximidade com o porto de Santos",
+      "mão de obra estrangeira"
+     ],
+     "answer": "incentivos fiscais",
+     "accept": [],
+     "hint": "É uma área com regras especiais de impostos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r834ex43h8c7",
+     "subject": "bss",
+     "type": "open",
+     "q": "Explique dois motivos pelos quais muitas indústrias saíram da Grande São Paulo para o interior ou para outros estados a partir da década de 1970.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense nos custos da metrópole e no que outros lugares passaram a oferecer.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus": {
+   "topic": "Internal and external communication",
+   "questions": [
+    {
+     "id": "r1vs416d8zc3ol",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is internal communication?",
+     "options": [
+      "communication between people within the same organisation",
+      "communication with customers and suppliers",
+      "advertising on television",
+      "communication between two different businesses"
+     ],
+     "answer": "communication between people within the same organisation",
+     "accept": [],
+     "hint": "Internal means inside.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j0jp26qvrjb3",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is an example of external communication?",
+     "options": [
+      "a letter sent to a supplier",
+      "a memo to the sales team",
+      "a staff meeting",
+      "a notice in the staff room"
+     ],
+     "answer": "a letter sent to a supplier",
+     "accept": [],
+     "hint": "Who is outside the business?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xhhbeqejspi3",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term describes the person or group who receives a message?",
+     "options": [],
+     "answer": "receiver",
+     "accept": [
+      "the receiver",
+      "recipient"
+     ],
+     "hint": "The opposite of the sender.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x9fcyi18kwgzm",
+     "subject": "bus",
+     "type": "short",
+     "q": "What is the response that tells the sender a message has been understood?",
+     "options": [],
+     "answer": "feedback",
+     "accept": [],
+     "hint": "It turns one-way communication into two-way.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9kthbatffcy",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is an example of one-way communication?",
+     "options": [
+      "a notice on the staff noticeboard",
+      "a team meeting with questions",
+      "a telephone conversation",
+      "a video call with a customer"
+     ],
+     "answer": "a notice on the staff noticeboard",
+     "accept": [],
+     "hint": "In one-way communication the receiver cannot reply straight away.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0f6ef1gim6ey",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is an advantage of two-way communication?",
+     "options": [
+      "the sender can check that the message is understood",
+      "it is always cheaper",
+      "it never needs a medium",
+      "it leaves no record"
+     ],
+     "answer": "the sender can check that the message is understood",
+     "accept": [],
+     "hint": "Think about what feedback allows.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16wcfoz15ddb99",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which method is a form of written internal communication?",
+     "options": [
+      "memo",
+      "press release",
+      "advert",
+      "invoice to a customer"
+     ],
+     "answer": "memo",
+     "accept": [],
+     "hint": "A short note sent to staff.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwnm3itgm8ey7",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is a disadvantage of verbal communication, such as a meeting?",
+     "options": [
+      "there may be no permanent record of what was said",
+      "there is no immediate feedback",
+      "it cannot include body language",
+      "it always takes weeks"
+     ],
+     "answer": "there may be no permanent record of what was said",
+     "accept": [],
+     "hint": "Think about what happens after the meeting ends.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s64ecmz3he1p",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is an advantage of written communication?",
+     "options": [
+      "it provides a permanent record that can be checked later",
+      "it gives instant feedback",
+      "it is always faster than speaking",
+      "it shows tone of voice"
+     ],
+     "answer": "it provides a permanent record that can be checked later",
+     "accept": [],
+     "hint": "You can read a letter again next week.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rykpafh1yo0heg",
+     "subject": "bus",
+     "type": "mc",
+     "q": "An intranet is…",
+     "options": [
+      "a private computer network used only inside an organisation",
+      "a public website for customers",
+      "a type of letter",
+      "a telephone helpline"
+     ],
+     "answer": "a private computer network used only inside an organisation",
+     "accept": [],
+     "hint": "'Intra' means within.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pjrjo91mb77ad",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is a disadvantage of email as a communication method?",
+     "options": [
+      "staff may receive too many messages (information overload)",
+      "it cannot reach many people at once",
+      "it is very slow",
+      "it cannot carry attachments"
+     ],
+     "answer": "staff may receive too many messages (information overload)",
+     "accept": [],
+     "hint": "Think about a full inbox.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1o3ivwezrerwx",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is a barrier to effective communication?",
+     "options": [
+      "using technical jargon the receiver does not understand",
+      "choosing a suitable medium",
+      "asking for feedback",
+      "keeping the message short and clear"
+     ],
+     "answer": "using technical jargon the receiver does not understand",
+     "accept": [],
+     "hint": "Which one makes the message harder to understand?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2yg67wth53ff",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A business wants to tell 500 staff in different countries about a new policy today. Which method is most suitable?",
+     "options": [
+      "email or the intranet",
+      "a letter by post",
+      "a face-to-face meeting with each worker",
+      "a poster in one office"
+     ],
+     "answer": "email or the intranet",
+     "accept": [],
+     "hint": "It must be fast and reach many people in many places.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ek4l8wb4uw5o",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one reason why effective communication is important for a business.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about mistakes, motivation or customers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vz8njl1itwmkj",
+     "subject": "bus",
+     "type": "open",
+     "q": "A manager needs to tell an employee that a job role is changing. Explain whether a face-to-face meeting or an email would be more suitable.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider feedback, feelings and the need for a record.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rd1ybcs1jm3r0f",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain two possible effects on a business of poor communication with its customers.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about sales and reputation.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
