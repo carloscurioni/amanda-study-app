@@ -5133,5 +5133,908 @@
    ]
   }
  },
- "books": []
+ "books": [
+  {
+   "subject": "pt_lit",
+   "level": "",
+   "read_level": "at",
+   "title": "A Canoa e a Gaiola",
+   "premise": "Kauê, de quinze anos, passa as férias na aldeia da avó Jaci e, entre histórias contadas ao pé do fogo, a roça, o rio e as estrelas, descobre o valor da oralidade, da ancestralidade e do cuidado com a natureza — e leva essas vozes de volta para a cidade.",
+   "chapters": [
+    {
+     "title": "Capítulo 1: Onde o sinal não chega",
+     "synopsis": "Kauê chega à aldeia da avó Jaci sem sinal no celular e, na primeira noite, ouve a história de um menino que não sabia escutar.",
+     "text": "O barco encostou na margem quando o sol já se escondia atrás das árvores. Kauê, quinze anos, desceu com a mochila nas costas e o celular na mão, procurando uma barrinha de sinal que não apareceu nem no alto do barranco. Fazia seis anos que ele não visitava a aldeia da avó Jaci. Em São Paulo, onde morava com os pais, as férias costumavam ter cheiro de asfalto quente e de tela ligada.\nA avó o esperava sentada num banco de madeira, com os cabelos brancos presos numa trança comprida. Ela não perguntou da viagem nem das notas da escola. Apenas segurou o rosto do neto com as duas mãos, olhou bem para ele e disse:\n— Você cresceu para cima. Agora precisa crescer para dentro.\nKauê riu sem entender. Passou o jantar inteiro sacudindo o celular, como se o sinal pudesse cair de uma árvore. Os primos menores o observavam com curiosidade, e Moema, a prima da mesma idade, revirou os olhos.\nDepois da comida, as famílias se juntaram em volta da fogueira. Ninguém anunciou nada, mas todos ficaram quietos quando a avó Jaci ajeitou o corpo no banco. Até os cachorros pararam de latir.\n— Vou contar a história do menino que corria na frente — começou ela. — Ele era tão apressado que nunca escutava ninguém até o fim. Quando a mãe falava, ele já estava na porta. Quando o rio falava, ele já estava na outra curva. Um dia, os mais velhos avisaram: “O rio vai subir; quem escuta a água percebe”. O menino não esperou a frase terminar. Pegou a canoa e saiu remando. A água subiu, a canoa virou, e ele só se salvou porque se agarrou a um galho e, pela primeira vez, ficou parado. Foi ali, segurando o galho no escuro, que ele ouviu tudo: o sapo, o vento, a correnteza, e até a voz da mãe chamando lá longe. Desde então, dizem que ele virou o melhor pescador do lugar. Não porque remava mais rápido, mas porque escutava antes.\nA fogueira estalou. Kauê percebeu que tinha prendido a respiração durante a história. Ninguém aplaudiu; as crianças só repetiam baixinho, umas para as outras, a frase do final.\n— Essa história está escrita em algum livro? — perguntou ele.\n— Está escrita aqui — respondeu a avó, tocando o próprio peito. — E agora está escrita aí também.\nNaquela noite, deitado na rede, Kauê desligou o celular pela primeira vez em muitos meses. O silêncio não era silêncio: havia grilos, folhas, a água do rio passando devagar. Ele ficou acordado um bom tempo, só escutando, e dormiu sem perceber.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, como Kauê chega à aldeia da avó?",
+       "options": [
+        "De barco",
+        "De ônibus",
+        "De avião",
+        "A pé"
+       ],
+       "answer": "De barco",
+       "accept": [],
+       "hint": "Pense no que encostou na margem.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome da avó de Kauê?",
+       "options": [],
+       "answer": "Jaci",
+       "accept": [
+        "avó Jaci",
+        "vó Jaci"
+       ],
+       "hint": "Ela usa uma trança comprida.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauê procura o tempo todo no celular?",
+       "options": [
+        "Sinal",
+        "Música",
+        "Fotos antigas",
+        "Um mapa"
+       ],
+       "answer": "Sinal",
+       "accept": [],
+       "hint": "Ele sobe até o alto do barranco.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual era o defeito do menino da história?",
+       "options": [
+        "Não escutava ninguém até o fim",
+        "Tinha medo da água",
+        "Não sabia remar",
+        "Mentia para a mãe"
+       ],
+       "answer": "Não escutava ninguém até o fim",
+       "accept": [],
+       "hint": "Lembre do título da história.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que salvou o menino quando a canoa virou?",
+       "options": [
+        "Agarrou-se a um galho",
+        "Nadou até a margem",
+        "Um pescador o resgatou",
+        "A mãe o puxou"
+       ],
+       "answer": "Agarrou-se a um galho",
+       "accept": [],
+       "hint": "Foi ali que ele ficou parado pela primeira vez.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó quer dizer com “Agora precisa crescer para dentro”?",
+       "options": [
+        "Que Kauê deve amadurecer por dentro, aprendendo a ouvir e refletir",
+        "Que Kauê deve comer mais",
+        "Que Kauê deve ficar dentro de casa",
+        "Que Kauê está alto demais"
+       ],
+       "answer": "Que Kauê deve amadurecer por dentro, aprendendo a ouvir e refletir",
+       "accept": [],
+       "hint": "Crescer para cima é o corpo; e o outro crescimento?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, quando a avó diz que a história “está escrita aqui”, tocando o peito, que ideia ela transmite?",
+       "options": [
+        "As histórias são guardadas na memória e passadas pela voz",
+        "Ela tem um livro escondido na roupa",
+        "Ela não sabe ler",
+        "A história é um segredo proibido"
+       ],
+       "answer": "As histórias são guardadas na memória e passadas pela voz",
+       "accept": [],
+       "hint": "Pense em oralidade.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Kauê desliga o celular no fim do capítulo?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Relacione a história do menino com a atitude de Kauê.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 2: O nome que veio antes",
+     "synopsis": "Kauê descobre a origem do próprio nome e conhece a árvore plantada por um antepassado.",
+     "text": "Na manhã seguinte, Moema acordou Kauê antes do sol, sacudindo a rede.\n— A avó quer você no pé de pequi. Agora.\nO caminho era estreito e úmido, e Kauê escorregou duas vezes enquanto a prima andava como se o chão fosse liso. No fim da trilha, numa clareira, havia uma árvore enorme, de tronco grosso e casca rachada. A avó Jaci estava sentada numa raiz, como quem espera uma visita.\n— Sabe quem plantou esta árvore? — perguntou ela. Kauê balançou a cabeça. — O avô do meu avô. Ele plantou sabendo que nunca ia comer o fruto dela. Plantou para nós.\nKauê olhou para cima. Os galhos se abriam como braços.\n— E por que eu tenho este nome? Na escola ninguém sabe falar direito. Às vezes tenho vontade de usar outro.\nA avó ficou um tempo em silêncio. Depois contou que, quando ele nasceu, a mãe dele mandou um recado pedindo que a avó escolhesse o nome. Ela passou três noites sonhando e, na terceira, sonhou com o pássaro que canta perto do rio na hora em que o dia nasce.\n— Um nome não é etiqueta — disse ela. — É uma ponte. Liga você aos que vieram antes e aos que ainda vão chegar. Quando alguém fala seu nome, fala também um pouco de mim, da sua mãe, deste lugar.\nEntão ela contou a história da menina que perdeu o nome. Era uma menina que, cansada de ser chamada, jogou o próprio nome no rio. No começo achou ótimo: ninguém a chamava para trabalhar. Mas logo percebeu que também ninguém a chamava para comer, para dançar, para ouvir histórias. Ficou invisível. Desceu, então, a margem inteira perguntando aos peixes, às pedras e às garças se tinham visto seu nome. Foi uma garça velha que o devolveu, embrulhado numa folha, dizendo: “Nome a gente não carrega sozinho. A gente carrega junto”.\nMoema, que fingia não prestar atenção, completou baixinho:\n— E desde então ela nunca mais quis outro.\nKauê encostou a mão no tronco do pequizeiro. A casca era áspera e quente do primeiro sol. Ele imaginou o antepassado que nunca conheceu, cavando a terra com as mãos, pensando em gente que ainda não existia. Pensou que, de algum jeito, aquele homem também tinha pensado nele.\nNa volta, foi Kauê quem andou na frente. Escorregou só uma vez. Quando chegaram, um dos primos pequenos o chamou pelo nome, e ele respondeu com um sorriso que não sabia que tinha.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde a avó espera Kauê?",
+       "options": [
+        "No pé de pequi",
+        "Na beira do rio",
+        "Na escola da aldeia",
+        "Dentro de casa"
+       ],
+       "answer": "No pé de pequi",
+       "accept": [],
+       "hint": "Moema dá o recado logo cedo.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, quem plantou a árvore?",
+       "options": [],
+       "answer": "o avô do avô da avó",
+       "accept": [
+        "avô do meu avô",
+        "o avô do avô dela",
+        "avô do avô"
+       ],
+       "hint": "A avó diz “o avô do meu…”.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Kauê às vezes quer usar outro nome?",
+       "options": [
+        "Porque na escola ninguém sabe falar direito",
+        "Porque não gosta do som",
+        "Porque a mãe pediu",
+        "Porque tem um nome repetido"
+       ],
+       "answer": "Porque na escola ninguém sabe falar direito",
+       "accept": [],
+       "hint": "Ele conta o que acontece na escola.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, com o que a avó sonhou para escolher o nome de Kauê?",
+       "options": [
+        "Com um pássaro que canta ao amanhecer perto do rio",
+        "Com uma onça na floresta",
+        "Com uma estrela cadente",
+        "Com a árvore de pequi"
+       ],
+       "answer": "Com um pássaro que canta ao amanhecer perto do rio",
+       "accept": [],
+       "hint": "Foram três noites de sonho.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que acontece com a menina que jogou o nome no rio?",
+       "options": [
+        "Fica invisível para todos",
+        "Vira um peixe",
+        "Ganha um nome novo",
+        "Vai morar em outra aldeia"
+       ],
+       "answer": "Fica invisível para todos",
+       "accept": [],
+       "hint": "Ninguém mais a chamava para nada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, quem devolve o nome à menina da história?",
+       "options": [
+        "Uma garça velha",
+        "Um peixe",
+        "A mãe dela",
+        "Uma pedra"
+       ],
+       "answer": "Uma garça velha",
+       "accept": [],
+       "hint": "Foi uma ave.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a imagem do nome como “ponte” sugere sobre ancestralidade?",
+       "options": [
+        "O nome une a pessoa aos antepassados e às gerações futuras",
+        "O nome serve só para a escola",
+        "O nome é algo que se troca quando se quer",
+        "O nome separa a pessoa da família"
+       ],
+       "answer": "O nome une a pessoa aos antepassados e às gerações futuras",
+       "accept": [],
+       "hint": "Uma ponte liga dois lados.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Kauê anda na frente na volta e sorri quando é chamado pelo nome?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Compare o começo e o fim do capítulo.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 3: A terra que nos tem",
+     "synopsis": "Trabalhando na roça, Kauê aprende que a terra não é posse e ouve a história da mulher que pedia licença às sementes.",
+     "text": "O terceiro dia foi de roça. Kauê achou que ia só olhar, mas logo recebeu uma enxada pequena e um chapéu de palha grande demais. A tia Araci mostrou como cavar a cova, colocar o pedaço da rama de mandioca e cobrir com cuidado.\n— Devagar — disse ela. — A pressa machuca a terra.\nAo meio-dia, Kauê tinha bolhas nas mãos e a camiseta encharcada. Sentou-se à sombra e comentou, meio orgulhoso:\n— Agora este pedaço de terra é meu, né? Eu que plantei.\nTodos riram, mas sem maldade. A avó Jaci, que descascava milho ali perto, balançou a cabeça.\n— A terra não é nossa, menino. Nós é que somos dela. A gente só cuida por um tempo, como quem segura uma criança no colo e depois devolve.\nKauê pensou nos prédios de São Paulo, nos muros, nas placas de “propriedade particular”. Nunca tinha imaginado o chão de outro jeito. Para ele, terra sempre tinha sido algo que se compra, se cerca e se vende, nunca algo que pudesse ter a gente.\n— Quer ouvir a história da mulher que pedia licença? — perguntou a avó, e não esperou resposta.\nEra uma mulher que todos achavam estranha, porque conversava com as sementes antes de plantar. Pedia licença à terra, explicava por que ia abrir aquele buraco, prometia não tirar mais do que precisava. Os vizinhos riam dela. Um ano, veio uma seca comprida. As roças de quem plantava sem escutar secaram. A roça da mulher também sofreu, mas resistiu, porque ela tinha deixado árvores em volta, guardado folhas sobre o chão e plantado coisas diferentes lado a lado, como a floresta faz. Quando a chuva voltou, foi dela que os vizinhos pediram sementes. Ela deu, mas com uma condição: que cada um aprendesse a pedir licença também.\n— Isso é só uma história ou é verdade? — perguntou Kauê.\nA tia Araci respondeu antes da avó:\n— As duas coisas. A parte de conversar com a semente é jeito de lembrar respeito. A parte das árvores, das folhas e das plantas misturadas, isso a gente faz até hoje porque funciona.\nNo fim da tarde, Kauê voltou sozinho até a fileira que tinha plantado. Agachou-se, meio sem graça, olhou para os lados para ver se alguém estava espiando e sussurrou para a terra:\n— Desculpa a pressa. Amanhã eu faço mais devagar.\nNão houve resposta, claro. Mas um vento passou pelas folhas do milharal, e Kauê preferiu acreditar que aquilo era um “tudo bem”.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauê planta na roça?",
+       "options": [
+        "Mandioca",
+        "Feijão",
+        "Arroz",
+        "Café"
+       ],
+       "answer": "Mandioca",
+       "accept": [],
+       "hint": "A tia mostra como usar a rama.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual tia ensina Kauê a plantar?",
+       "options": [],
+       "answer": "Araci",
+       "accept": [
+        "tia Araci"
+       ],
+       "hint": "Ela diz que a pressa machuca a terra.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauê ganha nas mãos depois do trabalho?",
+       "options": [
+        "Bolhas",
+        "Cortes",
+        "Calos antigos",
+        "Manchas de tinta"
+       ],
+       "answer": "Bolhas",
+       "accept": [],
+       "hint": "Ele não estava acostumado à enxada.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó responde quando Kauê diz que a terra agora é dele?",
+       "options": [
+        "Que nós é que somos da terra",
+        "Que ele precisa comprar a terra",
+        "Que a terra é da tia Araci",
+        "Que ele plantou errado"
+       ],
+       "answer": "Que nós é que somos da terra",
+       "accept": [],
+       "hint": "Ela inverte a frase de Kauê.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que a roça da mulher resistiu à seca?",
+       "options": [
+        "Ela deixou árvores, cobriu o chão com folhas e misturou plantas",
+        "Ela tinha um poço secreto",
+        "Ela plantou só uma espécie",
+        "Ela regava com água do rio todo dia"
+       ],
+       "answer": "Ela deixou árvores, cobriu o chão com folhas e misturou plantas",
+       "accept": [],
+       "hint": "A tia explica a parte que “funciona”.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a tia Araci, o que significa “conversar com a semente”?",
+       "options": [
+        "Um jeito de lembrar o respeito pela terra",
+        "Uma técnica para a planta crescer mais rápido",
+        "Uma brincadeira só das crianças",
+        "Uma regra da escola"
+       ],
+       "answer": "Um jeito de lembrar o respeito pela terra",
+       "accept": [],
+       "hint": "Ela diz que a história é “as duas coisas”.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que o contraste entre as placas de “propriedade particular” e a fala da avó revela?",
+       "options": [
+        "Duas formas diferentes de se relacionar com a terra",
+        "Que a cidade tem mais terra que a aldeia",
+        "Que a avó já morou em São Paulo",
+        "Que Kauê quer comprar um terreno"
+       ],
+       "answer": "Duas formas diferentes de se relacionar com a terra",
+       "accept": [],
+       "hint": "Pense em posse e em cuidado.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Kauê sussurra um pedido de desculpas para a terra?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Pense no que ele aprendeu com a história da mulher.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 4: O caderno e a voz",
+     "synopsis": "Kauê começa a anotar as histórias num caderno e discute com Moema se escrever ajuda ou atrapalha a tradição oral.",
+     "text": "Kauê tinha encontrado um caderno velho no fundo da mochila, com algumas páginas de matemática e muitas em branco. Naquela semana, começou a enchê-lo. Escrevia a história do menino que corria na frente, a da menina que perdeu o nome, a da mulher que pedia licença. Escrevia rápido, com medo de esquecer.\nMoema o viu escrevendo debaixo do pé de pequi e cruzou os braços.\n— Pra que isso?\n— Pra não perder. Um dia a avó não vai estar aqui. Aí quem vai contar?\n— A gente — respondeu Moema, firme. — Do jeito que sempre foi. Você escreve e pronto: a história fica presa no papel, igual passarinho na gaiola. Ninguém mais conta, só lê.\nOs dois discutiram até a hora do almoço, e cada um saiu convencido de que tinha razão. À noite, Kauê levou o caderno para a fogueira, meio envergonhado, e perguntou à avó o que ela achava.\nA avó folheou as páginas devagar, embora não lesse bem as letras miúdas de Kauê. Depois devolveu o caderno.\n— Os dois estão certos e os dois estão incompletos — disse ela. — A história de boca muda um pouco cada vez que é contada. Isso não é erro, é vida: ela se ajeita a quem está ouvindo. O papel guarda as palavras, mas não guarda o tom, a pausa, o fogo, a cara de quem escuta. Então escreva, sim. Mas não deixe de contar.\nEla pensou um pouco e acrescentou:\n— Hoje tem gente nossa escrevendo livros, sabia? Gente que aprendeu as letras dos brancos e usa essas letras para levar as nossas vozes mais longe. O livro pode ser uma canoa. Só não pode ser uma gaiola.\nMoema ficou quieta, mexendo nas brasas com um graveto. Depois de um tempo, disse:\n— Então lê uma aí. Mas lê contando, não lendo.\nKauê abriu o caderno na história da garça. Começou lendo, com a voz dura de quem apresenta trabalho na escola. Na terceira frase, levantou os olhos e viu os primos pequenos esperando. Fechou o caderno sem perceber e continuou de cabeça, mudando uma palavra aqui, acrescentando o barulho da água ali. Quando chegou à frase final, as crianças a repetiram junto com ele.\nMoema deu um empurrão leve no ombro do primo, que era o jeito dela de dizer que tinha gostado.\n— Viu? A canoa andou.\nNaquela noite, Kauê escreveu uma nova linha na primeira página do caderno: “Este caderno é uma canoa. Quem ler, conte em voz alta”.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde Kauê escreve as histórias?",
+       "options": [
+        "Num caderno velho",
+        "No celular",
+        "Num livro da escola",
+        "Em folhas soltas"
+       ],
+       "answer": "Num caderno velho",
+       "accept": [],
+       "hint": "Ele o achou no fundo da mochila.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que Kauê quer escrever as histórias?",
+       "options": [
+        "Para que elas não se percam",
+        "Para ganhar um concurso",
+        "Para fazer lição de casa",
+        "Para mostrar aos amigos da cidade"
+       ],
+       "answer": "Para que elas não se percam",
+       "accept": [],
+       "hint": "Ele pensa no futuro da avó.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, com o que Moema compara a história presa no papel?",
+       "options": [],
+       "answer": "passarinho na gaiola",
+       "accept": [
+        "um passarinho na gaiola",
+        "pássaro na gaiola",
+        "gaiola"
+       ],
+       "hint": "É um animal preso.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a avó, o que o papel não consegue guardar?",
+       "options": [
+        "O tom, a pausa e a cara de quem escuta",
+        "As palavras da história",
+        "Os nomes dos personagens",
+        "O final da história"
+       ],
+       "answer": "O tom, a pausa e a cara de quem escuta",
+       "accept": [],
+       "hint": "Ela lista o que só a voz tem.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, a avó diz que o livro pode ser uma canoa, mas não pode ser o quê?",
+       "options": [],
+       "answer": "uma gaiola",
+       "accept": [
+        "gaiola"
+       ],
+       "hint": "Ela retoma a imagem de Moema.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauê faz enquanto lê a história da garça para as crianças?",
+       "options": [
+        "Fecha o caderno e continua contando de cabeça",
+        "Para de ler e vai dormir",
+        "Pede para Moema ler",
+        "Lê tudo sem levantar os olhos"
+       ],
+       "answer": "Fecha o caderno e continua contando de cabeça",
+       "accept": [],
+       "hint": "Ele levanta os olhos na terceira frase.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó quer dizer ao afirmar que a história de boca “se ajeita a quem está ouvindo”?",
+       "options": [
+        "Que a oralidade é viva e se adapta ao público",
+        "Que as histórias são inventadas na hora",
+        "Que é proibido mudar uma palavra",
+        "Que só crianças podem ouvir"
+       ],
+       "answer": "Que a oralidade é viva e se adapta ao público",
+       "accept": [],
+       "hint": "Ela diz que mudar não é erro.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Kauê escreve “Quem ler, conte em voz alta” na primeira página?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Junte as ideias de Moema e da avó.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 5: O igarapé que emagreceu",
+     "synopsis": "O igarapé onde as crianças nadam está mais raso, e Kauê ajuda a gravar a memória dos mais velhos sobre o rio.",
+     "text": "Numa tarde quente, as crianças correram para o igarapé onde sempre nadavam e voltaram decepcionadas. A água batia nos joelhos. Havia pedras de fora que ninguém lembrava de ter visto.\n— Ele emagreceu — disse um dos primos menores, e todos acharam graça, menos os adultos.\nÀ noite, houve conversa na casa grande. Os mais velhos falavam de máquinas ouvidas ao longe, rio acima, de árvores derrubadas na beira de outro córrego, de chuva que já não vinha no tempo certo. Kauê não entendia todas as palavras, mas entendia o tom de preocupação.\nQuando a conversa ficou pesada demais, a avó Jaci pediu silêncio e contou uma história.\n— O rio é como uma veia comprida — disse ela. — Quando cortam a mata da cabeceira, é como se apertassem o braço lá em cima: o sangue não chega aqui embaixo. Minha mãe dizia que o rio tem memória. Ele lembra de cada árvore que fazia sombra para ele. E quando elas somem, ele fica triste e vai embora devagar, sem avisar, como gente que se cansa de não ser escutada.\nDepois da história, um dos tios disse que precisavam registrar tudo: como era o igarapé antes, até onde a água chegava, quais peixes apareciam. Iam levar esse registro para uma reunião com órgãos do governo e outras comunidades.\n— Mas quem vai escrever? — perguntou alguém.\nTodos olharam para Kauê, que estava com o caderno no colo. Ele ficou vermelho, mas aceitou. No dia seguinte, foi de casa em casa com Moema. Ela fazia as perguntas na língua dos mais velhos; ele anotava em português e, quando dava, gravava no celular, que finalmente servia para alguma coisa mesmo sem sinal.\nOuviu um velho contar que, quando era menino, pescava peixes do tamanho do braço naquele mesmo igarapé. Ouviu uma senhora dizer que lavava roupa numa pedra que agora ficava longe da água. Ouviu números, lembranças, nomes de lugares que nenhum mapa da escola tinha.\nÀ noite, cansado, Kauê comentou com a prima:\n— Eu achava que história era coisa do passado. Mas essas histórias servem para agora.\n— Sempre serviram — respondeu Moema. — A memória dos velhos é o nosso mapa. Quem não sabe como o rio era não percebe que ele está indo embora.\nKauê olhou para as páginas cheias de letra apressada. Pela primeira vez, o caderno não parecia uma lembrança da avó para o futuro. Parecia uma ferramenta para o presente.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que as crianças percebem no igarapé?",
+       "options": [
+        "A água está muito mais rasa",
+        "A água está suja de óleo",
+        "Apareceu um peixe gigante",
+        "O igarapé transbordou"
+       ],
+       "answer": "A água está muito mais rasa",
+       "accept": [],
+       "hint": "A água batia nos joelhos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, que palavra o primo pequeno usa para dizer que o igarapé diminuiu?",
+       "options": [],
+       "answer": "emagreceu",
+       "accept": [
+        "ele emagreceu"
+       ],
+       "hint": "É uma palavra que se usa para pessoas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, com o que a avó compara o rio?",
+       "options": [
+        "Com uma veia comprida",
+        "Com uma estrada",
+        "Com uma cobra",
+        "Com um espelho"
+       ],
+       "answer": "Com uma veia comprida",
+       "accept": [],
+       "hint": "Ela fala de sangue que não chega.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, segundo a fala dos adultos, uma das causas do problema é:",
+       "options": [
+        "Árvores derrubadas rio acima",
+        "Crianças nadando demais",
+        "Peixes demais no igarapé",
+        "Um terremoto"
+       ],
+       "answer": "Árvores derrubadas rio acima",
+       "accept": [],
+       "hint": "Eles ouviram máquinas ao longe.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual é o papel de Moema na coleta dos depoimentos?",
+       "options": [
+        "Faz as perguntas na língua dos mais velhos",
+        "Desenha os mapas",
+        "Leva o celular para gravar",
+        "Escreve tudo em português"
+       ],
+       "answer": "Faz as perguntas na língua dos mais velhos",
+       "accept": [],
+       "hint": "Ela e Kauê dividem as tarefas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, para que serve o registro feito por Kauê?",
+       "options": [
+        "Para levar a uma reunião com o governo e outras comunidades",
+        "Para um trabalho da escola de São Paulo",
+        "Para vender a um jornal",
+        "Para enfeitar a casa grande"
+       ],
+       "answer": "Para levar a uma reunião com o governo e outras comunidades",
+       "accept": [],
+       "hint": "Um dos tios explica.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Moema quer dizer com “A memória dos velhos é o nosso mapa”?",
+       "options": [
+        "As lembranças mostram como o lugar mudou e orientam as decisões",
+        "Os velhos desenham mapas melhores",
+        "É preciso decorar os mapas da escola",
+        "Os velhos nunca se perdem na floresta"
+       ],
+       "answer": "As lembranças mostram como o lugar mudou e orientam as decisões",
+       "accept": [],
+       "hint": "Pense em por que é preciso saber como o rio era.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que o caderno passa a parecer “uma ferramenta para o presente” para Kauê?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Compare com o motivo pelo qual ele começou a escrever.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 6: Os que caminham no céu",
+     "synopsis": "Numa noite sem lua, o tio-avô Ubiratã ensina Kauê a ler o céu, e o garoto entende que os antepassados continuam presentes.",
+     "text": "Na penúltima noite, faltou energia na aldeia, e ninguém se importou. Sem lua e sem lâmpada, o céu apareceu inteiro, tão cheio de estrelas que Kauê achou, no começo, que era nuvem.\nO tio-avô Ubiratã, irmão da avó, chamou os jovens para a beira do rio. Era um homem de poucas palavras, que passava os dias consertando redes de pesca. Deitou-se numa esteira e apontou para o alto.\n— Ali tem um caminho — disse. — Está vendo aquela faixa clara, que atravessa tudo?\nKauê viu. Na cidade, nunca tinha visto.\nO tio-avô contou que, desde muito tempo, o povo olha o céu para saber a hora de plantar, de pescar, de esperar a chuva. Certas estrelas aparecem num período do ano e avisam que é tempo de preparar a roça; outras, quando sobem, lembram que o rio vai encher. Ele não falava de calendário de papel, mas de um calendário que estava ali, em cima de todos, de graça, para quem soubesse ler.\n— E por que os brancos não usam? — perguntou um primo.\n— Muitos usaram, um dia — respondeu ele. — Depois acenderam tanta luz que esqueceram de olhar para cima.\nEntão foi a vez dele contar uma história, a primeira que Kauê ouvia de sua boca. Disse que, quando os mais velhos partem, eles não somem: vão caminhar por aquele caminho claro, devagar, porque não têm mais pressa. De lá, continuam olhando por quem ficou. Por isso, quando alguém se sente perdido, deve deitar no chão numa noite escura e procurar o caminho. Não para pedir coisas, mas para lembrar de onde veio.\nKauê pensou no antepassado que plantou o pequizeiro, na mãe da avó que dizia que o rio tem memória, em tanta gente que ele não conheceu. Pela primeira vez, ancestralidade não lhe pareceu uma palavra de livro didático. Parecia gente. Gente perto.\n— Tio — disse ele, baixinho —, eu sempre achei que o passado ficava para trás.\nUbiratã riu, um riso curto.\n— Para nós, o passado não fica atrás. Fica embaixo, como raiz. E fica em cima, como estrela. A gente anda no meio.\nMoema, deitada ao lado, encostou o ombro no do primo. Os pequenos já cochilavam. O rio corria escuro e calmo, refletindo pedaços do céu. Kauê ficou olhando até os olhos arderem, tentando gravar tudo sem caderno e sem celular, só com a memória, do jeito antigo. Achou que, se um dia precisasse, saberia encontrar o caminho.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que o céu aparece tão cheio de estrelas?",
+       "options": [
+        "Faltou energia e não havia lua",
+        "Era uma noite de festa",
+        "Kauê usou um telescópio",
+        "Havia um eclipse"
+       ],
+       "answer": "Faltou energia e não havia lua",
+       "accept": [],
+       "hint": "Pense na falta de luz.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, qual é o nome do tio-avô de Kauê?",
+       "options": [],
+       "answer": "Ubiratã",
+       "accept": [
+        "tio Ubiratã",
+        "tio-avô Ubiratã"
+       ],
+       "hint": "Ele conserta redes de pesca.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, para que o povo usa as estrelas, segundo o tio-avô?",
+       "options": [
+        "Para saber a hora de plantar, pescar e esperar a chuva",
+        "Para escolher nomes",
+        "Para prever o futuro das pessoas",
+        "Para fazer desenhos"
+       ],
+       "answer": "Para saber a hora de plantar, pescar e esperar a chuva",
+       "accept": [],
+       "hint": "Ele fala de um calendário no céu.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que, segundo Ubiratã, muitos deixaram de usar o céu?",
+       "options": [
+        "Acenderam tanta luz que esqueceram de olhar para cima",
+        "Proibiram olhar as estrelas",
+        "As estrelas sumiram",
+        "Preferiram dormir cedo"
+       ],
+       "answer": "Acenderam tanta luz que esqueceram de olhar para cima",
+       "accept": [],
+       "hint": "Pense na cidade de Kauê.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, para onde vão os mais velhos que partem, na história do tio-avô?",
+       "options": [
+        "Caminham pelo caminho claro do céu",
+        "Viram árvores",
+        "Moram no fundo do rio",
+        "Voltam como pássaros"
+       ],
+       "answer": "Caminham pelo caminho claro do céu",
+       "accept": [],
+       "hint": "Ele aponta a faixa clara.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, por que alguém perdido deve procurar o caminho no céu?",
+       "options": [
+        "Para lembrar de onde veio",
+        "Para pedir presentes",
+        "Para encontrar a trilha de volta para casa",
+        "Para contar as estrelas"
+       ],
+       "answer": "Para lembrar de onde veio",
+       "accept": [],
+       "hint": "Não é para pedir coisas.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a frase “o passado fica embaixo, como raiz, e em cima, como estrela” sugere?",
+       "options": [
+        "Os antepassados sustentam e acompanham os vivos no presente",
+        "O passado deve ser esquecido",
+        "Só os mais velhos têm passado",
+        "As estrelas e as raízes são iguais"
+       ],
+       "answer": "Os antepassados sustentam e acompanham os vivos no presente",
+       "accept": [],
+       "hint": "O que uma raiz faz por uma árvore?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Kauê tenta guardar a noite “sem caderno e sem celular, só com a memória”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Relacione com o que ele aprendeu sobre oralidade.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Capítulo 7: A canoa chega à cidade",
+     "synopsis": "De volta a São Paulo, Kauê apresenta um trabalho escolar contando uma história em voz alta e leva a aldeia consigo.",
+     "text": "A despedida foi curta, porque na aldeia ninguém gostava de despedidas longas. A avó Jaci colocou na mão de Kauê uma semente de pequi embrulhada numa folha, igual à garça da história.\n— Nome e semente a gente não carrega sozinho — disse ela. — Volta para contar como foi.\nNo barco, Moema gritou da margem: “Não deixa a canoa virar gaiola!”. Kauê riu e acenou até as árvores esconderem a prima.\nEm São Paulo, o barulho o assustou como se fosse a primeira vez. O celular encontrou sinal no meio da estrada e vibrou sem parar com mensagens acumuladas. Ele olhou algumas, guardou o aparelho e ficou vendo a cidade passar pela janela, pensando em quantos rios estariam enterrados debaixo daquelas avenidas.\nNa segunda semana de aula, o professor de Língua Portuguesa pediu uma apresentação sobre “uma tradição da sua família”. Os colegas prepararam slides com fotos e tópicos. Kauê também preparou, mas, na hora, olhou para a turma distraída, olhou para os slides cheios de texto e desligou o projetor.\n— Posso contar em vez de mostrar? — perguntou.\nO professor, surpreso, concordou. Kauê se sentou na beirada da mesa, respirou fundo e começou: “Vou contar a história do menino que corria na frente”. A primeira frase saiu tremida. Na segunda, ele lembrou da fogueira, do estalo da lenha, da pausa que a avó fazia antes de falar do rio. Fez a mesma pausa. A sala ficou quieta. Ninguém mexeu no celular.\nQuando terminou, uma colega perguntou se a história estava em algum livro.\n— Agora está em vocês — respondeu ele, e só depois percebeu que tinha repetido a avó.\nDepois da aula, alguns colegas vieram perguntar sobre a aldeia, sobre o igarapé, sobre o nome dele. Um deles, que nunca tinha conseguido pronunciar “Kauê” direito, falou certo pela primeira vez. Kauê explicou o que significava e contou do pássaro do amanhecer.\nÀ noite, ele plantou a semente de pequi num vaso na varanda do apartamento, mesmo sabendo que ali ela não ia virar árvore grande. Pediu licença à terra do vaso, meio sem graça, e prometeu levá-la para a aldeia nas próximas férias, para que crescesse no lugar certo.\nPor último, abriu o caderno e escreveu uma mensagem para mandar à avó quando o barco do correio subisse o rio: “Vó, a canoa chegou à cidade. Contei a história e eles escutaram. Acho que estou crescendo para dentro”.",
+     "questions": [
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que a avó entrega a Kauê na despedida?",
+       "options": [
+        "Uma semente de pequi embrulhada numa folha",
+        "Um colar de sementes",
+        "Um livro de histórias",
+        "Uma rede"
+       ],
+       "answer": "Uma semente de pequi embrulhada numa folha",
+       "accept": [],
+       "hint": "Lembra a história da garça.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "short",
+       "q": "No capítulo, o que Moema grita para a canoa não virar?",
+       "options": [],
+       "answer": "gaiola",
+       "accept": [
+        "uma gaiola",
+        "não deixa a canoa virar gaiola"
+       ],
+       "hint": "Retoma a imagem do capítulo do caderno.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, qual era o tema da apresentação pedida pelo professor?",
+       "options": [
+        "Uma tradição da família",
+        "Os rios de São Paulo",
+        "A história do Brasil",
+        "Um livro preferido"
+       ],
+       "answer": "Uma tradição da família",
+       "accept": [],
+       "hint": "Os colegas usaram fotos e tópicos.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que Kauê faz em vez de usar os slides?",
+       "options": [
+        "Conta a história em voz alta",
+        "Mostra um vídeo",
+        "Lê o caderno inteiro",
+        "Desiste da apresentação"
+       ],
+       "answer": "Conta a história em voz alta",
+       "accept": [],
+       "hint": "Ele desliga o projetor.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, que recurso da avó Kauê imita durante a apresentação?",
+       "options": [
+        "A pausa antes de falar do rio",
+        "A trança no cabelo",
+        "O canto do pássaro",
+        "A fogueira acesa"
+       ],
+       "answer": "A pausa antes de falar do rio",
+       "accept": [],
+       "hint": "É um recurso de quem conta histórias.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, onde Kauê planta a semente?",
+       "options": [
+        "Num vaso na varanda do apartamento",
+        "No pátio da escola",
+        "Num parque da cidade",
+        "Na beira de uma avenida"
+       ],
+       "answer": "Num vaso na varanda do apartamento",
+       "accept": [],
+       "hint": "Ele sabe que ali ela não vai virar árvore grande.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "mc",
+       "q": "No capítulo, o que mostra que Kauê mudou em relação ao começo da história?",
+       "options": [
+        "Ele valoriza a escuta e a voz, e se orgulha do próprio nome",
+        "Ele passa a odiar a cidade",
+        "Ele decide nunca mais usar o celular",
+        "Ele esquece a aldeia"
+       ],
+       "answer": "Ele valoriza a escuta e a voz, e se orgulha do próprio nome",
+       "accept": [],
+       "hint": "Compare com o capítulo 1.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "pt_lit",
+       "type": "open",
+       "q": "Por que você acha que Kauê termina a mensagem dizendo “Acho que estou crescendo para dentro”?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Lembre da primeira frase da avó no capítulo 1.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
