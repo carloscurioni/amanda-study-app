@@ -1036,6 +1036,991 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Tracing complex algorithms with trace tables",
+   "questions": [
+    {
+     "id": "r1xfykal1rlu5l2",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of a trace table?",
+     "options": [
+      "To record the values of variables at each step of a dry run",
+      "To store data permanently in a database",
+      "To translate pseudocode into machine code",
+      "To draw the flowchart of an algorithm"
+     ],
+     "answer": "To record the values of variables at each step of a dry run",
+     "accept": [],
+     "hint": "Think about what you write down while working through code by hand.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r154k28w8e0f31",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is a dry run of an algorithm?",
+     "options": [
+      "Working through the algorithm by hand, step by step",
+      "Running the program on a computer with no data",
+      "Compiling the program without errors",
+      "Deleting unused variables"
+     ],
+     "answer": "Working through the algorithm by hand, step by step",
+     "accept": [],
+     "hint": "No computer is needed.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtpg2az1xyebqg",
+     "subject": "comp",
+     "type": "num",
+     "q": "State the output of this algorithm:\nTotal ← 0\nFOR Count ← 1 TO 4\n   Total ← Total + Count\nNEXT Count\nOUTPUT Total",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Add each value of Count in turn.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yi2zbir2oc7k",
+     "subject": "comp",
+     "type": "num",
+     "q": "State the output of this algorithm:\nX ← 1\nWHILE X < 50 DO\n   X ← X * 3\nENDWHILE\nOUTPUT X",
+     "options": [],
+     "answer": "81",
+     "accept": [],
+     "hint": "Track X: 1, then 3, then… Stop when the condition is false.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1icxsga13rfk0t",
+     "subject": "comp",
+     "type": "num",
+     "q": "In this algorithm, how many times is the statement inside the WHILE loop executed?\nX ← 1\nWHILE X < 50 DO\n   X ← X * 3\nENDWHILE",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Count each multiplication until X is no longer less than 50.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "raych88o2ojzh",
+     "subject": "comp",
+     "type": "num",
+     "q": "How many times is the line Total ← Total + 1 executed?\nTotal ← 0\nFOR i ← 1 TO 4\n   FOR j ← 1 TO 3\n      Total ← Total + 1\n   NEXT j\nNEXT i",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "The inner loop runs completely for each pass of the outer loop.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq3he0e10y0rw8",
+     "subject": "comp",
+     "type": "num",
+     "q": "State the output of this algorithm:\nTotal ← 0\nFOR i ← 1 TO 3\n   FOR j ← 1 TO 2\n      Total ← Total + i\n   NEXT j\nNEXT i\nOUTPUT Total",
+     "options": [],
+     "answer": "12",
+     "accept": [],
+     "hint": "Each value of i is added once for every pass of the inner loop.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tso5ns9mtt5v",
+     "subject": "comp",
+     "type": "num",
+     "q": "State the output of this algorithm:\nCount ← 0\nFOR i ← 1 TO 4\n   FOR j ← 1 TO 4\n      IF i = j THEN\n         Count ← Count + 1\n      ENDIF\n   NEXT j\nNEXT i\nOUTPUT Count",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "How many pairs (i, j) have i equal to j?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3d8t1mo99yyh",
+     "subject": "comp",
+     "type": "num",
+     "q": "State the output of this algorithm:\nTotal ← 0\nFOR i ← 1 TO 3\n   FOR j ← 1 TO i\n      Total ← Total + 1\n   NEXT j\nNEXT i\nOUTPUT Total",
+     "options": [],
+     "answer": "6",
+     "accept": [],
+     "hint": "The inner loop runs a different number of times on each pass: 1, then 2, then 3.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lg8dk03yorrk",
+     "subject": "comp",
+     "type": "num",
+     "q": "The array Numbers holds [5, 9, 2, 7, 4], with indexes 1 to 5. State the output:\nMax ← Numbers[1]\nFOR i ← 2 TO 5\n   IF Numbers[i] > Max THEN\n      Max ← Numbers[i]\n   ENDIF\nNEXT i\nOUTPUT Max",
+     "options": [],
+     "answer": "9",
+     "accept": [],
+     "hint": "Compare each element with the current value of Max.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbdkcs1139ad66",
+     "subject": "comp",
+     "type": "mc",
+     "q": "The array Numbers holds [5, 9, 2, 7, 4]. What is the purpose of this algorithm?\nMax ← Numbers[1]\nFOR i ← 2 TO 5\n   IF Numbers[i] > Max THEN\n      Max ← Numbers[i]\n   ENDIF\nNEXT i\nOUTPUT Max",
+     "options": [
+      "To find and output the largest value",
+      "To sort the array into order",
+      "To find the total of the values",
+      "To output the first value"
+     ],
+     "answer": "To find and output the largest value",
+     "accept": [],
+     "hint": "Look at the condition inside the loop.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsrh09t1apnxbc",
+     "subject": "comp",
+     "type": "num",
+     "q": "The array Data holds [3, -2, 0, 8, -5], with indexes 1 to 5. State the output:\nCount ← 0\nFOR i ← 1 TO 5\n   IF Data[i] > 0 THEN\n      Count ← Count + 1\n   ENDIF\nNEXT i\nOUTPUT Count",
+     "options": [],
+     "answer": "2",
+     "accept": [],
+     "hint": "Is 0 greater than 0?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgdfy191juahv",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the outputs, in order, of this algorithm:\nFOR i ← 1 TO 3\n   OUTPUT i * i\nNEXT i",
+     "options": [],
+     "answer": "1, 4, 9",
+     "accept": [
+      "1 4 9",
+      "1,4,9",
+      "149"
+     ],
+     "hint": "Square each value of i.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm7sn546anhaj",
+     "subject": "comp",
+     "type": "mc",
+     "q": "State the purpose of this algorithm:\nTemp ← A\nA ← B\nB ← Temp",
+     "options": [
+      "To swap the values of A and B",
+      "To make A and B equal",
+      "To add A and B",
+      "To delete the value of A"
+     ],
+     "answer": "To swap the values of A and B",
+     "accept": [],
+     "hint": "Trace it with A = 4 and B = 7.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r152fy4217s5fp2",
+     "subject": "comp",
+     "type": "num",
+     "q": "The array Marks holds [12, 15, 9, 14], with indexes 1 to 4. State the output:\nTotal ← 0\nFOR i ← 1 TO 4\n   Total ← Total + Marks[i]\nNEXT i\nOUTPUT Total / 4",
+     "options": [],
+     "answer": "12.5",
+     "accept": [],
+     "hint": "Find the total first, then divide.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rf9wzufa6wzxb",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why a trace table is useful when testing an algorithm that contains nested loops.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how many times variables change and how errors could be found.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Paper 2 practice: the compulsory data response question",
+   "questions": [
+    {
+     "id": "r18z20ja1dlrcd5",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In a data response question, what does the command word 'identify' require?",
+     "options": [
+      "Name or select a point briefly from the source",
+      "Give a long chain of reasoning",
+      "Make a final judgement",
+      "Draw a diagram"
+     ],
+     "answer": "Name or select a point briefly from the source",
+     "accept": [],
+     "hint": "It is usually worth only 1 mark.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1i706bq1fpt6vd",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which answer makes the most explicit reference to data?",
+     "options": [
+      "Unemployment rose from 4.2% in 2022 to 5.9% in 2023, an increase of 1.7 percentage points.",
+      "Unemployment went up quite a lot.",
+      "Unemployment is a serious problem in many countries.",
+      "The source talks about unemployment."
+     ],
+     "answer": "Unemployment rose from 4.2% in 2022 to 5.9% in 2023, an increase of 1.7 percentage points.",
+     "accept": [],
+     "hint": "Look for exact figures and years.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfx5cvc1e1nctd",
+     "subject": "econ",
+     "type": "num",
+     "q": "A source states that a country's unemployment rate rose from 5.2% to 6.8%. By how many percentage points did it rise?",
+     "options": [],
+     "answer": "1.6",
+     "accept": [],
+     "hint": "Subtract the smaller rate from the larger.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfhat2e1et6s70",
+     "subject": "econ",
+     "type": "num",
+     "q": "A source states that the price of rice rose from $2.00 to $2.50 per kilo. Calculate the percentage increase.",
+     "options": [],
+     "answer": "25",
+     "accept": [],
+     "hint": "Change ÷ original price × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra3c7okx9b4ye",
+     "subject": "econ",
+     "type": "num",
+     "q": "A source shows exports of $40 billion and imports of $46 billion in goods and services. Calculate the trade balance in $ billion.",
+     "options": [],
+     "answer": "-6",
+     "accept": [
+      "−6"
+     ],
+     "hint": "Exports minus imports; a deficit is negative.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e0g87xojd906",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A source states: 'Real GDP growth fell from 3.1% in 2022 to 2.4% in 2023.' What does this show?",
+     "options": [
+      "Real GDP still increased in 2023, but more slowly.",
+      "Real GDP fell in 2023.",
+      "The economy was in recession in 2023.",
+      "Prices fell in 2023."
+     ],
+     "answer": "Real GDP still increased in 2023, but more slowly.",
+     "accept": [],
+     "hint": "A positive growth rate means output is still rising.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hqq8ggwqojzo",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A source states: 'Inflation fell from 6% to 3%.' What happened to the general price level?",
+     "options": [
+      "It continued to rise, but more slowly.",
+      "It fell by 3%.",
+      "It stayed the same.",
+      "It fell by half."
+     ],
+     "answer": "It continued to rise, but more slowly.",
+     "accept": [],
+     "hint": "Inflation is the rate at which prices rise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj2jdhg29jrgl",
+     "subject": "econ",
+     "type": "num",
+     "q": "Real GDP growth rates in a source are: 2021: 3.1%, 2022: 2.4%, 2023: −0.5%. In which year did real GDP fall?",
+     "options": [],
+     "answer": "2023",
+     "accept": [],
+     "hint": "Look for the negative figure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg85amx159j9kl",
+     "subject": "econ",
+     "type": "num",
+     "q": "A source states that the price of a product rose by 10% and quantity demanded fell by 5%. Calculate the price elasticity of demand.",
+     "options": [],
+     "answer": "-0.5",
+     "accept": [
+      "−0.5",
+      "0.5"
+     ],
+     "hint": "% change in quantity demanded ÷ % change in price.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fssds112jxif9",
+     "subject": "econ",
+     "type": "mc",
+     "q": "A source gives a price elasticity of demand of −0.5 for petrol. How should this be described?",
+     "options": [
+      "price inelastic",
+      "price elastic",
+      "unitary elastic",
+      "perfectly elastic"
+     ],
+     "answer": "price inelastic",
+     "accept": [],
+     "hint": "Is the number bigger or smaller than 1, ignoring the sign?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r89c9y6q9mrx",
+     "subject": "econ",
+     "type": "num",
+     "q": "A source states: population 50 million, labour force 25 million, unemployed 2 million. Calculate the unemployment rate as a percentage.",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "The unemployment rate uses the labour force, not the population.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uq1x7214mr2eg",
+     "subject": "econ",
+     "type": "num",
+     "q": "A source states government spending was $120 billion and tax revenue was $105 billion. Calculate the budget deficit in $ billion.",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Spending minus revenue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1alyf13t0vbhk",
+     "subject": "econ",
+     "type": "short",
+     "q": "A source states that the central bank raised the rate of interest from 3% to 4.5%. What type of policy is this?",
+     "options": [],
+     "answer": "monetary policy",
+     "accept": [
+      "monetary",
+      "contractionary monetary policy",
+      "tight monetary policy"
+     ],
+     "hint": "Who sets interest rates?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1thv06ay81lp8",
+     "subject": "econ",
+     "type": "short",
+     "q": "A source states that the country's currency depreciated. What happens to the price of imports in the domestic currency: rise or fall?",
+     "options": [],
+     "answer": "rise",
+     "accept": [
+      "rises",
+      "increase",
+      "increases",
+      "they rise"
+     ],
+     "hint": "Each unit of foreign currency now costs more.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u04r5g1kax9uv",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In a data response answer, what does the command word 'analyse' require?",
+     "options": [
+      "A developed chain of reasoning showing causes and effects",
+      "A single word from the source",
+      "A list of definitions only",
+      "Copying a sentence from the source"
+     ],
+     "answer": "A developed chain of reasoning showing causes and effects",
+     "accept": [],
+     "hint": "Think 'because… which leads to… so…'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rukicek1690dx5",
+     "subject": "econ",
+     "type": "open",
+     "q": "A source states that inflation in Country X rose from 2% to 7% while average wage growth was 3%. Explain, with reference to the data, how this is likely to affect workers' real income.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare wage growth with price growth and use the figures.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Reading non-fiction: autobiography and travel writing",
+   "questions": [
+    {
+     "id": "r2c3smy6xvrr5",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which best defines an autobiography?",
+     "options": [
+      "An account of a person's life written by that person",
+      "An account of a person's life written by someone else",
+      "A fictional story set in a real place",
+      "A diary kept by a ship's captain"
+     ],
+     "answer": "An account of a person's life written by that person",
+     "accept": [],
+     "hint": "'Auto' means self.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhucgveyrwyyh",
+     "subject": "en",
+     "type": "mc",
+     "q": "How is a biography different from an autobiography?",
+     "options": [
+      "It is written by someone other than the subject.",
+      "It is always fictional.",
+      "It is written in the future tense.",
+      "It contains no facts."
+     ],
+     "answer": "It is written by someone other than the subject.",
+     "accept": [],
+     "hint": "Who holds the pen?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rws31ksym77ua",
+     "subject": "en",
+     "type": "short",
+     "q": "In which grammatical person are autobiographies and travel writing usually written?",
+     "options": [],
+     "answer": "first person",
+     "accept": [
+      "the first person",
+      "first"
+     ],
+     "hint": "Think 'I' and 'we'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n0ui7fja4faz",
+     "subject": "en",
+     "type": "mc",
+     "q": "Read: 'The market hit me like a wave: saffron and diesel, shouting and bells, a thousand colours tumbling over each other.' Which technique is 'hit me like a wave'?",
+     "options": [
+      "simile",
+      "metaphor",
+      "alliteration",
+      "onomatopoeia"
+     ],
+     "answer": "simile",
+     "accept": [],
+     "hint": "Look for 'like' or 'as'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1988p5f1lxwkif",
+     "subject": "en",
+     "type": "short",
+     "q": "Read: 'The market hit me like a wave: saffron and diesel, shouting and bells.' Which sense does 'saffron and diesel' mainly appeal to?",
+     "options": [],
+     "answer": "smell",
+     "accept": [
+      "the sense of smell",
+      "smelling"
+     ],
+     "hint": "Think about strong scents.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlbs59byofw94",
+     "subject": "en",
+     "type": "mc",
+     "q": "Read: 'saffron and diesel, shouting and bells, a thousand colours tumbling over each other.' What is the main effect of this list?",
+     "options": [
+      "It conveys how overwhelming the place feels to the writer.",
+      "It shows the market is quiet and calm.",
+      "It explains the history of the market.",
+      "It gives directions to the market."
+     ],
+     "answer": "It conveys how overwhelming the place feels to the writer.",
+     "accept": [],
+     "hint": "Think about many senses arriving at once.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2o6qm21e464t7",
+     "subject": "en",
+     "type": "mc",
+     "q": "Read: 'We trudged for hours through mud that sucked at our boots.' What does the verb 'trudged' suggest?",
+     "options": [
+      "slow, tired, heavy movement",
+      "fast, happy movement",
+      "careful tiptoeing",
+      "graceful dancing"
+     ],
+     "answer": "slow, tired, heavy movement",
+     "accept": [],
+     "hint": "Imagine how you walk when exhausted.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcqpbrzrtjwje",
+     "subject": "en",
+     "type": "mc",
+     "q": "Read: 'Looking back now, I can see that my nine-year-old self understood far less than she believed.' What does this sentence show about the narrative voice?",
+     "options": [
+      "An older narrator reflects on the past with hindsight.",
+      "The narrator is still nine years old.",
+      "The narrator is describing someone else.",
+      "The events have not happened yet."
+     ],
+     "answer": "An older narrator reflects on the past with hindsight.",
+     "accept": [],
+     "hint": "Notice 'looking back now'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "recxfhc10v8dq3",
+     "subject": "en",
+     "type": "mc",
+     "q": "Read: 'The locals, I was told, never hurry; yet every one of them seemed to arrive before I did.' What is the tone?",
+     "options": [
+      "gently humorous and self-mocking",
+      "angry and bitter",
+      "frightened",
+      "formal and scientific"
+     ],
+     "answer": "gently humorous and self-mocking",
+     "accept": [],
+     "hint": "Who is the joke really about?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mxvk1b1rb461x",
+     "subject": "en",
+     "type": "short",
+     "q": "What term describes the distinctive personality and attitude of a writer that comes through their writing?",
+     "options": [],
+     "answer": "voice",
+     "accept": [
+      "narrative voice",
+      "the writer's voice"
+     ],
+     "hint": "It is a key word for this topic.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rce7erp14u11c7",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence uses personification?",
+     "options": [
+      "The mountain watched over the village in silence.",
+      "The mountain was 3,000 metres high.",
+      "We climbed the mountain at dawn.",
+      "The mountain was as white as milk."
+     ],
+     "answer": "The mountain watched over the village in silence.",
+     "accept": [],
+     "hint": "Which non-human thing is given a human action?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r105ck761nbodrz",
+     "subject": "en",
+     "type": "short",
+     "q": "Read: 'I must have climbed a million steps to reach the temple.' Name the technique.",
+     "options": [],
+     "answer": "hyperbole",
+     "accept": [
+      "exaggeration"
+     ],
+     "hint": "Is it literally true?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry8hw8a1azvjla",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a common effect of writing travel description in the present tense?",
+     "options": [
+      "It creates a sense of immediacy, as if the reader is there now.",
+      "It shows the events are imaginary.",
+      "It makes the writing more formal.",
+      "It shows the writer is unreliable."
+     ],
+     "answer": "It creates a sense of immediacy, as if the reader is there now.",
+     "accept": [],
+     "hint": "Compare 'I walk' with 'I walked'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1584kkn1m98sp7",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is usually the main purpose of travel writing?",
+     "options": [
+      "To entertain and to describe a place and the writer's experience of it",
+      "To sell holidays at the lowest price",
+      "To give scientific data about weather",
+      "To persuade readers to vote"
+     ],
+     "answer": "To entertain and to describe a place and the writer's experience of it",
+     "accept": [],
+     "hint": "Think about why people read it for pleasure.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wfwnz01la3tim",
+     "subject": "en",
+     "type": "open",
+     "q": "Read: 'When the train finally pulled away, I pressed my face to the glass and watched my grandmother grow smaller and smaller, until she was just a dot of blue coat on a grey platform, and then nothing at all.' Analyse how the writer conveys her feelings in this extract.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the long sentence, the image of shrinking and the colours.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwf2nev12irx57",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how perspective in autobiography can differ from perspective in travel writing. Refer to voice and purpose.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about writing about yourself over time versus writing about a place as a visitor.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "Writing strong introductions and conclusions",
+   "questions": [
+    {
+     "id": "r4o5q7k1lu3ee",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What should the first sentence or two of a literature essay introduction do?",
+     "options": [
+      "Answer the question directly with a clear argument",
+      "Retell the opening of the plot",
+      "Give the author's date of birth",
+      "Copy out the question word for word"
+     ],
+     "answer": "Answer the question directly with a clear argument",
+     "accept": [],
+     "hint": "Examiners reward focus from the start.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19ta62vylwoew",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is a thesis statement?",
+     "options": [
+      "A sentence that states the essay's central argument in answer to the question",
+      "A quotation used at the start of the essay",
+      "A summary of the whole text's plot",
+      "A list of literary devices"
+     ],
+     "answer": "A sentence that states the essay's central argument in answer to the question",
+     "accept": [],
+     "hint": "It is the argument the whole essay will prove.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n1nrvtqn1t9z",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the usual term for the central argument of an essay?",
+     "options": [],
+     "answer": "thesis",
+     "accept": [
+      "thesis statement",
+      "the thesis"
+     ],
+     "hint": "It starts with 'th'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gn6bcy1py6r2o",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which opening is weakest?",
+     "options": [
+      "In this essay I am going to write about the poem.",
+      "The poet presents memory as both comforting and painful.",
+      "Through stark imagery, the writer exposes the cruelty of war.",
+      "The writer suggests that power corrupts even the well-meaning."
+     ],
+     "answer": "In this essay I am going to write about the poem.",
+     "accept": [],
+     "hint": "Which one makes no argument at all?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w92u8x1yfh9xn",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Question: 'How does the writer present guilt in the novel?' Which is the best thesis?",
+     "options": [
+      "The writer presents guilt as a destructive force that isolates characters, yet also as the first step towards change.",
+      "Guilt is in the novel.",
+      "The novel was written a long time ago.",
+      "Many characters in the novel have names."
+     ],
+     "answer": "The writer presents guilt as a destructive force that isolates characters, yet also as the first step towards change.",
+     "accept": [],
+     "hint": "Look for a developed, arguable idea.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sb6onl1tvaz51",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Should a literature essay introduction retell the plot?",
+     "options": [
+      "No, it should focus on the argument rather than events.",
+      "Yes, the whole plot should be retold first.",
+      "Yes, but only the ending.",
+      "No, it should only list quotations."
+     ],
+     "answer": "No, it should focus on the argument rather than events.",
+     "accept": [],
+     "hint": "The examiner already knows the story.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqqsd25kdsymd",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In a timed exam, how long should an introduction usually be?",
+     "options": [
+      "Short: about two to four sentences",
+      "At least a full page",
+      "One word",
+      "Longer than the main paragraphs"
+     ],
+     "answer": "Short: about two to four sentences",
+     "accept": [],
+     "hint": "Time is better spent on analysis.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ritselz1gr11ei",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is a 'conceptualised' thesis?",
+     "options": [
+      "One that argues about ideas and the writer's purpose, not just events",
+      "One that only names the characters",
+      "One that repeats the question",
+      "One that avoids taking a position"
+     ],
+     "answer": "One that argues about ideas and the writer's purpose, not just events",
+     "accept": [],
+     "hint": "Think 'big ideas'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rta508f1f13vhl",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does 'signposting' mean in an introduction?",
+     "options": [
+      "Briefly indicating the main points the essay will develop",
+      "Drawing arrows on the exam paper",
+      "Quoting the last line of the text",
+      "Writing the title in capitals"
+     ],
+     "answer": "Briefly indicating the main points the essay will develop",
+     "accept": [],
+     "hint": "It shows the reader the route.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hu2qi32lm7l7",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What should a strong conclusion avoid?",
+     "options": [
+      "Repeating the introduction word for word",
+      "Returning to the question",
+      "Giving a final judgement",
+      "Linking to the writer's purpose"
+     ],
+     "answer": "Repeating the introduction word for word",
+     "accept": [],
+     "hint": "A conclusion should develop, not copy.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxc428kevwgiw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does a strong conclusion usually do?",
+     "options": [
+      "Draws the argument together and reaches a final judgement",
+      "Introduces a completely new topic",
+      "Lists every quotation used",
+      "Apologises for running out of time"
+     ],
+     "answer": "Draws the argument together and reaches a final judgement",
+     "accept": [],
+     "hint": "Think 'so what?'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4upu4w1kez5qa",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is the strongest final sentence?",
+     "options": [
+      "Ultimately, the writer suggests that ambition without conscience leads only to ruin.",
+      "That is the end of my essay.",
+      "So that is what I think about the text.",
+      "In conclusion, there are many themes."
+     ],
+     "answer": "Ultimately, the writer suggests that ambition without conscience leads only to ruin.",
+     "accept": [],
+     "hint": "Which one makes a confident point about meaning?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yylx91525kef",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why is it useful to echo key words from the question in your introduction and conclusion?",
+     "options": [
+      "It shows the essay stays focused on the question",
+      "It makes the essay longer",
+      "It avoids the need for evidence",
+      "It replaces analysis"
+     ],
+     "answer": "It shows the essay stays focused on the question",
+     "accept": [],
+     "hint": "Think about focus.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv0j90x59yp04",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is a good way to develop an argument in a conclusion?",
+     "options": [
+      "Consider the wider significance, such as the writer's purpose or context",
+      "Add three new quotations not discussed before",
+      "Change your argument completely",
+      "Retell the plot from the beginning"
+     ],
+     "answer": "Consider the wider significance, such as the writer's purpose or context",
+     "accept": [],
+     "hint": "Move beyond simply repeating points.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4otrxo4fgpyq",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Write a focused introduction (2–4 sentences) for the question: 'How does a writer present conflict in a text you have studied?'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name the text, state a clear thesis and hint at your main points.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rllxe3c14rpfjd",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Rewrite this weak conclusion so that it develops the argument: 'In conclusion, the poet uses lots of techniques to show nature. That is how nature is shown.'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Make a judgement about what the poet is suggesting and why it matters.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []

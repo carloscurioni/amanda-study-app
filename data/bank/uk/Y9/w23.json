@@ -3984,6 +3984,904 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "Threads in the Same Cloth",
+   "premise": "In a cotton-mill town in 1911, fifteen-year-old Edith Calloway begins to see how her wealthy family's choices affect the workers around them, and must decide what responsibility really means.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Boy at the Gate",
+     "synopsis": "At her fifteenth birthday dinner, Edith Calloway hears her father boast about cutting his workers' wages, and then meets a hungry boy waiting outside in the rain.",
+     "text": "The dining room at Ashworth House glowed with candlelight on the evening of Edith Calloway's fifteenth birthday. Silver forks gleamed, the soup was rich and hot, and outside the tall windows a cold March rain drummed steadily on the gravel drive.\nHer father, Gideon Calloway, owner of the largest cotton mill in the town, raised his glass. \"To Edith,\" he said, \"and to a profitable year for us all.\" Then, because he could never resist talking about business, he added, \"The workers asked me for an extra penny an hour last month. I took a penny away instead. A man must show who is in charge, or they will take advantage of him.\"\nHer mother smiled approvingly. \"Quite right, Gideon. Some people are never grateful.\" Her brother Walter, who was nineteen and bored by everything except horses and cards, laughed and reached for more bread.\nEdith said nothing. She was looking past the candles at the window. By the iron gate at the end of the drive stood a thin boy, perhaps eight years old, holding the railings with both hands. He had no coat. The rain had flattened his hair against his head.\n\"Mother,\" she said, \"there is a child at the gate. May I take him some bread?\"\nMrs Calloway did not even turn to look. \"Certainly not. If we feed one, a hundred will come. They must learn to look after themselves.\"\nEdith lowered her eyes, but when the pudding was served and the conversation returned to profits, she folded two bread rolls and a slice of cold beef into her napkin and slipped out through the kitchen door.\nThe boy flinched when she appeared, as if he expected to be chased away. \"It's all right,\" she whispered, pushing the bundle through the bars. \"It's for you.\"\nHe ate as if he had not eaten all day. Between mouthfuls he told her his name was Tom, and that he was waiting for his sister. \"She works at your dad's mill, miss. She says if she's quick, she can bring me the end of her bread on the way home. But they've been short this week. Since the penny.\"\n\"Since the penny?\" Edith repeated.\n\"The penny he took off,\" Tom said simply. \"Our Maggie says a penny don't sound much to rich folk. But it's our bread.\"\nA figure appeared at the bottom of the lane, and Tom ran to meet her without saying goodbye. Edith stood in the rain until the two shapes disappeared into the dark.\nWhen she returned to the dining room, wet at the hem, her father was still talking. \"Ingratitude,\" he was saying, \"is the great disease of the working classes.\" The word followed Edith upstairs to bed, and for the first time in her life she wondered whose ingratitude he meant.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what was the weather like on the evening of Edith's birthday?",
+       "options": [
+        "cold and rainy",
+        "warm and sunny",
+        "snowy and still",
+        "foggy and calm"
+       ],
+       "answer": "cold and rainy",
+       "accept": [],
+       "hint": "Look at the first paragraph.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what does Gideon Calloway own?",
+       "options": [],
+       "answer": "a cotton mill",
+       "accept": [
+        "cotton mill",
+        "the cotton mill",
+        "a mill",
+        "the mill",
+        "mill"
+       ],
+       "hint": "Think about how he makes his money.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what did Mr Calloway do when his workers asked for an extra penny an hour?",
+       "options": [
+        "He took a penny away instead.",
+        "He gave them two pennies.",
+        "He closed the mill.",
+        "He asked them to vote."
+       ],
+       "answer": "He took a penny away instead.",
+       "accept": [],
+       "hint": "Read his toast carefully.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Mrs Calloway refuse to let Edith feed the boy?",
+       "options": [
+        "She says that if they feed one, a hundred will come.",
+        "She says the bread has run out.",
+        "She thinks the boy is a thief.",
+        "She wants to feed him herself later."
+       ],
+       "answer": "She says that if they feed one, a hundred will come.",
+       "accept": [],
+       "hint": "Find her exact reply to Edith.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the boy at the gate?",
+       "options": [],
+       "answer": "Tom",
+       "accept": [],
+       "hint": "He tells Edith while he is eating.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Tom's line \"But it's our bread\" suggest?",
+       "options": [
+        "A small wage cut makes a big difference to poor families.",
+        "Tom is ungrateful for the food.",
+        "Tom's family owns a bakery.",
+        "Tom thinks the Calloways are poor."
+       ],
+       "answer": "A small wage cut makes a big difference to poor families.",
+       "accept": [],
+       "hint": "Think about what a penny means to Tom and what it means to Mr Calloway.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the final sentence suggest Edith is starting to think?",
+       "options": [
+        "That her own family might be the ungrateful ones.",
+        "That the workers really are ungrateful.",
+        "That she should stop speaking to Tom.",
+        "That her father will raise wages soon."
+       ],
+       "answer": "That her own family might be the ungrateful ones.",
+       "accept": [],
+       "hint": "Who has received a lot and given little?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the writer contrasts the warm dining room with the boy standing in the rain?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about wealth, comfort and who is inside or outside.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: The Spinning Floor",
+     "synopsis": "Edith visits her father's mill for the first time and meets Maggie, a girl her own age who works there and refuses her charity.",
+     "text": "Mr Calloway was delighted when Edith asked to see the mill. \"At last,\" he said, buttoning his coat, \"a child of mine who takes an interest in the business.\" Walter had never once asked.\nThe carriage stopped outside a building so large that it seemed to swallow the street. Inside, the noise struck Edith like a blow. Hundreds of machines clattered and roared, and the air was thick with tiny white fibres that floated like snow and caught in her throat. It was hot, much hotter than any room at Ashworth House, and the workers' faces shone with sweat.\n\"Magnificent, isn't it?\" her father shouted over the din. Edith could only nod.\nAmong the rows of spinning frames, she noticed how young many of the workers were. Some were children no older than Tom, darting beneath the moving machines to tie broken threads. One girl, about Edith's age, worked with her left hand wrapped in a grubby bandage. When the girl glanced up, Edith saw that she had the same sharp chin and dark eyes as the boy at the gate.\nWhile her father talked to the manager, Edith edged closer. \"Are you Maggie?\" she asked. \"I met your brother.\"\nBefore the girl could answer, a heavy man in a waistcoat appeared beside them. This was Mr Platt, the overseer. \"No talking on the floor, Dunn,\" he barked. \"That's a fine of twopence.\" He wrote something in a small black book and moved on.\nEdith felt her face burn. \"That was my fault,\" she said. \"Please, let me give you the money.\" She opened her purse and held out a shilling, which was far more than twopence.\nMaggie looked at the coin for a long moment. Then she shook her head. \"I don't want your pennies, miss,\" she said quietly, without stopping her work. \"I want my penny back. The one that's mine every hour. That's not charity. That's wages.\"\n\"I only wanted to help,\" Edith stammered.\n\"I know you did.\" Maggie's voice softened a little. \"Thank you for feeding our Tom. He told me. But a shilling from you today doesn't fill a plate next week. Your father could do that with a stroke of his pen.\"\nAt that moment Mr Calloway called his daughter's name, and Edith hurried back to his side. On the way out he pointed proudly to the new machines and explained how much faster they were than the old ones. He did not mention the heat, or the dust, or the children beneath the frames. Perhaps, Edith thought, he no longer saw them.\nIn the carriage home, her father asked what she had thought of it all.\n\"It was very loud,\" Edith said, and turned to the window, holding the unspent shilling so tightly that it left a mark on her palm.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why is Mr Calloway pleased that Edith wants to visit the mill?",
+       "options": [
+        "He thinks she is interested in the business.",
+        "He wants her to work there.",
+        "He needs her to count the money.",
+        "He wants her to meet the manager's son."
+       ],
+       "answer": "He thinks she is interested in the business.",
+       "accept": [],
+       "hint": "Read what he says as he buttons his coat.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the writer compare the floating cotton fibres to?",
+       "options": [
+        "snow",
+        "smoke",
+        "feathers",
+        "rain"
+       ],
+       "answer": "snow",
+       "accept": [],
+       "hint": "Look for a simile describing the air.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what job are the youngest children doing?",
+       "options": [
+        "tying broken threads under the machines",
+        "sweeping the yard",
+        "carrying coal",
+        "selling bread"
+       ],
+       "answer": "tying broken threads under the machines",
+       "accept": [],
+       "hint": "Look at what they do beneath the spinning frames.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the overseer who fines Maggie?",
+       "options": [],
+       "answer": "Mr Platt",
+       "accept": [
+        "Platt"
+       ],
+       "hint": "He carries a small black book.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Maggie refuse Edith's shilling?",
+       "options": [
+        "She wants fair wages, not charity.",
+        "She thinks the coin is fake.",
+        "She is afraid of Mr Platt.",
+        "She already has enough money."
+       ],
+       "answer": "She wants fair wages, not charity.",
+       "accept": [],
+       "hint": "Look at the difference she draws between two things.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Maggie mean when she says Mr Calloway could help \"with a stroke of his pen\"?",
+       "options": [
+        "He has the power to restore wages easily.",
+        "He likes writing letters.",
+        "He should sign her bandage.",
+        "He writes for a newspaper."
+       ],
+       "answer": "He has the power to restore wages easily.",
+       "accept": [],
+       "hint": "Think about who makes decisions about pay.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Edith's thought \"Perhaps he no longer saw them\" suggest about her father?",
+       "options": [
+        "He has stopped noticing the workers as people.",
+        "He has poor eyesight.",
+        "He was not at the mill that day.",
+        "He is ashamed of the machines."
+       ],
+       "answer": "He has stopped noticing the workers as people.",
+       "accept": [],
+       "hint": "What does he talk about, and what does he leave out?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Edith holds the unspent shilling so tightly at the end of the chapter?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how she feels after Maggie's words.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: The Deserving Poor",
+     "synopsis": "Edith attends her mother's charity committee and watches a desperate woman be turned away because she once spoke up for her fellow workers.",
+     "text": "Every Thursday afternoon, Mrs Calloway chaired the Ashworth Ladies' Relief Committee in the front parlour. It was, she often said, her duty as a woman of position. Six ladies in large hats sat around the table with cups of tea, deciding who in the town deserved help from the committee's fund.\nThis Thursday, Mrs Calloway invited Edith to watch. \"It will teach you how charity should be done,\" she said. \"Properly, and with judgement.\"\nThe first two applicants were an elderly man who needed coal and a widow who needed boots for her children. Both stood with their caps or hands clasped, thanking the ladies again and again. Both were given small sums.\nThe third applicant was different. Her name was Ada Fenn. She was perhaps thirty, very thin, and she did not lower her eyes. She explained that she had three children and no work, and that the rent was two weeks overdue.\n\"And why have you no work?\" asked Mrs Calloway, although Edith suspected she already knew.\n\"I was let go from the Calloway mill last year, madam,\" Mrs Fenn replied. \"After I asked the manager whether the women could have a fair rate for the new machines.\"\nThere was a small, cold silence. One of the ladies put down her teacup.\n\"I see,\" said Mrs Calloway. \"So you are a troublemaker.\"\n\"I asked a question, madam. I'd ask it again.\"\nMrs Calloway turned to the committee. \"I think we are agreed that this fund is for the deserving poor, not for those who stir up discontent.\" The ladies nodded. The application was refused, and Ada Fenn was shown to the door. She did not beg. She simply looked once at Edith, as if wondering which side she was on, and left.\nWhen the ladies had gone, Edith found her voice. \"Mother, her children are hungry. What does it matter what she said to the manager?\"\n\"It matters a great deal,\" said Mrs Calloway, gathering the papers. \"Charity is a kindness, Edith, not a duty. We give it to those who show proper respect. If people want help, they must earn it by behaving well.\"\n\"But the old man and the widow didn't earn it either. They just said thank you more.\"\nHer mother's lips tightened. \"You are too young to understand these things. When you are older, you will see that some people are simply not our responsibility.\"\nEdith went to the window. Mrs Fenn was walking slowly down the drive, past the same gate where Tom had stood. Edith thought of Maggie's words about wages and charity, and of the shilling still in her drawer upstairs. That evening she wrapped it in paper, wrote Mrs Fenn's name on the outside, and asked the cook, who knew everyone in the lower town, to deliver it. It was not enough, and she knew it was not enough. But it was a beginning.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, on which day does the Relief Committee meet?",
+       "options": [
+        "Thursday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+       ],
+       "answer": "Thursday",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Mrs Calloway invite Edith to the meeting?",
+       "options": [
+        "To teach her how charity should be done",
+        "To serve the tea",
+        "To write the minutes",
+        "To meet Mrs Fenn"
+       ],
+       "answer": "To teach her how charity should be done",
+       "accept": [],
+       "hint": "Read what Mrs Calloway says to Edith.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the third applicant?",
+       "options": [],
+       "answer": "Ada Fenn",
+       "accept": [
+        "Mrs Fenn",
+        "Fenn"
+       ],
+       "hint": "She does not lower her eyes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Mrs Fenn lose her job at the mill?",
+       "options": [
+        "She asked about a fair rate for the women on the new machines.",
+        "She was often late.",
+        "She broke a machine.",
+        "She moved to another town."
+       ],
+       "answer": "She asked about a fair rate for the women on the new machines.",
+       "accept": [],
+       "hint": "Read her explanation to the committee.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how is Mrs Fenn's behaviour different from the first two applicants'?",
+       "options": [
+        "She does not lower her eyes or beg.",
+        "She asks for more money.",
+        "She shouts at the ladies.",
+        "She brings her children with her."
+       ],
+       "answer": "She does not lower her eyes or beg.",
+       "accept": [],
+       "hint": "Compare how the three applicants stand and speak.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mrs Calloway's phrase \"Charity is a kindness, not a duty\" reveal about her attitude?",
+       "options": [
+        "She believes helping others is optional and depends on her approval.",
+        "She believes everyone must be helped equally.",
+        "She wants to close the committee.",
+        "She thinks the government should help instead."
+       ],
+       "answer": "She believes helping others is optional and depends on her approval.",
+       "accept": [],
+       "hint": "Think about the difference between a kindness and a duty.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what point is Edith making when she says the old man and the widow \"just said thank you more\"?",
+       "options": [
+        "The committee rewards politeness, not need.",
+        "The old man was rude to the ladies.",
+        "The widow did not need the boots.",
+        "Edith wants to join the committee."
+       ],
+       "answer": "The committee rewards politeness, not need.",
+       "accept": [],
+       "hint": "What was really the difference between the applicants?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the writer has Mrs Fenn walk past the same gate where Tom stood?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about links between the chapters and who is shut outside.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: Fire in the Carding Room",
+     "synopsis": "A fire breaks out at the mill, and Edith discovers that her father is blaming the workers for a danger he had been warned about.",
+     "text": "The bell of the fire engine woke Edith just after six in the morning. From her bedroom window she could see a smudge of black smoke rising above the roofs of the lower town, exactly where the mill stood.\nBy the time she and her father arrived, the fire was out. The carding room, where raw cotton was combed before spinning, was blackened and dripping. Workers stood in the yard in small, shocked groups. A man with a bandaged arm was being helped onto a cart.\n\"That's Joe Harker,\" someone said. \"Went back in for the little ones. Pulled three of them out.\"\nMr Calloway did not ask about Joe Harker. He went straight to a young man with a notebook, a reporter from the town newspaper, and spoke to him in a calm, firm voice. \"An unfortunate accident,\" he said. \"I am sorry to say that some of the workers are careless. Smoking near the cotton, I expect. I have always warned them.\"\nEdith stood a little apart, near the door of the manager's office. Through the thin wall she heard Mr Platt, the overseer, talking to the manager.\n\"It was the old carding engine,\" Mr Platt was saying in a low voice. \"The bearing ran hot and threw sparks. I told the master in November it wanted replacing. Wrote it in the book twice. He said it would last another year and the cost wasn't worth it.\"\n\"Keep your voice down,\" the manager replied. \"If that gets out, he'll have both our jobs.\"\nEdith's heart was pounding. Later, in the carriage, she could not stay silent. \"Father, I heard Mr Platt. He says the machine was faulty, and that you were told months ago.\"\nMr Calloway's face did not change, but his hands tightened on his walking stick. \"Mr Platt talks too much. Machines are costly, Edith. If I replaced every part that a nervous overseer complained about, there would be no profit, and then there would be no mill and no jobs at all. Do you understand?\"\n\"But you told the newspaper it was the workers' fault.\"\n\"I told the newspaper what is good for the business. A man has to look after himself and his own. Nobody else will do it for him.\" He looked out of the window. \"Joe Harker will be paid for the days he cannot work. That is more than fair.\"\n\"He saved three children,\" Edith said quietly.\n\"Then he is a brave fellow, and I shall say so.\" Her father patted her hand as if the matter were closed.\nThat evening the newspaper's late edition carried the headline CARELESS WORKERS BLAMED FOR MILL BLAZE. Edith read it twice in the hall, then folded it carefully and put it in the drawer with the other things that troubled her: the memory of Tom at the gate, Maggie's bandaged hand, and Mrs Fenn walking down the drive. The drawer, she thought, was becoming rather full.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what wakes Edith early in the morning?",
+       "options": [
+        "the bell of the fire engine",
+        "her mother calling",
+        "the mill whistle",
+        "a knock at the door"
+       ],
+       "answer": "the bell of the fire engine",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what happens in the carding room of the mill?",
+       "options": [
+        "Raw cotton is combed before spinning.",
+        "Cloth is dyed.",
+        "Workers eat their lunch.",
+        "Wages are paid."
+       ],
+       "answer": "Raw cotton is combed before spinning.",
+       "accept": [],
+       "hint": "The writer explains it when the room is first mentioned.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the worker who went back in to save the children?",
+       "options": [],
+       "answer": "Joe Harker",
+       "accept": [
+        "Harker",
+        "Joe"
+       ],
+       "hint": "Someone in the yard says his name.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Mr Calloway tell the reporter caused the fire?",
+       "options": [
+        "careless workers smoking near the cotton",
+        "a lightning strike",
+        "a faulty machine",
+        "a gas leak"
+       ],
+       "answer": "careless workers smoking near the cotton",
+       "accept": [],
+       "hint": "Read what he says to the young man with the notebook.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, according to Mr Platt, what really caused the fire?",
+       "options": [
+        "An old carding engine that threw sparks",
+        "A worker's pipe",
+        "A fallen lamp",
+        "A broken window"
+       ],
+       "answer": "An old carding engine that threw sparks",
+       "accept": [],
+       "hint": "Listen to what Edith overhears through the wall.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Mr Calloway not replace the machine?",
+       "options": [
+        "He thought the cost was not worth it.",
+        "He did not know about the problem.",
+        "There were no new machines to buy.",
+        "The workers asked him not to."
+       ],
+       "answer": "He thought the cost was not worth it.",
+       "accept": [],
+       "hint": "Mr Platt explains what the master said in November.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does \"A man has to look after himself and his own\" show about Mr Calloway's values?",
+       "options": [
+        "He puts his own interests before responsibility to others.",
+        "He believes in sharing profits.",
+        "He wants to protect all his workers.",
+        "He is afraid of the newspaper."
+       ],
+       "answer": "He puts his own interests before responsibility to others.",
+       "accept": [],
+       "hint": "Who is included in 'his own', and who is left out?",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the writer ends the chapter with Edith's drawer \"becoming rather full\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what she keeps in the drawer and what it represents.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: Walter's Bargain",
+     "synopsis": "Edith's brother Walter lets a housemaid take the blame for something he did, and Edith discovers how her parents respond when the truth comes out.",
+     "text": "The trouble began with a gold watch. It had belonged to Edith's grandfather, and it lived in a glass case in the library. One Monday morning, the case was empty.\nMrs Calloway questioned the servants one by one. Lucy, the youngest housemaid, had dusted the library on Saturday, and so suspicion fell on her at once. Lucy was sixteen, freckled and quick, and she cried when she said she had never touched it. Nobody listened. By lunchtime she had been dismissed without a reference, which meant that no other house in the county would employ her.\nEdith did not believe Lucy had taken the watch. Lucy was the one who saved crusts for the birds and sang while she worked. Besides, Edith had noticed something else: Walter had been strangely cheerful at breakfast, after weeks of sulking about money.\nThat evening, while hanging Walter's coat in the hall, Edith felt a small square of card in the pocket. It was a ticket from a pawnbroker in the next town. Written on it, in neat handwriting, were the words: One gold pocket watch.\nShe found Walter in the billiard room. \"You pawned Grandfather's watch,\" she said, holding up the ticket. \"And you let Lucy take the blame.\"\nWalter's face went white, then red. \"Keep your voice down. I owed money from cards, Edith. If Father found out, he'd stop my allowance. I'll buy the watch back next month, and nobody will be any the wiser.\"\n\"Lucy has lost her place. She has nowhere to go.\"\nWalter shrugged, but he would not meet her eyes. \"She'll find something. And who would listen to a maid against a Calloway, anyway?\"\nEdith went straight to her parents. She laid the pawn ticket on the table between them and told them everything.\nFor a moment, her father said nothing. Then he sighed. \"This must not go beyond these walls. Imagine the gossip at the club if it were known that my son pawned family silver.\"\n\"And Lucy?\" Edith asked.\nHer mother looked uncomfortable. \"Perhaps we were a little hasty. Gideon, we could give the girl a reference. Quietly. It would stop her talking.\"\n\"Very well,\" said her father. \"A reference, and a week's wages. That should settle it.\"\nIt was not justice, Edith thought. Nobody would tell Lucy she had been innocent. Nobody would say sorry. Her parents were not ashamed of what had been done to Lucy; they were only ashamed of what people might say about them. Still, a reference meant Lucy could work again.\nLater that night, Walter knocked softly on Edith's door. He stood in the doorway for a long moment. \"I'll buy the watch back,\" he said finally. \"And I'll take Lucy's wages to her myself. I'll tell her the truth.\" It was the first time Edith had ever seen her brother look ashamed, and she thought that perhaps, underneath, he was not entirely lost.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what goes missing from the library?",
+       "options": [
+        "a gold watch",
+        "a silver spoon",
+        "a painting",
+        "a book of accounts"
+       ],
+       "answer": "a gold watch",
+       "accept": [],
+       "hint": "Look at the first sentence.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the name of the housemaid who is blamed?",
+       "options": [],
+       "answer": "Lucy",
+       "accept": [],
+       "hint": "She is sixteen and freckled.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why is being dismissed without a reference so serious for Lucy?",
+       "options": [
+        "No other house will employ her.",
+        "She will have to pay a fine.",
+        "She will go to prison.",
+        "She must leave the country."
+       ],
+       "answer": "No other house will employ her.",
+       "accept": [],
+       "hint": "The writer explains what a missing reference means.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Edith find in Walter's coat pocket?",
+       "options": [
+        "a pawnbroker's ticket",
+        "the gold watch",
+        "a playing card",
+        "a letter from Lucy"
+       ],
+       "answer": "a pawnbroker's ticket",
+       "accept": [],
+       "hint": "She feels a small square of card.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Walter pawn the watch?",
+       "options": [
+        "to pay money he owed from cards",
+        "to buy a horse",
+        "to help Lucy",
+        "to buy a present for Edith"
+       ],
+       "answer": "to pay money he owed from cards",
+       "accept": [],
+       "hint": "Read Walter's explanation in the billiard room.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what worries Mr Calloway most when he learns the truth?",
+       "options": [
+        "gossip about his family at the club",
+        "Lucy's future",
+        "the value of the watch",
+        "Walter's health"
+       ],
+       "answer": "gossip about his family at the club",
+       "accept": [],
+       "hint": "Read his first reaction.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Edith realise about her parents' shame?",
+       "options": [
+        "They are ashamed of what people might say, not of what was done to Lucy.",
+        "They are deeply sorry and apologise to Lucy.",
+        "They blame Edith for causing trouble.",
+        "They do not believe Walter took the watch."
+       ],
+       "answer": "They are ashamed of what people might say, not of what was done to Lucy.",
+       "accept": [],
+       "hint": "Look at Edith's thoughts after the reference is agreed.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the writer shows Walter beginning to change at the end of the chapter?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about the difference between the younger and older Calloways.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: Threads in the Same Cloth",
+     "synopsis": "Edith secretly attends a workers' meeting where Maggie speaks, and then argues with her parents about who is responsible for whom.",
+     "text": "The notice was pinned to the chapel door in the lower town: MEETING OF MILL WORKERS, FRIDAY, SEVEN O'CLOCK. ALL WELCOME. Edith read it twice. Then, on Friday evening, she told her mother she had a headache, borrowed the cook's old shawl, and walked down the hill alone.\nThe chapel hall was crowded and smelled of damp wool and candle smoke. Edith squeezed onto the end of a bench at the back, her face half hidden. She recognised Mrs Fenn near the front, and Joe Harker with his arm in a sling. Then a girl stepped up onto a wooden box, and Edith's breath caught. It was Maggie.\nMaggie did not shout. She spoke clearly, as if she were explaining something simple to a friend. \"They tell us we should be grateful,\" she began. \"Grateful for work that burns us and fines us and takes a penny an hour from our children's plates. But I've been thinking about cotton. One thread on its own is nothing. You can snap it with your fingers. But weave a thousand threads together and you get cloth strong enough to carry a man.\" She looked around the room. \"We are all of us threads in the same cloth. The master too, though he doesn't know it. Pull one thread loose, and the whole cloth weakens.\"\nThe hall was silent, and then the applause came like rain on a roof. Edith found that she was clapping too, and that her eyes were wet.\nThe workers agreed to send a polite letter to Mr Calloway asking for the penny to be restored and for the old machines to be made safe. Nobody spoke of striking. They simply wanted to be heard.\nAt dinner the next evening, Edith could not keep quiet. \"Father, the workers are writing to you. They only want their penny back, and safe machines. Is that so much?\"\nHer father put down his knife. \"Who has been filling your head with this nonsense?\"\n\"Nobody. I have seen it for myself. Tom at the gate. Maggie's hand. Mrs Fenn. Joe Harker. Lucy.\" She counted them on her fingers. \"We are connected to all of them, whether we like it or not. What we decide in this room changes what they eat.\"\n\"Each person is responsible for himself,\" said Mrs Calloway sharply. \"That is how the world works.\"\n\"Then why did you start a relief committee, Mother, if nobody is responsible for anyone else?\"\nHer mother opened her mouth and closed it again.\nWalter, who had said nothing all evening, cleared his throat. \"Edith has a point, you know. I went to see Lucy. She's working in a laundry now, ten hours a day, and she still thanked me.\" He looked down at his plate. \"I didn't deserve it.\"\nMr Calloway stared at his two children as though he had never seen them before. \"You are both very young,\" he said at last. \"The young always think they can change the world.\" But his voice was less certain than usual, and he did not finish his dinner.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where is the workers' meeting held?",
+       "options": [
+        "in the chapel hall",
+        "in the mill yard",
+        "at Ashworth House",
+        "in the town square"
+       ],
+       "answer": "in the chapel hall",
+       "accept": [],
+       "hint": "Look at where the notice was pinned and where Edith goes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what excuse does Edith give her mother to go out?",
+       "options": [
+        "She says she has a headache.",
+        "She says she is visiting a friend.",
+        "She says she is going to church.",
+        "She says she needs a walk."
+       ],
+       "answer": "She says she has a headache.",
+       "accept": [],
+       "hint": "Read the first paragraph.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, who speaks to the workers from a wooden box?",
+       "options": [],
+       "answer": "Maggie",
+       "accept": [
+        "Maggie Dunn"
+       ],
+       "hint": "Edith's breath catches when she sees her.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is Maggie's main image in her speech?",
+       "options": [
+        "threads woven into cloth",
+        "a ship in a storm",
+        "a house built of bricks",
+        "a river flowing to the sea"
+       ],
+       "answer": "threads woven into cloth",
+       "accept": [],
+       "hint": "Think about what the mill makes.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what do the workers decide to do?",
+       "options": [
+        "send a polite letter asking for the penny and safe machines",
+        "go on strike immediately",
+        "leave the town",
+        "burn the mill"
+       ],
+       "answer": "send a polite letter asking for the penny and safe machines",
+       "accept": [],
+       "hint": "Look at the paragraph after the applause.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Edith's question about the relief committee expose a contradiction?",
+       "options": [
+        "Her mother runs a charity while claiming no one is responsible for others.",
+        "Her mother has never helped anyone.",
+        "The committee has no money left.",
+        "Her father pays for the committee."
+       ],
+       "answer": "Her mother runs a charity while claiming no one is responsible for others.",
+       "accept": [],
+       "hint": "Compare Mrs Calloway's words with what she does every Thursday.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the final paragraph suggest about Mr Calloway?",
+       "options": [
+        "His confidence is beginning to be shaken.",
+        "He is completely unaffected by the argument.",
+        "He agrees with Edith at once.",
+        "He is angry only with Walter."
+       ],
+       "answer": "His confidence is beginning to be shaken.",
+       "accept": [],
+       "hint": "Look at his voice and his dinner.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Maggie says the master is also a thread in the cloth \"though he doesn't know it\"?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how everyone in the town depends on each other.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: The Penny Returned",
+     "synopsis": "Mr Calloway makes a decision about the workers' letter, and Edith learns that doing the right thing for the wrong reason is still not the end of the story.",
+     "text": "The workers' letter arrived on a Monday, written in careful, round handwriting and signed by more than two hundred names. Mr Calloway read it at breakfast, then read it again, and then said nothing at all for a long time.\nEdith waited. She had decided that she would not beg, as Mrs Fenn had not begged. She had said what she believed, and now the choice was her father's.\nOn Wednesday, the manager came to the house with a worried face. Fourteen workers had left that week for a new mill in the next valley, where the wages were higher and the machines were new. Three more families were packing. \"If this goes on, sir,\" the manager said, \"we won't have enough hands for the spring orders.\"\nThat evening, Mr Calloway called Edith into his study. The letter lay on his desk beside a column of figures.\n\"I have decided to restore the penny,\" he said. \"And the old carding engines will be replaced over the summer.\"\nEdith's heart leapt. \"Oh, Father, thank you. They will be so...\"\nHe held up a hand. \"Do not mistake me, Edith. I am not doing this because of speeches in chapel halls. I am doing it because a mill without workers makes no money, and because another fire would cost more than new machines. It is a business decision.\"\nEdith looked at him for a long moment. She understood that he had not really changed; he had only been pushed by the market rather than by his conscience. Part of her wanted to argue. But then she thought of Tom's plate, and of Maggie's children one day, and of the children beneath the frames who would now be a little safer. The penny would feed them just the same, whatever her father's reasons.\n\"Then it is a good business decision,\" she said quietly. \"And I am glad of it.\"\nHer mother, when she heard, said only that it was a shame to reward bad manners. Her father did not correct the newspaper about the fire. Some things, Edith realised, would not change at Ashworth House, or not yet.\nBut other things did. On Saturday afternoons that summer, a small reading class began in the chapel hall for mill children who had never been to school for more than half a day. Maggie taught the letters. Edith brought books from the library at Ashworth House, which nobody there ever read. Walter, to everyone's surprise, came too, and turned out to be patient and funny with the youngest ones. Lucy came on her afternoons off to help with the little girls. Mrs Fenn, who now worked at the laundry with Lucy, brought her three children and sat at the back, mending clothes and listening.\nOn the last Saturday in August, Tom read a whole page aloud without stopping. Everyone clapped. Edith, watching him, thought about her father's words on her birthday, and about Maggie's cloth.\nResponsibility, she decided, was not a gift you handed out when it suited you, to people who said thank you nicely. It was something you were already part of, whether you chose to see it or not. The only choice was whether you would pull the thread loose, or help to hold the cloth together.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how many names are signed on the workers' letter?",
+       "options": [
+        "more than two hundred",
+        "about fifty",
+        "exactly fourteen",
+        "over a thousand"
+       ],
+       "answer": "more than two hundred",
+       "accept": [],
+       "hint": "Look at the first paragraph.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why have fourteen workers left the mill?",
+       "options": [
+        "A new mill in the next valley pays more.",
+        "The mill has closed.",
+        "They have been dismissed.",
+        "They have moved to the city to study."
+       ],
+       "answer": "A new mill in the next valley pays more.",
+       "accept": [],
+       "hint": "Read what the manager tells Mr Calloway.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what two decisions does Mr Calloway make?",
+       "options": [
+        "Restore the penny and replace the old carding engines",
+        "Close the mill and sell the house",
+        "Fire Mr Platt and hire new workers",
+        "Build a school and a hospital"
+       ],
+       "answer": "Restore the penny and replace the old carding engines",
+       "accept": [],
+       "hint": "Read what he tells Edith in the study.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what reason does Mr Calloway give for his decision?",
+       "options": [
+        "It is a business decision.",
+        "Maggie's speech moved him.",
+        "His wife asked him to.",
+        "The newspaper criticised him."
+       ],
+       "answer": "It is a business decision.",
+       "accept": [],
+       "hint": "Look at what he says after he holds up his hand.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, on which afternoons does the reading class take place?",
+       "options": [],
+       "answer": "Saturday",
+       "accept": [
+        "Saturdays",
+        "Saturday afternoons"
+       ],
+       "hint": "Look at the paragraph that begins 'But other things did.'",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Edith accept her father's decision despite his reasons?",
+       "options": [
+        "The penny will help the workers whatever the motive.",
+        "She agrees that only profit matters.",
+        "She is afraid of him.",
+        "She wants a reward for herself."
+       ],
+       "answer": "The penny will help the workers whatever the motive.",
+       "accept": [],
+       "hint": "Think about what she remembers before she replies.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the final paragraph suggest about the meaning of responsibility?",
+       "options": [
+        "It is something everyone is already part of, not an optional gift.",
+        "It belongs only to the rich.",
+        "It should be given only to polite people.",
+        "It is a business decision."
+       ],
+       "answer": "It is something everyone is already part of, not an optional gift.",
+       "accept": [],
+       "hint": "Compare Edith's idea with her mother's view in Chapter 3.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the writer shows the older Calloways not changing much, while Edith and Walter change a great deal?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about age, habit and hope for the future.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }
