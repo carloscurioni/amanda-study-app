@@ -1,0 +1,1042 @@
+{
+ "version": 1,
+ "curriculum": "uk",
+ "year": "Y11",
+ "academic_week": 23,
+ "subjects": {
+  "bio": {
+   "topic": "Populations: growth curves and factors affecting population size",
+   "questions": [
+    {
+     "id": "rqtpl1vgm9av2",
+     "subject": "bio",
+     "type": "mc",
+     "q": "What is a population?",
+     "options": [
+      "All the organisms of one species living in the same area at the same time",
+      "All the species living in one habitat",
+      "All the living organisms and the non-living environment in an area",
+      "The number of species in an ecosystem"
+     ],
+     "answer": "All the organisms of one species living in the same area at the same time",
+     "accept": [],
+     "hint": "Think about one species only.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdiwz29o3miwu",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which term describes all the populations of different species living and interacting in the same area?",
+     "options": [
+      "community",
+      "population",
+      "habitat",
+      "niche"
+     ],
+     "answer": "community",
+     "accept": [],
+     "hint": "It is a step up from a population.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs9qcz11bzlq8v",
+     "subject": "bio",
+     "type": "short",
+     "q": "What name is given to a community of organisms together with their non-living (abiotic) environment?",
+     "options": [],
+     "answer": "ecosystem",
+     "accept": [
+      "an ecosystem"
+     ],
+     "hint": "It includes both biotic and abiotic parts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j8x7la3jg0dl",
+     "subject": "bio",
+     "type": "mc",
+     "q": "A sigmoid population growth curve has which overall shape?",
+     "options": [
+      "S-shaped",
+      "J-shaped only",
+      "A straight line",
+      "U-shaped"
+     ],
+     "answer": "S-shaped",
+     "accept": [],
+     "hint": "'Sigmoid' comes from the Greek letter sigma.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj8naq8advsug",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which list gives the phases of a sigmoid growth curve in the correct order?",
+     "options": [
+      "lag, exponential (log), stationary",
+      "exponential, lag, stationary",
+      "stationary, lag, exponential",
+      "lag, stationary, exponential"
+     ],
+     "answer": "lag, exponential (log), stationary",
+     "accept": [],
+     "hint": "Growth starts slowly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bbnsswrhr5p",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why is population growth slow during the lag phase?",
+     "options": [
+      "There are few individuals reproducing and they are still adapting to the environment",
+      "Food has run out",
+      "Predators have eaten most of them",
+      "The death rate is higher than the birth rate"
+     ],
+     "answer": "There are few individuals reproducing and they are still adapting to the environment",
+     "accept": [],
+     "hint": "Think about how many organisms are present at the start.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1r029rjc1wlsi",
+     "subject": "bio",
+     "type": "mc",
+     "q": "During the exponential (log) phase, how does the birth rate compare with the death rate?",
+     "options": [
+      "Birth rate is much greater than death rate",
+      "Birth rate equals death rate",
+      "Death rate is greater than birth rate",
+      "Both are zero"
+     ],
+     "answer": "Birth rate is much greater than death rate",
+     "accept": [],
+     "hint": "The population is growing fastest here.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1usr66893fitt",
+     "subject": "bio",
+     "type": "mc",
+     "q": "During the stationary phase, the population size stays roughly constant because:",
+     "options": [
+      "the birth rate is about equal to the death rate",
+      "no organisms are born",
+      "all organisms stop dying",
+      "immigration stops completely"
+     ],
+     "answer": "the birth rate is about equal to the death rate",
+     "accept": [],
+     "hint": "Compare additions and losses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r142bhiiagegw9",
+     "subject": "bio",
+     "type": "num",
+     "q": "A population of bacteria doubles every 20 minutes. Starting with 50 bacteria and with no limiting factors, how many will there be after 1 hour?",
+     "options": [],
+     "answer": "400",
+     "accept": [],
+     "hint": "Count how many doublings happen in 60 minutes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r121qano1k7tzpu",
+     "subject": "bio",
+     "type": "num",
+     "q": "A population of 1200 rabbits increases to 1500 in one year. Calculate the percentage increase.",
+     "options": [],
+     "answer": "25",
+     "accept": [],
+     "hint": "Percentage change = (change ÷ original) × 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7f8wh8vtnl5y",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Which of these is a limiting factor that can stop a population from growing further?",
+     "options": [
+      "shortage of food",
+      "an increase in available food",
+      "a drop in the number of predators",
+      "more nesting sites"
+     ],
+     "answer": "shortage of food",
+     "accept": [],
+     "hint": "Which one would increase competition?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzkobt33embr8",
+     "subject": "bio",
+     "type": "mc",
+     "q": "If the number of predators in an area increases sharply, what is most likely to happen to the prey population at first?",
+     "options": [
+      "It decreases",
+      "It increases",
+      "It stays exactly the same",
+      "It becomes a new species"
+     ],
+     "answer": "It decreases",
+     "accept": [],
+     "hint": "More predators means more prey are eaten.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry43lztdk7im7",
+     "subject": "bio",
+     "type": "mc",
+     "q": "Why can disease spread more quickly through a population when the population is large and dense?",
+     "options": [
+      "Individuals are in closer contact, so pathogens are passed on more easily",
+      "Large populations have no immune system",
+      "Pathogens only infect large populations",
+      "Dense populations have more food"
+     ],
+     "answer": "Individuals are in closer contact, so pathogens are passed on more easily",
+     "accept": [],
+     "hint": "Think about how pathogens move between hosts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xcyyvwbtpc13",
+     "subject": "bio",
+     "type": "mc",
+     "q": "In yeast growing in a closed flask, which change could cause a death phase after the stationary phase?",
+     "options": [
+      "Accumulation of toxic waste such as ethanol and running out of sugar",
+      "An increase in the amount of sugar",
+      "Removing waste products",
+      "Adding more oxygen and nutrients"
+     ],
+     "answer": "Accumulation of toxic waste such as ethanol and running out of sugar",
+     "accept": [],
+     "hint": "Nothing new is added to a closed flask.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r195xib6hpx6wg",
+     "subject": "bio",
+     "type": "open",
+     "q": "Explain why the human population has shown rapid growth over the last 250 years. Refer to birth rate and death rate in your answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about medicine, food production and sanitation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17tslf11rw72r5",
+     "subject": "bio",
+     "type": "open",
+     "q": "Describe and explain how the size of a population of deer might change if a new predator is introduced into its habitat and food supply stays the same.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the terms death rate and limiting factor.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bss": {
+   "topic": "Unidades de conservação e legislação ambiental",
+   "questions": [
+    {
+     "id": "r1xbyn3s1kkpc2c",
+     "subject": "bss",
+     "type": "short",
+     "q": "Qual é a sigla do Sistema Nacional de Unidades de Conservação da Natureza?",
+     "options": [],
+     "answer": "SNUC",
+     "accept": [
+      "snuc"
+     ],
+     "hint": "São as iniciais das palavras principais do nome.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n7zv1b11xl03h",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Em que ano foi criada a lei que instituiu o SNUC (Lei nº 9.985)?",
+     "options": [
+      "2000",
+      "1988",
+      "1965",
+      "2012"
+     ],
+     "answer": "2000",
+     "accept": [],
+     "hint": "Foi no início do século XXI.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lsgyfhk3zuit",
+     "subject": "bss",
+     "type": "mc",
+     "q": "O que é uma unidade de conservação?",
+     "options": [
+      "Um espaço territorial com características naturais relevantes, protegido legalmente pelo poder público",
+      "Qualquer terreno particular com árvores",
+      "Uma área urbana destinada a parques de diversão",
+      "Uma fazenda de produção agrícola"
+     ],
+     "answer": "Um espaço territorial com características naturais relevantes, protegido legalmente pelo poder público",
+     "accept": [],
+     "hint": "Pense em proteção oficial da natureza.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrs1qcy1v8jce4",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Em quais dois grandes grupos o SNUC divide as unidades de conservação?",
+     "options": [
+      "Proteção Integral e Uso Sustentável",
+      "Federais e Particulares",
+      "Urbanas e Rurais",
+      "Florestais e Marinhas"
+     ],
+     "answer": "Proteção Integral e Uso Sustentável",
+     "accept": [],
+     "hint": "Um grupo permite só uso indireto; o outro permite uso direto controlado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwyqp8u1oltdv7",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Nas unidades de Proteção Integral, que tipo de uso dos recursos naturais é permitido, como regra?",
+     "options": [
+      "Apenas o uso indireto, como pesquisa, educação ambiental e turismo controlado",
+      "Extração de madeira em grande escala",
+      "Mineração com licença",
+      "Criação de gado"
+     ],
+     "answer": "Apenas o uso indireto, como pesquisa, educação ambiental e turismo controlado",
+     "accept": [],
+     "hint": "O objetivo principal é preservar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pd0s9a1k9a543",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual destas é uma unidade de Proteção Integral?",
+     "options": [
+      "Parque Nacional",
+      "Reserva Extrativista",
+      "Área de Proteção Ambiental",
+      "Floresta Nacional"
+     ],
+     "answer": "Parque Nacional",
+     "accept": [],
+     "hint": "Pense em áreas famosas para visitação e preservação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmsxfphydjxbj",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual destas é uma unidade de Uso Sustentável?",
+     "options": [
+      "Reserva Extrativista",
+      "Estação Ecológica",
+      "Reserva Biológica",
+      "Monumento Natural"
+     ],
+     "answer": "Reserva Extrativista",
+     "accept": [],
+     "hint": "Nela, populações tradicionais retiram recursos de forma controlada.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8vjxse1ytqpcv",
+     "subject": "bss",
+     "type": "mc",
+     "q": "A Reserva Particular do Patrimônio Natural (RPPN) é uma unidade criada:",
+     "options": [
+      "em área privada, por vontade do proprietário",
+      "apenas pelo governo federal em terras públicas",
+      "somente em áreas urbanas",
+      "exclusivamente em terras indígenas"
+     ],
+     "answer": "em área privada, por vontade do proprietário",
+     "accept": [],
+     "hint": "O nome já indica quem é o dono.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rodfwxj1xogczg",
+     "subject": "bss",
+     "type": "short",
+     "q": "Qual órgão federal é responsável por administrar as unidades de conservação federais? (sigla)",
+     "options": [],
+     "answer": "ICMBio",
+     "accept": [
+      "ICMBIO",
+      "Instituto Chico Mendes"
+     ],
+     "hint": "É um instituto ligado ao Ministério do Meio Ambiente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vt925belb1yr",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Em que ano foi aprovado o atual Código Florestal brasileiro (Lei nº 12.651)?",
+     "options": [
+      "2012",
+      "2000",
+      "1934",
+      "1992"
+     ],
+     "answer": "2012",
+     "accept": [],
+     "hint": "É a versão que substituiu o código de 1965.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riw72px1csoigl",
+     "subject": "bss",
+     "type": "short",
+     "q": "No Código Florestal, como se chama a área protegida às margens de rios, nascentes e topos de morro? (sigla)",
+     "options": [],
+     "answer": "APP",
+     "accept": [
+      "Área de Preservação Permanente",
+      "area de preservacao permanente"
+     ],
+     "hint": "Preservação... Permanente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1j7xavad5wios",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual é a principal função das matas ciliares protegidas como APP às margens dos rios?",
+     "options": [
+      "Proteger o rio contra erosão e assoreamento",
+      "Aumentar a área de pastagem",
+      "Facilitar a construção de casas",
+      "Produzir madeira para venda"
+     ],
+     "answer": "Proteger o rio contra erosão e assoreamento",
+     "accept": [],
+     "hint": "Pense no que acontece com o solo sem raízes segurando.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gfbq5m1kf8564",
+     "subject": "bss",
+     "type": "short",
+     "q": "Segundo o Código Florestal, como se chama a porcentagem de vegetação nativa que todo imóvel rural deve manter, além das APPs?",
+     "options": [],
+     "answer": "Reserva Legal",
+     "accept": [
+      "reserva legal",
+      "a Reserva Legal"
+     ],
+     "hint": "São duas palavras: uma sobre guardar e outra sobre a lei.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nn6plmpi8ni4",
+     "subject": "bss",
+     "type": "mc",
+     "q": "Qual é a porcentagem de Reserva Legal exigida para imóveis rurais em áreas de floresta na Amazônia Legal?",
+     "options": [
+      "80%",
+      "20%",
+      "35%",
+      "50%"
+     ],
+     "answer": "80%",
+     "accept": [],
+     "hint": "É a maior porcentagem do Código Florestal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3ft1ar68crtd",
+     "subject": "bss",
+     "type": "open",
+     "q": "Explique a diferença entre uma unidade de Proteção Integral e uma unidade de Uso Sustentável, dando um exemplo de cada.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no tipo de uso permitido e cite uma categoria de cada grupo.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fxer3dj7v7pz",
+     "subject": "bss",
+     "type": "open",
+     "q": "Por que as unidades de Uso Sustentável podem ser importantes tanto para a natureza quanto para as populações tradicionais? Justifique.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em quem vive na floresta e como usa os recursos.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus": {
+   "topic": "Multinational companies",
+   "questions": [
+    {
+     "id": "ru99qmrpyqo3h",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What is a multinational company?",
+     "options": [
+      "A business with operations or production in more than one country",
+      "A business that only exports goods",
+      "A business owned by the government",
+      "A business with more than one owner"
+     ],
+     "answer": "A business with operations or production in more than one country",
+     "accept": [],
+     "hint": "Selling abroad is not enough.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1npsdme1usm26u",
+     "subject": "bus",
+     "type": "short",
+     "q": "What term is used for the country in which a multinational sets up a factory or office abroad?",
+     "options": [],
+     "answer": "host country",
+     "accept": [
+      "the host country",
+      "host nation"
+     ],
+     "hint": "It 'receives' the business, like a guest.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lldo39j7by81",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is a reason why a business might become a multinational?",
+     "options": [
+      "To be closer to new markets and customers",
+      "To pay higher taxes",
+      "To reduce its number of customers",
+      "To avoid economies of scale"
+     ],
+     "answer": "To be closer to new markets and customers",
+     "accept": [],
+     "hint": "Think about growth.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmxce9u1u215r0",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might a multinational locate production in a country with lower wage rates?",
+     "options": [
+      "To reduce production costs",
+      "To increase transport costs",
+      "To make products more expensive",
+      "To avoid selling there"
+     ],
+     "answer": "To reduce production costs",
+     "accept": [],
+     "hint": "Wages are a cost.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riji64d139wm0g",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Setting up a factory abroad can help a business avoid which barrier to trade?",
+     "options": [
+      "Import tariffs and quotas",
+      "Exchange rates",
+      "Competition from local firms",
+      "Consumer demand"
+     ],
+     "answer": "Import tariffs and quotas",
+     "accept": [],
+     "hint": "If goods are made inside the country, they are not imported.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jqm20v1x7bejd",
+     "subject": "bus",
+     "type": "short",
+     "q": "What is the term for investment by a business in physical assets, such as factories, in another country?",
+     "options": [],
+     "answer": "foreign direct investment",
+     "accept": [
+      "FDI",
+      "foreign direct investment (FDI)"
+     ],
+     "hint": "It has three words; its abbreviation is three letters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1eu8xlu1jjtwk2",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is a benefit of a multinational for the host country?",
+     "options": [
+      "New jobs are created",
+      "Profits always stay in the host country",
+      "Local firms face less competition",
+      "The host country's culture is protected"
+     ],
+     "answer": "New jobs are created",
+     "accept": [],
+     "hint": "Think about employment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6v8icl1rlo50w",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is a likely benefit to the host country's government when a multinational sets up there?",
+     "options": [
+      "Increased tax revenue",
+      "Lower tax revenue",
+      "Higher unemployment benefits paid",
+      "Fewer exports"
+     ],
+     "answer": "Increased tax revenue",
+     "accept": [],
+     "hint": "Businesses and workers pay taxes.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rooz4ec1sk5l8x",
+     "subject": "bus",
+     "type": "mc",
+     "q": "What does 'profit repatriation' mean?",
+     "options": [
+      "Profits are sent back to the multinational's home country",
+      "Profits are given to local workers",
+      "Profits are reinvested in the host country",
+      "Profits are used to pay tariffs"
+     ],
+     "answer": "Profits are sent back to the multinational's home country",
+     "accept": [],
+     "hint": "'Patria' means homeland.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrms4rp4l6vwt",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why can profit repatriation be a drawback for the host country?",
+     "options": [
+      "Less of the money earned stays in the host economy",
+      "It increases local wages",
+      "It creates more jobs",
+      "It reduces imports"
+     ],
+     "answer": "Less of the money earned stays in the host economy",
+     "accept": [],
+     "hint": "Where does the money end up?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k92cpoepz0q2",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which of these is a possible drawback of multinationals for local businesses in the host country?",
+     "options": [
+      "Local firms may be unable to compete and could close",
+      "Local firms gain monopoly power",
+      "Local firms pay no tax",
+      "Local firms receive all the profits"
+     ],
+     "answer": "Local firms may be unable to compete and could close",
+     "accept": [],
+     "hint": "Multinationals often benefit from economies of scale.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hxh93ytcqwsq",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Multinationals often bring new technology and skills to the host country. This is known as:",
+     "options": [
+      "transfer of technology and skills",
+      "profit repatriation",
+      "import substitution",
+      "deindustrialisation"
+     ],
+     "answer": "transfer of technology and skills",
+     "accept": [],
+     "hint": "Something moves from one place to another.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r44plql1cxhgzq",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which is an environmental concern sometimes linked to multinationals in host countries?",
+     "options": [
+      "Exploitation of natural resources and pollution",
+      "Higher levels of education",
+      "More foreign direct investment",
+      "Better infrastructure"
+     ],
+     "answer": "Exploitation of natural resources and pollution",
+     "accept": [],
+     "hint": "Think about factories and raw materials.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8yfqoyxgbn47",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might a multinational choose to locate near sources of raw materials?",
+     "options": [
+      "To reduce transport costs",
+      "To increase wage costs",
+      "To avoid local laws",
+      "To pay more tariffs"
+     ],
+     "answer": "To reduce transport costs",
+     "accept": [],
+     "hint": "Raw materials can be heavy and costly to move.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11xzm8g1c1i9g",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain two reasons why a car manufacturer might decide to build a factory in another country.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider costs, markets and trade barriers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs43whxmacvnb",
+     "subject": "bus",
+     "type": "open",
+     "q": "Discuss whether a government should encourage a multinational to open a large factory in its country. Justify your answer.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Weigh up jobs and tax against profit repatriation and competition.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem": {
+   "topic": "Separation and purification techniques",
+   "questions": [
+    {
+     "id": "r1xer0y6f2in4",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which method is used to separate an insoluble solid from a liquid?",
+     "options": [
+      "filtration",
+      "crystallisation",
+      "simple distillation",
+      "chromatography"
+     ],
+     "answer": "filtration",
+     "accept": [],
+     "hint": "The solid is caught in the paper.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz3d32zpy1csx",
+     "subject": "chem",
+     "type": "short",
+     "q": "In filtration, what name is given to the liquid that passes through the filter paper?",
+     "options": [],
+     "answer": "filtrate",
+     "accept": [
+      "the filtrate"
+     ],
+     "hint": "The solid left behind is called the residue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15cjhi21a8y0pr",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which method is best to obtain pure, solid copper(II) sulfate from copper(II) sulfate solution?",
+     "options": [
+      "crystallisation",
+      "filtration",
+      "simple distillation",
+      "fractional distillation"
+     ],
+     "answer": "crystallisation",
+     "accept": [],
+     "hint": "You want the solid, not the water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpjyumu1fdlcg",
+     "subject": "chem",
+     "type": "mc",
+     "q": "During crystallisation, why is the solution heated only until it reaches the point of crystallisation and then left to cool, rather than being evaporated to dryness?",
+     "options": [
+      "To form larger, purer crystals without decomposing the salt",
+      "To make the salt melt",
+      "To remove the filter paper",
+      "To increase the boiling point"
+     ],
+     "answer": "To form larger, purer crystals without decomposing the salt",
+     "accept": [],
+     "hint": "Strong heating can damage some salts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18hugkttncthc",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which method separates a pure solvent from a solution, for example pure water from salty water?",
+     "options": [
+      "simple distillation",
+      "filtration",
+      "crystallisation",
+      "decanting"
+     ],
+     "answer": "simple distillation",
+     "accept": [],
+     "hint": "The water must be evaporated and then collected.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b7hmx612vpkom",
+     "subject": "chem",
+     "type": "mc",
+     "q": "In simple distillation, what is the purpose of the condenser?",
+     "options": [
+      "To cool the vapour so that it turns back into a liquid",
+      "To heat the mixture",
+      "To filter out solids",
+      "To measure the melting point"
+     ],
+     "answer": "To cool the vapour so that it turns back into a liquid",
+     "accept": [],
+     "hint": "Condensation is the opposite of evaporation.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2go49l1pliu16",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Fractional distillation is used to separate:",
+     "options": [
+      "miscible liquids with different boiling points",
+      "an insoluble solid from water",
+      "a soluble salt from water to get crystals",
+      "coloured dyes in ink"
+     ],
+     "answer": "miscible liquids with different boiling points",
+     "accept": [],
+     "hint": "Think of ethanol and water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2boja51wfhitn",
+     "subject": "chem",
+     "type": "mc",
+     "q": "In fractional distillation of a mixture of ethanol (b.p. 78 °C) and water (b.p. 100 °C), which liquid distils first?",
+     "options": [
+      "ethanol",
+      "water",
+      "both at the same time",
+      "neither"
+     ],
+     "answer": "ethanol",
+     "accept": [],
+     "hint": "Look at the boiling points.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rh0bfxc6qlynb",
+     "subject": "chem",
+     "type": "short",
+     "q": "In fractional distillation, what piece of apparatus is placed above the flask so that repeated condensation and evaporation occurs?",
+     "options": [],
+     "answer": "fractionating column",
+     "accept": [
+      "fractionating column",
+      "a fractionating column",
+      "fractionation column"
+     ],
+     "hint": "It is a tall column often packed with glass beads.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rp0is4c46108",
+     "subject": "chem",
+     "type": "mc",
+     "q": "How can you tell from its melting point that a solid substance is pure?",
+     "options": [
+      "It melts sharply at one fixed temperature",
+      "It melts over a wide range of temperatures",
+      "It never melts",
+      "It melts below room temperature"
+     ],
+     "answer": "It melts sharply at one fixed temperature",
+     "accept": [],
+     "hint": "Impurities affect melting.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rem2883lc7cki",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What effect do impurities usually have on the melting point of a substance?",
+     "options": [
+      "They lower it and make it melt over a range",
+      "They raise it to a single sharp value",
+      "They have no effect",
+      "They make it boil instead of melt"
+     ],
+     "answer": "They lower it and make it melt over a range",
+     "accept": [],
+     "hint": "Think about salt on icy roads.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra7bixvxrtkla",
+     "subject": "chem",
+     "type": "num",
+     "q": "Pure water boils at 100 °C at normal pressure. A sample of water boils at 102 °C. State the boiling point, in °C, that a pure sample should have.",
+     "options": [],
+     "answer": "100",
+     "accept": [],
+     "hint": "A pure substance has a fixed boiling point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xrz60klhjsy4",
+     "subject": "chem",
+     "type": "mc",
+     "q": "A student wants to obtain pure, dry sand from a mixture of sand and salt. Which sequence is correct?",
+     "options": [
+      "Add water and stir, filter, wash and dry the residue",
+      "Heat to melt the salt, then filter",
+      "Distil the mixture",
+      "Crystallise the mixture"
+     ],
+     "answer": "Add water and stir, filter, wash and dry the residue",
+     "accept": [],
+     "hint": "Only one of the solids dissolves in water.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlgqmulhr7ljj",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Why is it important that substances such as medicines and food additives are pure?",
+     "options": [
+      "Impurities could be harmful to health",
+      "Pure substances are always cheaper",
+      "Impurities make substances heavier",
+      "Pure substances never react"
+     ],
+     "answer": "Impurities could be harmful to health",
+     "accept": [],
+     "hint": "Think about what goes into the body.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12eobad1l6vx3p",
+     "subject": "chem",
+     "type": "open",
+     "q": "Describe how you would obtain pure crystals of sodium chloride from a mixture of sodium chloride and sand.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Include dissolving, filtering and crystallising steps.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkkuhhifuq92j",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain why fractional distillation, rather than simple distillation, is needed to separate ethanol from water.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider how close the boiling points are.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  }
+ },
+ "books": []
+}
