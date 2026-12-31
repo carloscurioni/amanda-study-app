@@ -4011,6 +4011,911 @@
      ]
     }
    ]
+  },
+  {
+   "subject": "en_read",
+   "level": "",
+   "read_level": "at",
+   "title": "The Summer the Bridge Closed",
+   "premise": "In a town split by a river, fourteen-year-old Jonah narrates the summer the only bridge closes, and slowly discovers how wrong his first impressions of people have been.",
+   "chapters": [
+    {
+     "title": "Chapter 1: The Day the Bridge Closed",
+     "synopsis": "When the only bridge in town closes, Jonah notices a girl on the other bank and tells his first lie of the summer.",
+     "text": "My name is Jonah Reyes, and I should tell you right away that I am not always a reliable judge of people. I was fourteen the summer the Millbrook Bridge closed, and back then I thought I had everybody figured out.\nOur town is split by the Grey River. On the east side are the Flats, where the houses lean close together and everybody knows whose dog is barking. On the west side is Highcliff, with its big gardens and gates that open by themselves. Kids from the Flats call the Highcliff kids Cliffers. They call us Mudders. Nobody remembers who started it.\nThat morning my brother Cal shook me awake before seven. Cal is nineteen and works at Benny's Garage, and since Mum's job took her to the city on weekdays, he is the one who makes sure I eat something that isn't cereal.\n'Bridge is shut,' he said. 'Crack in one of the supports. They're saying weeks.'\nI didn't care at first. Then I remembered that the library, the only place in town with fans that actually worked, was on the Highcliff side. So was the pool. Without the bridge, the walk round by the old ferry road took nearly an hour.\nMy best friend Tito came by at ten, already sweating. 'Good,' he said. 'Now they stay on their side and we stay on ours.' Tito talks tough, but he once carried a stray kitten home inside his T-shirt, so I knew not to take him too seriously.\nWe went down to the river to look at the bridge anyway. Orange barriers blocked both ends. On the far bank, three Highcliff kids were doing the same thing as us: staring. One of them, a tall boy in a white cap, cupped his hands and shouted something that ended in 'Mudders!' The other two laughed.\nTito shouted something back that I won't write here.\nBut one of the laughing kids stopped. She was a girl with a sketchbook under her arm, and she looked across the water at me. Then she lifted her hand, not quite a wave, more like she was checking whether I was real. I lifted mine back before I could think about it.\n'What was that?' Tito asked.\n'Nothing,' I said. 'Sun in my eyes.'\nThat was the first lie I told that summer. It wasn't the last, and most of them were to myself.\nThat night I sat on the back step and wrote in the notebook Nana sent me for my birthday. I wrote about the crack in the bridge. Then I wrote, without really meaning to, that maybe a crack is just the place where you finally notice something was holding two sides together all along. I crossed it out because it sounded like a poster in a dentist's waiting room. But I didn't tear the page out.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why is the Millbrook Bridge closed?",
+       "options": [
+        "A crack was found in one of the supports",
+        "A flood washed part of it away",
+        "A lorry crashed into it",
+        "It was being repainted"
+       ],
+       "answer": "A crack was found in one of the supports",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what do the Highcliff kids call the kids from the Flats?",
+       "options": [],
+       "answer": "Mudders",
+       "accept": [
+        "the Mudders"
+       ],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who looks after Jonah during the week?",
+       "options": [
+        "His brother Cal",
+        "His grandmother",
+        "Tito's parents",
+        "A neighbour"
+       ],
+       "answer": "His brother Cal",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which two places does Jonah realise are on the Highcliff side?",
+       "options": [
+        "The library and the pool",
+        "The garage and the school",
+        "The park and the shop",
+        "The market and the station"
+       ],
+       "answer": "The library and the pool",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, which detail shows that Tito is kinder than he sounds?",
+       "options": [
+        "He once carried a stray kitten home in his T-shirt",
+        "He waves at the Highcliff kids",
+        "He makes Jonah breakfast",
+        "He apologises for shouting"
+       ],
+       "answer": "He once carried a stray kitten home in his T-shirt",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Jonah suggest when he says most of his lies were 'to myself'?",
+       "options": [
+        "He was hiding his own feelings even from himself",
+        "He often lied to his brother",
+        "He kept a diary of lies",
+        "He forgot what really happened"
+       ],
+       "answer": "He was hiding his own feelings even from himself",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Jonah begin by saying he is not a reliable judge of people?",
+       "options": [
+        "To warn the reader that his first impressions may be wrong",
+        "To show off how clever he is",
+        "To explain why he has no friends",
+        "To prove that he never lies"
+       ],
+       "answer": "To warn the reader that his first impressions may be wrong",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Jonah crosses out his sentence about the crack but does not tear the page out?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how he feels about writing something serious and honest.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2: The Long Way Round",
+     "synopsis": "Jonah walks the ferry road to the library, meets the girl with the sketchbook and discovers she is not quite what he expected.",
+     "text": "The ferry road is not really a road. It is a dirt track that follows the river south, past the old boathouse, over a footbridge so narrow you have to turn sideways, and up through the back of Highcliff. I told Cal I was going to the library to 'get ahead on reading', which was half true. The other half was the fans.\nI was sticky and cross by the time I got there. The librarian, a woman with silver glasses on a chain, looked at my dusty trainers and then at my face, and decided not to say anything. I liked her for that.\nThe girl with the sketchbook was at the big table by the window. I recognised her straight away, and I was ready for her to recognise me and pull a face. Instead she slid a chair out with her foot.\n'You're the one who waved,' she said.\n'You waved first,' I said.\n'I didn't wave. I checked.' She turned her sketchbook round. On the page was the bridge, the orange barriers, and on the far bank two small figures. One had its arms in the air. The other just had one hand up, very small. 'That's you,' she said. 'The shouty one is your friend.'\nHer name was Priya Hale. She lived in one of the houses with gates, but she said the gate was broken and you had to kick it. She wanted to draw the river every day until the bridge opened again, 'so there's a record'. I told her I wrote things down for the same reason, and then wished I hadn't, because it sounded soft.\nShe didn't laugh. 'What did you write yesterday?'\nI told her about the crack. Not the poster bit. Just the crack.\nI asked about the tall boy in the white cap. 'Grant Whitlow,' she said, and her mouth went flat. 'Our parents are friends. That doesn't make us friends.' She said it like she'd said it a hundred times, maybe to herself.\nAt four o'clock the librarian started switching off the fans one by one, which is her way of telling everyone to go home. Priya walked with me as far as the back gardens. Then she said, 'There's a boathouse on the ferry road. Halfway. It's got a bench.'\n'I know,' I said.\n'Tomorrow at two, then. I'll draw, you write. Neither of us has to talk.'\nOn the walk home I practised what I would tell Tito. I practised it three different ways. In the end I didn't tell him anything at all. He asked where I'd been, and I said the library, and he said, 'Nerd,' and threw a tennis ball at my head, and that was that.\nLying in bed, I thought about Priya's drawing. In it, I was very small. But I was in it.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, how does Jonah get to the library?",
+       "options": [
+        "He walks the ferry road along the river",
+        "He takes a bus over another bridge",
+        "Cal drives him",
+        "He rows across the river"
+       ],
+       "answer": "He walks the ferry road along the river",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what reason does Jonah give Cal for going to the library?",
+       "options": [
+        "To get ahead on reading",
+        "To return a book",
+        "To meet Priya",
+        "To use the computers"
+       ],
+       "answer": "To get ahead on reading",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what has Priya drawn in her sketchbook?",
+       "options": [
+        "The closed bridge with Jonah and Tito on the far bank",
+        "A portrait of the librarian",
+        "The Highcliff swimming pool",
+        "Her house and its broken gate"
+       ],
+       "answer": "The closed bridge with Jonah and Tito on the far bank",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what is the full name of the tall boy in the white cap?",
+       "options": [],
+       "answer": "Grant Whitlow",
+       "accept": [
+        "Grant"
+       ],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where do Priya and Jonah agree to meet the next day?",
+       "options": [
+        "At the boathouse on the ferry road",
+        "At the library",
+        "At the swimming pool",
+        "At Benny's Garage"
+       ],
+       "answer": "At the boathouse on the ferry road",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Priya's comment 'That doesn't make us friends' suggest?",
+       "options": [
+        "She does not like being linked to Grant",
+        "She and Grant are best friends",
+        "She has never met Grant",
+        "She wants Jonah to meet Grant"
+       ],
+       "answer": "She does not like being linked to Grant",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do you think Jonah practises what to tell Tito but then says nothing?",
+       "options": [
+        "He is afraid of how Tito will react to a Highcliff friend",
+        "He forgets what happened",
+        "Tito is not at home",
+        "Priya asked him to keep a secret"
+       ],
+       "answer": "He is afraid of how Tito will react to a Highcliff friend",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think the last line, 'But I was in it', matters so much to Jonah?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about how Jonah sees himself at the start of the story.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3: Paint on the Sign",
+     "synopsis": "Someone paints an insult on the Highcliff sign, Tito is blamed, and Jonah is told to pick a side.",
+     "text": "For a week, the boathouse was the best part of every day. Priya drew the river, the reeds, a heron that stood so still she said it was 'showing off'. I wrote. Sometimes we talked and sometimes we didn't, and both were fine.\nThen, on Saturday morning, the words MUDDERS RULE appeared in red paint across the big wooden sign that says Welcome to Highcliff.\nBy lunchtime everybody in town knew. By teatime everybody in the Flats knew that a Highcliff dad had told the police he'd 'seen a Flats boy hanging around'. By Sunday, the Flats boy had a name, and the name was Tito.\n'I didn't do it,' Tito said. We were sitting on the wall outside his building. His mum had cried, and his little brothers were being suspiciously quiet. 'I don't even own red paint. I'm not stupid enough to sign my own work.'\nI believed him. Tito is a lot of things, but he isn't a liar, at least not about big things.\n'Somebody over there did it,' he said. 'To make us look bad. That's what they do.'\n'Not all of them,' I said.\nIt came out before I could stop it. Tito turned and looked at me properly for the first time in a week.\n'Where've you been going, Jonah?'\nSo I told him. The library, the ferry road, the boathouse, Priya. I told it badly, too fast, and the more I explained, the worse it sounded, like I'd been sneaking off to the enemy camp.\nTito didn't shout, which was worse than shouting. He just nodded slowly. 'So while they're calling me a criminal, you're sitting on a bench with one of them, drawing herons.'\n'She draws. I write.'\n'Doesn't matter.' He stood up. 'You need to pick a side, man. Because they already have.'\nHe went inside and shut the door. Not a slam. Just a click.\nI didn't go to the boathouse that afternoon. I went home and lay on my bed and stared at the ceiling until Cal came in, wiping oil off his hands.\n'Heard about Tito,' he said. 'You all right?'\n'Why does everything have to be sides?' I said. I meant it to sound angry. It came out small.\nCal sat on the end of the bed. He didn't answer for a long time. Then he said, 'Because sides are easy. Easy isn't the same as true.'\nI wrote that down later. I wrote down Tito's words too, the ones about picking a side, because I wanted to be fair. Looking at them together on the page, I realised I didn't want to pick a side at all. I wanted to find out who had picked up the paint.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "short",
+       "q": "In the chapter, what words were painted on the Highcliff sign?",
+       "options": [],
+       "answer": "MUDDERS RULE",
+       "accept": [
+        "Mudders rule"
+       ],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what colour was the paint on the sign?",
+       "options": [
+        "Red",
+        "Blue",
+        "White",
+        "Orange"
+       ],
+       "answer": "Red",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who is blamed for painting the sign?",
+       "options": [
+        "Tito",
+        "Jonah",
+        "Grant",
+        "Cal"
+       ],
+       "answer": "Tito",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what argument does Tito use to show he did not paint the sign?",
+       "options": [
+        "He would not be stupid enough to sign his own work",
+        "He was at work with Cal",
+        "He was at the library",
+        "He had a broken arm"
+       ],
+       "answer": "He would not be stupid enough to sign his own work",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Jonah find Tito's quiet reaction 'worse than shouting'?",
+       "options": [
+        "It shows Tito is deeply hurt, not just angry",
+        "It means Tito does not care",
+        "It means Tito will tell the police",
+        "It shows Tito is bored"
+       ],
+       "answer": "It shows Tito is deeply hurt, not just angry",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Cal mean by 'Easy isn't the same as true'?",
+       "options": [
+        "Taking a side is simple, but it may not match the facts",
+        "The truth is always easy to find",
+        "Easy jobs are better than hard ones",
+        "People should never take sides about anything"
+       ],
+       "answer": "Taking a side is simple, but it may not match the facts",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Jonah write down Tito's words as well as Cal's?",
+       "options": [
+        "He wants to be fair to both points of view",
+        "He wants to show them to the police",
+        "He is copying them for school",
+        "He wants to prove Tito wrong"
+       ],
+       "answer": "He wants to be fair to both points of view",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Jonah decides he wants to find out who painted the sign instead of picking a side?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what Jonah learned from Cal and how he feels about Tito and Priya.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4: The Storm",
+     "synopsis": "A summer storm floods the riverbank, and Jonah and Tito find Grant in trouble at the boathouse.",
+     "text": "The storm came on Wednesday night. First the air went thick and yellow, then the wind started pulling at the washing lines, and then the rain came down so hard it bounced.\nBy nine o'clock the radio said the Grey River was rising faster than anyone had seen in twenty years. Cal pulled on his work boots. 'They need people for sandbags at the bottom of Tanner Street,' he said. 'You stay here.'\nI stayed for exactly eleven minutes. Then I put on my raincoat and went after him.\nAt the bottom of Tanner Street, people were passing sandbags hand to hand in a long line. I joined the end. The person next to me was Tito, soaked to the skin. We looked at each other, and neither of us said anything, and we kept passing bags. It was the first thing we had done together in four days.\nAround ten, someone shouted that a light was moving down by the old boathouse. Everyone looked. Nobody went. The boathouse was right on the water, and the water was already over the path.\n'Someone's down there,' I said.\n'Probably a Cliffer,' Tito said. But he was already moving.\nWe went along the top of the bank, where the ground was higher, holding on to the fence. The light was a phone torch. The person holding it was Grant Whitlow, standing on the boathouse bench with water swirling round its legs. His bike was half buried in mud beside him.\n'I came to get it,' he shouted, meaning the bike, 'and the path just went.'\nThe fence ran close to the boathouse roof. Tito climbed over first and lay flat on the bank. I held his ankles. Grant stretched up, Tito grabbed his wrist, and for a horrible second all three of us were sliding. Then my trainers found a fence post, and we pulled, and Grant came up the bank like a fish landing on a boat.\nHe sat in the mud, shaking. The white cap was gone. Without it, he looked younger than me.\n'My dad's going to kill me,' he said. 'Not about the bike. About coming down here at all. He says the Flats side is full of —' He stopped.\n'Full of what?' said Tito.\nGrant looked at him, then at me, then at the line of people still passing sandbags in the rain. 'He's wrong,' he said quietly. 'He's wrong about a lot of things.'\nWe walked him to the sandbag line, and someone wrapped him in a blanket and gave him tea from a flask. Later, Cal drove him home round the long way.\nWhen I finally got to bed, I opened my notebook and wrote one line: Tonight I found out that a person can be the villain of your story and still need you to hold his ankles. Then I fell asleep with the pen still in my hand.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Cal go out to do on the night of the storm?",
+       "options": [
+        "Help fill and pass sandbags",
+        "Rescue a cat",
+        "Fix a car at the garage",
+        "Close the library"
+       ],
+       "answer": "Help fill and pass sandbags",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "num",
+       "q": "In the chapter, for how many minutes does Jonah stay at home before following Cal?",
+       "options": [],
+       "answer": "11",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who is standing next to Jonah in the sandbag line?",
+       "options": [
+        "Tito",
+        "Priya",
+        "Grant",
+        "Nana"
+       ],
+       "answer": "Tito",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why had Grant gone down to the boathouse?",
+       "options": [
+        "To get his bike",
+        "To meet Priya",
+        "To paint another sign",
+        "To look at the storm"
+       ],
+       "answer": "To get his bike",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Jonah do to help rescue Grant?",
+       "options": [
+        "He holds Tito's ankles",
+        "He calls the police",
+        "He swims to the boathouse",
+        "He throws a rope"
+       ],
+       "answer": "He holds Tito's ankles",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Tito's comment 'Probably a Cliffer', followed by him moving straight away, reveal?",
+       "options": [
+        "He helps even though he still talks about sides",
+        "He refuses to help Highcliff kids",
+        "He wants Jonah to go alone",
+        "He thinks it is a joke"
+       ],
+       "answer": "He helps even though he still talks about sides",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Jonah notice that Grant 'looked younger than me' without his cap?",
+       "options": [
+        "Jonah begins to see Grant as a scared boy rather than a bully",
+        "Grant is actually younger than Jonah",
+        "The cap made Grant look taller",
+        "Jonah is making fun of Grant"
+       ],
+       "answer": "Jonah begins to see Grant as a scared boy rather than a bully",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Grant says his father is 'wrong about a lot of things'?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what Grant has just seen people from the Flats doing.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5: Both Banks",
+     "synopsis": "Kids from both sides clean up the riverbank together, and Grant makes a confession.",
+     "text": "After the storm, the river went back down, but it left everything behind: broken branches, plastic bottles, a shopping trolley, a garden gnome with no nose. The town council put up a notice asking for volunteers to clear the banks on Saturday.\nI went because Cal made me. Tito went because his mum made him. When we got to the east bank, Priya was already there, wearing gloves too big for her and holding a bin bag.\n'Your side's flooded worse,' she said. 'So we came over.' Behind her were maybe fifteen Highcliff kids who had walked the whole ferry road. I didn't know what to do with that information, so I picked up a branch.\nAt first, the two groups worked about ten metres apart, like there was a line painted on the grass. Then the shopping trolley got stuck in the mud and it took six people to pull it out, and after that the line wasn't there any more.\nTito and Priya ended up on the same stretch. I waited for something to go wrong. Instead, Tito found the noseless gnome and held it up and said, 'Draw him. He's been through a lot.' And Priya laughed so hard she had to sit down, and then she actually drew it.\nGrant arrived late. He had a new cap, blue this time. He stood at the edge for a while, holding a rake, not doing anything with it. Then he walked straight over to Tito.\n'It was me,' he said. 'The sign.'\nEveryone near us stopped working.\n'I did it as a joke,' Grant said, and his voice wobbled. 'Me and two others. I thought it'd be funny if people thought the Mudders had done it. I didn't think anyone would get blamed. Then they said your name, and I...' He shrugged, a terrible shrug, like his shoulders weighed too much. 'I should've said something on Sunday.'\nTito looked at him for a long time. I had seen Tito angry plenty of times, so I was ready. But he just said, 'Why are you telling me now?'\n'Because you pulled me out of the river,' Grant said. 'And I hadn't even said thank you.'\nTito picked up the rake that Grant had dropped and handed it back. 'You need to tell the police, not me.'\n'I know. I'm going this afternoon. My mum's coming with me.' He didn't mention his dad.\nWhen he'd gone, Priya let out a breath. 'I didn't think he had that in him,' she said.\n'Neither did I,' I said. Then I thought about chapter one of my notebook, the bit where I said I had everybody figured out, and I felt my face go hot.\nThat evening I wrote a list called People I Was Wrong About. It had two names on it so far. I left plenty of space.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do the kids gather on the riverbank on Saturday?",
+       "options": [
+        "To clear rubbish left by the flood",
+        "To watch the bridge reopen",
+        "To hold a race",
+        "To paint a new sign"
+       ],
+       "answer": "To clear rubbish left by the flood",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why do the Highcliff kids come to the east bank?",
+       "options": [
+        "The Flats side was flooded worse",
+        "Their own side was closed",
+        "They were told to by the police",
+        "They wanted to start a fight"
+       ],
+       "answer": "The Flats side was flooded worse",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what makes the two groups stop working apart?",
+       "options": [
+        "Pulling a stuck shopping trolley out of the mud",
+        "A sudden rainstorm",
+        "A speech by the council",
+        "Lunch being served"
+       ],
+       "answer": "Pulling a stuck shopping trolley out of the mud",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Tito ask Priya to draw?",
+       "options": [
+        "A garden gnome with no nose",
+        "The shopping trolley",
+        "Grant's new cap",
+        "The heron"
+       ],
+       "answer": "A garden gnome with no nose",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Grant confess?",
+       "options": [
+        "He painted the words on the sign",
+        "He broke the bridge",
+        "He stole Tito's bike",
+        "He started the flood rumours"
+       ],
+       "answer": "He painted the words on the sign",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Grant decide to confess to Tito?",
+       "options": [
+        "Tito had pulled him out of the river",
+        "His father ordered him to",
+        "Priya threatened him",
+        "The police had caught him"
+       ],
+       "answer": "Tito had pulled him out of the river",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the detail 'He didn't mention his dad' suggest?",
+       "options": [
+        "Grant's father may not support his decision to confess",
+        "Grant's father is away on holiday",
+        "Grant has forgotten his father",
+        "Grant's father is a police officer"
+       ],
+       "answer": "Grant's father may not support his decision to confess",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Jonah leaves 'plenty of space' on his list of people he was wrong about?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what Jonah is learning about first impressions.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6: What Cal Gave Up",
+     "synopsis": "Jonah argues with his brother and learns something that changes how he sees him.",
+     "text": "You would think that after the storm and the confession I would have learned my lesson about judging people. I hadn't. I still had one big mistake to make, and it was about the person closest to me.\nIt started with something small. Priya invited me to her house on Thursday evening to see her finished drawings of the river. I asked Cal if I could stay until nine.\n'No,' he said. 'Eight. It's a school night next week, you need to get used to it.'\n'It's not a school night now,' I said.\n'Eight, Jonah.'\nSomething in me snapped. Maybe it was the heat, or the whole summer piling up. 'You're not Mum,' I said. 'You're not even here most of the time. You're always at that garage. You don't care what I do, you just like telling me what to do.'\nCal's face didn't change much. He just put down the plate he was drying, very carefully, as if it might break.\n'Go on, then,' he said. 'Eight o'clock.' And he went out to the yard.\nI went to Priya's. Her drawings were brilliant. I hardly saw them.\nI got home at five to eight. Cal was on the back step, where I usually write. Next to him was an envelope, old and creased. He held it out without looking at me.\nInside was a letter offering Calvin Reyes a place on an engineering course, starting two years ago, in a city five hours away.\n'You got in?' I said.\n'I got in.'\n'Why didn't you go?'\nHe looked at the yard, at the bike he had fixed for me, at the washing line. 'Because Mum got the city job the same month. Somebody had to be here. Benny's was hiring.' He shrugged. 'I'm not complaining. I just want you to know I'm not at the garage because I don't care. I'm at the garage because I do.'\nI sat down next to him. For a while neither of us said anything. A moth kept bumping into the kitchen light behind us.\n'You could still go,' I said finally. 'One day.'\n'Maybe,' he said. 'When you can cook something that isn't cereal.'\nI laughed, and it came out wet, because I was also nearly crying. He put his arm round my shoulders for about two seconds, which for Cal is basically a speech.\nThat night I added a third name to my list. Then I crossed out the title, People I Was Wrong About, and wrote a new one above it: People I Didn't Bother to Understand. It was harder to read. I think that meant it was more honest.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where does Priya invite Jonah?",
+       "options": [
+        "To her house to see her drawings",
+        "To the swimming pool",
+        "To the boathouse",
+        "To the library"
+       ],
+       "answer": "To her house to see her drawings",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what time does Cal say Jonah must be home?",
+       "options": [
+        "Eight o'clock",
+        "Nine o'clock",
+        "Seven o'clock",
+        "Ten o'clock"
+       ],
+       "answer": "Eight o'clock",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what is inside the envelope Cal shows Jonah?",
+       "options": [
+        "A letter offering Cal a place on an engineering course",
+        "A letter from Mum",
+        "Money for the summer",
+        "A drawing by Priya"
+       ],
+       "answer": "A letter offering Cal a place on an engineering course",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why did Cal not go on the course?",
+       "options": [
+        "He stayed to look after Jonah when Mum got the city job",
+        "He failed his exams",
+        "He did not want to be an engineer",
+        "Benny would not let him leave"
+       ],
+       "answer": "He stayed to look after Jonah when Mum got the city job",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Cal's careful way of putting down the plate suggest?",
+       "options": [
+        "He is hurt and trying to stay calm",
+        "He is bored",
+        "He thinks the plate is valuable",
+        "He is about to shout"
+       ],
+       "answer": "He is hurt and trying to stay calm",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Jonah say he 'hardly saw' Priya's drawings?",
+       "options": [
+        "He was thinking about the argument with Cal",
+        "The room was too dark",
+        "Priya would not show them",
+        "He was looking at his phone"
+       ],
+       "answer": "He was thinking about the argument with Cal",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Jonah change the title of his list?",
+       "options": [
+        "He realises he never tried to understand people, not just that he misjudged them",
+        "He wants it to sound funnier",
+        "Cal tells him to",
+        "He has run out of space"
+       ],
+       "answer": "He realises he never tried to understand people, not just that he misjudged them",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think Cal shows Jonah the letter instead of just explaining with words?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about the kind of person Cal is and how he usually shows his feelings.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7: Crossing",
+     "synopsis": "The bridge reopens at the end of summer, and Jonah looks back on how much he has changed.",
+     "text": "The Millbrook Bridge reopened on the last Saturday of August. There was a ribbon, a speech that went on too long, and a brass band that only knew three songs. Half the town came, from both sides.\nI stood at the east end with Tito and Cal. Tito had made a cardboard sign that said THE MUDDERS WELCOME YOU, which he insisted was a joke 'but a nice joke'. Priya stood at the west end with her parents. Grant was there too, a little apart from everyone, with his mum. The police had given him and his friends community service: they had spent two weeks sanding and repainting the Highcliff sign. It looked better than it ever had.\nWhen the ribbon was cut, nobody moved for a second. Then a little kid from the Flats ran straight across, and a little kid from Highcliff ran the other way, and they passed each other in the middle without even noticing. Everybody laughed, and after that people just walked.\nPriya and I met in the exact centre, where there's a metal plate with the date the bridge was first built. She handed me a rolled-up drawing tied with string.\n'Open it later,' she said.\nTito came up behind me and nodded at her. 'Hale.'\n'Tito.' She nodded back. 'How's the gnome?'\n'Recovering,' he said, completely serious, and she laughed again.\nI'd like to tell you that the names went away, that nobody ever said Mudder or Cliffer again. That isn't true, and I promised to be a more reliable narrator by the end of this. People still say them. But that summer they started to sound different, more like nicknames for teams than words for enemies. Small changes count.\nThat night I unrolled Priya's drawing on the back step. It was the bridge, finished, with tiny people crossing in both directions. In the middle were two figures, one holding a sketchbook and one holding a notebook. Behind them, a third figure carried a gnome. At the very edge of the page, a tall figure in a blue cap was walking towards them.\nI read back through my notebook from the beginning. The first page said I had everybody figured out. The middle had a list that kept changing its title. The last page was empty.\nI thought about what to write on it for a long time. In the end I wrote: I am still not a reliable judge of people. But I have stopped thinking that's the end of the story. It's where the story starts.\nThen I went inside, where Cal was attempting to teach himself to make pasta from a library book, and I offered to help. It turned out neither of us could cook. We ate cereal, and it was the best dinner of the summer.",
+     "questions": [
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, when does the bridge reopen?",
+       "options": [
+        "On the last Saturday of August",
+        "On the first day of summer",
+        "The day after the storm",
+        "At Christmas"
+       ],
+       "answer": "On the last Saturday of August",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does Tito's cardboard sign say?",
+       "options": [
+        "THE MUDDERS WELCOME YOU",
+        "MUDDERS RULE",
+        "WELCOME TO HIGHCLIFF",
+        "BOTH BANKS"
+       ],
+       "answer": "THE MUDDERS WELCOME YOU",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what community service did Grant and his friends do?",
+       "options": [
+        "They sanded and repainted the Highcliff sign",
+        "They cleaned the library",
+        "They fixed the bridge",
+        "They worked at the garage"
+       ],
+       "answer": "They sanded and repainted the Highcliff sign",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, where exactly do Priya and Jonah meet on the bridge?",
+       "options": [
+        "In the centre, by the metal plate with the date",
+        "At the west end",
+        "Under the bridge",
+        "At the barriers"
+       ],
+       "answer": "In the centre, by the metal plate with the date",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, who is shown at the edge of Priya's drawing?",
+       "options": [
+        "A tall figure in a blue cap",
+        "A heron",
+        "Cal with a spanner",
+        "The librarian"
+       ],
+       "answer": "A tall figure in a blue cap",
+       "accept": [],
+       "hint": "Look back at the part of the chapter where this happens.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, what does the detail of two little kids running past each other suggest?",
+       "options": [
+        "Young children do not care about the divide between the two sides",
+        "The children are lost",
+        "The children are racing for a prize",
+        "The children are frightened of the bridge"
+       ],
+       "answer": "Young children do not care about the divide between the two sides",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "mc",
+       "q": "In the chapter, why does Jonah admit the names Mudder and Cliffer did not disappear?",
+       "options": [
+        "He wants to be an honest narrator rather than give a perfect ending",
+        "He wants to make the reader sad",
+        "He thinks the names are good",
+        "He forgot to check"
+       ],
+       "answer": "He wants to be an honest narrator rather than give a perfect ending",
+       "accept": [],
+       "hint": "Think about what the narrator says and what he leaves unsaid.",
+       "text": "",
+       "errors": []
+      },
+      {
+       "subject": "en_read",
+       "type": "open",
+       "q": "Why do you think eating cereal with Cal is 'the best dinner of the summer' for Jonah?",
+       "options": [],
+       "answer": "",
+       "accept": [],
+       "hint": "Think about what cereal meant in Chapter 1 and what has changed between the brothers.",
+       "text": "",
+       "errors": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }
