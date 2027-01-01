@@ -1512,6 +1512,2575 @@
      "errors": []
     }
    ]
+  },
+  "comp-hl": {
+   "topic": "A2.4 Network security",
+   "questions": [
+    {
+     "id": "rm2ylds1swxm0l",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which type of malware replicates itself across a network without needing a host file or user action?",
+     "options": [
+      "Trojan",
+      "Adware",
+      "Worm",
+      "Spyware"
+     ],
+     "answer": "Worm",
+     "accept": [],
+     "hint": "Think about which one spreads on its own.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jf4ye6mvwaak",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which type of malware disguises itself as legitimate software to trick users into installing it?",
+     "options": [
+      "Trojan",
+      "Rootkit",
+      "Worm",
+      "Ransomware"
+     ],
+     "answer": "Trojan",
+     "accept": [],
+     "hint": "Its name comes from an ancient story about a wooden gift.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r67mknb1vwl3j1",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the name of the attack in which a fake email tries to trick a user into revealing login details.",
+     "options": [],
+     "answer": "phishing",
+     "accept": [],
+     "hint": "It sounds like a word for catching something with bait.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm121dbbe8quj",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which malware encrypts a victim's files and demands payment for the key?",
+     "options": [
+      "Adware",
+      "Worm",
+      "Ransomware",
+      "Keylogger"
+     ],
+     "answer": "Ransomware",
+     "accept": [],
+     "hint": "The name refers to a payment demanded for release.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vcc41rawz524",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In symmetric encryption, how many keys are used to encrypt and decrypt a message?",
+     "options": [
+      "A key per packet",
+      "One shared key",
+      "Two different keys",
+      "No key"
+     ],
+     "answer": "One shared key",
+     "accept": [],
+     "hint": "Both sender and receiver hold the same secret.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6wh4maa2wo8d",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In asymmetric encryption, which key is used to encrypt a message that only the recipient can read?",
+     "options": [
+      "The recipient's public key",
+      "A session password",
+      "The sender's private key",
+      "The recipient's private key"
+     ],
+     "answer": "The recipient's public key",
+     "accept": [],
+     "hint": "Anyone may use this key, but only its owner can undo it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k1ms953lwoi",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the name of the key in a key pair that must be kept secret by its owner.",
+     "options": [],
+     "answer": "private key",
+     "accept": [
+      "private"
+     ],
+     "hint": "It is the opposite of the key that is shared openly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv1744eydfskg",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of a digital certificate?",
+     "options": [
+      "To store a user's password",
+      "To compress data before sending",
+      "To block incoming traffic",
+      "To bind a public key to a verified identity"
+     ],
+     "answer": "To bind a public key to a verified identity",
+     "accept": [],
+     "hint": "It lets a browser trust who it is talking to.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qc8ep69earq2",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which organisation issues and signs digital certificates?",
+     "options": [
+      "Domain name server",
+      "Certificate authority",
+      "Internet service provider",
+      "Network interface card"
+     ],
+     "answer": "Certificate authority",
+     "accept": [],
+     "hint": "Its name describes its role of granting trust.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw8wuch15xiely",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A firewall that examines each packet's source address, destination address and port against a set of rules is using:",
+     "options": [
+      "Authentication",
+      "Packet filtering",
+      "Encryption",
+      "Load balancing"
+     ],
+     "answer": "Packet filtering",
+     "accept": [],
+     "hint": "It checks packets one at a time against rules.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmev0al3q2uy",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the security process that confirms a user is who they claim to be.",
+     "options": [],
+     "answer": "authentication",
+     "accept": [
+      "user authentication"
+     ],
+     "hint": "It comes before deciding what the user may access.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s1wu6v81rsek",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is an example of two-factor authentication?",
+     "options": [
+      "A long password with symbols",
+      "A username and a password",
+      "A password plus a code sent to a phone",
+      "Two different passwords"
+     ],
+     "answer": "A password plus a code sent to a phone",
+     "accept": [],
+     "hint": "The two factors must be of different kinds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1c2ks5bqrwcfh",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Access control that gives each user only the permissions needed for their job follows the principle of:",
+     "options": [
+      "Redundancy",
+      "Least privilege",
+      "Open access",
+      "Full disclosure"
+     ],
+     "answer": "Least privilege",
+     "accept": [],
+     "hint": "Give the minimum needed, nothing more.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgtw3531qc3i4",
+     "subject": "comp",
+     "type": "mc",
+     "q": "When a sender signs a message digitally, which key do they use to create the signature?",
+     "options": [
+      "The sender's private key",
+      "The sender's public key",
+      "A shared symmetric key",
+      "The recipient's public key"
+     ],
+     "answer": "The sender's private key",
+     "accept": [],
+     "hint": "Only the sender should be able to create it, but anyone can check it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ij6pw593zy91",
+     "subject": "comp",
+     "type": "open",
+     "q": "Evaluate the use of asymmetric encryption to exchange a symmetric session key, rather than using asymmetric encryption for all data.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare speed and the problem of sharing a secret key safely.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjyxxt01r7ykep",
+     "subject": "comp",
+     "type": "open",
+     "q": "Discuss the trade-off between strong access control and usability for staff in an organisation's network.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about security benefits and the cost of slowing people down.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "comp-sl": {
+   "topic": "A2.4 Network security",
+   "questions": [
+    {
+     "id": "rae8qad1lvid70",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which type of malware replicates itself across a network without needing a host file or user action?",
+     "options": [
+      "Trojan",
+      "Adware",
+      "Worm",
+      "Spyware"
+     ],
+     "answer": "Worm",
+     "accept": [],
+     "hint": "Think about which one spreads on its own.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1denqhr17vr84d",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which type of malware disguises itself as legitimate software to trick users into installing it?",
+     "options": [
+      "Trojan",
+      "Rootkit",
+      "Worm",
+      "Ransomware"
+     ],
+     "answer": "Trojan",
+     "accept": [],
+     "hint": "Its name comes from an ancient story about a wooden gift.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpkp0go1jsp3z2",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the name of the attack in which a fake email tries to trick a user into revealing login details.",
+     "options": [],
+     "answer": "phishing",
+     "accept": [],
+     "hint": "It sounds like a word for catching something with bait.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1giqt2igroebm",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which malware encrypts a victim's files and demands payment for the key?",
+     "options": [
+      "Adware",
+      "Worm",
+      "Ransomware",
+      "Keylogger"
+     ],
+     "answer": "Ransomware",
+     "accept": [],
+     "hint": "The name refers to a payment demanded for release.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1alyow41wcq2l7",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In symmetric encryption, how many keys are used to encrypt and decrypt a message?",
+     "options": [
+      "A key per packet",
+      "One shared key",
+      "Two different keys",
+      "No key"
+     ],
+     "answer": "One shared key",
+     "accept": [],
+     "hint": "Both sender and receiver hold the same secret.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9hvr3j1ttmjvc",
+     "subject": "comp",
+     "type": "mc",
+     "q": "In asymmetric encryption, which key is used to encrypt a message that only the recipient can read?",
+     "options": [
+      "The recipient's public key",
+      "A session password",
+      "The sender's private key",
+      "The recipient's private key"
+     ],
+     "answer": "The recipient's public key",
+     "accept": [],
+     "hint": "Anyone may use this key, but only its owner can undo it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1m4apm058bbrv",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the name of the key in a key pair that must be kept secret by its owner.",
+     "options": [],
+     "answer": "private key",
+     "accept": [
+      "private"
+     ],
+     "hint": "It is the opposite of the key that is shared openly.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r164u6upqyjnwf",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main purpose of a digital certificate?",
+     "options": [
+      "To store a user's password",
+      "To compress data before sending",
+      "To block incoming traffic",
+      "To bind a public key to a verified identity"
+     ],
+     "answer": "To bind a public key to a verified identity",
+     "accept": [],
+     "hint": "It lets a browser trust who it is talking to.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rboaion8u0bx3",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which organisation issues and signs digital certificates?",
+     "options": [
+      "Domain name server",
+      "Certificate authority",
+      "Internet service provider",
+      "Network interface card"
+     ],
+     "answer": "Certificate authority",
+     "accept": [],
+     "hint": "Its name describes its role of granting trust.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvbfcg8bquofb",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A firewall that examines each packet's source address, destination address and port against a set of rules is using:",
+     "options": [
+      "Authentication",
+      "Packet filtering",
+      "Encryption",
+      "Load balancing"
+     ],
+     "answer": "Packet filtering",
+     "accept": [],
+     "hint": "It checks packets one at a time against rules.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r180v1ix1d8uxuh",
+     "subject": "comp",
+     "type": "short",
+     "q": "State the security process that confirms a user is who they claim to be.",
+     "options": [],
+     "answer": "authentication",
+     "accept": [
+      "user authentication"
+     ],
+     "hint": "It comes before deciding what the user may access.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6woo3w1x22t97",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is an example of two-factor authentication?",
+     "options": [
+      "A long password with symbols",
+      "A username and a password",
+      "A password plus a code sent to a phone",
+      "Two different passwords"
+     ],
+     "answer": "A password plus a code sent to a phone",
+     "accept": [],
+     "hint": "The two factors must be of different kinds.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk3edbmk2cfig",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Access control that gives each user only the permissions needed for their job follows the principle of:",
+     "options": [
+      "Redundancy",
+      "Least privilege",
+      "Open access",
+      "Full disclosure"
+     ],
+     "answer": "Least privilege",
+     "accept": [],
+     "hint": "Give the minimum needed, nothing more.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bjeck16o627t",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain why a website using HTTPS helps protect a user who is entering payment details.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what happens to the data in transit and how the site's identity is checked.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcotnqvtdsq8m",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe two features of a phishing email that a user could look for to identify it as suspicious.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the sender, the links and the tone of the message.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n7kgdk6wopad",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain how a firewall and user authentication work together to protect a school network.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "One controls traffic at the boundary; the other controls who logs in.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-hl": {
+   "topic": "Long-run aggregate supply — HL: the Keynesian model in depth",
+   "questions": [
+    {
+     "id": "rcepk2619cr1nq",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the new classical model, the long-run aggregate supply (LRAS) curve is:",
+     "options": [
+      "Vertical at potential output",
+      "Horizontal at all output levels",
+      "Downward sloping",
+      "Upward sloping throughout"
+     ],
+     "answer": "Vertical at potential output",
+     "accept": [],
+     "hint": "In the long run, output does not depend on the price level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv6halx1e8hne1",
+     "subject": "econ",
+     "type": "short",
+     "q": "State the term for the level of real output an economy produces when all resources are fully employed.",
+     "options": [],
+     "answer": "potential output",
+     "accept": [
+      "full-employment output",
+      "full employment output",
+      "potential GDP"
+     ],
+     "hint": "It is also called full-employment output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr99newpsp5vf",
+     "subject": "econ",
+     "type": "mc",
+     "q": "On a new classical diagram, an increase in aggregate demand in the long run leads to:",
+     "options": [
+      "Lower price level and higher output",
+      "No change in either",
+      "Higher real output and a stable price level",
+      "A higher price level with no change in real output"
+     ],
+     "answer": "A higher price level with no change in real output",
+     "accept": [],
+     "hint": "Output stays on the vertical LRAS.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yxl2v164p73x",
+     "subject": "econ",
+     "type": "mc",
+     "q": "The Keynesian AS curve has a horizontal section because:",
+     "options": [
+      "There is spare capacity in the economy",
+      "Wages always rise immediately",
+      "The economy is at full employment",
+      "Prices are perfectly flexible"
+     ],
+     "answer": "There is spare capacity in the economy",
+     "accept": [],
+     "hint": "Think about what happens during a deep recession.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5qgp271vaubun",
+     "subject": "econ",
+     "type": "mc",
+     "q": "On the Keynesian AS curve, the vertical section represents:",
+     "options": [
+      "Deflation",
+      "Spare capacity",
+      "Full-employment output",
+      "A deep recession"
+     ],
+     "answer": "Full-employment output",
+     "accept": [],
+     "hint": "Output cannot rise further once all resources are used.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14eb1jxx6ywhd",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following would shift the LRAS curve to the right?",
+     "options": [
+      "An increase in consumer spending",
+      "An improvement in the education system",
+      "A fall in government spending",
+      "A rise in interest rates"
+     ],
+     "answer": "An improvement in the education system",
+     "accept": [],
+     "hint": "LRAS depends on the quantity and quality of factors of production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6fb8ecw05kei",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following would shift the LRAS curve to the left?",
+     "options": [
+      "A cut in income tax",
+      "Lower interest rates",
+      "Higher exports",
+      "A natural disaster destroying infrastructure"
+     ],
+     "answer": "A natural disaster destroying infrastructure",
+     "accept": [],
+     "hint": "Think about what reduces productive capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16wy53j1rm3eh9",
+     "subject": "econ",
+     "type": "short",
+     "q": "State the term used by Keynesians for unused resources in an economy during a recession.",
+     "options": [],
+     "answer": "spare capacity",
+     "accept": [
+      "unused capacity",
+      "excess capacity"
+     ],
+     "hint": "It is the opposite of working at full capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ex41d0cxuhkr",
+     "subject": "econ",
+     "type": "mc",
+     "q": "According to new classical economists, in the long run the economy will:",
+     "options": [
+      "Always experience inflation",
+      "Stay in recession without government help",
+      "Return to full employment on its own",
+      "Have no unemployment at all"
+     ],
+     "answer": "Return to full employment on its own",
+     "accept": [],
+     "hint": "They believe wages and prices are flexible.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2k13y4mt7df5",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Keynesian economists argue that an economy can remain in a recessionary gap because:",
+     "options": [
+      "Wages are 'sticky' downwards",
+      "Prices fall quickly",
+      "Aggregate demand cannot fall",
+      "Resources are always fully used"
+     ],
+     "answer": "Wages are 'sticky' downwards",
+     "accept": [],
+     "hint": "Workers resist pay cuts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqfadil69m2ki",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If aggregate demand rises while the economy is on the horizontal section of the Keynesian AS curve, the result is:",
+     "options": [
+      "Lower price level",
+      "Lower real output",
+      "Higher price level only",
+      "Higher real output with a constant price level"
+     ],
+     "answer": "Higher real output with a constant price level",
+     "accept": [],
+     "hint": "There is plenty of spare capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1p1tt331snyuba",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a supply-side factor that increases potential output?",
+     "options": [
+      "A fall in the exchange rate",
+      "Improvements in technology",
+      "A rise in household saving",
+      "Higher import prices"
+     ],
+     "answer": "Improvements in technology",
+     "accept": [],
+     "hint": "It raises productivity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz2t9qqp9olwt",
+     "subject": "econ",
+     "type": "mc",
+     "q": "The 'ratchet effect' in the Keynesian model refers to the idea that:",
+     "options": [
+      "Output always rises with demand",
+      "LRAS shifts automatically",
+      "The price level does not fall easily when aggregate demand decreases",
+      "Wages rise when unemployment rises"
+     ],
+     "answer": "The price level does not fall easily when aggregate demand decreases",
+     "accept": [],
+     "hint": "Prices and wages move up more easily than down.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwvtbxnfwramx",
+     "subject": "econ",
+     "type": "mc",
+     "q": "On the intermediate (upward-sloping) section of the Keynesian AS curve, an increase in AD leads to:",
+     "options": [
+      "No change",
+      "Higher price level only",
+      "Higher output only",
+      "Higher real output and a higher price level"
+     ],
+     "answer": "Higher real output and a higher price level",
+     "accept": [],
+     "hint": "Some resources become scarce while others are still unused.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xmbqzx1bukbdx",
+     "subject": "econ",
+     "type": "open",
+     "q": "Analyse, using a Keynesian AS diagram, the effects of a fall in aggregate demand when the economy is at full employment.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the ratchet effect and sticky prices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8s4ihdwerkpy",
+     "subject": "econ",
+     "type": "open",
+     "q": "Evaluate the view that an economy will always return to potential output without government intervention.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare new classical and Keynesian arguments, and think about time.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ-sl": {
+   "topic": "Long-run aggregate supply: new classical and Keynesian views",
+   "questions": [
+    {
+     "id": "rr2edcn1712gy7",
+     "subject": "econ",
+     "type": "mc",
+     "q": "In the new classical model, the long-run aggregate supply (LRAS) curve is:",
+     "options": [
+      "Vertical at potential output",
+      "Horizontal at all output levels",
+      "Downward sloping",
+      "Upward sloping throughout"
+     ],
+     "answer": "Vertical at potential output",
+     "accept": [],
+     "hint": "In the long run, output does not depend on the price level.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcmg49e9knwkm",
+     "subject": "econ",
+     "type": "short",
+     "q": "State the term for the level of real output an economy produces when all resources are fully employed.",
+     "options": [],
+     "answer": "potential output",
+     "accept": [
+      "full-employment output",
+      "full employment output",
+      "potential GDP"
+     ],
+     "hint": "It is also called full-employment output.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1f45mk310xih84",
+     "subject": "econ",
+     "type": "mc",
+     "q": "On a new classical diagram, an increase in aggregate demand in the long run leads to:",
+     "options": [
+      "Lower price level and higher output",
+      "No change in either",
+      "Higher real output and a stable price level",
+      "A higher price level with no change in real output"
+     ],
+     "answer": "A higher price level with no change in real output",
+     "accept": [],
+     "hint": "Output stays on the vertical LRAS.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ratyz7y1tdk5x8",
+     "subject": "econ",
+     "type": "mc",
+     "q": "The Keynesian AS curve has a horizontal section because:",
+     "options": [
+      "There is spare capacity in the economy",
+      "Wages always rise immediately",
+      "The economy is at full employment",
+      "Prices are perfectly flexible"
+     ],
+     "answer": "There is spare capacity in the economy",
+     "accept": [],
+     "hint": "Think about what happens during a deep recession.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgyxons179d1v4",
+     "subject": "econ",
+     "type": "mc",
+     "q": "On the Keynesian AS curve, the vertical section represents:",
+     "options": [
+      "Deflation",
+      "Spare capacity",
+      "Full-employment output",
+      "A deep recession"
+     ],
+     "answer": "Full-employment output",
+     "accept": [],
+     "hint": "Output cannot rise further once all resources are used.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rollnhmsyksb6",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following would shift the LRAS curve to the right?",
+     "options": [
+      "An increase in consumer spending",
+      "An improvement in the education system",
+      "A fall in government spending",
+      "A rise in interest rates"
+     ],
+     "answer": "An improvement in the education system",
+     "accept": [],
+     "hint": "LRAS depends on the quantity and quality of factors of production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17kkvq11krk8ir",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of the following would shift the LRAS curve to the left?",
+     "options": [
+      "A cut in income tax",
+      "Lower interest rates",
+      "Higher exports",
+      "A natural disaster destroying infrastructure"
+     ],
+     "answer": "A natural disaster destroying infrastructure",
+     "accept": [],
+     "hint": "Think about what reduces productive capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11muwukecg27u",
+     "subject": "econ",
+     "type": "short",
+     "q": "State the term used by Keynesians for unused resources in an economy during a recession.",
+     "options": [],
+     "answer": "spare capacity",
+     "accept": [
+      "unused capacity",
+      "excess capacity"
+     ],
+     "hint": "It is the opposite of working at full capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18a4ard18kenzq",
+     "subject": "econ",
+     "type": "mc",
+     "q": "According to new classical economists, in the long run the economy will:",
+     "options": [
+      "Always experience inflation",
+      "Stay in recession without government help",
+      "Return to full employment on its own",
+      "Have no unemployment at all"
+     ],
+     "answer": "Return to full employment on its own",
+     "accept": [],
+     "hint": "They believe wages and prices are flexible.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6pwu9h142zp0k",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Keynesian economists argue that an economy can remain in a recessionary gap because:",
+     "options": [
+      "Wages are 'sticky' downwards",
+      "Prices fall quickly",
+      "Aggregate demand cannot fall",
+      "Resources are always fully used"
+     ],
+     "answer": "Wages are 'sticky' downwards",
+     "accept": [],
+     "hint": "Workers resist pay cuts.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r112ityc1lnwo13",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If aggregate demand rises while the economy is on the horizontal section of the Keynesian AS curve, the result is:",
+     "options": [
+      "Lower price level",
+      "Lower real output",
+      "Higher price level only",
+      "Higher real output with a constant price level"
+     ],
+     "answer": "Higher real output with a constant price level",
+     "accept": [],
+     "hint": "There is plenty of spare capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdmuyb211wxwfv",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is a supply-side factor that increases potential output?",
+     "options": [
+      "A fall in the exchange rate",
+      "Improvements in technology",
+      "A rise in household saving",
+      "Higher import prices"
+     ],
+     "answer": "Improvements in technology",
+     "accept": [],
+     "hint": "It raises productivity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tplvki1wuz3gb",
+     "subject": "econ",
+     "type": "short",
+     "q": "Name the term for unemployment that exists even at full-employment output in the new classical model.",
+     "options": [],
+     "answer": "natural rate of unemployment",
+     "accept": [
+      "natural rate",
+      "NRU"
+     ],
+     "hint": "It includes structural and frictional unemployment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5glzhrhsei2s",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain, using the Keynesian AS curve, why an increase in aggregate demand may cause inflation only when the economy is close to full employment.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about bottlenecks as the economy approaches capacity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rptshuu32ed5u",
+     "subject": "econ",
+     "type": "open",
+     "q": "Distinguish between the new classical and Keynesian views on whether government should intervene in a recession.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider self-correction versus sticky wages.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ribo8ixhw8f49",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain how an increase in net investment can shift the LRAS curve.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Investment adds to the capital stock.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-hl": {
+   "topic": "Paper 2 skills: building a comparative thesis",
+   "questions": [
+    {
+     "id": "rmo9gz21lnjmhv",
+     "subject": "en",
+     "type": "mc",
+     "q": "In Paper 2, what must a comparative thesis do?",
+     "options": [
+      "List the literary devices in one work",
+      "Make an arguable claim about both works in relation to the question",
+      "Give the author's biography",
+      "Summarise the plot of each work"
+     ],
+     "answer": "Make an arguable claim about both works in relation to the question",
+     "accept": [],
+     "hint": "It answers the question and links the two works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjbnzj51g2day8",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the strongest comparative thesis?",
+     "options": [
+      "The first novel is longer than the second.",
+      "I will compare two novels in this essay.",
+      "Both novels are about isolation.",
+      "Both novels present isolation as self-inflicted, but one treats it as tragic while the other frames it as a path to freedom."
+     ],
+     "answer": "Both novels present isolation as self-inflicted, but one treats it as tragic while the other frames it as a path to freedom.",
+     "accept": [],
+     "hint": "Look for a claim that shows both similarity and difference.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjl39jk1rx8bd5",
+     "subject": "en",
+     "type": "short",
+     "q": "State the term for an essay structure that discusses one work fully and then the other.",
+     "options": [],
+     "answer": "block structure",
+     "accept": [
+      "block method",
+      "subject-by-subject"
+     ],
+     "hint": "It treats each text in a separate 'block'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ws83nq1yi2akj",
+     "subject": "en",
+     "type": "mc",
+     "q": "A point-by-point (integrated) structure means:",
+     "options": [
+      "Each paragraph discusses only one work",
+      "The conclusion introduces the second work",
+      "Each paragraph discusses both works around one idea",
+      "Quotations are placed at the end"
+     ],
+     "answer": "Each paragraph discusses both works around one idea",
+     "accept": [],
+     "hint": "Both texts appear in the same paragraph.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfozqpo1sv2i11",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which connective signals a contrast between two works?",
+     "options": [
+      "Similarly",
+      "Whereas",
+      "Furthermore",
+      "In addition"
+     ],
+     "answer": "Whereas",
+     "accept": [],
+     "hint": "It introduces a difference.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rfk37r5f6hpv",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which connective signals a similarity between two works?",
+     "options": [
+      "Nevertheless",
+      "Conversely",
+      "Likewise",
+      "However"
+     ],
+     "answer": "Likewise",
+     "accept": [],
+     "hint": "It shows the works do the same thing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qpnzv55h1vch",
+     "subject": "en",
+     "type": "mc",
+     "q": "What should the topic sentence of a comparative body paragraph do?",
+     "options": [
+      "Introduce a new thesis",
+      "State a comparative point that supports the thesis",
+      "Retell the ending",
+      "Quote a long passage"
+     ],
+     "answer": "State a comparative point that supports the thesis",
+     "accept": [],
+     "hint": "It links the paragraph back to your argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vrt00g1qjdnjz",
+     "subject": "en",
+     "type": "mc",
+     "q": "When working with a past Paper 2 question, the first step should be to:",
+     "options": [
+      "Write the conclusion",
+      "Identify the key terms of the question",
+      "Choose the longest quotations",
+      "Copy your class notes"
+     ],
+     "answer": "Identify the key terms of the question",
+     "accept": [],
+     "hint": "Understand exactly what is being asked.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r24d64brg8gk3",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why is a purely descriptive comparison weak in Paper 2?",
+     "options": [
+      "It mentions form",
+      "It is too short",
+      "It does not build an argument",
+      "It uses quotations"
+     ],
+     "answer": "It does not build an argument",
+     "accept": [],
+     "hint": "Examiners reward analysis and argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18ot2jv1715whv",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is a feature of a well-developed comparative paragraph?",
+     "options": [
+      "A list of quotations without comment",
+      "Only background information",
+      "Evidence from both works with analysis of their effects",
+      "A personal anecdote"
+     ],
+     "answer": "Evidence from both works with analysis of their effects",
+     "accept": [],
+     "hint": "Evidence needs to be explained.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1udgnwlect5yt",
+     "subject": "en",
+     "type": "short",
+     "q": "State the word for the central claim of an essay that the whole argument supports.",
+     "options": [],
+     "answer": "thesis",
+     "accept": [
+      "thesis statement"
+     ],
+     "hint": "It usually appears in the introduction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jieby516qod9m",
+     "subject": "en",
+     "type": "mc",
+     "q": "A comparative thesis that says 'Both authors use symbolism' is weak mainly because it is:",
+     "options": [
+      "Too analytical",
+      "Too personal",
+      "Too long",
+      "Too general and not arguable"
+     ],
+     "answer": "Too general and not arguable",
+     "accept": [],
+     "hint": "Could anyone disagree with it?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfoopzi17qhdye",
+     "subject": "en",
+     "type": "open",
+     "q": "Rewrite this weak thesis to make it comparative and arguable: 'Both texts are about families.'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Say how each text presents families and why that matters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk9yy8d1veker5",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain why it is important to refer to the question in each paragraph of a Paper 2 essay.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about focus and relevance to the argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13iq0m31v7oc4k",
+     "subject": "en",
+     "type": "mc",
+     "q": "In Paper 2, how does the HL assessment differ from SL?",
+     "options": [
+      "It does not differ: both write a comparative essay on two works",
+      "SL does not compare works",
+      "HL writes no essay",
+      "HL writes about three works"
+     ],
+     "answer": "It does not differ: both write a comparative essay on two works",
+     "accept": [],
+     "hint": "Paper 2 is the same task for HL and SL.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rewgos21iuspbt",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain how a nuanced thesis can acknowledge both similarities and differences while still taking a clear position.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about words like 'while' or 'although'.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en-sl": {
+   "topic": "Paper 2 skills: building a comparative thesis",
+   "questions": [
+    {
+     "id": "r6qsuahpbo2hs",
+     "subject": "en",
+     "type": "mc",
+     "q": "In Paper 2, what must a comparative thesis do?",
+     "options": [
+      "List the literary devices in one work",
+      "Make an arguable claim about both works in relation to the question",
+      "Give the author's biography",
+      "Summarise the plot of each work"
+     ],
+     "answer": "Make an arguable claim about both works in relation to the question",
+     "accept": [],
+     "hint": "It answers the question and links the two works.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbxapws16m4t21",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the strongest comparative thesis?",
+     "options": [
+      "The first novel is longer than the second.",
+      "I will compare two novels in this essay.",
+      "Both novels are about isolation.",
+      "Both novels present isolation as self-inflicted, but one treats it as tragic while the other frames it as a path to freedom."
+     ],
+     "answer": "Both novels present isolation as self-inflicted, but one treats it as tragic while the other frames it as a path to freedom.",
+     "accept": [],
+     "hint": "Look for a claim that shows both similarity and difference.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdkh2ifq0quze",
+     "subject": "en",
+     "type": "short",
+     "q": "State the term for an essay structure that discusses one work fully and then the other.",
+     "options": [],
+     "answer": "block structure",
+     "accept": [
+      "block method",
+      "subject-by-subject"
+     ],
+     "hint": "It treats each text in a separate 'block'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12cc36d7jl9j8",
+     "subject": "en",
+     "type": "mc",
+     "q": "A point-by-point (integrated) structure means:",
+     "options": [
+      "Each paragraph discusses only one work",
+      "The conclusion introduces the second work",
+      "Each paragraph discusses both works around one idea",
+      "Quotations are placed at the end"
+     ],
+     "answer": "Each paragraph discusses both works around one idea",
+     "accept": [],
+     "hint": "Both texts appear in the same paragraph.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz0du5b2s096m",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which connective signals a contrast between two works?",
+     "options": [
+      "Similarly",
+      "Whereas",
+      "Furthermore",
+      "In addition"
+     ],
+     "answer": "Whereas",
+     "accept": [],
+     "hint": "It introduces a difference.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gdwk861i46zpi",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which connective signals a similarity between two works?",
+     "options": [
+      "Nevertheless",
+      "Conversely",
+      "Likewise",
+      "However"
+     ],
+     "answer": "Likewise",
+     "accept": [],
+     "hint": "It shows the works do the same thing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gk351c1l8izns",
+     "subject": "en",
+     "type": "mc",
+     "q": "What should the topic sentence of a comparative body paragraph do?",
+     "options": [
+      "Introduce a new thesis",
+      "State a comparative point that supports the thesis",
+      "Retell the ending",
+      "Quote a long passage"
+     ],
+     "answer": "State a comparative point that supports the thesis",
+     "accept": [],
+     "hint": "It links the paragraph back to your argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1men5n1qbnavk",
+     "subject": "en",
+     "type": "mc",
+     "q": "When working with a past Paper 2 question, the first step should be to:",
+     "options": [
+      "Write the conclusion",
+      "Identify the key terms of the question",
+      "Choose the longest quotations",
+      "Copy your class notes"
+     ],
+     "answer": "Identify the key terms of the question",
+     "accept": [],
+     "hint": "Understand exactly what is being asked.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18vgar21iclbjy",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why is a purely descriptive comparison weak in Paper 2?",
+     "options": [
+      "It mentions form",
+      "It is too short",
+      "It does not build an argument",
+      "It uses quotations"
+     ],
+     "answer": "It does not build an argument",
+     "accept": [],
+     "hint": "Examiners reward analysis and argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ewj721dui2iu",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is a feature of a well-developed comparative paragraph?",
+     "options": [
+      "A list of quotations without comment",
+      "Only background information",
+      "Evidence from both works with analysis of their effects",
+      "A personal anecdote"
+     ],
+     "answer": "Evidence from both works with analysis of their effects",
+     "accept": [],
+     "hint": "Evidence needs to be explained.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a24fzigsbaiy",
+     "subject": "en",
+     "type": "short",
+     "q": "State the word for the central claim of an essay that the whole argument supports.",
+     "options": [],
+     "answer": "thesis",
+     "accept": [
+      "thesis statement"
+     ],
+     "hint": "It usually appears in the introduction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2njw222zu9kp",
+     "subject": "en",
+     "type": "mc",
+     "q": "A comparative thesis that says 'Both authors use symbolism' is weak mainly because it is:",
+     "options": [
+      "Too analytical",
+      "Too personal",
+      "Too long",
+      "Too general and not arguable"
+     ],
+     "answer": "Too general and not arguable",
+     "accept": [],
+     "hint": "Could anyone disagree with it?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15osqfj1e0sayb",
+     "subject": "en",
+     "type": "open",
+     "q": "Rewrite this weak thesis to make it comparative and arguable: 'Both texts are about families.'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Say how each text presents families and why that matters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9p05n0jzuwrc",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain why it is important to refer to the question in each paragraph of a Paper 2 essay.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about focus and relevance to the argument.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15a3vhd2qqeow",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain the advantage of an integrated (point-by-point) structure over a block structure in Paper 2.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider how clearly the comparison is kept visible.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ezogkq1gu62gh",
+     "subject": "en",
+     "type": "open",
+     "q": "Write a topic sentence comparing how two works you have studied use setting to create mood.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name a similarity or difference and link it to effect.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-hl": {
+   "topic": "Individual oral rehearsal and feedback",
+   "questions": [
+    {
+     "id": "r136uj7514tbs2k",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How long is the individual oral in IB Literature, including the teacher's questions?",
+     "options": [
+      "1 hour",
+      "30 minutes",
+      "15 minutes",
+      "5 minutes"
+     ],
+     "answer": "15 minutes",
+     "accept": [],
+     "hint": "10 minutes of speaking and 5 of questions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ex2pcv1a9pvof",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "The individual oral focuses on:",
+     "options": [
+      "Grammar and vocabulary",
+      "A global issue explored through two works",
+      "An author's biography",
+      "A summary of one novel"
+     ],
+     "answer": "A global issue explored through two works",
+     "accept": [],
+     "hint": "It links literature to a wider issue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rt0nu541yrwgpj",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "State the term for the broad issue that links the two works in the individual oral.",
+     "options": [],
+     "answer": "global issue",
+     "accept": [
+      "a global issue"
+     ],
+     "hint": "It is significant on a wide scale and appears in everyday life.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpslbp91wgfvxc",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How many extracts are used in the individual oral?",
+     "options": [
+      "None",
+      "One",
+      "Two, one from each work",
+      "Four"
+     ],
+     "answer": "Two, one from each work",
+     "accept": [],
+     "hint": "One from a work in translation and one originally in English.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn4076n8intc8",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is the recommended length of each extract?",
+     "options": [
+      "About 200 lines",
+      "A whole chapter",
+      "About 40 lines",
+      "About 5 lines"
+     ],
+     "answer": "About 40 lines",
+     "accept": [],
+     "hint": "Long enough to analyse, short enough to focus.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11jbhn01lezju3",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why is rehearsing the oral aloud useful?",
+     "options": [
+      "It helps check timing and fluency",
+      "It replaces analysis",
+      "It lets you read a script",
+      "It makes notes unnecessary"
+     ],
+     "answer": "It helps check timing and fluency",
+     "accept": [],
+     "hint": "Think about the 10-minute limit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9pgqc717n8ytw",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is allowed during the oral?",
+     "options": [
+      "A brief outline of up to 10 bullet points",
+      "A classmate's help",
+      "A laptop with notes",
+      "A full written script"
+     ],
+     "answer": "A brief outline of up to 10 bullet points",
+     "accept": [],
+     "hint": "Only a short outline is permitted.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h9iy271b9d026",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "When self-assessing with the criteria, which criterion looks at how well you analyse the authors' choices?",
+     "options": [
+      "Language",
+      "Knowledge only",
+      "Organisation",
+      "Analysis and evaluation"
+     ],
+     "answer": "Analysis and evaluation",
+     "accept": [],
+     "hint": "It is about how meaning is created.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1klh8oc1ys288a",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "State the criterion that rewards clear, accurate and appropriate use of language in the oral.",
+     "options": [],
+     "answer": "Language",
+     "accept": [
+      "criterion D"
+     ],
+     "hint": "It is about how you speak, not what you say.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4ridke15jpa1z",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Good feedback after a rehearsal should be:",
+     "options": [
+      "Specific and linked to the criteria",
+      "About the extracts' length",
+      "Only about pronunciation",
+      "A single mark with no comment"
+     ],
+     "answer": "Specific and linked to the criteria",
+     "accept": [],
+     "hint": "It should point to what to improve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru51oc9rsmsdq",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "To refine analysis, a student should move from:",
+     "options": [
+      "Analysis to summary",
+      "Describing what happens to explaining how and why techniques create meaning",
+      "The global issue to biography",
+      "Quotes to plot"
+     ],
+     "answer": "Describing what happens to explaining how and why techniques create meaning",
+     "accept": [],
+     "hint": "Think 'how' and 'why', not just 'what'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw3ith5eso7yv",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How should the oral be balanced between the two works?",
+     "options": [
+      "Almost all on one work",
+      "Only the global issue",
+      "Roughly equal time on each",
+      "Only the extracts, not the wider works"
+     ],
+     "answer": "Roughly equal time on each",
+     "accept": [],
+     "hint": "Both works matter equally.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxzrlk8wgr3cd",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain why it is important to connect each extract to the wider work it comes from.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how the extract fits the whole text's treatment of the issue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cx773517r81wu",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Describe one strategy for staying within the time limit during the oral.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about practising and planning sections.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1v6uypg1190cwi",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "In the individual oral, what are students expected to consider besides the extracts?",
+     "options": [
+      "The works as a whole",
+      "Other students' orals",
+      "Film adaptations",
+      "Only the first page"
+     ],
+     "answer": "The works as a whole",
+     "accept": [],
+     "hint": "The extracts are a starting point.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r166j0ck11sb2wq",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain why an examiner rewards analysis of authorial choices more than personal opinion in the oral.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what the criteria measure.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit-sl": {
+   "topic": "Individual oral rehearsal and feedback",
+   "questions": [
+    {
+     "id": "r1pl9vpo1nqvos5",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How long is the individual oral in IB Literature, including the teacher's questions?",
+     "options": [
+      "1 hour",
+      "30 minutes",
+      "15 minutes",
+      "5 minutes"
+     ],
+     "answer": "15 minutes",
+     "accept": [],
+     "hint": "10 minutes of speaking and 5 of questions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruulsm2vv352e",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "The individual oral focuses on:",
+     "options": [
+      "Grammar and vocabulary",
+      "A global issue explored through two works",
+      "An author's biography",
+      "A summary of one novel"
+     ],
+     "answer": "A global issue explored through two works",
+     "accept": [],
+     "hint": "It links literature to a wider issue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1oe5gcls6jn2q",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "State the term for the broad issue that links the two works in the individual oral.",
+     "options": [],
+     "answer": "global issue",
+     "accept": [
+      "a global issue"
+     ],
+     "hint": "It is significant on a wide scale and appears in everyday life.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmwc05awykv3",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How many extracts are used in the individual oral?",
+     "options": [
+      "None",
+      "One",
+      "Two, one from each work",
+      "Four"
+     ],
+     "answer": "Two, one from each work",
+     "accept": [],
+     "hint": "One from a work in translation and one originally in English.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ivulvc1fvxkzn",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is the recommended length of each extract?",
+     "options": [
+      "About 200 lines",
+      "A whole chapter",
+      "About 40 lines",
+      "About 5 lines"
+     ],
+     "answer": "About 40 lines",
+     "accept": [],
+     "hint": "Long enough to analyse, short enough to focus.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4kv4qb1x1d384",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why is rehearsing the oral aloud useful?",
+     "options": [
+      "It helps check timing and fluency",
+      "It replaces analysis",
+      "It lets you read a script",
+      "It makes notes unnecessary"
+     ],
+     "answer": "It helps check timing and fluency",
+     "accept": [],
+     "hint": "Think about the 10-minute limit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14omga2ttzfjl",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which is allowed during the oral?",
+     "options": [
+      "A brief outline of up to 10 bullet points",
+      "A classmate's help",
+      "A laptop with notes",
+      "A full written script"
+     ],
+     "answer": "A brief outline of up to 10 bullet points",
+     "accept": [],
+     "hint": "Only a short outline is permitted.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcge61okj33c9",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "When self-assessing with the criteria, which criterion looks at how well you analyse the authors' choices?",
+     "options": [
+      "Language",
+      "Knowledge only",
+      "Organisation",
+      "Analysis and evaluation"
+     ],
+     "answer": "Analysis and evaluation",
+     "accept": [],
+     "hint": "It is about how meaning is created.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17kntr11xr0jhz",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "State the criterion that rewards clear, accurate and appropriate use of language in the oral.",
+     "options": [],
+     "answer": "Language",
+     "accept": [
+      "criterion D"
+     ],
+     "hint": "It is about how you speak, not what you say.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlkjoihpnw6m0",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Good feedback after a rehearsal should be:",
+     "options": [
+      "Specific and linked to the criteria",
+      "About the extracts' length",
+      "Only about pronunciation",
+      "A single mark with no comment"
+     ],
+     "answer": "Specific and linked to the criteria",
+     "accept": [],
+     "hint": "It should point to what to improve.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riszdcc1ya00wj",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "To refine analysis, a student should move from:",
+     "options": [
+      "Analysis to summary",
+      "Describing what happens to explaining how and why techniques create meaning",
+      "The global issue to biography",
+      "Quotes to plot"
+     ],
+     "answer": "Describing what happens to explaining how and why techniques create meaning",
+     "accept": [],
+     "hint": "Think 'how' and 'why', not just 'what'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvtf5lk2bk43e",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "How should the oral be balanced between the two works?",
+     "options": [
+      "Almost all on one work",
+      "Only the global issue",
+      "Roughly equal time on each",
+      "Only the extracts, not the wider works"
+     ],
+     "answer": "Roughly equal time on each",
+     "accept": [],
+     "hint": "Both works matter equally.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dya3b9xiz40c",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain why it is important to connect each extract to the wider work it comes from.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about how the extract fits the whole text's treatment of the issue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7lguzs1q3qssn",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Describe one strategy for staying within the time limit during the oral.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about practising and planning sections.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rg6t7v91yphk7t",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain how you would use feedback from a rehearsal to improve your analysis.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Identify a weakness, then plan a specific change.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18cm3lt11vwb2u",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Write one sentence that links a global issue to a literary technique in a work you have studied.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Name the technique and its effect on how the issue is presented.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre-hl": {
+   "topic": "Social organization: work and youth employment",
+   "questions": [
+    {
+     "id": "roc5gp6selqq2",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct translation of 'unemployment'.",
+     "options": [
+      "le métier",
+      "le salaire",
+      "le chômage",
+      "le stage"
+     ],
+     "answer": "le chômage",
+     "accept": [],
+     "hint": "It describes having no job.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbwg1jp1gkazhd",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is 'un stage'?",
+     "options": [
+      "A salary",
+      "An internship or work placement",
+      "A promotion",
+      "A job interview"
+     ],
+     "answer": "An internship or work placement",
+     "accept": [],
+     "hint": "Students often do one during their studies.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8pzciophtrzc",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'a job interview'.",
+     "options": [],
+     "answer": "un entretien d'embauche",
+     "accept": [
+      "entretien d'embauche",
+      "un entretien"
+     ],
+     "hint": "Use the word 'entretien'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra35q5m1wdj38c",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: Demain, je ___ (travailler) au café.",
+     "options": [
+      "travaillerai",
+      "ai travaillé",
+      "travaillais",
+      "travaille"
+     ],
+     "answer": "travaillerai",
+     "accept": [],
+     "hint": "Use the futur simple ending for 'je'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18sil1usv7rq1",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: L'année prochaine, nous ___ (finir) nos études.",
+     "options": [
+      "finirons",
+      "finissons",
+      "finissions",
+      "avons fini"
+     ],
+     "answer": "finirons",
+     "accept": [],
+     "hint": "The futur simple ending for 'nous' is -ons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruqbi13envv94",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is the correct futur simple of 'être' for 'il'?",
+     "options": [
+      "était",
+      "est",
+      "serait",
+      "sera"
+     ],
+     "answer": "sera",
+     "accept": [],
+     "hint": "The future stem of 'être' is 'ser-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mncqpcz8dzv2",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is the correct futur simple of 'avoir' for 'tu'?",
+     "options": [
+      "as",
+      "aurais",
+      "avais",
+      "auras"
+     ],
+     "answer": "auras",
+     "accept": [],
+     "hint": "The future stem of 'avoir' is 'aur-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1k9s1401e8aek1",
+     "subject": "fre",
+     "type": "short",
+     "q": "Write the futur simple of 'aller' for 'je'.",
+     "options": [],
+     "answer": "j'irai",
+     "accept": [
+      "irai",
+      "j’irai"
+     ],
+     "hint": "The future stem of 'aller' is 'ir-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ar69zpzfioix",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: Elles ___ (faire) un stage en juillet.",
+     "options": [
+      "feraient",
+      "feront",
+      "faisaient",
+      "font"
+     ],
+     "answer": "feront",
+     "accept": [],
+     "hint": "The future stem of 'faire' is 'fer-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ribgz0gdu920w",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is 'une lettre de motivation'?",
+     "options": [
+      "A cover letter for a job application",
+      "A contract",
+      "A pay slip",
+      "A CV"
+     ],
+     "answer": "A cover letter for a job application",
+     "accept": [],
+     "hint": "It explains why you want the job.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ovvwlsa8bd4k",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is an appropriate formal opening for a lettre de motivation?",
+     "options": [
+      "Coucou,",
+      "Salut !",
+      "Madame, Monsieur,",
+      "Bisous,"
+     ],
+     "answer": "Madame, Monsieur,",
+     "accept": [],
+     "hint": "It must be formal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vhivsk1wo4lek",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is an appropriate formal closing for a lettre de motivation?",
+     "options": [
+      "Ciao",
+      "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+      "À plus !",
+      "Gros bisous"
+     ],
+     "answer": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+     "accept": [],
+     "hint": "It is a long, polite formula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "reud5035tjrhi",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: Quand tu ___ (avoir) ton diplôme, tu chercheras un emploi.",
+     "options": [
+      "aurais",
+      "avais",
+      "auras",
+      "as"
+     ],
+     "answer": "auras",
+     "accept": [],
+     "hint": "In French, 'quand' referring to the future takes the futur simple.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbburpmvsa5uk",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which word means 'job seeker'?",
+     "options": [
+      "un stagiaire",
+      "un employeur",
+      "un demandeur d'emploi",
+      "un retraité"
+     ],
+     "answer": "un demandeur d'emploi",
+     "accept": [],
+     "hint": "He or she 'asks for' a job.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp9dhs11a4vm4w",
+     "subject": "fre",
+     "type": "open",
+     "q": "In French, write 3–4 sentences for the middle paragraph of a lettre de motivation for a summer job, explaining your skills.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use the futur simple at least once and a formal register (vous).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17asmk91xm27qt",
+     "subject": "fre",
+     "type": "open",
+     "q": "In French, write 3–4 sentences arguing whether internships should always be paid.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Give an opinion, a reason and an example.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "fre-sl": {
+   "topic": "Social organization: work and youth employment",
+   "questions": [
+    {
+     "id": "r190ftahmia7z7",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Choose the correct translation of 'unemployment'.",
+     "options": [
+      "le métier",
+      "le salaire",
+      "le chômage",
+      "le stage"
+     ],
+     "answer": "le chômage",
+     "accept": [],
+     "hint": "It describes having no job.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x8qtng1bgeq5q",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is 'un stage'?",
+     "options": [
+      "A salary",
+      "An internship or work placement",
+      "A promotion",
+      "A job interview"
+     ],
+     "answer": "An internship or work placement",
+     "accept": [],
+     "hint": "Students often do one during their studies.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a0mx1n7sw4p",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'a job interview'.",
+     "options": [],
+     "answer": "un entretien d'embauche",
+     "accept": [
+      "entretien d'embauche",
+      "un entretien"
+     ],
+     "hint": "Use the word 'entretien'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8wgisnrrwez3",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: Demain, je ___ (travailler) au café.",
+     "options": [
+      "travaillerai",
+      "ai travaillé",
+      "travaillais",
+      "travaille"
+     ],
+     "answer": "travaillerai",
+     "accept": [],
+     "hint": "Use the futur simple ending for 'je'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1epbe2t93cquc",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: L'année prochaine, nous ___ (finir) nos études.",
+     "options": [
+      "finirons",
+      "finissons",
+      "finissions",
+      "avons fini"
+     ],
+     "answer": "finirons",
+     "accept": [],
+     "hint": "The futur simple ending for 'nous' is -ons.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ugpn6wz02ewp",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is the correct futur simple of 'être' for 'il'?",
+     "options": [
+      "était",
+      "est",
+      "serait",
+      "sera"
+     ],
+     "answer": "sera",
+     "accept": [],
+     "hint": "The future stem of 'être' is 'ser-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "req71u717dgegf",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is the correct futur simple of 'avoir' for 'tu'?",
+     "options": [
+      "as",
+      "aurais",
+      "avais",
+      "auras"
+     ],
+     "answer": "auras",
+     "accept": [],
+     "hint": "The future stem of 'avoir' is 'aur-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r741bfd1wkba5i",
+     "subject": "fre",
+     "type": "short",
+     "q": "Write the futur simple of 'aller' for 'je'.",
+     "options": [],
+     "answer": "j'irai",
+     "accept": [
+      "irai",
+      "j’irai"
+     ],
+     "hint": "The future stem of 'aller' is 'ir-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxkzmfk1d313se",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: Elles ___ (faire) un stage en juillet.",
+     "options": [
+      "feraient",
+      "feront",
+      "faisaient",
+      "font"
+     ],
+     "answer": "feront",
+     "accept": [],
+     "hint": "The future stem of 'faire' is 'fer-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17n5urj3nej5d",
+     "subject": "fre",
+     "type": "mc",
+     "q": "What is 'une lettre de motivation'?",
+     "options": [
+      "A cover letter for a job application",
+      "A contract",
+      "A pay slip",
+      "A CV"
+     ],
+     "answer": "A cover letter for a job application",
+     "accept": [],
+     "hint": "It explains why you want the job.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb2510v3m6oq1",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is an appropriate formal opening for a lettre de motivation?",
+     "options": [
+      "Coucou,",
+      "Salut !",
+      "Madame, Monsieur,",
+      "Bisous,"
+     ],
+     "answer": "Madame, Monsieur,",
+     "accept": [],
+     "hint": "It must be formal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rq7jlmbsam8mt",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Which is an appropriate formal closing for a lettre de motivation?",
+     "options": [
+      "Ciao",
+      "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+      "À plus !",
+      "Gros bisous"
+     ],
+     "answer": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+     "accept": [],
+     "hint": "It is a long, polite formula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryp99c4fttrmt",
+     "subject": "fre",
+     "type": "mc",
+     "q": "Complete: Si j'obtiens ce stage, je ___ (pouvoir) améliorer mon français.",
+     "options": [
+      "pourrais",
+      "pourrai",
+      "peux",
+      "pouvais"
+     ],
+     "answer": "pourrai",
+     "accept": [],
+     "hint": "After 'si + présent', use the futur simple; the stem is 'pourr-'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s1j94kds7gah",
+     "subject": "fre",
+     "type": "short",
+     "q": "Translate into French: 'a part-time job'.",
+     "options": [],
+     "answer": "un emploi à temps partiel",
+     "accept": [
+      "emploi à temps partiel",
+      "un travail à temps partiel",
+      "un job à temps partiel"
+     ],
+     "hint": "'Part-time' is 'à temps partiel'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhwyr5u1dyx3yw",
+     "subject": "fre",
+     "type": "open",
+     "q": "In French, write 2–3 sentences explaining why many young people find it hard to get their first job.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use vocabulary such as 'expérience', 'chômage' and 'stage'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19srzhz1p0yxru",
+     "subject": "fre",
+     "type": "open",
+     "q": "In French, write 2–3 sentences describing the job you will do in ten years, using the futur simple.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use verbs like 'travaillerai', 'serai', 'aurai'.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
