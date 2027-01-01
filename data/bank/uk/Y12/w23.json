@@ -529,6 +529,989 @@
      "errors": []
     }
    ]
+  },
+  "bus-hl": {
+   "topic": "Profitability and liquidity ratio analysis",
+   "questions": [
+    {
+     "id": "rywbnjycpaav8",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which figure is used as the numerator when calculating ROCE?",
+     "options": [
+      "Profit before interest and tax",
+      "Gross profit",
+      "Sales revenue",
+      "Profit after tax"
+     ],
+     "answer": "Profit before interest and tax",
+     "accept": [],
+     "hint": "It is the profit before paying lenders.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1nt6gg6ugcx88",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm has sales revenue of $1,200,000 and cost of sales of $780,000. Calculate its gross profit margin (%).",
+     "options": [],
+     "answer": "35",
+     "accept": [],
+     "hint": "Subtract cost of sales from revenue, then divide by revenue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bwyhtxhq1jzj",
+     "subject": "bus",
+     "type": "num",
+     "q": "A company has sales revenue of $2,400,000 and profit before interest and tax of $180,000. Calculate its profit margin (%) to 1 d.p.",
+     "options": [],
+     "answer": "7.5",
+     "accept": [],
+     "hint": "Use the profit before interest and tax.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxs66bejpkscp",
+     "subject": "bus",
+     "type": "num",
+     "q": "A business has non-current liabilities of $200,000, total equity of $550,000 and profit before interest and tax of $60,000. Calculate its ROCE (%).",
+     "options": [],
+     "answer": "8",
+     "accept": [],
+     "hint": "Find capital employed by adding the long-term sources of finance.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pwz2mctg2o77",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm has current assets of $84,000 and current liabilities of $60,000. Calculate its current ratio (to 1 d.p.).",
+     "options": [],
+     "answer": "1.4",
+     "accept": [],
+     "hint": "Current assets divided by current liabilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcw6gi48e3oos",
+     "subject": "bus",
+     "type": "num",
+     "q": "A manufacturer has current assets of $240,000, of which $130,000 is inventory, and current liabilities of $200,000. Calculate its acid-test ratio (to 2 d.p.).",
+     "options": [],
+     "answer": "0.55",
+     "accept": [],
+     "hint": "Take inventory out before dividing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhqr8rx3d2h6b",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A business has a current ratio of 3.5. Which is the best interpretation?",
+     "options": [
+      "It may be holding too many idle current assets",
+      "It definitely cannot pay its debts",
+      "It has a very high profit margin",
+      "It has no inventory"
+     ],
+     "answer": "It may be holding too many idle current assets",
+     "accept": [],
+     "hint": "A very high liquidity ratio has an opportunity cost.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r143h37wvfanp",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Two firms have the same profit margin. Firm A has a much higher ROCE. This means Firm A:",
+     "options": [
+      "Generates more profit per dollar of capital employed",
+      "Has higher sales revenue",
+      "Has lower liquidity",
+      "Pays more tax"
+     ],
+     "answer": "Generates more profit per dollar of capital employed",
+     "accept": [],
+     "hint": "ROCE looks at efficiency in using long-term finance.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r10trw2t1lfhymn",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm's sales revenue is $400,000 and its gross profit margin is 30%. Calculate its cost of sales ($).",
+     "options": [],
+     "answer": "280000",
+     "accept": [
+      "280,000"
+     ],
+     "hint": "Find gross profit from the margin first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r245fei12drs17",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A business buys $20,000 of inventory on credit. Its current ratio was 2.0 before. What happens to the current ratio?",
+     "options": [
+      "It falls",
+      "It rises",
+      "It stays the same",
+      "It becomes zero"
+     ],
+     "answer": "It falls",
+     "accept": [],
+     "hint": "Both current assets and current liabilities rise by the same amount; think about the effect when the ratio is above 1.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1khujqy1yv0cyi",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which change would raise ROCE, other things being equal?",
+     "options": [
+      "Selling idle assets and using the cash to repay long-term loans",
+      "Taking out a new long-term loan that is left unused",
+      "Increasing salaries",
+      "Cutting the selling price while sales stay the same"
+     ],
+     "answer": "Selling idle assets and using the cash to repay long-term loans",
+     "accept": [],
+     "hint": "ROCE rises if profit rises or capital employed falls.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t82e1qlede16",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A firm raises its selling price by 10% and demand for its product is price inelastic. The most likely effect on gross profit margin is:",
+     "options": [
+      "It rises",
+      "It falls",
+      "It stays exactly the same",
+      "It becomes negative"
+     ],
+     "answer": "It rises",
+     "accept": [],
+     "hint": "Consider what happens to revenue per unit compared with cost per unit.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1qx2w7j1wi5uhx",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why might a supermarket operate safely with an acid-test ratio below 1?",
+     "options": [
+      "It sells inventory quickly for cash and pays suppliers later",
+      "It has no liabilities",
+      "Its inventory is a non-current asset",
+      "It never holds cash"
+     ],
+     "answer": "It sells inventory quickly for cash and pays suppliers later",
+     "accept": [],
+     "hint": "Think about how fast its stock turns into cash.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz899pd1xheh4d",
+     "subject": "bus",
+     "type": "short",
+     "q": "Name the ratio calculated as profit before interest and tax ÷ sales revenue × 100.",
+     "options": [],
+     "answer": "profit margin",
+     "accept": [
+      "net profit margin",
+      "the profit margin"
+     ],
+     "hint": "It is a profitability ratio based on revenue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11fiqz11ff5ly2",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain two strategies a business could use to improve its acid-test ratio.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about raising liquid current assets or reducing current liabilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs29fcj123zwg5",
+     "subject": "bus",
+     "type": "open",
+     "q": "A hotel chain's ROCE fell from 14% to 9% after it borrowed heavily to open new hotels. Evaluate whether this fall means the expansion was a mistake.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider time lags, the interest rate on loans and future profits.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "bus-sl": {
+   "topic": "Profitability and liquidity ratio analysis",
+   "questions": [
+    {
+     "id": "r11d3nwdf5j1x",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which formula gives the gross profit margin?",
+     "options": [
+      "(Gross profit ÷ Sales revenue) × 100",
+      "(Sales revenue ÷ Gross profit) × 100",
+      "(Gross profit ÷ Capital employed) × 100",
+      "(Cost of sales ÷ Sales revenue) × 100"
+     ],
+     "answer": "(Gross profit ÷ Sales revenue) × 100",
+     "accept": [],
+     "hint": "A margin always compares a profit figure with sales.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk6gtw7c4265u",
+     "subject": "bus",
+     "type": "num",
+     "q": "A firm has sales revenue of $500,000 and cost of sales of $300,000. Calculate its gross profit margin (%).",
+     "options": [],
+     "answer": "40",
+     "accept": [],
+     "hint": "Find gross profit first, then divide by revenue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rutawazcz45z",
+     "subject": "bus",
+     "type": "num",
+     "q": "A café has sales revenue of $800,000 and profit before interest and tax of $120,000. Calculate its profit margin (%).",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "Divide the profit figure by revenue and multiply by 100.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vmzcn51e7qmkf",
+     "subject": "bus",
+     "type": "mc",
+     "q": "In IB Business Management, capital employed is calculated as:",
+     "options": [
+      "Non-current liabilities + Total equity",
+      "Current assets − Current liabilities",
+      "Total assets − Inventory",
+      "Sales revenue − Cost of sales"
+     ],
+     "answer": "Non-current liabilities + Total equity",
+     "accept": [],
+     "hint": "It is the long-term finance invested in the business.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnblsif1mj9vfq",
+     "subject": "bus",
+     "type": "num",
+     "q": "A business has profit before interest and tax of $90,000 and capital employed of $600,000. Calculate its ROCE (%).",
+     "options": [],
+     "answer": "15",
+     "accept": [],
+     "hint": "ROCE compares profit with the long-term capital invested.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19nedqf3snmzw",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which ratio measures a firm's ability to pay its short-term debts using all current assets?",
+     "options": [
+      "Current ratio",
+      "Acid-test ratio",
+      "ROCE",
+      "Gross profit margin"
+     ],
+     "answer": "Current ratio",
+     "accept": [],
+     "hint": "It includes inventory.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rro7vxb1f2uiw7",
+     "subject": "bus",
+     "type": "num",
+     "q": "A shop has current assets of $150,000 and current liabilities of $100,000. Calculate its current ratio (to 1 d.p.).",
+     "options": [],
+     "answer": "1.5",
+     "accept": [],
+     "hint": "Divide current assets by current liabilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwjpdqi968shm",
+     "subject": "bus",
+     "type": "num",
+     "q": "The same shop has current assets of $150,000, inventory of $70,000 and current liabilities of $100,000. Calculate its acid-test ratio (to 1 d.p.).",
+     "options": [],
+     "answer": "0.8",
+     "accept": [],
+     "hint": "Remove the least liquid current asset first.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sqas6nkqcdhy",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Why is inventory excluded from the acid-test ratio?",
+     "options": [
+      "It may not be quickly converted into cash",
+      "It is a non-current asset",
+      "It is a liability",
+      "It is always worthless"
+     ],
+     "answer": "It may not be quickly converted into cash",
+     "accept": [],
+     "hint": "Think about how easily stock becomes cash.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4nysx47wkoqd",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A current ratio of 0.6 suggests that a business:",
+     "options": [
+      "May struggle to pay its short-term debts",
+      "Is holding too much cash",
+      "Is extremely profitable",
+      "Has no liabilities"
+     ],
+     "answer": "May struggle to pay its short-term debts",
+     "accept": [],
+     "hint": "Compare current assets with current liabilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r170hb7i9f3ej2",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which strategy would most directly improve a firm's gross profit margin?",
+     "options": [
+      "Negotiating lower prices from suppliers",
+      "Increasing advertising spending",
+      "Paying off a long-term loan",
+      "Buying new machinery with a loan"
+     ],
+     "answer": "Negotiating lower prices from suppliers",
+     "accept": [],
+     "hint": "Gross profit depends on cost of sales and revenue.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry50pkj1ozayxz",
+     "subject": "bus",
+     "type": "mc",
+     "q": "A firm's gross profit margin stays the same but its profit margin falls. The most likely cause is:",
+     "options": [
+      "An increase in expenses such as rent or salaries",
+      "A fall in cost of sales",
+      "An increase in selling price",
+      "A fall in inventory"
+     ],
+     "answer": "An increase in expenses such as rent or salaries",
+     "accept": [],
+     "hint": "What lies between gross profit and profit before interest and tax?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xc6x0z1s2bfct",
+     "subject": "bus",
+     "type": "short",
+     "q": "Which liquidity ratio is sometimes called the 'quick ratio'?",
+     "options": [],
+     "answer": "acid-test ratio",
+     "accept": [
+      "acid test ratio",
+      "acid-test",
+      "acid test"
+     ],
+     "hint": "It is a stricter test of liquidity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r95f2pv1vzi4yw",
+     "subject": "bus",
+     "type": "mc",
+     "q": "Which action would improve a firm's current ratio?",
+     "options": [
+      "Selling unused non-current assets for cash",
+      "Buying inventory on credit",
+      "Taking out a short-term bank overdraft to pay wages",
+      "Paying a dividend in cash"
+     ],
+     "answer": "Selling unused non-current assets for cash",
+     "accept": [],
+     "hint": "Look for an action that raises current assets without raising current liabilities.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6dvfw31k16erx",
+     "subject": "bus",
+     "type": "open",
+     "q": "Explain one limitation of using ratio analysis to judge a business's performance.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what ratios cannot show and about comparing with other firms.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19tiyoxjbfwp",
+     "subject": "bus",
+     "type": "open",
+     "q": "A toy retailer has an acid-test ratio of 0.4 just before the holiday season. Discuss whether this should worry its managers.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider why the retailer might hold a lot of inventory at this time.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem-hl": {
+   "topic": "R2.3 Equilibrium constant Kc and reaction quotient Q",
+   "questions": [
+    {
+     "id": "r1b04spk1n01twk",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For 2NO₂(g) ⇌ N₂O₄(g), which is the correct Kc expression?",
+     "options": [
+      "[N₂O₄] / [NO₂]²",
+      "[NO₂]² / [N₂O₄]",
+      "[N₂O₄] / 2[NO₂]",
+      "[N₂O₄][NO₂]²"
+     ],
+     "answer": "[N₂O₄] / [NO₂]²",
+     "accept": [],
+     "hint": "Products over reactants, with coefficients as powers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2m6pkk1s751uh",
+     "subject": "chem",
+     "type": "mc",
+     "q": "A reaction at equilibrium has Kc ≈ 1. What does this suggest?",
+     "options": [
+      "Significant amounts of both reactants and products are present",
+      "The reaction goes to completion",
+      "Almost no products form",
+      "The reaction is very slow"
+     ],
+     "answer": "Significant amounts of both reactants and products are present",
+     "accept": [],
+     "hint": "Think about when the numerator and denominator are similar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r137f7l618jeo15",
+     "subject": "chem",
+     "type": "mc",
+     "q": "If Q > Kc, which statement is correct?",
+     "options": [
+      "The reverse reaction is favoured until Q = Kc",
+      "The forward reaction is favoured until Q = Kc",
+      "Kc increases until it equals Q",
+      "The system is already at equilibrium"
+     ],
+     "answer": "The reverse reaction is favoured until Q = Kc",
+     "accept": [],
+     "hint": "Q must fall to reach Kc.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvo0x20174fs04",
+     "subject": "chem",
+     "type": "num",
+     "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), at equilibrium [N₂] = 0.50, [H₂] = 0.20 and [NH₃] = 0.10 mol dm⁻³. Calculate Kc (to 2 s.f.).",
+     "options": [],
+     "answer": "2.5",
+     "accept": [],
+     "hint": "Remember to cube the hydrogen concentration.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpflph3eryblc",
+     "subject": "chem",
+     "type": "mc",
+     "q": "The value of Kc for H₂ + I₂ ⇌ 2HI is 49. What is Kc for ½H₂ + ½I₂ ⇌ HI?",
+     "options": [
+      "7",
+      "49",
+      "24.5",
+      "2401"
+     ],
+     "answer": "7",
+     "accept": [],
+     "hint": "Halving the coefficients takes the square root.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rk246st1n9n5qg",
+     "subject": "chem",
+     "type": "num",
+     "q": "1.00 mol of H₂ and 1.00 mol of I₂ are placed in a 1.00 dm³ flask. At equilibrium, 1.60 mol of HI is present. Calculate Kc for H₂ + I₂ ⇌ 2HI.",
+     "options": [],
+     "answer": "64",
+     "accept": [],
+     "hint": "Use an ICE table: work out how much H₂ and I₂ reacted.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtrnokph4bcx2",
+     "subject": "chem",
+     "type": "num",
+     "q": "For A ⇌ B, Kc = 4.0. Starting with [A] = 1.0 mol dm⁻³ and no B, calculate [B] at equilibrium (mol dm⁻³, to 1 d.p.).",
+     "options": [],
+     "answer": "0.8",
+     "accept": [],
+     "hint": "Let x react; then x ÷ (1.0 − x) equals Kc.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1pafty1oxerik",
+     "subject": "chem",
+     "type": "short",
+     "q": "What is the name of the table used to organise initial, change and equilibrium concentrations?",
+     "options": [],
+     "answer": "ICE table",
+     "accept": [
+      "ICE",
+      "ice table"
+     ],
+     "hint": "Its name is an acronym of the three rows.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19wrcll44vn1v",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which equation links the standard Gibbs energy change with the equilibrium constant?",
+     "options": [
+      "ΔG° = −RT ln K",
+      "ΔG° = RT ln K",
+      "ΔG° = ΔH° − K",
+      "ΔG° = −R ln T"
+     ],
+     "answer": "ΔG° = −RT ln K",
+     "accept": [],
+     "hint": "It contains the gas constant and a natural logarithm.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16qp5s78h9idc",
+     "subject": "chem",
+     "type": "mc",
+     "q": "If ΔG° for a reaction is negative, then K is:",
+     "options": [
+      "Greater than 1",
+      "Less than 1",
+      "Equal to 1",
+      "Equal to zero"
+     ],
+     "answer": "Greater than 1",
+     "accept": [],
+     "hint": "Look at the sign of ln K.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uf65ce1p3q8bn",
+     "subject": "chem",
+     "type": "mc",
+     "q": "If K = 1 for a reaction at a given temperature, ΔG° is:",
+     "options": [
+      "Zero",
+      "Positive",
+      "Negative",
+      "Infinite"
+     ],
+     "answer": "Zero",
+     "accept": [],
+     "hint": "What is ln 1?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rz9lxrf1s48a2x",
+     "subject": "chem",
+     "type": "num",
+     "q": "Calculate ΔG° (kJ mol⁻¹, to 1 d.p.) for a reaction with K = 100 at 298 K. (R = 8.31 J K⁻¹ mol⁻¹)",
+     "options": [],
+     "answer": "-11.4",
+     "accept": [
+      "−11.4"
+     ],
+     "hint": "Use ΔG° = −RT ln K and convert J to kJ.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iqlbvl128d1uw",
+     "subject": "chem",
+     "type": "num",
+     "q": "For a reaction at 298 K, ΔG° = +5.70 kJ mol⁻¹. Calculate K (to 2 s.f.). (R = 8.31 J K⁻¹ mol⁻¹)",
+     "options": [],
+     "answer": "0.10",
+     "accept": [
+      "0.1"
+     ],
+     "hint": "Rearrange to K = e^(−ΔG°/RT), with ΔG° in J.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1y7klmz1r2glhy",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For 2SO₂ + O₂ ⇌ 2SO₃, Q is calculated to be 0.5 while Kc = 280 at that temperature. What will happen?",
+     "options": [
+      "More SO₃ forms",
+      "More SO₂ forms",
+      "Nothing changes",
+      "Kc falls to 0.5"
+     ],
+     "answer": "More SO₃ forms",
+     "accept": [],
+     "hint": "Compare Q with Kc.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r3p4celj0xg2b",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which statement about Kc for an endothermic forward reaction is correct?",
+     "options": [
+      "Kc increases as temperature increases",
+      "Kc decreases as temperature increases",
+      "Kc is independent of temperature",
+      "Kc increases when a catalyst is added"
+     ],
+     "answer": "Kc increases as temperature increases",
+     "accept": [],
+     "hint": "Higher temperature favours the endothermic direction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv9vwkp1xf6znd",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain, with reference to Q and Kc, why increasing the concentration of a reactant shifts the position of equilibrium to the right.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about what happens to the denominator of Q.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "chem-sl": {
+   "topic": "R2.3 Equilibrium constant Kc and reaction quotient Q",
+   "questions": [
+    {
+     "id": "r14xnvyt1ojo9vz",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), which is the correct Kc expression?",
+     "options": [
+      "[NH₃]² / ([N₂][H₂]³)",
+      "[N₂][H₂]³ / [NH₃]²",
+      "[NH₃] / ([N₂][H₂])",
+      "2[NH₃] / ([N₂] × 3[H₂])"
+     ],
+     "answer": "[NH₃]² / ([N₂][H₂]³)",
+     "accept": [],
+     "hint": "Products over reactants, each raised to the power of its coefficient.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r35xfb6wzftxp",
+     "subject": "chem",
+     "type": "mc",
+     "q": "A reaction has Kc = 1 × 10¹⁰ at 298 K. What does this indicate?",
+     "options": [
+      "The equilibrium lies far to the right",
+      "The equilibrium lies far to the left",
+      "The reaction is very fast",
+      "Reactants and products are in equal amounts"
+     ],
+     "answer": "The equilibrium lies far to the right",
+     "accept": [],
+     "hint": "A very large Kc means a large numerator.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhef8ii4vv1ty",
+     "subject": "chem",
+     "type": "mc",
+     "q": "A reaction has Kc = 2 × 10⁻⁸. At equilibrium the mixture contains mostly:",
+     "options": [
+      "Reactants",
+      "Products",
+      "Catalyst",
+      "Equal amounts of each"
+     ],
+     "answer": "Reactants",
+     "accept": [],
+     "hint": "Think about what a very small Kc means for the numerator.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9ew5ju11ny500",
+     "subject": "chem",
+     "type": "short",
+     "q": "What symbol is used for the ratio of product to reactant concentrations, calculated like Kc, when a system is not necessarily at equilibrium?",
+     "options": [],
+     "answer": "Q",
+     "accept": [
+      "reaction quotient",
+      "Qc"
+     ],
+     "hint": "It is called the reaction quotient.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjmfs9y1t8uyga",
+     "subject": "chem",
+     "type": "mc",
+     "q": "If Q < Kc, the reaction will:",
+     "options": [
+      "Proceed in the forward direction",
+      "Proceed in the reverse direction",
+      "Be at equilibrium",
+      "Stop completely"
+     ],
+     "answer": "Proceed in the forward direction",
+     "accept": [],
+     "hint": "The system must make more of whatever is in the numerator.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgl179l1o83gio",
+     "subject": "chem",
+     "type": "mc",
+     "q": "If Q > Kc, the system will:",
+     "options": [
+      "Shift to the left, forming more reactants",
+      "Shift to the right, forming more products",
+      "Stay the same",
+      "Increase Kc"
+     ],
+     "answer": "Shift to the left, forming more reactants",
+     "accept": [],
+     "hint": "The ratio is too large and must decrease.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1a9a54z1sq5946",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Which factor changes the value of Kc?",
+     "options": [
+      "Temperature",
+      "Pressure",
+      "Adding a catalyst",
+      "Changing a concentration"
+     ],
+     "answer": "Temperature",
+     "accept": [],
+     "hint": "Only one of these changes the value itself, not just the position.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rc7itug12oslov",
+     "subject": "chem",
+     "type": "mc",
+     "q": "What is the effect of adding a catalyst on Kc?",
+     "options": [
+      "No effect",
+      "Kc increases",
+      "Kc decreases",
+      "Kc becomes 1"
+     ],
+     "answer": "No effect",
+     "accept": [],
+     "hint": "A catalyst speeds up forward and reverse reactions equally.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rirkyn9p73t54",
+     "subject": "chem",
+     "type": "num",
+     "q": "For H₂(g) + I₂(g) ⇌ 2HI(g), equilibrium concentrations are [H₂] = 0.10 mol dm⁻³, [I₂] = 0.10 mol dm⁻³ and [HI] = 0.70 mol dm⁻³. Calculate Kc.",
+     "options": [],
+     "answer": "49",
+     "accept": [],
+     "hint": "Square the product concentration.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcw8rk8kj1y5v",
+     "subject": "chem",
+     "type": "num",
+     "q": "For A(g) ⇌ 2B(g), at equilibrium [A] = 0.50 mol dm⁻³ and [B] = 0.20 mol dm⁻³. Calculate Kc (to 2 d.p.).",
+     "options": [],
+     "answer": "0.08",
+     "accept": [
+      "0.080"
+     ],
+     "hint": "Remember the coefficient of B.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17zzxqh700cry",
+     "subject": "chem",
+     "type": "mc",
+     "q": "For the forward reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), Kc = K. What is Kc for 2SO₃(g) ⇌ 2SO₂(g) + O₂(g)?",
+     "options": [
+      "1/K",
+      "K",
+      "K²",
+      "−K"
+     ],
+     "answer": "1/K",
+     "accept": [],
+     "hint": "Reversing the equation swaps numerator and denominator.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1szuvbf16yls5e",
+     "subject": "chem",
+     "type": "mc",
+     "q": "The forward reaction of an equilibrium is exothermic. What happens to Kc when the temperature is increased?",
+     "options": [
+      "It decreases",
+      "It increases",
+      "It stays the same",
+      "It becomes zero"
+     ],
+     "answer": "It decreases",
+     "accept": [],
+     "hint": "Raising temperature favours the endothermic direction.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bsqwmnv9afyg",
+     "subject": "chem",
+     "type": "num",
+     "q": "For H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 49. A mixture has [H₂] = 0.20, [I₂] = 0.20 and [HI] = 0.40 mol dm⁻³. Calculate Q.",
+     "options": [],
+     "answer": "4",
+     "accept": [],
+     "hint": "Use the same expression as Kc with these concentrations.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1h5aiblt4s1rh",
+     "subject": "chem",
+     "type": "mc",
+     "q": "Using the previous data (Q = 4, Kc = 49), in which direction will the reaction proceed?",
+     "options": [
+      "Forward, producing more HI",
+      "Reverse, producing more H₂ and I₂",
+      "No change",
+      "It depends on the catalyst"
+     ],
+     "answer": "Forward, producing more HI",
+     "accept": [],
+     "hint": "Compare the size of Q with Kc.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm3vkkfqawahu",
+     "subject": "chem",
+     "type": "short",
+     "q": "In a Kc expression, what does the square bracket [X] represent?",
+     "options": [],
+     "answer": "concentration",
+     "accept": [
+      "equilibrium concentration",
+      "concentration in mol dm⁻³",
+      "molar concentration"
+     ],
+     "hint": "It is measured in mol dm⁻³.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rggy4jx13r2maw",
+     "subject": "chem",
+     "type": "open",
+     "q": "Explain why the equilibrium position can change when a concentration is changed, but the value of Kc does not.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about Q moving away from Kc and the system responding.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
