@@ -5727,6 +5727,2569 @@
      "errors": []
     }
    ]
+  },
+  "phys-sl": {
+   "topic": "Nature of science in physics",
+   "questions": [
+    {
+     "id": "r1s0hp4x9ta80m",
+     "subject": "phys",
+     "type": "mc",
+     "q": "In science, what is a model?",
+     "options": [
+      "A simplified representation used to explain and predict",
+      "A proven fact that can never change",
+      "A personal opinion about nature",
+      "An experiment with no variables"
+     ],
+     "answer": "A simplified representation used to explain and predict",
+     "accept": [],
+     "hint": "Think about why physicists use ideal gases or point masses.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rwaq6oj1b03dcc",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which statement best describes a scientific theory?",
+     "options": [
+      "A well-tested explanation supported by much evidence",
+      "A guess that has not yet been tested",
+      "A law that has been proven absolutely true",
+      "An untestable belief"
+     ],
+     "answer": "A well-tested explanation supported by much evidence",
+     "accept": [],
+     "hint": "In everyday speech 'theory' means a guess; in science it means much more.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rrq285mpiyyit",
+     "subject": "phys",
+     "type": "short",
+     "q": "What term describes a major change in the accepted framework of a science, such as the move from classical to quantum physics?",
+     "options": [],
+     "answer": "paradigm shift",
+     "accept": [
+      "a paradigm shift"
+     ],
+     "hint": "Two words; the first is a Greek-origin word for 'pattern'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sarsb9145ohm4",
+     "subject": "phys",
+     "type": "mc",
+     "q": "The ideal gas model assumes that gas particles…",
+     "options": [
+      "have negligible volume and no intermolecular forces except during collisions",
+      "attract each other strongly at all distances",
+      "are always stationary",
+      "have the same speed at all times"
+     ],
+     "answer": "have negligible volume and no intermolecular forces except during collisions",
+     "accept": [],
+     "hint": "Recall the assumptions of kinetic theory.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jaerocer09h2",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why does the ideal gas model fail at very high pressures and low temperatures?",
+     "options": [
+      "Particle volume and intermolecular forces become significant",
+      "Gas particles stop moving completely",
+      "Pressure is no longer defined",
+      "Temperature becomes negative in kelvin"
+     ],
+     "answer": "Particle volume and intermolecular forces become significant",
+     "accept": [],
+     "hint": "Which assumptions of the model break down when particles are crowded and slow?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "re9lerpolsov9",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A claim is falsifiable if…",
+     "options": [
+      "some possible observation could show it to be wrong",
+      "it has already been proven true",
+      "it cannot be tested",
+      "most scientists agree with it"
+     ],
+     "answer": "some possible observation could show it to be wrong",
+     "accept": [],
+     "hint": "Falsifiability is about whether evidence could contradict it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rn9qzcounw77p",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which observation could not be explained by the wave model of light and supported a particle model?",
+     "options": [
+      "The photoelectric effect",
+      "Diffraction through a slit",
+      "Interference in a double-slit experiment",
+      "Refraction in glass"
+     ],
+     "answer": "The photoelectric effect",
+     "accept": [],
+     "hint": "Think about electrons being emitted only above a threshold frequency.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcm08ef15k5lc5",
+     "subject": "phys",
+     "type": "short",
+     "q": "In a photoelectric experiment, the minimum frequency needed to release electrons is called the threshold ___.",
+     "options": [],
+     "answer": "frequency",
+     "accept": [
+      "threshold frequency"
+     ],
+     "hint": "It is the quantity in the question itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r69kpjl95a5d2",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Newtonian mechanics is still taught and used because…",
+     "options": [
+      "it gives accurate predictions for everyday speeds and sizes",
+      "it has been shown to be completely wrong",
+      "relativity is too new to be trusted",
+      "it works best near the speed of light"
+     ],
+     "answer": "it gives accurate predictions for everyday speeds and sizes",
+     "accept": [],
+     "hint": "A model can be limited but still useful within its domain.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm5nca7b54ug9",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Why do physicists repeat measurements and publish their methods?",
+     "options": [
+      "So results can be checked and reproduced by others",
+      "To make papers longer",
+      "Because one measurement is always exact",
+      "To avoid peer review"
+     ],
+     "answer": "So results can be checked and reproduced by others",
+     "accept": [],
+     "hint": "Think about reproducibility and peer review.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vrmt4h19zrgmf",
+     "subject": "phys",
+     "type": "mc",
+     "q": "A news article says a new device produces more energy than it consumes. Which principle makes this claim highly suspicious?",
+     "options": [
+      "Conservation of energy",
+      "Newton's third law",
+      "Snell's law",
+      "Hooke's law"
+     ],
+     "answer": "Conservation of energy",
+     "accept": [],
+     "hint": "Energy cannot be created from nothing.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r514hmp1ri0etc",
+     "subject": "phys",
+     "type": "short",
+     "q": "What process do scientific journals use, where other experts check a paper before publication?",
+     "options": [],
+     "answer": "peer review",
+     "accept": [
+      "peer-review",
+      "peer reviewing"
+     ],
+     "hint": "Experts of the same standing as the author check it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8q1puzh874vw",
+     "subject": "phys",
+     "type": "open",
+     "q": "Evaluate the claim that 'the Bohr model of the atom is wrong, so it should not be taught'.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider what the model explains well and where it fails.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yot9ln1xetuxt",
+     "subject": "phys",
+     "type": "open",
+     "q": "Discuss how the discovery that light travels at the same speed for all observers led to a paradigm shift in physics.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about absolute time and space before and after relativity.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmcdg8t1jt3lh5",
+     "subject": "phys",
+     "type": "open",
+     "q": "Explain why a single experiment rarely overturns a well-established theory.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider errors, reproducibility and the weight of existing evidence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1mvj6mfc2yg6b",
+     "subject": "phys",
+     "type": "mc",
+     "q": "Which is the best example of a correlation that does NOT prove causation?",
+     "options": [
+      "Ice-cream sales and sunburn cases rise together in summer",
+      "Increasing force increases acceleration of a fixed mass",
+      "Heating a wire increases its resistance",
+      "Increasing p.d. across a resistor increases current"
+     ],
+     "answer": "Ice-cream sales and sunburn cases rise together in summer",
+     "accept": [],
+     "hint": "Look for a hidden third variable.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-hl": {
+   "topic": "Studies bank by context",
+   "questions": [
+    {
+     "id": "r2d3g2rd6up3f",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In IB Psychology, which of these is one of the four contexts of the course?",
+     "options": [
+      "Health and well-being",
+      "Forensic psychology",
+      "Sports psychology",
+      "Animal training"
+     ],
+     "answer": "Health and well-being",
+     "accept": [],
+     "hint": "The others are human development, human relationships, and learning and cognition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rro1ubrleg8s",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which of these is NOT one of the four contexts?",
+     "options": [
+      "Abnormal behaviour and crime",
+      "Human development",
+      "Human relationships",
+      "Learning and cognition"
+     ],
+     "answer": "Abnormal behaviour and crime",
+     "accept": [],
+     "hint": "Recall: health and well-being, human development, human relationships, learning and cognition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r140t9fs11s97be",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the IB Psychology concept that refers to whether one variable actually produces a change in another.",
+     "options": [],
+     "answer": "causality",
+     "accept": [
+      "causation"
+     ],
+     "hint": "Experiments are used to establish it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b9jfbf1bogh1i",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which set lists concepts of the IB Psychology course?",
+     "options": [
+      "Bias, causality, change, measurement, perspective, responsibility",
+      "Memory, emotion, stress, love, fear, hunger",
+      "Validity, sampling, ethics, culture, gender, age",
+      "Nature, nurture, mind, brain, body, soul"
+     ],
+     "answer": "Bias, causality, change, measurement, perspective, responsibility",
+     "accept": [],
+     "hint": "There are six concepts that run through the whole course.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r115n7gf1i6wjsb",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why is it useful to organise a studies bank by context rather than only by topic?",
+     "options": [
+      "A single study can then be reused across different questions",
+      "It reduces the number of studies to zero",
+      "Examiners only accept one study per context",
+      "It removes the need to know methods"
+     ],
+     "answer": "A single study can then be reused across different questions",
+     "accept": [],
+     "hint": "Think about flexibility under exam conditions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ao92932go6am",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A 'flexible' study in a revision bank is one that…",
+     "options": [
+      "can support arguments in more than one context or concept",
+      "is never examined",
+      "has no ethical issues",
+      "was conducted only on animals"
+     ],
+     "answer": "can support arguments in more than one context or concept",
+     "accept": [],
+     "hint": "Look for studies that connect to several parts of the course.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6wz829b8t36o",
+     "subject": "psych",
+     "type": "short",
+     "q": "What research method, with manipulation of an independent variable, is best for testing causality?",
+     "options": [],
+     "answer": "experiment",
+     "accept": [
+      "experiments",
+      "an experiment",
+      "true experiment"
+     ],
+     "hint": "It has an IV and a DV.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhc9plh1cswfkm",
+     "subject": "psych",
+     "type": "mc",
+     "q": "For each study in your bank, which information is most important to record?",
+     "options": [
+      "Aim, method, key results and a link to the question",
+      "The weather on the day of the study",
+      "Only the year of publication",
+      "The number of pages of the article"
+     ],
+     "answer": "Aim, method, key results and a link to the question",
+     "accept": [],
+     "hint": "What do you need to describe and evaluate a study?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnhu9bg7p8c0t",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A revision bank has five studies on learning and cognition but none on human relationships. This is an example of…",
+     "options": [
+      "a gap to fill",
+      "good balance",
+      "a perspective",
+      "a confounding variable"
+     ],
+     "answer": "a gap to fill",
+     "accept": [],
+     "hint": "One of today's objectives is to identify these.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yekcuq173vwh9",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which limitation is most relevant to a study done only with university students from one country?",
+     "options": [
+      "Limited generalisability to other populations",
+      "Too much ecological validity",
+      "Perfect control of variables",
+      "Lack of an aim"
+     ],
+     "answer": "Limited generalisability to other populations",
+     "accept": [],
+     "hint": "Think about sampling and culture.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g9efjx1g1qwoe",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes the extent to which findings apply to real-life settings?",
+     "options": [],
+     "answer": "ecological validity",
+     "accept": [
+      "external validity"
+     ],
+     "hint": "Two words; the first relates to environment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ul3npbr5p6ow",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which study is best linked to the concept of 'measurement'?",
+     "options": [
+      "A study comparing self-reported stress with cortisol levels",
+      "A study that had no dependent variable",
+      "A study with no participants",
+      "A study that was never published"
+     ],
+     "answer": "A study comparing self-reported stress with cortisol levels",
+     "accept": [],
+     "hint": "Measurement is about how variables are operationalised.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16nyo8no5yp95",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain how one study you know could be used in two different contexts.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think of a study on stress, memory or attachment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1soi8q616mlo8b",
+     "subject": "psych",
+     "type": "open",
+     "q": "Identify a gap in a typical studies bank and suggest how to fill it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Check each context against each concept.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvub6mhg3iubb",
+     "subject": "psych",
+     "type": "mc",
+     "q": "The HL extension of IB Psychology focuses on which three areas?",
+     "options": [
+      "Culture, motivation and technology",
+      "Biology, cognition and society",
+      "Memory, stress and love",
+      "Ethics, sampling and methods"
+     ],
+     "answer": "Culture, motivation and technology",
+     "accept": [],
+     "hint": "These are applied across the contexts for HL students only.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r46dixmm6ljv6",
+     "subject": "psych",
+     "type": "open",
+     "q": "Discuss how the HL extension on technology could change how you select studies for the learning and cognition context.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider studies on digital devices, attention or memory.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "psych-sl": {
+   "topic": "Studies bank by context",
+   "questions": [
+    {
+     "id": "rzxb02qpuejqs",
+     "subject": "psych",
+     "type": "mc",
+     "q": "In IB Psychology, which of these is one of the four contexts of the course?",
+     "options": [
+      "Health and well-being",
+      "Forensic psychology",
+      "Sports psychology",
+      "Animal training"
+     ],
+     "answer": "Health and well-being",
+     "accept": [],
+     "hint": "The others are human development, human relationships, and learning and cognition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13wtvsw1s5a4sx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which of these is NOT one of the four contexts?",
+     "options": [
+      "Abnormal behaviour and crime",
+      "Human development",
+      "Human relationships",
+      "Learning and cognition"
+     ],
+     "answer": "Abnormal behaviour and crime",
+     "accept": [],
+     "hint": "Recall: health and well-being, human development, human relationships, learning and cognition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r6l35b71a2kg7f",
+     "subject": "psych",
+     "type": "short",
+     "q": "Name the IB Psychology concept that refers to whether one variable actually produces a change in another.",
+     "options": [],
+     "answer": "causality",
+     "accept": [
+      "causation"
+     ],
+     "hint": "Experiments are used to establish it.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru2lryu1u5gwkx",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which set lists concepts of the IB Psychology course?",
+     "options": [
+      "Bias, causality, change, measurement, perspective, responsibility",
+      "Memory, emotion, stress, love, fear, hunger",
+      "Validity, sampling, ethics, culture, gender, age",
+      "Nature, nurture, mind, brain, body, soul"
+     ],
+     "answer": "Bias, causality, change, measurement, perspective, responsibility",
+     "accept": [],
+     "hint": "There are six concepts that run through the whole course.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jb6dd41in7e06",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why is it useful to organise a studies bank by context rather than only by topic?",
+     "options": [
+      "A single study can then be reused across different questions",
+      "It reduces the number of studies to zero",
+      "Examiners only accept one study per context",
+      "It removes the need to know methods"
+     ],
+     "answer": "A single study can then be reused across different questions",
+     "accept": [],
+     "hint": "Think about flexibility under exam conditions.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnjl0pwvt8lrn",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A 'flexible' study in a revision bank is one that…",
+     "options": [
+      "can support arguments in more than one context or concept",
+      "is never examined",
+      "has no ethical issues",
+      "was conducted only on animals"
+     ],
+     "answer": "can support arguments in more than one context or concept",
+     "accept": [],
+     "hint": "Look for studies that connect to several parts of the course.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1x7j3a6rsvizh",
+     "subject": "psych",
+     "type": "short",
+     "q": "What research method, with manipulation of an independent variable, is best for testing causality?",
+     "options": [],
+     "answer": "experiment",
+     "accept": [
+      "experiments",
+      "an experiment",
+      "true experiment"
+     ],
+     "hint": "It has an IV and a DV.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1uaxqgorop629",
+     "subject": "psych",
+     "type": "mc",
+     "q": "For each study in your bank, which information is most important to record?",
+     "options": [
+      "Aim, method, key results and a link to the question",
+      "The weather on the day of the study",
+      "Only the year of publication",
+      "The number of pages of the article"
+     ],
+     "answer": "Aim, method, key results and a link to the question",
+     "accept": [],
+     "hint": "What do you need to describe and evaluate a study?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7cjnuz1pv9eyk",
+     "subject": "psych",
+     "type": "mc",
+     "q": "A revision bank has five studies on learning and cognition but none on human relationships. This is an example of…",
+     "options": [
+      "a gap to fill",
+      "good balance",
+      "a perspective",
+      "a confounding variable"
+     ],
+     "answer": "a gap to fill",
+     "accept": [],
+     "hint": "One of today's objectives is to identify these.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1umuu7j1ms0jlm",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which limitation is most relevant to a study done only with university students from one country?",
+     "options": [
+      "Limited generalisability to other populations",
+      "Too much ecological validity",
+      "Perfect control of variables",
+      "Lack of an aim"
+     ],
+     "answer": "Limited generalisability to other populations",
+     "accept": [],
+     "hint": "Think about sampling and culture.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bt7v3y1aswaun",
+     "subject": "psych",
+     "type": "short",
+     "q": "What term describes the extent to which findings apply to real-life settings?",
+     "options": [],
+     "answer": "ecological validity",
+     "accept": [
+      "external validity"
+     ],
+     "hint": "Two words; the first relates to environment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r12metci16d2rpj",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Which study is best linked to the concept of 'measurement'?",
+     "options": [
+      "A study comparing self-reported stress with cortisol levels",
+      "A study that had no dependent variable",
+      "A study with no participants",
+      "A study that was never published"
+     ],
+     "answer": "A study comparing self-reported stress with cortisol levels",
+     "accept": [],
+     "hint": "Measurement is about how variables are operationalised.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5w8glcn55ays",
+     "subject": "psych",
+     "type": "open",
+     "q": "Explain how one study you know could be used in two different contexts.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think of a study on stress, memory or attachment.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rb8uizf15i0z8c",
+     "subject": "psych",
+     "type": "open",
+     "q": "Identify a gap in a typical studies bank and suggest how to fill it.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Check each context against each concept.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfu3z9n1c1y8yn",
+     "subject": "psych",
+     "type": "mc",
+     "q": "Why should an SL student keep at least two studies for each context?",
+     "options": [
+      "To compare or contrast evidence in an answer",
+      "Because only two studies exist",
+      "To avoid using concepts",
+      "Because one study is always enough"
+     ],
+     "answer": "To compare or contrast evidence in an answer",
+     "accept": [],
+     "hint": "Evaluation often needs more than one piece of evidence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1cejla1mbxc3c",
+     "subject": "psych",
+     "type": "short",
+     "q": "What word describes a systematic error that distorts research results, one of the six course concepts?",
+     "options": [],
+     "answer": "bias",
+     "accept": [
+      "researcher bias"
+     ],
+     "hint": "It can come from the researcher or the participants.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt": {
+   "topic": "Morfologia em contexto: classes de palavras e efeitos de sentido",
+   "questions": [
+    {
+     "id": "r1kp19az1l5qrw4",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Na frase \"Ela falou baixo\", a palavra \"baixo\" é:",
+     "options": [
+      "advérbio",
+      "adjetivo",
+      "substantivo",
+      "preposição"
+     ],
+     "answer": "advérbio",
+     "accept": [],
+     "hint": "Ela modifica o verbo ou um nome?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ap0bt11ctzt5",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"O baixo da banda chegou\", a palavra \"baixo\" é:",
+     "options": [
+      "substantivo",
+      "advérbio",
+      "verbo",
+      "conjunção"
+     ],
+     "answer": "substantivo",
+     "accept": [],
+     "hint": "Observe o artigo antes dela.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11ypa531qt4v28",
+     "subject": "pt",
+     "type": "short",
+     "q": "Qual é o nome do processo em que uma palavra muda de classe sem mudar de forma, como \"o jantar\" (verbo que vira substantivo)?",
+     "options": [],
+     "answer": "derivação imprópria",
+     "accept": [
+      "conversão"
+     ],
+     "hint": "É um tipo de derivação sem afixos.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv0myncm0nztw",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Choveu muito ontem\", o verbo \"chover\" é:",
+     "options": [
+      "impessoal",
+      "pronominal",
+      "de ligação",
+      "transitivo direto"
+     ],
+     "answer": "impessoal",
+     "accept": [],
+     "hint": "Há um sujeito que pratica a ação de chover?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1kq3c3v10jkq0u",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O uso do diminutivo em \"Que homenzinho esperto!\" pode produzir efeito de:",
+     "options": [
+      "ironia ou desprezo",
+      "aumento de tamanho",
+      "tempo passado",
+      "plural"
+     ],
+     "answer": "ironia ou desprezo",
+     "accept": [],
+     "hint": "Nem sempre o diminutivo indica tamanho pequeno.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r120dx7eguhbp7",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Ele é um grande homem\" e \"Ele é um homem grande\", a mudança de posição do adjetivo altera:",
+     "options": [
+      "o sentido",
+      "apenas a pontuação",
+      "o tempo verbal",
+      "o gênero"
+     ],
+     "answer": "o sentido",
+     "accept": [],
+     "hint": "Um fala de caráter; o outro, de tamanho.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14d6oym1qraf6d",
+     "subject": "pt",
+     "type": "short",
+     "q": "Qual a classe da palavra \"que\" em \"O livro que comprei é ótimo\"?",
+     "options": [],
+     "answer": "pronome relativo",
+     "accept": [
+      "pronome"
+     ],
+     "hint": "Ela retoma um termo anterior e pode ser trocada por \"o qual\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1baddsb13i3tma",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em \"Estudou, mas não passou\", a conjunção \"mas\" indica:",
+     "options": [
+      "oposição",
+      "causa",
+      "conclusão",
+      "tempo"
+     ],
+     "answer": "oposição",
+     "accept": [],
+     "hint": "Pense no contraste entre estudar e não passar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rra6kq1diu5zg",
+     "subject": "pt",
+     "type": "mc",
+     "q": "O uso do pretérito imperfeito em \"Eu queria um café\" produz efeito de:",
+     "options": [
+      "polidez",
+      "ação concluída",
+      "ordem",
+      "futuro certo"
+     ],
+     "answer": "polidez",
+     "accept": [],
+     "hint": "Compare com \"Eu quero um café\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11gvolpffm7d7",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Qual palavra é um advérbio de modo?",
+     "options": [
+      "rapidamente",
+      "rápido (em \"carro rápido\")",
+      "rapidez",
+      "rápida"
+     ],
+     "answer": "rapidamente",
+     "accept": [],
+     "hint": "Muitos advérbios de modo terminam em -mente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r18m2l28843z6f",
+     "subject": "pt",
+     "type": "short",
+     "q": "Em \"Todos chegaram cedo\", qual a classe de \"todos\"?",
+     "options": [],
+     "answer": "pronome indefinido",
+     "accept": [
+      "pronome"
+     ],
+     "hint": "Refere-se às pessoas de modo vago.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1yy43meq11zqo",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em um anúncio, o uso do imperativo \"Experimente agora!\" tem a função de:",
+     "options": [
+      "persuadir o leitor a agir",
+      "descrever o produto de forma neutra",
+      "narrar um fato passado",
+      "expressar dúvida"
+     ],
+     "answer": "persuadir o leitor a agir",
+     "accept": [],
+     "hint": "Pense na função apelativa da linguagem.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n3pn0mbmvdf",
+     "subject": "pt",
+     "type": "mc",
+     "q": "No verso \"O vento, esse mensageiro, trazia notícias\", o termo \"esse mensageiro\" é:",
+     "options": [
+      "um aposto",
+      "um vocativo",
+      "um adjunto adverbial",
+      "o sujeito da oração"
+     ],
+     "answer": "um aposto",
+     "accept": [],
+     "hint": "Ele explica quem é o vento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqwweb1pxjrtm",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique o efeito de sentido do uso de substantivos abstratos em lugar de verbos, como em \"A aprovação do projeto gerou revolta\", em textos jornalísticos.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em quem praticou as ações e se isso aparece.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rj5in1g14uodqy",
+     "subject": "pt",
+     "type": "open",
+     "q": "Explique por que o adjetivo \"pobre\" muda de sentido em \"pobre menino\" e \"menino pobre\".",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Um sentido é afetivo; o outro, econômico.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rxl4gn1uzu8ko",
+     "subject": "pt",
+     "type": "mc",
+     "q": "Em questão de vestibular: em \"Não fiz nada\", o uso de duas negações em português:",
+     "options": [
+      "é aceito pela norma e reforça a negação",
+      "é sempre erro grave",
+      "transforma a frase em afirmativa",
+      "só aparece em textos antigos"
+     ],
+     "answer": "é aceito pela norma e reforça a negação",
+     "accept": [],
+     "hint": "Em português a dupla negação não se anula como na matemática.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-hl": {
+   "topic": "Usando a crítica literária nos ensaios",
+   "questions": [
+    {
+     "id": "ruzlj3vnr51u9",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a melhor maneira de usar a visão de um crítico em um ensaio literário?",
+     "options": [
+      "Como apoio ou contraponto à sua própria leitura",
+      "Como substituta da sua análise",
+      "Copiando longos trechos sem comentar",
+      "Apenas na conclusão, sem relação com o argumento"
+     ],
+     "answer": "Como apoio ou contraponto à sua própria leitura",
+     "accept": [],
+     "hint": "O ensaio é seu; o crítico entra na conversa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rurc9ui1l6wrf3",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Um ensaio com muitas citações críticas e pouca análise do texto tende a:",
+     "options": [
+      "perder a voz pessoal do estudante",
+      "ganhar nota máxima automaticamente",
+      "ficar mais original",
+      "dispensar exemplos do texto"
+     ],
+     "answer": "perder a voz pessoal do estudante",
+     "accept": [],
+     "hint": "Quem está argumentando: você ou os críticos?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1e0nlrmeja6e8",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a leitura que examina uma obra a partir das relações entre homens e mulheres na sociedade?",
+     "options": [],
+     "answer": "crítica feminista",
+     "accept": [
+      "leitura feminista",
+      "perspectiva feminista"
+     ],
+     "hint": "Uma das perspectivas críticas mais conhecidas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rvcaeanxz5v9q",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A crítica que relaciona a obra às condições sociais e econômicas da época chama-se:",
+     "options": [
+      "sociológica",
+      "formalista",
+      "biográfica",
+      "psicanalítica"
+     ],
+     "answer": "sociológica",
+     "accept": [],
+     "hint": "Pense em classe, trabalho e sociedade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1wafc19egflhv",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A leitura que se concentra na estrutura, na linguagem e nos recursos formais do texto é a:",
+     "options": [
+      "formalista",
+      "histórica",
+      "marxista",
+      "biográfica"
+     ],
+     "answer": "formalista",
+     "accept": [],
+     "hint": "O foco está na forma, não no contexto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfx3j0y7i9c3y",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual frase mostra integração equilibrada de uma perspectiva crítica?",
+     "options": [
+      "\"Uma leitura psicanalítica destacaria o sonho do narrador; porém, acredito que ele revela mais a culpa social.\"",
+      "\"Um crítico disse isso, então é verdade.\"",
+      "\"Segundo os críticos, o livro é bom.\"",
+      "\"Não concordo com nenhuma crítica porque não li.\""
+     ],
+     "answer": "\"Uma leitura psicanalítica destacaria o sonho do narrador; porém, acredito que ele revela mais a culpa social.\"",
+     "accept": [],
+     "hint": "Procure a frase que dialoga com a crítica e mantém uma opinião própria.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpupe641rmzhm0",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual é o nome da resposta do estudante que interpreta a obra com argumentos próprios?",
+     "options": [],
+     "answer": "resposta pessoal",
+     "accept": [
+      "leitura pessoal",
+      "interpretação pessoal"
+     ],
+     "hint": "Aparece nos objetivos da semana.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9rqrx61g6uj4k",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Ao citar uma perspectiva crítica, o estudante deve sempre:",
+     "options": [
+      "relacioná-la a trechos da obra",
+      "evitar falar da obra",
+      "usar só a opinião do professor",
+      "apresentar apenas datas"
+     ],
+     "answer": "relacioná-la a trechos da obra",
+     "accept": [],
+     "hint": "Crítica sem texto fica solta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgi91heh1bp17",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Uma leitura psicanalítica de um conto provavelmente daria atenção a:",
+     "options": [
+      "desejos ocultos, sonhos e conflitos interiores",
+      "preço dos livros na época",
+      "rima e métrica apenas",
+      "a editora que publicou"
+     ],
+     "answer": "desejos ocultos, sonhos e conflitos interiores",
+     "accept": [],
+     "hint": "Pense no inconsciente das personagens.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r114bwa8e2ul6o",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o principal risco de usar uma única perspectiva crítica em todo o ensaio?",
+     "options": [
+      "Reduzir a obra a uma só leitura",
+      "Aumentar a variedade do ensaio",
+      "Tornar o ensaio mais curto",
+      "Impedir o uso de citações"
+     ],
+     "answer": "Reduzir a obra a uma só leitura",
+     "accept": [],
+     "hint": "A literatura costuma permitir várias interpretações.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15u3hzx7d4feo",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a atitude de concordar em parte com um crítico e discordar em outra parte?",
+     "options": [],
+     "answer": "contra-argumentação",
+     "accept": [
+      "contraponto",
+      "argumentação dialética",
+      "nuance"
+     ],
+     "hint": "É o movimento de apresentar o outro lado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1031tj9wfx3h9",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em uma prova do IB, o que os examinadores valorizam mais?",
+     "options": [
+      "Análise do texto com argumento próprio e bem sustentado",
+      "Quantidade de nomes de críticos citados",
+      "Resumo do enredo",
+      "Biografia completa do autor"
+     ],
+     "answer": "Análise do texto com argumento próprio e bem sustentado",
+     "accept": [],
+     "hint": "Pense nos critérios de análise e interpretação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1hkhkh9dxmngh",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Escreva uma frase de ensaio que apresente uma leitura sociológica de uma personagem e, em seguida, a sua própria opinião.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use um conectivo de contraste como \"no entanto\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rhzih236740h2",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Por que uma perspectiva crítica pode enriquecer, e não substituir, a sua interpretação?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como ela abre novas perguntas sobre o texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1g8ttsi1k8nyat",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "No HL, o ensaio sobre uma obra (HL essay) deve apresentar:",
+     "options": [
+      "uma linha de investigação própria e desenvolvida",
+      "apenas um resumo comentado",
+      "a transcrição de críticas",
+      "uma lista de figuras de linguagem sem análise"
+     ],
+     "answer": "uma linha de investigação própria e desenvolvida",
+     "accept": [],
+     "hint": "O HL essay é um trabalho de investigação pessoal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r8ddp4s18awtu4",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Avalie como duas perspectivas críticas diferentes podem levar a conclusões opostas sobre o mesmo final de um romance.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Compare, por exemplo, uma leitura formalista e uma sociológica.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_lit-sl": {
+   "topic": "Usando a crítica literária nos ensaios",
+   "questions": [
+    {
+     "id": "r17fmbcq1ryd3xk",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é a melhor maneira de usar a visão de um crítico em um ensaio literário?",
+     "options": [
+      "Como apoio ou contraponto à sua própria leitura",
+      "Como substituta da sua análise",
+      "Copiando longos trechos sem comentar",
+      "Apenas na conclusão, sem relação com o argumento"
+     ],
+     "answer": "Como apoio ou contraponto à sua própria leitura",
+     "accept": [],
+     "hint": "O ensaio é seu; o crítico entra na conversa.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ryhbud5vjrddc",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Um ensaio com muitas citações críticas e pouca análise do texto tende a:",
+     "options": [
+      "perder a voz pessoal do estudante",
+      "ganhar nota máxima automaticamente",
+      "ficar mais original",
+      "dispensar exemplos do texto"
+     ],
+     "answer": "perder a voz pessoal do estudante",
+     "accept": [],
+     "hint": "Quem está argumentando: você ou os críticos?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5lpm2v1ruqgcl",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a leitura que examina uma obra a partir das relações entre homens e mulheres na sociedade?",
+     "options": [],
+     "answer": "crítica feminista",
+     "accept": [
+      "leitura feminista",
+      "perspectiva feminista"
+     ],
+     "hint": "Uma das perspectivas críticas mais conhecidas.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2ac0qm1979kqr",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A crítica que relaciona a obra às condições sociais e econômicas da época chama-se:",
+     "options": [
+      "sociológica",
+      "formalista",
+      "biográfica",
+      "psicanalítica"
+     ],
+     "answer": "sociológica",
+     "accept": [],
+     "hint": "Pense em classe, trabalho e sociedade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l0rono15t6xma",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "A leitura que se concentra na estrutura, na linguagem e nos recursos formais do texto é a:",
+     "options": [
+      "formalista",
+      "histórica",
+      "marxista",
+      "biográfica"
+     ],
+     "answer": "formalista",
+     "accept": [],
+     "hint": "O foco está na forma, não no contexto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1euhe5p1di3idx",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual frase mostra integração equilibrada de uma perspectiva crítica?",
+     "options": [
+      "\"Uma leitura psicanalítica destacaria o sonho do narrador; porém, acredito que ele revela mais a culpa social.\"",
+      "\"Um crítico disse isso, então é verdade.\"",
+      "\"Segundo os críticos, o livro é bom.\"",
+      "\"Não concordo com nenhuma crítica porque não li.\""
+     ],
+     "answer": "\"Uma leitura psicanalítica destacaria o sonho do narrador; porém, acredito que ele revela mais a culpa social.\"",
+     "accept": [],
+     "hint": "Procure a frase que dialoga com a crítica e mantém uma opinião própria.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1b4x6ex1o4a9xd",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Qual é o nome da resposta do estudante que interpreta a obra com argumentos próprios?",
+     "options": [],
+     "answer": "resposta pessoal",
+     "accept": [
+      "leitura pessoal",
+      "interpretação pessoal"
+     ],
+     "hint": "Aparece nos objetivos da semana.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgf5zprmb395p",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Ao citar uma perspectiva crítica, o estudante deve sempre:",
+     "options": [
+      "relacioná-la a trechos da obra",
+      "evitar falar da obra",
+      "usar só a opinião do professor",
+      "apresentar apenas datas"
+     ],
+     "answer": "relacioná-la a trechos da obra",
+     "accept": [],
+     "hint": "Crítica sem texto fica solta.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1vjresfnhhrge",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Uma leitura psicanalítica de um conto provavelmente daria atenção a:",
+     "options": [
+      "desejos ocultos, sonhos e conflitos interiores",
+      "preço dos livros na época",
+      "rima e métrica apenas",
+      "a editora que publicou"
+     ],
+     "answer": "desejos ocultos, sonhos e conflitos interiores",
+     "accept": [],
+     "hint": "Pense no inconsciente das personagens.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry5vhpf12havor",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Qual é o principal risco de usar uma única perspectiva crítica em todo o ensaio?",
+     "options": [
+      "Reduzir a obra a uma só leitura",
+      "Aumentar a variedade do ensaio",
+      "Tornar o ensaio mais curto",
+      "Impedir o uso de citações"
+     ],
+     "answer": "Reduzir a obra a uma só leitura",
+     "accept": [],
+     "hint": "A literatura costuma permitir várias interpretações.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fb13cg15edta1",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Como se chama a atitude de concordar em parte com um crítico e discordar em outra parte?",
+     "options": [],
+     "answer": "contra-argumentação",
+     "accept": [
+      "contraponto",
+      "argumentação dialética",
+      "nuance"
+     ],
+     "hint": "É o movimento de apresentar o outro lado.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ei35os13s0fxc",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Em uma prova do IB, o que os examinadores valorizam mais?",
+     "options": [
+      "Análise do texto com argumento próprio e bem sustentado",
+      "Quantidade de nomes de críticos citados",
+      "Resumo do enredo",
+      "Biografia completa do autor"
+     ],
+     "answer": "Análise do texto com argumento próprio e bem sustentado",
+     "accept": [],
+     "hint": "Pense nos critérios de análise e interpretação.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsqpsbao8cay6",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Escreva uma frase de ensaio que apresente uma leitura sociológica de uma personagem e, em seguida, a sua própria opinião.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use um conectivo de contraste como \"no entanto\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ffkt241wquf45",
+     "subject": "pt_lit",
+     "type": "open",
+     "q": "Por que uma perspectiva crítica pode enriquecer, e não substituir, a sua interpretação?",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense em como ela abre novas perguntas sobre o texto.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rlwj4urkmprio",
+     "subject": "pt_lit",
+     "type": "mc",
+     "q": "Para o estudante de SL, qual é o melhor uso da crítica no ensaio de prova?",
+     "options": [
+      "Uma ou duas referências breves ligadas ao argumento",
+      "Um parágrafo inteiro só com críticas",
+      "Nenhuma análise do texto",
+      "Citações sem explicação"
+     ],
+     "answer": "Uma ou duas referências breves ligadas ao argumento",
+     "accept": [],
+     "hint": "Menos é mais quando a crítica serve ao argumento.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xoyvc46vrrw1",
+     "subject": "pt_lit",
+     "type": "short",
+     "q": "Que palavra descreve quando o estudante repete a opinião do crítico sem acrescentar nada?",
+     "options": [],
+     "answer": "paráfrase",
+     "accept": [
+      "repetição",
+      "cópia"
+     ],
+     "hint": "É dizer o mesmo com outras palavras.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "pt_red": {
+   "topic": "Revisão gramatical aplicada à Competência 1",
+   "questions": [
+    {
+     "id": "r86pynib30rex",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "A Competência 1 do Enem avalia:",
+     "options": [
+      "o domínio da modalidade escrita formal da língua",
+      "a proposta de intervenção",
+      "a compreensão do tema",
+      "a coesão entre parágrafos"
+     ],
+     "answer": "o domínio da modalidade escrita formal da língua",
+     "accept": [],
+     "hint": "É a competência da gramática e da norma-padrão.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17evzvi19nrelp",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase está correta quanto à concordância?",
+     "options": [
+      "Fazem dois anos que estudo aqui.",
+      "Faz dois anos que estudo aqui.",
+      "Fazem-se dois anos que estudo aqui.",
+      "Faziam dois anos que estudo aqui."
+     ],
+     "answer": "Faz dois anos que estudo aqui.",
+     "accept": [],
+     "hint": "O verbo \"fazer\" indicando tempo é impessoal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1dz2jwodya1sp",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase está correta?",
+     "options": [
+      "Houveram muitos problemas.",
+      "Houve muitos problemas.",
+      "Haviam muitos problemas.",
+      "Houveram-se muitos problemas."
+     ],
+     "answer": "Houve muitos problemas.",
+     "accept": [],
+     "hint": "\"Haver\" no sentido de existir não vai para o plural.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ug8qki1ipoa6a",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Corrija a crase: \"Fui a escola cedo.\" Escreva só a expressão corrigida.",
+     "options": [],
+     "answer": "à escola",
+     "accept": [
+      "a escola (com crase): à escola"
+     ],
+     "hint": "\"Ir a\" + \"a escola\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r657hf9qibz9v",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual opção está correta?",
+     "options": [
+      "Prefiro estudar do que dormir.",
+      "Prefiro estudar a dormir.",
+      "Prefiro mais estudar que dormir.",
+      "Prefiro mais estudar do que dormir."
+     ],
+     "answer": "Prefiro estudar a dormir.",
+     "accept": [],
+     "hint": "O verbo \"preferir\" pede a preposição \"a\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "riixur61vite",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Em \"Os alunos, estudaram muito\", o erro é:",
+     "options": [
+      "vírgula entre sujeito e verbo",
+      "falta de acento",
+      "concordância nominal",
+      "uso de crase"
+     ],
+     "answer": "vírgula entre sujeito e verbo",
+     "accept": [],
+     "hint": "Não se separa o sujeito do verbo por vírgula.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruud25hy7rkqn",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Complete com \"mas\" ou \"mais\": \"Estudei, ___ não entendi o conteúdo.\"",
+     "options": [],
+     "answer": "mas",
+     "accept": [],
+     "hint": "Aqui a ideia é de oposição.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l6ecii14rpyp2",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase está correta quanto à regência?",
+     "options": [
+      "Assisti o filme ontem.",
+      "Assisti ao filme ontem.",
+      "Assisti no filme ontem.",
+      "Assisti do filme ontem."
+     ],
+     "answer": "Assisti ao filme ontem.",
+     "accept": [],
+     "hint": "\"Assistir\" no sentido de ver pede preposição \"a\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqnpvc45hphuf",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual grafia está correta?",
+     "options": [
+      "excessão",
+      "exceção",
+      "esceção",
+      "exeção"
+     ],
+     "answer": "exceção",
+     "accept": [],
+     "hint": "Lembre-se de \"exceto\".",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1s7e95hwfqbmg",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual frase apresenta erro de concordância verbal?",
+     "options": [
+      "A maioria dos jovens usa redes sociais.",
+      "Existem soluções para o problema.",
+      "Precisa-se de professores.",
+      "Vende-se casas."
+     ],
+     "answer": "Vende-se casas.",
+     "accept": [],
+     "hint": "Com \"se\" apassivador, o verbo concorda com o sujeito paciente.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjj8xls11eubns",
+     "subject": "pt_red",
+     "type": "short",
+     "q": "Escreva a forma correta: \"Entre eu e você\" deve ser \"Entre ___ e você\".",
+     "options": [],
+     "answer": "mim",
+     "accept": [],
+     "hint": "Depois de preposição, usa-se pronome oblíquo tônico.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r17c9hntte5q22",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual destes itens deve entrar num checklist pessoal de revisão para a Competência 1?",
+     "options": [
+      "Conferir vírgulas entre sujeito e verbo",
+      "Contar o número de parágrafos do tema",
+      "Verificar se há proposta de intervenção",
+      "Escolher um título criativo"
+     ],
+     "answer": "Conferir vírgulas entre sujeito e verbo",
+     "accept": [],
+     "hint": "O checklist da C1 é sobre desvios gramaticais.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ri9j4jw13u8wk0",
+     "subject": "pt_red",
+     "type": "mc",
+     "q": "Qual registro é inadequado para a redação do Enem?",
+     "options": [
+      "\"A gente acha que o governo deve agir.\"",
+      "\"É necessário que o governo aja.\"",
+      "\"Cabe ao Estado intervir.\"",
+      "\"Torna-se urgente uma ação pública.\""
+     ],
+     "answer": "\"A gente acha que o governo deve agir.\"",
+     "accept": [],
+     "hint": "Procure a marca de oralidade.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bz8cq18c3404",
+     "subject": "pt_red",
+     "type": "num",
+     "q": "Um texto tem 12 desvios gramaticais. Se o estudante corrigir 75% deles na revisão, quantos desvios restarão?",
+     "options": [],
+     "answer": "3",
+     "accept": [],
+     "hint": "Calcule 75% de 12 e subtraia.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru0ekpp1c8kmuu",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Corrija e explique o erro: \"Haviam muitas pessoas que tinham se esquecido da importância da leitura.\"",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Pense no verbo \"haver\" com sentido de existir.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw3otbamdserg",
+     "subject": "pt_red",
+     "type": "open",
+     "q": "Cite dois desvios que você costuma cometer e explique como vai evitá-los na próxima redação.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Use seu checklist pessoal.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-hl": {
+   "topic": "Self-correction: common errors (ser/estar, por/para, gender)",
+   "questions": [
+    {
+     "id": "rldysxm1fqa9ei",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct verb: \"Mi hermana ___ médica.\"",
+     "options": [
+      "es",
+      "está",
+      "son",
+      "están"
+     ],
+     "answer": "es",
+     "accept": [],
+     "hint": "Professions usually take ser.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19y6yglkbfi22",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct verb: \"Hoy ___ muy cansado.\"",
+     "options": [
+      "estoy",
+      "soy",
+      "es",
+      "eres"
+     ],
+     "answer": "estoy",
+     "accept": [],
+     "hint": "Temporary states take estar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5jl9t5wx5evw",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"La fiesta ___ en mi casa.\" (events)",
+     "options": [
+      "es",
+      "está",
+      "estás",
+      "son"
+     ],
+     "answer": "es",
+     "accept": [],
+     "hint": "The location of an event uses ser, unlike the location of objects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnabsxu31ixfu",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"Salgo ___ Madrid mañana.\" (destination)",
+     "options": [
+      "para",
+      "por",
+      "de",
+      "en"
+     ],
+     "answer": "para",
+     "accept": [],
+     "hint": "Which preposition marks a destination?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw4w4dl1472fvb",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"Caminamos ___ el parque.\" (through)",
+     "options": [
+      "por",
+      "para",
+      "a",
+      "de"
+     ],
+     "answer": "por",
+     "accept": [],
+     "hint": "Movement through a place.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1bsk5go8g9daa",
+     "subject": "spa",
+     "type": "short",
+     "q": "Fill in with por or para: \"Gracias ___ tu ayuda.\"",
+     "options": [],
+     "answer": "por",
+     "accept": [],
+     "hint": "Giving thanks for something uses this one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16l2bhpdhj02y",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct article: \"___ problema es difícil.\"",
+     "options": [
+      "El",
+      "La",
+      "Los",
+      "Las"
+     ],
+     "answer": "El",
+     "accept": [],
+     "hint": "Many words ending in -ma from Greek are masculine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnslemsd2klod",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct article: \"___ mano derecha\"",
+     "options": [
+      "La",
+      "El",
+      "Lo",
+      "Los"
+     ],
+     "answer": "La",
+     "accept": [],
+     "hint": "It is an exception: ends in -o but is feminine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rxtee8sxv89uv",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence is correct?",
+     "options": [
+      "El agua está fría.",
+      "La agua está fría.",
+      "El agua está frío.",
+      "La agua es frío."
+     ],
+     "answer": "El agua está fría.",
+     "accept": [],
+     "hint": "Feminine nouns starting with stressed a- take el, but adjectives stay feminine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r14s7fudn0l1mj",
+     "subject": "spa",
+     "type": "short",
+     "q": "Fill in with ser or estar (correct form): \"La sopa ___ fría; voy a calentarla.\"",
+     "options": [],
+     "answer": "está",
+     "accept": [
+      "esta"
+     ],
+     "hint": "It is a current condition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jsxlv718j3t26",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct meaning change: \"Es listo\" vs \"Está listo\".",
+     "options": [
+      "clever vs ready",
+      "ready vs clever",
+      "bored vs boring",
+      "sick vs evil"
+     ],
+     "answer": "clever vs ready",
+     "accept": [],
+     "hint": "Some adjectives change meaning with ser and estar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r47i4en1uyu2a5",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"Este regalo es ___ ti.\"",
+     "options": [
+      "para",
+      "por",
+      "de",
+      "con"
+     ],
+     "answer": "para",
+     "accept": [],
+     "hint": "The recipient of something.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra7607d1s56ky7",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence contains an error?",
+     "options": [
+      "Estoy de acuerdo contigo.",
+      "Soy en la biblioteca.",
+      "Es importante estudiar.",
+      "Estamos en invierno."
+     ],
+     "answer": "Soy en la biblioteca.",
+     "accept": [],
+     "hint": "Location of people and things uses estar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r19a24y41ti4l3t",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write two sentences in Spanish about yourself: one with ser and one with estar, and explain each choice in English.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think of a permanent trait and a temporary state.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rremx691tqixt0",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"El puente fue construido ___ los romanos.\"",
+     "options": [
+      "por",
+      "para",
+      "de",
+      "con"
+     ],
+     "answer": "por",
+     "accept": [],
+     "hint": "The agent in a passive sentence.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7loqdk4h867y",
+     "subject": "spa",
+     "type": "open",
+     "q": "Correct this paragraph and explain each correction in English: \"La problema es que soy preocupado por el examen y estudio para la noche.\"",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Look for one gender error, one ser/estar error and one por/para error.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "spa-sl": {
+   "topic": "Self-correction: common errors (ser/estar, por/para, gender)",
+   "questions": [
+    {
+     "id": "rd5xyed1k5m5nb",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct verb: \"Mi hermana ___ médica.\"",
+     "options": [
+      "es",
+      "está",
+      "son",
+      "están"
+     ],
+     "answer": "es",
+     "accept": [],
+     "hint": "Professions usually take ser.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1448zko7ra6vt",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct verb: \"Hoy ___ muy cansado.\"",
+     "options": [
+      "estoy",
+      "soy",
+      "es",
+      "eres"
+     ],
+     "answer": "estoy",
+     "accept": [],
+     "hint": "Temporary states take estar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1odbw12s2428p",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"La fiesta ___ en mi casa.\" (events)",
+     "options": [
+      "es",
+      "está",
+      "estás",
+      "son"
+     ],
+     "answer": "es",
+     "accept": [],
+     "hint": "The location of an event uses ser, unlike the location of objects.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r79r23t9a5hz",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"Salgo ___ Madrid mañana.\" (destination)",
+     "options": [
+      "para",
+      "por",
+      "de",
+      "en"
+     ],
+     "answer": "para",
+     "accept": [],
+     "hint": "Which preposition marks a destination?",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp79zak1oodl8",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"Caminamos ___ el parque.\" (through)",
+     "options": [
+      "por",
+      "para",
+      "a",
+      "de"
+     ],
+     "answer": "por",
+     "accept": [],
+     "hint": "Movement through a place.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs36emf1pf0af3",
+     "subject": "spa",
+     "type": "short",
+     "q": "Fill in with por or para: \"Gracias ___ tu ayuda.\"",
+     "options": [],
+     "answer": "por",
+     "accept": [],
+     "hint": "Giving thanks for something uses this one.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9be2dkziohx1",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct article: \"___ problema es difícil.\"",
+     "options": [
+      "El",
+      "La",
+      "Los",
+      "Las"
+     ],
+     "answer": "El",
+     "accept": [],
+     "hint": "Many words ending in -ma from Greek are masculine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rex6tgl1kxm09y",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct article: \"___ mano derecha\"",
+     "options": [
+      "La",
+      "El",
+      "Lo",
+      "Los"
+     ],
+     "answer": "La",
+     "accept": [],
+     "hint": "It is an exception: ends in -o but is feminine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rylnjfh1ap4hxk",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence is correct?",
+     "options": [
+      "El agua está fría.",
+      "La agua está fría.",
+      "El agua está frío.",
+      "La agua es frío."
+     ],
+     "answer": "El agua está fría.",
+     "accept": [],
+     "hint": "Feminine nouns starting with stressed a- take el, but adjectives stay feminine.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r5v1nr4yp8zb8",
+     "subject": "spa",
+     "type": "short",
+     "q": "Fill in with ser or estar (correct form): \"La sopa ___ fría; voy a calentarla.\"",
+     "options": [],
+     "answer": "está",
+     "accept": [
+      "esta"
+     ],
+     "hint": "It is a current condition.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rv1t4mw12vgb3v",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct meaning change: \"Es listo\" vs \"Está listo\".",
+     "options": [
+      "clever vs ready",
+      "ready vs clever",
+      "bored vs boring",
+      "sick vs evil"
+     ],
+     "answer": "clever vs ready",
+     "accept": [],
+     "hint": "Some adjectives change meaning with ser and estar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rs5tuo4yuqydk",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"Este regalo es ___ ti.\"",
+     "options": [
+      "para",
+      "por",
+      "de",
+      "con"
+     ],
+     "answer": "para",
+     "accept": [],
+     "hint": "The recipient of something.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1egzpss1q36p00",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Which sentence contains an error?",
+     "options": [
+      "Estoy de acuerdo contigo.",
+      "Soy en la biblioteca.",
+      "Es importante estudiar.",
+      "Estamos en invierno."
+     ],
+     "answer": "Soy en la biblioteca.",
+     "accept": [],
+     "hint": "Location of people and things uses estar.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r171bjj1h5c1ig",
+     "subject": "spa",
+     "type": "open",
+     "q": "Write two sentences in Spanish about yourself: one with ser and one with estar, and explain each choice in English.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think of a permanent trait and a temporary state.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjqzb2s5ub3hz",
+     "subject": "spa",
+     "type": "short",
+     "q": "Fill in with por or para: \"Estudio ___ aprobar el examen.\"",
+     "options": [],
+     "answer": "para",
+     "accept": [],
+     "hint": "It expresses purpose (in order to).",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rerhp96qqh0r5",
+     "subject": "spa",
+     "type": "mc",
+     "q": "Choose the correct option: \"Las flores ___ en la mesa.\"",
+     "options": [
+      "están",
+      "son",
+      "es",
+      "está"
+     ],
+     "answer": "están",
+     "accept": [],
+     "hint": "Plural subject, and location of objects.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "tok": {
+   "topic": "History and ethics: judging the past",
+   "questions": [
+    {
+     "id": "r682l1l1smmmlk",
+     "subject": "tok",
+     "type": "short",
+     "q": "What term describes judging the past using present-day values?",
+     "options": [],
+     "answer": "presentism",
+     "accept": [
+      "presentism bias"
+     ],
+     "hint": "It comes from the word 'present'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ru3dichqimyue",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which knowledge question fits this topic?",
+     "options": [
+      "To what extent can we make moral judgements about people in the past?",
+      "How many wars happened in the 19th century?",
+      "What is the date of a famous treaty?",
+      "Which historian wrote the longest book?"
+     ],
+     "answer": "To what extent can we make moral judgements about people in the past?",
+     "accept": [],
+     "hint": "TOK knowledge questions are open and about knowledge itself.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tfsjd4wb5n4p",
+     "subject": "tok",
+     "type": "mc",
+     "q": "A common argument against presentism is that…",
+     "options": [
+      "past people acted within the knowledge and norms of their time",
+      "the past never really happened",
+      "moral values never change",
+      "historians are always neutral"
+     ],
+     "answer": "past people acted within the knowledge and norms of their time",
+     "accept": [],
+     "hint": "Think about historical context.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4fw7ln14tj2dn",
+     "subject": "tok",
+     "type": "mc",
+     "q": "A common argument for making moral judgements about the past is that…",
+     "options": [
+      "some people at the time already recognised certain acts as wrong",
+      "no one in the past had any moral ideas",
+      "only present values exist",
+      "history has no facts"
+     ],
+     "answer": "some people at the time already recognised certain acts as wrong",
+     "accept": [],
+     "hint": "Consider voices of dissent in the past.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rkj94l1b2kgl2",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which of these is a TOK way of describing the materials historians use as evidence?",
+     "options": [
+      "Sources",
+      "Axioms",
+      "Hypotheses",
+      "Theorems"
+     ],
+     "answer": "Sources",
+     "accept": [],
+     "hint": "Letters, diaries and documents are examples.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ry8kkazuikc4s",
+     "subject": "tok",
+     "type": "short",
+     "q": "What do we call a source produced at the time of the events being studied?",
+     "options": [],
+     "answer": "primary source",
+     "accept": [
+      "a primary source",
+      "primary"
+     ],
+     "hint": "It is the opposite of a secondary source.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1gjptzp13x2f1v",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Moral relativism claims that…",
+     "options": [
+      "moral judgements are true only relative to a culture or time",
+      "all cultures share exactly the same values",
+      "morality is a scientific law",
+      "the past cannot be studied"
+     ],
+     "answer": "moral judgements are true only relative to a culture or time",
+     "accept": [],
+     "hint": "Think of 'relative to' something.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1drtlfnbfnhuc",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Why is hindsight a problem when judging historical actors?",
+     "options": [
+      "We know outcomes they could not know",
+      "It makes sources disappear",
+      "It removes all bias",
+      "It proves they were right"
+     ],
+     "answer": "We know outcomes they could not know",
+     "accept": [],
+     "hint": "Consider what people knew at the time.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rl7ovfk186wygt",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which concept is most closely linked to holding individuals accountable for historical actions?",
+     "options": [
+      "Moral responsibility",
+      "Falsifiability",
+      "Statistical significance",
+      "Inductive reasoning"
+     ],
+     "answer": "Moral responsibility",
+     "accept": [],
+     "hint": "It relates to blame and praise.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xlv0baptjm0y",
+     "subject": "tok",
+     "type": "mc",
+     "q": "A statue of a historical figure causes public debate. Which TOK concept is most directly involved?",
+     "options": [
+      "Interpretation",
+      "Measurement",
+      "Proof",
+      "Replication"
+     ],
+     "answer": "Interpretation",
+     "accept": [],
+     "hint": "Different groups read the same past differently.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9qpq5r19f3j8r",
+     "subject": "tok",
+     "type": "short",
+     "q": "What word describes historical accounts shaped by the values of those who wrote them?",
+     "options": [],
+     "answer": "bias",
+     "accept": [
+      "biased",
+      "perspective"
+     ],
+     "hint": "It can be intentional or unconscious.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1t2jcu6u57t14",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which statement best reflects a balanced TOK approach?",
+     "options": [
+      "We can judge past actions but should understand their context first",
+      "We should never discuss the ethics of the past",
+      "Past values were always worse than ours",
+      "Only present values matter"
+     ],
+     "answer": "We can judge past actions but should understand their context first",
+     "accept": [],
+     "hint": "Look for the claim that includes a counterclaim.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rx1uhar1ytu77b",
+     "subject": "tok",
+     "type": "open",
+     "q": "To what extent can historians be objective when writing about morally difficult events? Give one argument and one counterargument.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about selection of sources and language choices.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra6mhqvqln0t8",
+     "subject": "tok",
+     "type": "open",
+     "q": "Discuss whether future generations might judge our present values as wrong, and what this suggests about presentism.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider a current practice that may be seen differently later.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lbohg91crla0w",
+     "subject": "tok",
+     "type": "open",
+     "q": "Explain how the language used to describe a past event (for example 'rebellion' or 'revolution') can carry a moral judgement.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Different words imply approval or disapproval.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1rsxsb11x63j0d",
+     "subject": "tok",
+     "type": "mc",
+     "q": "Which is the best real-life situation to explore this topic in a TOK essay?",
+     "options": [
+      "A debate over renaming a street named after a controversial figure",
+      "Measuring the boiling point of water",
+      "Solving a quadratic equation",
+      "Learning the rules of a sport"
+     ],
+     "answer": "A debate over renaming a street named after a controversial figure",
+     "accept": [],
+     "hint": "Look for an example involving history and ethics.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
