@@ -1049,6 +1049,1042 @@
      "errors": []
     }
    ]
+  },
+  "comp": {
+   "topic": "Interrupts, firmware and running applications",
+   "questions": [
+    {
+     "id": "r2x5iqd16clq5",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is an interrupt?",
+     "options": [
+      "A signal to the processor that an event needs attention",
+      "A type of secondary storage",
+      "A program that translates high-level code",
+      "A fault in the power supply"
+     ],
+     "answer": "A signal to the processor that an event needs attention",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra8amvsg7e8uc",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is an example of a hardware interrupt?",
+     "options": [
+      "A key being pressed on the keyboard",
+      "A spreadsheet formula being calculated",
+      "A file being renamed",
+      "A variable being declared"
+     ],
+     "answer": "A key being pressed on the keyboard",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rbsauj15a77hd",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which of these is most likely to cause a software interrupt?",
+     "options": [
+      "An attempt to divide by zero",
+      "A printer running out of paper",
+      "A mouse being moved",
+      "A power cut"
+     ],
+     "answer": "An attempt to divide by zero",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rr0kc0am9bsz7",
+     "subject": "comp",
+     "type": "short",
+     "q": "What is the name of the small program that runs to deal with a particular interrupt? (3 words)",
+     "options": [],
+     "answer": "interrupt service routine",
+     "accept": [
+      "ISR",
+      "an interrupt service routine",
+      "interrupt handler"
+     ],
+     "hint": "It is often shortened to three letters.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1z0r2pz1xstl54",
+     "subject": "comp",
+     "type": "mc",
+     "q": "When does the processor normally check whether an interrupt has occurred?",
+     "options": [
+      "At the end of each fetch-decode-execute cycle",
+      "Only when the computer is switched on",
+      "Once every hour",
+      "Only when the user asks it to"
+     ],
+     "answer": "At the end of each fetch-decode-execute cycle",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2j9u6eo1kplj",
+     "subject": "comp",
+     "type": "mc",
+     "q": "When an interrupt is accepted, why are the contents of the registers saved (for example onto a stack)?",
+     "options": [
+      "So the current task can be resumed later",
+      "So the registers can be deleted",
+      "To speed up the hard drive",
+      "To send them to the printer"
+     ],
+     "answer": "So the current task can be resumed later",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r51uljn1lpul9b",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What happens if a new interrupt has a lower priority than the task currently being processed?",
+     "options": [
+      "It waits until the current task is finished",
+      "It is deleted permanently",
+      "The computer restarts",
+      "It replaces the current task immediately"
+     ],
+     "answer": "It waits until the current task is finished",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdc1ril3yl4v4",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Which is a benefit of using interrupts instead of the processor constantly checking every device?",
+     "options": [
+      "Processor time is not wasted checking devices that do not need attention",
+      "The processor never needs memory",
+      "Devices no longer need drivers",
+      "Programs no longer need to be compiled"
+     ],
+     "answer": "Processor time is not wasted checking devices that do not need attention",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rawvfzv15wdf9u",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is firmware?",
+     "options": [
+      "Software permanently stored in ROM that controls hardware",
+      "Any software downloaded from the internet",
+      "The physical casing of a computer",
+      "A type of virus"
+     ],
+     "answer": "Software permanently stored in ROM that controls hardware",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r31g1nh1xr9yj3",
+     "subject": "comp",
+     "type": "short",
+     "q": "Which type of memory is non-volatile and usually holds the bootloader? (3 letters)",
+     "options": [],
+     "answer": "ROM",
+     "accept": [
+      "rom",
+      "read-only memory",
+      "Read Only Memory",
+      "flash"
+     ],
+     "hint": "Its contents are not lost when the power is turned off.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1tr3x1wcbln83",
+     "subject": "comp",
+     "type": "mc",
+     "q": "What is the main job of the bootloader?",
+     "options": [
+      "To load the operating system into RAM when the computer starts",
+      "To protect the computer from viruses",
+      "To compress files",
+      "To translate Python into machine code"
+     ],
+     "answer": "To load the operating system into RAM when the computer starts",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r11knz98alwc9c",
+     "subject": "comp",
+     "type": "mc",
+     "q": "Why can't the bootloader be stored only in RAM?",
+     "options": [
+      "RAM loses its contents when the power is off",
+      "RAM is too fast",
+      "RAM cannot store instructions",
+      "RAM is read-only"
+     ],
+     "answer": "RAM loses its contents when the power is off",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fb0sw2jyosf5",
+     "subject": "comp",
+     "type": "mc",
+     "q": "A washing machine has a small program that controls its motor and water valves. What kind of software is this?",
+     "options": [
+      "Firmware",
+      "Application software",
+      "A compiler",
+      "A utility for defragmentation"
+     ],
+     "answer": "Firmware",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7iygdjbfvi8k",
+     "subject": "comp",
+     "type": "open",
+     "q": "Describe what happens, step by step, when a processor receives an interrupt while running a program.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about checking, saving, running the handler and returning.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rw7n7t31xwybox",
+     "subject": "comp",
+     "type": "open",
+     "q": "Explain the role of the operating system in allowing an application, such as a word processor, to run.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider memory, the processor and access to hardware.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jt85e1425gpe",
+     "subject": "comp",
+     "type": "open",
+     "q": "A printer runs out of paper while a document is printing. Explain how an interrupt allows the user to be told about the problem.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Which device sends the signal, and what does the handler do?",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "econ": {
+   "topic": "Firms and production: labour- and capital-intensive production, productivity",
+   "questions": [
+    {
+     "id": "r115ko6u1lhgomr",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is meant by production?",
+     "options": [
+      "The total output of goods and services",
+      "The output per worker per hour",
+      "The amount of money a firm spends",
+      "The number of firms in a market"
+     ],
+     "answer": "The total output of goods and services",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ymxa6d1349sns",
+     "subject": "econ",
+     "type": "mc",
+     "q": "What is meant by productivity?",
+     "options": [
+      "Output per unit of input, such as output per worker",
+      "The total amount a firm sells",
+      "The price of a product",
+      "The number of workers in a firm"
+     ],
+     "answer": "Output per unit of input, such as output per worker",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1jt08an4yqyq9",
+     "subject": "econ",
+     "type": "short",
+     "q": "A production method that uses a high proportion of workers compared with machinery is called ___-intensive.",
+     "options": [],
+     "answer": "labour",
+     "accept": [
+      "labor",
+      "labour-intensive",
+      "labor-intensive"
+     ],
+     "hint": "Think about which factor of production is used most.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1lljyig1rxva8h",
+     "subject": "econ",
+     "type": "short",
+     "q": "A production method that uses a high proportion of machinery compared with workers is called ___-intensive.",
+     "options": [],
+     "answer": "capital",
+     "accept": [
+      "capital-intensive"
+     ],
+     "hint": "Machinery is one type of this factor of production.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1u9cvuwugy6wp",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is most likely to be labour-intensive?",
+     "options": [
+      "A hair salon",
+      "A car assembly plant using robots",
+      "An oil refinery",
+      "An automated bottling plant"
+     ],
+     "answer": "A hair salon",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7vhbj056cud",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is most likely to be capital-intensive?",
+     "options": [
+      "An automated car factory",
+      "A private tutoring service",
+      "A handmade pottery studio",
+      "A small café"
+     ],
+     "answer": "An automated car factory",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r7xyytbh1igwr",
+     "subject": "econ",
+     "type": "num",
+     "q": "A bakery employs 5 workers who together make 400 loaves a day. What is the labour productivity, in loaves per worker per day?",
+     "options": [],
+     "answer": "80",
+     "accept": [],
+     "hint": "Divide total output by the number of workers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rnl8rp41q748cu",
+     "subject": "econ",
+     "type": "num",
+     "q": "A factory's output rises from 1,200 to 1,500 units per week while the number of workers stays at 30. By how many units per worker per week does labour productivity increase?",
+     "options": [],
+     "answer": "10",
+     "accept": [],
+     "hint": "Work out productivity before and after, then subtract.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rcq6i4plx2ocw",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which of these is most likely to increase labour productivity?",
+     "options": [
+      "Better training for workers",
+      "Reducing the number of machines",
+      "Cutting staff breaks completely",
+      "Raising the price of the product"
+     ],
+     "answer": "Better training for workers",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1ommycjp25hw3",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Why is the demand for labour called a 'derived demand'?",
+     "options": [
+      "It depends on the demand for the product the workers make",
+      "It is decided by the government",
+      "It never changes",
+      "It depends only on wages in other countries"
+     ],
+     "answer": "It depends on the demand for the product the workers make",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rae2xll1fw21vr",
+     "subject": "econ",
+     "type": "mc",
+     "q": "If the price of machinery falls sharply, what is a firm likely to do?",
+     "options": [
+      "Use more capital relative to labour",
+      "Hire many more workers instead of machines",
+      "Stop production",
+      "Raise wages"
+     ],
+     "answer": "Use more capital relative to labour",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fygu9cr872vk",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an advantage of capital-intensive production?",
+     "options": [
+      "Lower average costs when output is very large",
+      "It is always cheap to set up",
+      "It is easy to make one-off custom products",
+      "It needs no maintenance"
+     ],
+     "answer": "Lower average costs when output is very large",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1iw91vh1v1hvbr",
+     "subject": "econ",
+     "type": "mc",
+     "q": "Which is an advantage of labour-intensive production?",
+     "options": [
+      "It allows products to be personalised for each customer",
+      "It always gives the lowest cost per unit",
+      "Workers never need to be paid",
+      "It never needs management"
+     ],
+     "answer": "It allows products to be personalised for each customer",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rm56gchnd6syl",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain two reasons why a firm's demand for labour might increase.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about demand for the product and the productivity and cost of workers.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ra0itsosuhccz",
+     "subject": "econ",
+     "type": "open",
+     "q": "Explain why an increase in production does not always mean an increase in productivity.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider what happens if the number of workers also increases.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rdg8dnl1vqm1a6",
+     "subject": "econ",
+     "type": "open",
+     "q": "Discuss whether a clothing manufacturer should switch from labour-intensive to capital-intensive production.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider costs, output, quality, flexibility and the effect on workers, then reach a judgement.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en": {
+   "topic": "Discursive writing: balancing viewpoints",
+   "questions": [
+    {
+     "id": "r1mkumnsdjh8r6",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is the main purpose of a discursive essay?",
+     "options": [
+      "To explore different viewpoints on an issue fairly",
+      "To tell an exciting story",
+      "To persuade the reader to buy something",
+      "To describe a place in detail"
+     ],
+     "answer": "To explore different viewpoints on an issue fairly",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rtil6j6nds68k",
+     "subject": "en",
+     "type": "mc",
+     "q": "How is a discursive essay different from a persuasive essay?",
+     "options": [
+      "It considers both sides before reaching a balanced conclusion",
+      "It uses only one side of the argument",
+      "It never has a conclusion",
+      "It must be written as a letter"
+     ],
+     "answer": "It considers both sides before reaching a balanced conclusion",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r13ns8ru1fzfqg",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the most suitable title for a discursive essay?",
+     "options": [
+      "Should homework be banned?",
+      "My best holiday ever",
+      "Buy the new Zoom trainers today!",
+      "A walk through the forest"
+     ],
+     "answer": "Should homework be banned?",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "ruslx1r1grh504",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which connective is best for introducing an opposing viewpoint?",
+     "options": [
+      "On the other hand",
+      "Furthermore",
+      "In addition",
+      "Similarly"
+     ],
+     "answer": "On the other hand",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r151fam81t1viqd",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which connective is best for adding another point to the same side of the argument?",
+     "options": [
+      "Moreover",
+      "However",
+      "Nevertheless",
+      "Conversely"
+     ],
+     "answer": "Moreover",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r16vl1nz535pz4",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence is written in the most appropriate tone for a discursive essay?",
+     "options": [
+      "Some people argue that school uniforms reduce pressure to wear expensive clothes.",
+      "Anyone who likes uniforms is completely ridiculous.",
+      "Uniforms are the worst thing ever invented!",
+      "I reckon uniforms are kind of rubbish, to be honest."
+     ],
+     "answer": "Some people argue that school uniforms reduce pressure to wear expensive clothes.",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1l9nwu012yto2k",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which phrase helps a writer present a viewpoint fairly without stating it as their own?",
+     "options": [
+      "Critics claim that…",
+      "I totally know that…",
+      "Everybody agrees that…",
+      "It is obvious that…"
+     ],
+     "answer": "Critics claim that…",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rzwolj8126zlr1",
+     "subject": "en",
+     "type": "mc",
+     "q": "Why should each viewpoint in a discursive essay be supported with evidence or examples?",
+     "options": [
+      "To make the argument convincing and credible",
+      "To make the essay longer",
+      "To avoid needing a conclusion",
+      "To make it sound more emotional"
+     ],
+     "answer": "To make the argument convincing and credible",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r4pseat1t2bu5v",
+     "subject": "en",
+     "type": "mc",
+     "q": "What is a 'counter-argument'?",
+     "options": [
+      "A point that challenges or opposes another point",
+      "A list of statistics",
+      "The title of the essay",
+      "A quotation from a story"
+     ],
+     "answer": "A point that challenges or opposes another point",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n4dst17cf3pc",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which is the best structure for a balanced discursive essay?",
+     "options": [
+      "Introduction, points for, points against, conclusion",
+      "Conclusion, points for, introduction",
+      "Only points for, then a story",
+      "Introduction and conclusion only"
+     ],
+     "answer": "Introduction, points for, points against, conclusion",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1w9ad2mn359jf",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which of these is the best 'measured' conclusion?",
+     "options": [
+      "Although phones can distract students, with clear rules they may be a useful learning tool.",
+      "Phones are evil and must be destroyed.",
+      "That is everything I know about phones.",
+      "In conclusion, phones."
+     ],
+     "answer": "Although phones can distract students, with clear rules they may be a useful learning tool.",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r15vrg7a99f7n",
+     "subject": "en",
+     "type": "mc",
+     "q": "What does it mean for a conclusion to be 'measured'?",
+     "options": [
+      "It weighs both sides and gives a careful, reasoned judgement",
+      "It includes lots of numbers",
+      "It repeats the introduction word for word",
+      "It introduces a completely new argument"
+     ],
+     "answer": "It weighs both sides and gives a careful, reasoned judgement",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rih9vk477lndx",
+     "subject": "en",
+     "type": "mc",
+     "q": "Which sentence uses impersonal language suitable for a discursive essay?",
+     "options": [
+      "It could be argued that longer school days improve results.",
+      "I think you lot should stay at school longer.",
+      "You'd be mad not to agree with me.",
+      "Honestly, I'm not sure what I think."
+     ],
+     "answer": "It could be argued that longer school days improve results.",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1fs5mty1uvpq1x",
+     "subject": "en",
+     "type": "open",
+     "q": "Write an introduction (3–4 sentences) for a discursive essay on the question: 'Should young people be allowed to vote at 16?'",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Introduce the issue, say why it matters and show that there are different views.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1n655yl1t04edk",
+     "subject": "en",
+     "type": "open",
+     "q": "Write one paragraph presenting the argument against banning single-use plastics, using a connective, a reason and an example.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Start with a topic sentence and keep the tone fair and formal.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xostdcamz0en",
+     "subject": "en",
+     "type": "open",
+     "q": "Explain why a discursive essay that only presents one side of an argument would receive a lower mark.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about the purpose of discursive writing and what examiners look for.",
+     "text": "",
+     "errors": []
+    }
+   ]
+  },
+  "en_lit": {
+   "topic": "Unseen poetry: approaching an unfamiliar poem",
+   "questions": [
+    {
+     "id": "r1jxoe11v5y5wl",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is an 'unseen' poem in an exam?",
+     "options": [
+      "A poem you have not studied before",
+      "A poem with no title",
+      "A poem written in secret",
+      "A poem without any punctuation"
+     ],
+     "answer": "A poem you have not studied before",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r2yalxtk6ik26",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is usually the best first step when approaching an unseen poem?",
+     "options": [
+      "Read the whole poem carefully at least twice",
+      "Start writing the essay immediately",
+      "Count the syllables in every line",
+      "Look only at the last line"
+     ],
+     "answer": "Read the whole poem carefully at least twice",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmaqzqxk2z1kh",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why is the title of an unseen poem worth thinking about?",
+     "options": [
+      "It often gives a clue to the subject or theme",
+      "It tells you the poet's age",
+      "It is always the first line repeated",
+      "It shows how many stanzas there are"
+     ],
+     "answer": "It often gives a clue to the subject or theme",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rqteqj7k930fh",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is annotation?",
+     "options": [
+      "Making notes and highlighting features directly on the text",
+      "Learning a poem by heart",
+      "Reading a poem aloud",
+      "Writing a new poem"
+     ],
+     "answer": "Making notes and highlighting features directly on the text",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rjpklxpxm1paa",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the word for the voice that 'speaks' in a poem, which may not be the poet?",
+     "options": [],
+     "answer": "speaker",
+     "accept": [
+      "the speaker",
+      "persona",
+      "narrator",
+      "poetic voice"
+     ],
+     "hint": "It is sometimes called a persona.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rektdne5j1ynk",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Read the line: 'The city breathes its tired grey breath.' Which technique is used?",
+     "options": [
+      "Personification",
+      "Alliteration only",
+      "Onomatopoeia",
+      "Rhyming couplet"
+     ],
+     "answer": "Personification",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rmxltrttxgqty",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Read the line: 'Silent, silver, the snow settles slowly.' Which technique is most obvious?",
+     "options": [
+      "Sibilance",
+      "Simile",
+      "Enjambment",
+      "Rhetorical question"
+     ],
+     "answer": "Sibilance",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r9yie0r1f2d0va",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Read the line: 'Her laughter was a window flung open.' Which technique is used?",
+     "options": [
+      "Metaphor",
+      "Simile",
+      "Oxymoron",
+      "Hyperbole"
+     ],
+     "answer": "Metaphor",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r78tkgl1utel3k",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What is enjambment?",
+     "options": [
+      "When a sentence runs on from one line to the next without a pause",
+      "When a line ends with a full stop",
+      "When two lines rhyme",
+      "When a word is repeated at the start of lines"
+     ],
+     "answer": "When a sentence runs on from one line to the next without a pause",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1xw0hhv1u5x939",
+     "subject": "en_lit",
+     "type": "short",
+     "q": "What is the term for a pause or break in the middle of a line of poetry, often shown by punctuation?",
+     "options": [],
+     "answer": "caesura",
+     "accept": [
+      "a caesura",
+      "caesurae"
+     ],
+     "hint": "It comes from a Latin word meaning 'cutting'.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rpvcn221q4ed8",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "A poem begins with short, broken lines about a storm and ends with long, flowing lines about calm. What is the structure most likely showing?",
+     "options": [
+      "A shift from turmoil to peace",
+      "That the poet ran out of ideas",
+      "That the poem is a sonnet",
+      "That the speaker is asleep"
+     ],
+     "answer": "A shift from turmoil to peace",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "r1sye7naljvrpf",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "What does the 'volta' in a poem refer to?",
+     "options": [
+      "A turn or shift in thought or mood",
+      "The first line of a poem",
+      "A repeated chorus",
+      "The rhyme scheme"
+     ],
+     "answer": "A turn or shift in thought or mood",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rfn52zj1dcy2hs",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Which sentence best analyses effect rather than just identifying a technique?",
+     "options": [
+      "The harsh 'k' sounds in 'cracked' and 'clock' create a broken, uneasy mood.",
+      "There is alliteration in line 3.",
+      "Line 3 has a 'k' sound.",
+      "The poem has four stanzas."
+     ],
+     "answer": "The harsh 'k' sounds in 'cracked' and 'clock' create a broken, uneasy mood.",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rp3oemhujh5au",
+     "subject": "en_lit",
+     "type": "mc",
+     "q": "Why should a response to an unseen poem include short, embedded quotations?",
+     "options": [
+      "To support points with precise evidence from the text",
+      "To make the answer as long as possible",
+      "Because the examiner has not read the poem",
+      "To avoid explaining anything"
+     ],
+     "answer": "To support points with precise evidence from the text",
+     "accept": [],
+     "hint": "",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rsbr9as1s6hty6",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Read these invented lines: 'My grandmother's hands are maps, / each crease a road she walked alone.' Explore how the poet presents the grandmother.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Consider the metaphor, the word 'alone' and what the lines suggest about her life.",
+     "text": "",
+     "errors": []
+    },
+    {
+     "id": "rgsdtvisrhdc9",
+     "subject": "en_lit",
+     "type": "open",
+     "q": "Explain why it is useful to write down your first impressions of an unseen poem before analysing it in detail.",
+     "options": [],
+     "answer": "",
+     "accept": [],
+     "hint": "Think about mood, meaning and how first impressions guide your argument.",
+     "text": "",
+     "errors": []
+    }
+   ]
   }
  },
  "books": []
